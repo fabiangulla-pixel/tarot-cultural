@@ -12,3 +12,4 @@ captures/
 corpus_pipeline/__pycache__/
 corpus_pipeline/.venv/
 corpus_pipeline/salida/
+corpus_pipeline/_prueba_sintetica.png

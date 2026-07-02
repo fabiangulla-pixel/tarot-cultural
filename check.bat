@@ -11,7 +11,7 @@ python -m ruff format --check corpus_pipeline || goto :fallo
 
 echo [3/3] tests del pipeline...
 pushd corpus_pipeline
-python -m unittest test_segmentar
+python -m unittest discover -s . -p "test_*.py"
 if errorlevel 1 (popd & goto :fallo)
 popd
 

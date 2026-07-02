@@ -42,22 +42,38 @@ class OcrTarotRecognitionEngine : TarotRecognitionEngine {
         val bestByCard = mutableMapOf<String, RecognizedTarotCard>()
         for (block in text.textBlocks) {
             for (line in block.lines) {
-                val match = ArcanaNameNormalizer.normalizeFuzzy(line.text) ?: continue
-                val card = CanonicalArcana.byId(match.cardId) ?: continue
-                val box = line.boundingBox
-                val candidate = RecognizedTarotCard(
-                    cardId = match.cardId,
-                    name = card.canonicalName,
-                    confidence = match.score,
-                    boundingBox = box?.let { "${it.left},${it.top},${it.right},${it.bottom}" } ?: "",
-                    orientation = null
-                )
-                val existing = bestByCard[match.cardId]
-                if (existing == null || candidate.confidence > existing.confidence) {
-                    bestByCard[match.cardId] = candidate
+                // Varias cartas alineadas pueden caer en UNA línea de OCR:
+                // se prueba la línea completa y sus n-gramas de palabras.
+                for (candidateText in wordNgrams(line.text)) {
+                    val match = ArcanaNameNormalizer.normalizeFuzzy(candidateText) ?: continue
+                    val card = CanonicalArcana.byId(match.cardId) ?: continue
+                    val box = line.boundingBox
+                    val candidate = RecognizedTarotCard(
+                        cardId = match.cardId,
+                        name = card.canonicalName,
+                        confidence = match.score,
+                        boundingBox = box?.let { "${it.left},${it.top},${it.right},${it.bottom}" } ?: "",
+                        orientation = null
+                    )
+                    val existing = bestByCard[match.cardId]
+                    if (existing == null || candidate.confidence > existing.confidence) {
+                        bestByCard[match.cardId] = candidate
+                    }
                 }
             }
         }
         return bestByCard.values.sortedByDescending { it.confidence }
+    }
+
+    /** La línea completa más sus n-gramas de 1 a 4 palabras. */
+    internal fun wordNgrams(line: String, maxWords: Int = 4): List<String> {
+        val words = line.trim().split(Regex("\\s+")).filter { it.isNotEmpty() }
+        val ngrams = mutableListOf(line)
+        for (n in 1..maxWords) {
+            for (i in 0..words.size - n) {
+                ngrams += words.subList(i, i + n).joinToString(" ")
+            }
+        }
+        return ngrams.distinct()
     }
 }

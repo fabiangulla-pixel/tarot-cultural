@@ -69,8 +69,16 @@ class RuleBasedNarrativeEngine : TarotNarrativeEngine {
         return counts.filterValues { it >= 2 }.keys.sortedByDescending { counts[it] }
     }
 
-    /** Pares de temas opuestos repartidos entre cartas distintas. */
+    /**
+     * Pares de temas opuestos repartidos entre cartas distintas, ordenados
+     * por peso: cuanto más cartas del grupo tocan ambos temas, más central
+     * es esa tensión para la lectura (evita elegir un eje anecdótico).
+     */
     internal fun contrastingThemes(themesByCard: Map<String, Set<String>>): List<Pair<String, String>> {
+        val counts = mutableMapOf<String, Int>()
+        for (themes in themesByCard.values) {
+            for (t in themes) counts[t] = (counts[t] ?: 0) + 1
+        }
         val result = mutableListOf<Pair<String, String>>()
         val entries = themesByCard.entries.toList()
         for (i in entries.indices) {
@@ -86,7 +94,7 @@ class RuleBasedNarrativeEngine : TarotNarrativeEngine {
                 }
             }
         }
-        return result
+        return result.sortedByDescending { (a, b) -> (counts[a] ?: 0) + (counts[b] ?: 0) }
     }
 
     private fun buildTitle(

@@ -87,6 +87,26 @@ sección (literaria/pictórica/histórica/social) y muestra el estado de
 indexación (arcanos con material propio N/22). Detalle completo en
 [docs/PIPELINE_CORPUS.md](docs/PIPELINE_CORPUS.md).
 
+## Pruebas en el PC (antes de empaquetar para Android)
+
+`corpus_pipeline/` incluye un banco de pruebas que simula el corazón de la app
+(mismas reglas; los `.kt` son la fuente de verdad):
+
+```bash
+cd corpus_pipeline
+python demo_lectura.py "El Loco" "La Torre" "La Estrella"  # ficha + narrativa
+python probar_ocr.py foto_de_tus_cartas.jpg                # valida reconocimiento
+python probar_ocr.py --sintetica                           # autoprueba sin fotos
+python -m unittest test_segmentar test_narrador            # 16 tests
+```
+
+`demo_lectura.py` lee la misma `seed_knowledge.json` de la app y muestra la
+ficha y la narrativa exactas que generará el móvil. `probar_ocr.py` reproduce
+la estrategia del motor de reconocimiento (OCR de rótulos + normalización
+fuzzy + n-gramas para varias cartas por línea) con Tesseract, para calibrar
+con fotos del mazo real. Hallazgo ya incorporado: varias cartas alineadas caen
+en una sola línea de OCR → matching por n-gramas en ambos motores.
+
 ## Calidad
 
 - `check.bat` — ruff (lint+formato) + tests del pipeline (+ `gradlew test` si hay JDK).
