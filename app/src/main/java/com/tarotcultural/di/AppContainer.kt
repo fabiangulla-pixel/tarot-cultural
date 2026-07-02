@@ -1,0 +1,37 @@
+package com.tarotcultural.di
+
+import android.content.Context
+import com.tarotcultural.data.local.TarotDatabase
+import com.tarotcultural.data.parser.TranscriptSegmenter
+import com.tarotcultural.data.recognition.OcrTarotRecognitionEngine
+import com.tarotcultural.data.repository.RoomCardKnowledgeRepository
+import com.tarotcultural.data.repository.RoomCorpusRepository
+import com.tarotcultural.data.repository.SeedKnowledgeLoader
+import com.tarotcultural.domain.storytelling.RuleBasedNarrativeEngine
+import com.tarotcultural.domain.usecase.BuildReadingUseCase
+import com.tarotcultural.domain.usecase.GetCardKnowledgeUseCase
+import com.tarotcultural.domain.usecase.IngestTranscriptUseCase
+import com.tarotcultural.domain.usecase.RecognizeCardsUseCase
+
+/**
+ * Inyección de dependencias manual (el proyecto es pequeño; Hilt sería
+ * sobrecarga). Un único grafo por proceso.
+ */
+class AppContainer(context: Context) {
+    private val appContext = context.applicationContext
+    private val db = TarotDatabase.get(appContext)
+    private val segmenter = TranscriptSegmenter()
+
+    val knowledgeRepository = RoomCardKnowledgeRepository(db) {
+        SeedKnowledgeLoader.load(appContext)
+    }
+    val corpusRepository = RoomCorpusRepository(db, segmenter, knowledgeRepository)
+
+    val recognitionEngine = OcrTarotRecognitionEngine()
+    val narrativeEngine = RuleBasedNarrativeEngine()
+
+    val recognizeCards = RecognizeCardsUseCase(recognitionEngine)
+    val getCardKnowledge = GetCardKnowledgeUseCase(knowledgeRepository)
+    val buildReading = BuildReadingUseCase(knowledgeRepository, narrativeEngine)
+    val ingestTranscript = IngestTranscriptUseCase(corpusRepository)
+}

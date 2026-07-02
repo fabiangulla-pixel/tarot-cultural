@@ -1,0 +1,577 @@
+[
+  {
+    "cardId": "the_fool",
+    "canonicalName": "El Loco",
+    "alternativeNames": ["The Fool", "Le Mat", "Il Matto"],
+    "symbolicKeywords": ["umbral", "camino", "margen", "juego", "errancia"],
+    "visualMotifs": ["caminante con hatillo", "perro que muerde o acompaña", "vestimenta de juglar", "borde del precipicio"],
+    "literaryContexts": [
+      "La 'Nave de los necios' de Sebastian Brant (1494) y el 'Elogio de la locura' de Erasmo (1511) hacen del loco la figura que dice la verdad desde fuera del orden social.",
+      "En 'El castillo de los destinos cruzados', Italo Calvino usa los tarots Visconti y de Marsella como máquina combinatoria de relatos: el Loco funciona allí como comodín narrativo puro."
+    ],
+    "pictorialContexts": [
+      "Los salterios medievales ilustran el salmo 'Dixit insipiens' con el insensato harapiento de maza y bocado de pan: la misma iconografía que hereda el Matto de los trionfi.",
+      "En el mazo Visconti-Sforza (atribuido a Bonifacio Bembo, c. 1450) el Loco aparece con plumas en el cabello y calzas caídas, entre mendigo y penitente."
+    ],
+    "historicalContexts": [
+      "En el juego de los trionfi el Loco no lleva número: no vence a ninguna carta y sirve de 'excusa', un estatuto especial que los cartomantes posteriores releyeron como libertad absoluta."
+    ],
+    "socialContexts": [
+      "El loco de corte y el vagabundo eran figuras toleradas y a la vez expulsadas de la ciudad medieval: la carta condensa ese estatuto ambiguo del que está dentro y fuera a la vez."
+    ],
+    "longDescription": "El Loco es la única figura del tarot que camina. Hereda al insensato de los salterios, al bufón de corte y al vagabundo de las puertas de la ciudad: alguien sin número, sin lugar fijo y sin propiedad, al que el juego de los triunfos concede sin embargo un poder singular, el de no ser capturado por ninguna otra carta. La tradición posterior, de los ocultistas franceses a Calvino, leyó en esa exención una figura del comienzo absoluto: el que parte sin garantías.",
+    "academicSummary": "Figura del margen social medieval (stultitia, bufón, vagabundo) convertida en carta sin número de los trionfi; releída desde el siglo XVIII como emblema del inicio del 'viaje' de los arcanos.",
+    "narrativeHooks": [
+      "El que camina sin número abre el camino de lo incierto",
+      "La verdad del loco se dice desde el margen, no desde el trono",
+      "Todo umbral pide un cuerpo dispuesto a cruzarlo sin garantías"
+    ],
+    "sourceSegments": ["semilla:redaccion_curada"]
+  },
+  {
+    "cardId": "the_magician",
+    "canonicalName": "El Mago",
+    "alternativeNames": ["The Magician", "Le Bateleur", "Il Bagatto"],
+    "symbolicKeywords": ["artificio", "juego", "oficio", "destreza", "umbral"],
+    "visualMotifs": ["mesa con instrumentos de juego", "vara alzada", "sombrero de ala ancha", "cubiletes y dados"],
+    "literaryContexts": [
+      "La figura del prestidigitador de feria recorre la literatura picaresca: vive de la destreza de la mano y de la credulidad ajena, en la frontera entre oficio y engaño."
+    ],
+    "pictorialContexts": [
+      "'El prestidigitador' de El Bosco (c. 1502) muestra la misma escena que la carta de Marsella: mesa de juego, cubiletes, público embobado y un bolsillo a punto de ser cortado."
+    ],
+    "historicalContexts": [
+      "En los trionfi es Il Bagatto, el triunfo más bajo: un artesano del engaño menor. Éliphas Lévi y los ocultistas del XIX lo elevaron a Magus, canalizador de la voluntad, invirtiendo por completo su jerarquía original."
+    ],
+    "socialContexts": [
+      "El bateleur pertenecía al mundo de las ferias y plazas, junto a saltimbanquis y sacamuelas: oficios ambulantes vigilados por gremios y autoridades urbanas."
+    ],
+    "longDescription": "Antes de ser mago fue charlatán de plaza. El Bagatto de los primeros tarots es un artesano del truco: su mesa exhibe cubiletes, dados y monedas, los instrumentos del juego de manos con que se ganaba la vida en las ferias. La pintura flamenca lo retrató con ironía moral y el ocultismo del siglo XIX lo consagró como iniciado que domina los cuatro elementos. Entre ambas lecturas se despliega la historia de la carta: del artificio popular a la voluntad hermética.",
+    "academicSummary": "Del bateleur de feria (triunfo mínimo, iconografía compartida con El Bosco) al Magus de la relectura ocultista del XIX: la carta documenta la dignificación esotérica de un oficio popular.",
+    "narrativeHooks": [
+      "Sobre la mesa del artificio empieza todo juego de transformaciones",
+      "La mano más rápida que la mirada funda su propio teatro del mundo"
+    ],
+    "sourceSegments": ["semilla:redaccion_curada"]
+  },
+  {
+    "cardId": "the_high_priestess",
+    "canonicalName": "La Sacerdotisa",
+    "alternativeNames": ["The High Priestess", "La Papesse", "La Papisa"],
+    "symbolicKeywords": ["saber_oculto", "velo", "libro", "margen", "revelacion"],
+    "visualMotifs": ["mujer entronizada con libro abierto", "tiara papal", "velo entre columnas"],
+    "literaryContexts": [
+      "La leyenda medieval de la papisa Juana —la mujer que habría ocupado el trono de Pedro disfrazada de hombre— alimentó crónicas, sátiras y, siglos después, novelas y dramas sobre el saber femenino prohibido."
+    ],
+    "pictorialContexts": [
+      "En el mazo Visconti-Sforza la Papisa viste hábito religioso; la lectura clásica de Gertrude Moakley la vincula con sor Manfreda da Pirovano, pariente de los Visconti, elegida papisa por la secta de los guglielmitas y quemada en 1300."
+    ],
+    "historicalContexts": [
+      "La carta incomodó siempre a la censura: los mazos de Besanzón sustituyeron a la Papisa y al Papa por Juno y Júpiter para no ofender a las autoridades religiosas."
+    ],
+    "socialContexts": [
+      "Una mujer con tiara y libro condensaba lo que el orden eclesiástico excluía: la autoridad doctrinal femenina. La carta guarda memoria de esa exclusión y de sus herejías."
+    ],
+    "longDescription": "La Papisa es la carta más subversiva del tarot antiguo: una mujer con los atributos plenos del papado. Detrás de ella se cruzan la leyenda de la papisa Juana y la historia real de sor Manfreda, la papisa de los guglielmitas quemada en 1300, emparentada con la familia que encargó los tarots milaneses. Cuando Waite y Pamela Colman Smith la rebautizaron High Priestess en 1909, con velo, luna y columnas, la herejía medieval se transformó en guardiana del saber oculto.",
+    "academicSummary": "De la Papesse medieval (leyenda de Juana, memoria guglielmita en los Visconti-Sforza, censura de Besanzón) a la Suma Sacerdotisa esotérica del mazo Waite-Smith.",
+    "narrativeHooks": [
+      "Hay saberes que solo sobreviven detrás de un velo",
+      "El libro abierto en manos prohibidas guarda la memoria de una herejía"
+    ],
+    "sourceSegments": ["semilla:redaccion_curada"]
+  },
+  {
+    "cardId": "the_empress",
+    "canonicalName": "La Emperatriz",
+    "alternativeNames": ["The Empress", "L'Impératrice"],
+    "symbolicKeywords": ["soberania", "fecundidad", "abundancia", "orden"],
+    "visualMotifs": ["mujer coronada en trono", "escudo con águila", "cetro con orbe", "campo fértil"],
+    "literaryContexts": [
+      "La soberana fecunda enlaza con la tradición de la Natura genetrix medieval: la naturaleza como señora legisladora y madre, del 'De planctu Naturae' de Alain de Lille en adelante."
+    ],
+    "pictorialContexts": [
+      "El águila del escudo en la carta de Marsella es heráldica imperial; en el mazo Waite-Smith, la Emperatriz se rodea de trigo, granadas y agua: iconografía de abundancia agraria y venusina."
+    ],
+    "historicalContexts": [
+      "Las cortes del norte de Italia que encargaron los primeros tarots vivían bajo el horizonte simbólico del Sacro Imperio: emperatriz y emperador eran figuras políticas reales, no alegorías."
+    ],
+    "socialContexts": [
+      "La pareja imperial de los triunfos ofrecía al jugador una jerarquía reconocible del poder terrenal, la misma que estructuraba su mundo político."
+    ],
+    "longDescription": "La Emperatriz une dos linajes: el poder político femenino —soberana con corona, cetro y escudo imperial— y la fecundidad de la tierra. Las primeras cartas la muestran como figura de corte, espejo de las duquesas y regentes del cuatrocientos italiano; la relectura moderna acentuó lo generativo hasta hacer de ella una Natura coronada, señora de la abundancia.",
+    "academicSummary": "Figura de soberanía femenina de las cortes del norte de Italia, reinterpretada por la tradición esotérica como potencia generativa (Natura, Venus, abundancia agraria).",
+    "narrativeHooks": [
+      "La soberanía que da fruto gobierna sin espada",
+      "Todo campo fértil es también una forma de poder"
+    ],
+    "sourceSegments": ["semilla:redaccion_curada"]
+  },
+  {
+    "cardId": "the_emperor",
+    "canonicalName": "El Emperador",
+    "alternativeNames": ["The Emperor", "L'Empereur"],
+    "symbolicKeywords": ["orden", "ley", "poder", "arquitectura"],
+    "visualMotifs": ["hombre entronizado de perfil", "águila imperial", "cetro", "piernas cruzadas en escuadra"],
+    "literaryContexts": [
+      "El emperador como garante del orden terreno atraviesa la literatura política medieval, de la 'Monarquía' de Dante a los espejos de príncipes."
+    ],
+    "pictorialContexts": [
+      "La postura de piernas cruzadas del Emperador de Marsella reproduce un gesto de los retratos jurídicos medievales: así se representaba al soberano en funciones de juez."
+    ],
+    "historicalContexts": [
+      "Para las cortes de Milán y Ferrara, el Emperador era el vértice simbólico del que dependían títulos y legitimidades: los Visconti y los Sforza negociaron su rango con el Imperio."
+    ],
+    "socialContexts": [
+      "En el orden de triunfos, papa y emperador disputan la cúspide del poder: el juego reproducía la gran polémica medieval entre poder espiritual y poder temporal."
+    ],
+    "longDescription": "El Emperador es la arquitectura hecha figura: trono, escuadra, águila, ley. Los primeros tarots lo pintan como retrato del poder temporal supremo, con los gestos codificados del soberano-juez. Frente al dinamismo del Loco o del Carro, su fuerza es la de lo que permanece: el marco que sostiene —y limita— todos los tránsitos del mazo.",
+    "academicSummary": "Cristalización iconográfica del poder temporal (Sacro Imperio) en los trionfi; figura del orden, la ley y la estabilidad frente a las cartas de tránsito y caída.",
+    "narrativeHooks": [
+      "Todo orden se sienta en un trono que alguien construyó",
+      "La ley sostiene el mundo mientras otro lo atraviesa"
+    ],
+    "sourceSegments": ["semilla:redaccion_curada"]
+  },
+  {
+    "cardId": "the_hierophant",
+    "canonicalName": "El Papa",
+    "alternativeNames": ["The Hierophant", "Le Pape", "El Sumo Sacerdote"],
+    "symbolicKeywords": ["tradicion", "ley", "mediacion", "transmision"],
+    "visualMotifs": ["figura pontificia bendiciendo", "tiara de tres coronas", "llaves", "dos acólitos arrodillados"],
+    "literaryContexts": [
+      "La figura del pontífice como mediador y como blanco de sátira atraviesa de Dante (que puso papas en el infierno) a la literatura anticlerical moderna."
+    ],
+    "pictorialContexts": [
+      "La iconografía de la carta calca la del retrato papal: bendición, triple corona, báculo de triple cruz, fieles arrodillados en escala menor."
+    ],
+    "historicalContexts": [
+      "Como la Papisa, el Papa fue carta censurada: en zonas católicas de tradición severa se lo sustituyó por Júpiter (Besanzón) o por otros ancianos venerables; los ocultistas lo rebautizaron Hierofante, por el sacerdote de los misterios de Eleusis."
+    ],
+    "socialContexts": [
+      "La carta condensa la institución que regulaba la vida entera —bautismo, matrimonio, muerte— de los jugadores que la barajaban."
+    ],
+    "longDescription": "El Papa de los tarots antiguos es la institución hecha imagen: el mediador que transmite, bendice y ata. Su historia en el mazo es también la historia de sus censuras —sustituido por Júpiter en Besanzón, rebautizado Hierofante por el ocultismo decimonónico para desplazarlo de Roma a Eleusis—. La carta habla de la transmisión del saber y de sus condiciones: toda tradición es una cadena de manos autorizadas.",
+    "academicSummary": "Retrato de la mediación institucional (papado) en los trionfi; sus renombramientos (Júpiter, Hierofante) documentan censura religiosa y desplazamiento esotérico.",
+    "narrativeHooks": [
+      "La tradición es una cadena de manos que se pasan una llave",
+      "Quien bendice también delimita lo que puede decirse"
+    ],
+    "sourceSegments": ["semilla:redaccion_curada"]
+  },
+  {
+    "cardId": "the_lovers",
+    "canonicalName": "Los Enamorados",
+    "alternativeNames": ["The Lovers", "L'Amoureux", "Los Amantes"],
+    "symbolicKeywords": ["deseo", "eleccion", "encrucijada", "union"],
+    "visualMotifs": ["joven entre dos mujeres", "cupido que apunta", "pareja bajo un ángel", "jardín"],
+    "literaryContexts": [
+      "La carta de Marsella pinta la 'elección de Hércules' entre la Virtud y el Placer, tópico moral que la literatura humanista repitió de Jenofonte a los emblemas del Barroco."
+    ],
+    "pictorialContexts": [
+      "El cupido con flecha sobre los personajes procede de la iconografía del amor cortés y los cofres nupciales italianos; Waite sustituyó la escena por Adán y Eva ante el ángel, moviendo la carta del dilema a la alianza."
+    ],
+    "historicalContexts": [
+      "Algunos tarots principescos parecen conmemorar bodas dinásticas: el matrimonio era el acto político central de las cortes que encargaron los primeros mazos."
+    ],
+    "socialContexts": [
+      "Entre el matrimonio como contrato y el deseo como fuerza ingobernable, la carta pone en escena la tensión social más regulada de su época."
+    ],
+    "longDescription": "Los Enamorados no es una carta sobre el amor feliz sino sobre la bifurcación. El patrón de Marsella retoma la elección de Hércules: un joven entre dos mujeres, la flecha de Cupido a punto de decidir por él. La versión de Waite la convierte en Edén vigilado por un ángel. En ambas, el deseo aparece como aquello que obliga a elegir y, al elegir, funda un destino.",
+    "academicSummary": "Del tópico humanista de la elección de Hércules (Marsella) a la alianza edénica (Waite-Smith): el deseo como encrucijada moral y contrato social.",
+    "narrativeHooks": [
+      "El deseo no une sin antes obligar a elegir",
+      "En toda encrucijada hay una flecha ya en el aire"
+    ],
+    "sourceSegments": ["semilla:redaccion_curada"]
+  },
+  {
+    "cardId": "the_chariot",
+    "canonicalName": "El Carro",
+    "alternativeNames": ["The Chariot", "Le Chariot"],
+    "symbolicKeywords": ["triunfo", "voluntad", "transito", "poder"],
+    "visualMotifs": ["auriga coronado bajo dosel", "dos caballos o esfinges en direcciones opuestas", "carro triunfal"],
+    "literaryContexts": [
+      "Los 'Trionfi' de Petrarca —desfiles alegóricos del Amor, la Castidad, la Muerte, la Fama, el Tiempo y la Eternidad— dieron nombre y gramática visual al propio juego del tarot: cada triunfo vence al anterior como los carros de un desfile."
+    ],
+    "pictorialContexts": [
+      "El carro alegórico fue género pictórico y festivo: cassoni nupciales, entradas triunfales y grabados renacentistas desfilan detrás de esta carta."
+    ],
+    "historicalContexts": [
+      "Las entradas triunfales de príncipes en las ciudades italianas del cuatrocientos —con carros, doseles y divisas— son el referente ceremonial directo de la imagen."
+    ],
+    "socialContexts": [
+      "El desfile triunfal era propaganda política en movimiento: la ciudad entera como público del poder."
+    ],
+    "longDescription": "El Carro lleva dentro el secreto del nombre del tarot: los triunfos. Petrarca había convertido el desfile romano en alegoría espiritual y las cortes italianas lo devolvieron a la calle en entradas y fiestas. La carta retrata ese poder en movimiento: un príncipe joven bajo dosel, tirado por fuerzas que no siempre miran en la misma dirección — la voluntad como gobierno precario de impulsos contrarios.",
+    "academicSummary": "Emblema del desfile triunfal (Petrarca, entradas principescas) que da nombre al juego de trionfi; la voluntad como conducción de fuerzas divergentes.",
+    "narrativeHooks": [
+      "El triunfo es un desfile que dura lo que dura la calle",
+      "Conducir es sostener juntas dos fuerzas que tiran en direcciones opuestas"
+    ],
+    "sourceSegments": ["semilla:redaccion_curada"]
+  },
+  {
+    "cardId": "justice",
+    "canonicalName": "La Justicia",
+    "alternativeNames": ["Justice", "La Justice"],
+    "symbolicKeywords": ["ley", "medida", "juicio", "orden", "balanza"],
+    "visualMotifs": ["figura sedente con balanza y espada", "mirada frontal", "corona"],
+    "literaryContexts": [
+      "La Justicia con balanza y espada es la más estable de las alegorías occidentales: preside tratados jurídicos, emblemas y fachadas de tribunales desde la Antigüedad."
+    ],
+    "pictorialContexts": [
+      "Giotto pintó su Iustitia entronizada en la capilla Scrovegni (c. 1305), dentro del ciclo de virtudes y vicios del que el tarot toma sus virtudes cardinales."
+    ],
+    "historicalContexts": [
+      "El tarot incorpora tres virtudes cardinales (Justicia, Fuerza, Templanza); la Prudencia falta, ausencia que los estudiosos del mazo discuten desde hace siglos."
+    ],
+    "socialContexts": [
+      "La balanza era también instrumento cotidiano de mercado: pesar bien era, en la ciudad gremial, una obligación moral vigilada."
+    ],
+    "longDescription": "La Justicia entra al tarot desde el ciclo medieval de las virtudes cardinales, con la iconografía ya fijada por Giotto y los juristas: balanza para medir, espada para ejecutar, mirada de frente. Es la única figura del mazo que sostiene la mirada del jugador, como si el juicio no fuera una escena que se contempla sino una interpelación directa.",
+    "academicSummary": "Virtud cardinal de iconografía jurídica estable (balanza y espada, frontalidad); junto a Fuerza y Templanza, resto del ciclo de virtudes en el mazo.",
+    "narrativeHooks": [
+      "La balanza mide lo que la espada está dispuesta a cortar",
+      "Hay una mirada frontal a la que nadie escapa"
+    ],
+    "sourceSegments": ["semilla:redaccion_curada"]
+  },
+  {
+    "cardId": "the_hermit",
+    "canonicalName": "El Ermitaño",
+    "alternativeNames": ["The Hermit", "L'Hermite", "El Eremita"],
+    "symbolicKeywords": ["tiempo", "retiro", "saber_oculto", "peregrinacion", "vejez"],
+    "visualMotifs": ["anciano encapuchado con linterna", "bastón de peregrino", "reloj de arena en los mazos antiguos"],
+    "literaryContexts": [
+      "Detrás del anciano de la lámpara está Diógenes buscando un hombre a plena luz, y toda la literatura eremítica del desierto: el retiro como forma superior de conocimiento."
+    ],
+    "pictorialContexts": [
+      "En los tarots más antiguos la figura lleva reloj de arena: era el Tiempo (Il Vecchio), pariente del Saturno melancólico de los almanaques; la linterna es una transformación posterior."
+    ],
+    "historicalContexts": [
+      "El paso del reloj de arena a la linterna documenta un desplazamiento semántico completo: de alegoría del Tiempo a buscador de verdad."
+    ],
+    "socialContexts": [
+      "Ermitaños y peregrinos eran figuras reales de los caminos medievales, entre la santidad y la mendicidad sospechosa."
+    ],
+    "longDescription": "El Ermitaño fue primero el Tiempo: un viejo con reloj de arena, hermano del Saturno melancólico. Cuando el reloj se volvió linterna, la carta cambió de sentido sin cambiar de cuerpo: ya no encarna la duración que todo lo gasta sino la búsqueda paciente que necesita oscuridad alrededor para que su pequeña luz sirva de algo.",
+    "academicSummary": "Alegoría del Tiempo (Il Vecchio, reloj de arena, Saturno melancólico) transformada en buscador con linterna: metamorfosis iconográfica documentable entre los siglos XV y XVIII.",
+    "narrativeHooks": [
+      "El tiempo camina disfrazado de buscador",
+      "Una lámpara pequeña basta si la noche es suficientemente honda"
+    ],
+    "sourceSegments": ["semilla:redaccion_curada"]
+  },
+  {
+    "cardId": "wheel_of_fortune",
+    "canonicalName": "La Rueda de la Fortuna",
+    "alternativeNames": ["Wheel of Fortune", "La Roue de Fortune"],
+    "symbolicKeywords": ["ciclo", "fortuna", "caida", "ascenso", "tiempo"],
+    "visualMotifs": ["rueda con criaturas que suben y caen", "figura coronada en la cúspide", "manivela"],
+    "literaryContexts": [
+      "La rota Fortunae viene de la 'Consolación de la filosofía' de Boecio (s. VI) y culmina en el códice de los Carmina Burana, cuya miniatura inicial —regnabo, regno, regnavi, sum sine regno— es casi el dibujo de la carta."
+    ],
+    "pictorialContexts": [
+      "Rosetones góticos y miniaturas representaron la rueda con las cuatro posiciones del poder; el tarot la hereda con monos o asnos coronados, ironía sobre todo reinado."
+    ],
+    "historicalContexts": [
+      "La Fortuna fue el gran operador narrativo medieval para pensar el cambio político: dinastías enteras se explicaban por su giro."
+    ],
+    "socialContexts": [
+      "Para el jugador de naipes, la rueda no era alegoría lejana: cada partida escenificaba en pequeño el sube-y-baja de la fortuna."
+    ],
+    "longDescription": "La Rueda de la Fortuna es la cita más literal del tarot: la rota Fortunae de Boecio y de los Carmina Burana, con sus cuatro estados —reinaré, reino, reiné, estoy sin reino— convertidos en criaturas que trepan y caen. Es la carta del tiempo cíclico y de la ironía del poder: en la cúspide de la rueda del tarot no suele haber un rey sino un mono coronado.",
+    "academicSummary": "Herencia directa de la rota Fortunae (Boecio, Carmina Burana): alegoría del ciclo del poder y del azar, central en la cultura del juego.",
+    "narrativeHooks": [
+      "Todo el que reina está ya girando",
+      "La rueda no castiga: solo sigue girando"
+    ],
+    "sourceSegments": ["semilla:redaccion_curada"]
+  },
+  {
+    "cardId": "strength",
+    "canonicalName": "La Fuerza",
+    "alternativeNames": ["Strength", "La Force", "La Fortaleza"],
+    "symbolicKeywords": ["voluntad", "medida", "dominio", "deseo", "fiera"],
+    "visualMotifs": ["mujer que abre o cierra las fauces de un león", "sombrero en lemniscata", "gesto sereno"],
+    "literaryContexts": [
+      "La doma del león reúne a Sansón, Hércules y David: la literatura moral medieval convirtió esas hazañas en emblema de la fortitudo interior, más admirable que la exterior."
+    ],
+    "pictorialContexts": [
+      "La virtud Fortaleza aparece en púlpitos y frescos con columna rota o león; el tarot elige la variante más inquietante: una mujer sin armadura venciendo con las manos desnudas."
+    ],
+    "historicalContexts": [
+      "Es la segunda virtud cardinal del mazo; el intercambio de su número con la Justicia (8/11) entre Marsella y Waite delata las reordenaciones doctrinales de los ocultistas."
+    ],
+    "socialContexts": [
+      "Frente a la fuerza armada de los ejércitos, la carta propone otra economía del poder: la que domestica sin destruir."
+    ],
+    "longDescription": "La Fuerza del tarot no es la del guerrero sino la de la domadora: una mujer que abre —o mantiene abiertas— las fauces de un león con serenidad inexplicable. Virtud cardinal en su origen, la carta desplaza la fortitudo del campo de batalla al interior: la fiera que importa vencer no está fuera. El deseo no se mata; se sostiene con la mano firme.",
+    "academicSummary": "Virtud cardinal (fortitudo) en variante femenina y no armada; emblema del dominio de la pasión, con genealogía en Sansón y Hércules.",
+    "narrativeHooks": [
+      "Hay una fuerza que no necesita armadura",
+      "La fiera domada sigue siendo fiera: esa es la proeza"
+    ],
+    "sourceSegments": ["semilla:redaccion_curada"]
+  },
+  {
+    "cardId": "the_hanged_man",
+    "canonicalName": "El Colgado",
+    "alternativeNames": ["The Hanged Man", "Le Pendu", "El Ahorcado"],
+    "symbolicKeywords": ["suspension", "sacrificio", "inversion", "margen", "traicion"],
+    "visualMotifs": ["figura suspendida por un pie", "pierna cruzada en cuatro", "rostro sereno invertido", "monedas que caen"],
+    "literaryContexts": [
+      "En 'La tierra baldía' de T. S. Eliot, Madame Sosostris no encuentra al Colgado en su baraja ('I do not find / The Hanged Man'): la ausencia de la carta del sacrificio diagnostica un mundo sin redención."
+    ],
+    "pictorialContexts": [
+      "La imagen procede de la pittura infamante italiana: a los traidores se los pintaba colgados por un pie en los muros públicos; la carta se llamó de hecho Il Traditore en algunos mazos."
+    ],
+    "historicalContexts": [
+      "Del castigo infamante al sacrificio voluntario: la relectura moderna (Waite y sucesores) volvió mística una imagen que nació como escarnio jurídico."
+    ],
+    "socialContexts": [
+      "La pena de imagen —difamar pintando— muestra hasta qué punto la ciudad medieval castigaba también en el plano simbólico."
+    ],
+    "longDescription": "El Colgado nació como castigo. La pintura infamante italiana difamaba a los traidores retratándolos colgados por un pie, y el tarot fijó esa pena visual en naipe. Pero la figura cuelga serena, y esa serenidad hizo posible la inversión moderna: donde hubo escarnio, sacrificio voluntario; donde hubo condena pública, iniciación. Es la carta que enseña que un cuerpo invertido ve otro mundo.",
+    "academicSummary": "Origen en la pittura infamante (Il Traditore); resemantizado por el ocultismo y la literatura moderna (Eliot) como figura del sacrificio y la visión invertida.",
+    "narrativeHooks": [
+      "Colgado de un pie, el mundo se ve por primera vez",
+      "Hay condenas que el tiempo convierte en consagraciones"
+    ],
+    "sourceSegments": ["semilla:redaccion_curada"]
+  },
+  {
+    "cardId": "death",
+    "canonicalName": "La Muerte",
+    "alternativeNames": ["Death", "La Mort", "El Arcano Sin Nombre"],
+    "symbolicKeywords": ["muerte", "transformacion", "ciclo", "siega", "igualdad"],
+    "visualMotifs": ["esqueleto con guadaña", "cabezas y manos brotando del campo", "caballo blanco en Waite"],
+    "literaryContexts": [
+      "La danza macabra —ese cortejo donde la Muerte saca a bailar a papa, emperador y campesino por igual— es el gran texto visual y poético detrás de la carta."
+    ],
+    "pictorialContexts": [
+      "De los frescos de la danse macabre a las xilografías del ars moriendi, el esqueleto segador fue la imagen más repetida de la Europa posterior a la Peste Negra."
+    ],
+    "historicalContexts": [
+      "En el patrón de Marsella la carta XIII a menudo no lleva nombre ('el arcano sin nombre'): nombrar la muerte era ya convocarla."
+    ],
+    "socialContexts": [
+      "La danza macabra era también sátira social: ante la guadaña, las jerarquías que ordenan el resto del mazo quedan abolidas."
+    ],
+    "longDescription": "La carta XIII hereda el imaginario de la Europa diezmada por la peste: el esqueleto segador de las danzas macabras, que iguala papa y labrador. En Marsella suele aparecer sin nombre, por superstición o por respeto. Pero su campo está lleno de detalles que la vuelven ambigua: entre los restos segados brotan cabezas y manos, como si la siega fuera también siembra. La tradición interpretativa entera cabe en ese doblez: fin que fecunda.",
+    "academicSummary": "Cristalización en naipe de la danza macabra y el ars moriendi post-peste; carta a menudo innominada, leída modernamente como transformación más que como fin.",
+    "narrativeHooks": [
+      "La guadaña iguala lo que la corona separó",
+      "En el campo segado ya asoman manos nuevas"
+    ],
+    "sourceSegments": ["semilla:redaccion_curada"]
+  },
+  {
+    "cardId": "temperance",
+    "canonicalName": "La Templanza",
+    "alternativeNames": ["Temperance", "Tempérance"],
+    "symbolicKeywords": ["medida", "mezcla", "transito", "equilibrio", "alquimia"],
+    "visualMotifs": ["figura alada vertiendo agua entre dos vasijas", "un pie en el agua y otro en tierra", "iris en flor"],
+    "literaryContexts": [
+      "Templar era mezclar: el agua en el vino, los humores del cuerpo, las cuerdas del instrumento. La literatura médica y musical antigua vive de esa palabra."
+    ],
+    "pictorialContexts": [
+      "La virtud aparece en los ciclos góticos vertiendo líquido de un vaso a otro; el tarot le añade alas, acercándola a un ángel psicopompo que media entre orillas."
+    ],
+    "historicalContexts": [
+      "Tercera virtud cardinal del mazo, situada justo después de la Muerte en el orden clásico: la tradición leyó en esa vecindad un tránsito asistido, casi un purgatorio."
+    ],
+    "socialContexts": [
+      "El elogio de la mezcla mesurada era también programa cívico: la ciudad bien templada como cuerpo de humores en equilibrio."
+    ],
+    "longDescription": "La Templanza vierte un líquido de una vasija a otra sin derramar gota: mezcla, gradúa, templa. Virtud cardinal de origen, debe su resonancia moderna a su posición en el mazo —justo después de la Muerte—, que la convierte en figura del paso asistido entre dos estados. Sus alas y su doble apoyo, un pie en el agua y otro en tierra, dicen lo mismo: mediar es estar en dos orillas a la vez.",
+    "academicSummary": "Virtud cardinal (temperantia, la mezcla justa) devenida ángel del tránsito por su posición tras la carta XIII; iconografía estable del trasvase.",
+    "narrativeHooks": [
+      "Mezclar sin derramar: ese es el arte de seguir vivo",
+      "Entre dos orillas siempre hay alguien vertiendo agua"
+    ],
+    "sourceSegments": ["semilla:redaccion_curada"]
+  },
+  {
+    "cardId": "the_devil",
+    "canonicalName": "El Diablo",
+    "alternativeNames": ["The Devil", "Le Diable"],
+    "symbolicKeywords": ["sombra", "atadura", "deseo", "poder", "servidumbre"],
+    "visualMotifs": ["demonio sobre pedestal", "pareja encadenada", "antorcha", "alas de murciélago"],
+    "literaryContexts": [
+      "Del diablo de los misterios medievales al Satán rebelde de Milton y al Mefistófeles de Goethe: la literatura fue rehabilitando lo que la carta congela en su forma más arcaica, el amo de los encadenados."
+    ],
+    "pictorialContexts": [
+      "La iconografía —cuernos, alas de murciélago, cuerpos híbridos— viene del infierno de los tímpanos románicos y de los diablos teatrales de los autos y misterios."
+    ],
+    "historicalContexts": [
+      "Las cadenas flojas de la pareja de la carta alimentaron la lectura moderna: la servidumbre que la imagen retrata es evitable, y por eso más inquietante."
+    ],
+    "socialContexts": [
+      "El diablo medieval era también espectáculo popular: máscaras, fuegos y sustos de feria. La carta guarda esa teatralidad."
+    ],
+    "longDescription": "El Diablo del tarot es teatro medieval congelado: el demonio de los misterios con sus cuernos y alas de murciélago, subido a un pedestal como ídolo de feria, con dos figuras encadenadas al pie. El detalle que la tradición interpretativa no deja de señalar es que las cadenas cuelgan flojas: la carta no retrata tanto al amo como la extraña voluntad de los siervos de seguir siéndolo.",
+    "academicSummary": "Iconografía diabólica románica y teatral fijada en naipe; la lectura moderna se concentra en la servidumbre voluntaria (cadenas flojas).",
+    "narrativeHooks": [
+      "Las cadenas más firmes son las que podrían quitarse",
+      "Todo ídolo necesita público encadenado a sus pies"
+    ],
+    "sourceSegments": ["semilla:redaccion_curada"]
+  },
+  {
+    "cardId": "the_tower",
+    "canonicalName": "La Torre",
+    "alternativeNames": ["The Tower", "La Maison Dieu", "La Casa de Dios"],
+    "symbolicKeywords": ["caida", "fractura", "rayo", "ruina", "orgullo"],
+    "visualMotifs": ["torre almenada golpeada por fuego celeste", "corona desprendida", "dos figuras cayendo"],
+    "literaryContexts": [
+      "Babel es su texto matriz: la torre que el cielo interrumpe por exceso de proyecto. Toda la literatura de la hybris —de los profetas a la ciencia ficción de catástrofes— resuena en la carta."
+    ],
+    "pictorialContexts": [
+      "Las Babel de Bruegel (1563) son el gran despliegue pictórico del mismo motivo: arquitectura soberbia con la ruina ya inscrita en su espiral."
+    ],
+    "historicalContexts": [
+      "El nombre marsellés, La Maison Dieu, complica la lectura: 'casa de Dios' llamaban también a hospitales y hospicios; el rayo que la abre puede ser castigo o revelación que descoteja lo cerrado."
+    ],
+    "socialContexts": [
+      "Las torres eran el orgullo de los linajes urbanos italianos: derribarlas era el gesto clásico de la victoria de una facción sobre otra."
+    ],
+    "longDescription": "La Torre dramatiza la caída de una arquitectura simbólica: el rayo abre lo que se creía cerrado y las figuras caen con las coronas. Babel late al fondo, y también la política urbana italiana, que descabezaba torres de linaje como castigo. Su nombre antiguo, La Maison Dieu, deja abierta la duda más productiva de la carta: si el fuego del cielo destruye la casa o la inaugura.",
+    "academicSummary": "Motivo de Babel y de la torre de linaje derribada; el nombre 'Maison Dieu' sostiene la ambigüedad castigo/revelación que explota la tradición interpretativa.",
+    "narrativeHooks": [
+      "El rayo no pregunta cuánto costó la torre",
+      "Toda arquitectura simbólica guarda su grieta"
+    ],
+    "sourceSegments": ["semilla:redaccion_curada"]
+  },
+  {
+    "cardId": "the_star",
+    "canonicalName": "La Estrella",
+    "alternativeNames": ["The Star", "L'Étoile"],
+    "symbolicKeywords": ["esperanza", "renovacion", "agua", "desnudez", "promesa"],
+    "visualMotifs": ["mujer desnuda arrodillada junto al agua", "dos cántaros vertidos", "estrella de ocho puntas", "ave en el árbol"],
+    "literaryContexts": [
+      "André Breton tituló 'Arcane 17' (1944) su libro de guerra y renacimiento: escrito frente al desastre europeo, toma esta carta como cifra de la esperanza que renace y de lo femenino como principio reparador."
+    ],
+    "pictorialContexts": [
+      "La figura desnuda que vierte agua enlaza con las fuentes de la gracia y las alegorías de la Verdad desnuda; la estrella guía remite a la iconografía de los Magos."
+    ],
+    "historicalContexts": [
+      "Tras las cartas de la catástrofe (Diablo, Torre), el orden del mazo coloca los astros: la secuencia misma es un argumento sobre cómo se sale de la ruina."
+    ],
+    "socialContexts": [
+      "La estrella fue siempre signo de orientación compartida: de los navegantes a los refugiados, mirar arriba es un gesto colectivo de supervivencia."
+    ],
+    "longDescription": "Después del rayo, el agua. La Estrella restituye una promesa de sentido en clave de renovación: una figura desnuda —sin rango, sin época— devuelve el agua a la tierra y al río bajo un cielo orientador. Breton hizo de ella, en plena guerra mundial, el emblema de la esperanza obstinada. En la gramática del mazo es el primer descanso verdadero tras la serie de la catástrofe.",
+    "academicSummary": "Alegoría de la esperanza y la regeneración tras la secuencia de la catástrofe; consagrada en la literatura moderna por 'Arcane 17' de Breton.",
+    "narrativeHooks": [
+      "Después de la caída, alguien vuelve a verter agua",
+      "La promesa de sentido regresa en clave de renovación"
+    ],
+    "sourceSegments": ["semilla:redaccion_curada"]
+  },
+  {
+    "cardId": "the_moon",
+    "canonicalName": "La Luna",
+    "alternativeNames": ["The Moon", "La Lune"],
+    "symbolicKeywords": ["noche", "incertidumbre", "sombra", "umbral", "sueno"],
+    "visualMotifs": ["luna con rostro que gotea rocío", "camino entre dos torres", "dos perros o lobos aullando", "cangrejo en el agua"],
+    "literaryContexts": [
+      "La luna gobierna el vocabulario de la locura (lunático) y del sueño; la literatura romántica y simbolista hizo de sus paisajes nocturnos el territorio de lo que la razón no administra."
+    ],
+    "pictorialContexts": [
+      "El paisaje de la carta —camino, torres gemelas, laguna con criatura— es de los pocos del tarot sin figura humana: pura escenografía del extravío, casi metafísica avant la lettre."
+    ],
+    "historicalContexts": [
+      "Los tratados de melancolía y los almanaques lunares del Renacimiento codificaron la influencia de la luna sobre humores, mareas y mentes: la carta condensa esa astrología cotidiana."
+    ],
+    "socialContexts": [
+      "La noche premoderna era espacio real de peligro y de libertad: toque de queda, contrabando, ronda y sueño. El camino nocturno de la carta era una experiencia común."
+    ],
+    "longDescription": "La Luna es la única carta del tarot clásico sin protagonista humano: un camino que se pierde entre dos torres, perros que aúllan, una criatura que asoma del agua y un astro que gotea. Es la escenografía del extravío: todo está en su sitio y sin embargo no se sabe dónde se está. El mazo la coloca entre la Estrella y el Sol, como la última noche que hay que atravesar.",
+    "academicSummary": "Paisaje nocturno sin figura humana: codificación de la incertidumbre, la melancolía lunar y el tránsito nocturno en la cultura premoderna.",
+    "narrativeHooks": [
+      "Hay una noche que se atraviesa sin mapa, entre dos torres",
+      "Lo que aúlla no siempre amenaza: a veces solo acompaña"
+    ],
+    "sourceSegments": ["semilla:redaccion_curada"]
+  },
+  {
+    "cardId": "the_sun",
+    "canonicalName": "El Sol",
+    "alternativeNames": ["The Sun", "Le Soleil"],
+    "symbolicKeywords": ["luz", "plenitud", "union", "infancia", "claridad"],
+    "visualMotifs": ["sol frontal radiante con rostro", "dos niños o gemelos ante un muro", "gotas de luz"],
+    "literaryContexts": [
+      "El sol como fuente de verdad y medida atraviesa de Platón al 'Cántico de las criaturas' de Francisco de Asís ('hermano sol'); los gemelos evocan las parejas solares del mito, de Cástor y Pólux en adelante."
+    ],
+    "pictorialContexts": [
+      "El astro de rostro frontal y rayos alternos rectos y flamígeros es marca de los grabadores populares; los niños ante el muro bajo introducen un raro registro doméstico en el mazo."
+    ],
+    "historicalContexts": [
+      "La iconografía solar fue lenguaje de poder (el Rey Sol la llevaría a programa de Estado), pero la carta elige su versión menor: la luz que alcanza para jugar."
+    ],
+    "socialContexts": [
+      "Frente a las cartas de trono y jerarquía, el Sol propone comunidad mínima: dos niños iguales, sin corona, compartiendo la misma luz."
+    ],
+    "longDescription": "El Sol del tarot no es el del imperio sino el del patio: dos niños ante un muro bajo, bañados por un astro de rostro frontal que gotea luz. Después del camino nocturno de la Luna, la carta restituye la visibilidad plena — las cosas vuelven a tener sombra corta y nombre claro. Su plenitud es deliberadamente modesta: la felicidad como luz suficiente y compañía igual.",
+    "academicSummary": "Iconografía solar popular en registro doméstico (gemelos, muro, juego): plenitud y claridad como reverso de la noche lunar precedente.",
+    "narrativeHooks": [
+      "La luz vuelve y las cosas recuperan su nombre",
+      "La plenitud tiene a veces la estatura de dos niños jugando"
+    ],
+    "sourceSegments": ["semilla:redaccion_curada"]
+  },
+  {
+    "cardId": "judgement",
+    "canonicalName": "El Juicio",
+    "alternativeNames": ["Judgement", "Le Jugement", "El Ángel"],
+    "symbolicKeywords": ["despertar", "llamada", "juicio", "resurreccion", "revelacion"],
+    "visualMotifs": ["ángel entre nubes con trompeta", "sepulcros abiertos", "figuras que se alzan", "estandarte con cruz"],
+    "literaryContexts": [
+      "El 'Dies irae' y toda la himnodia del juicio final laten en la carta; la literatura moderna laicizó la trompeta como metáfora de todo despertar histórico o personal."
+    ],
+    "pictorialContexts": [
+      "La escena copia el registro inferior de los Juicios Finales pintados —de los tímpanos románicos al fresco de Miguel Ángel—: los muertos saliendo de la tierra al son de la trompeta."
+    ],
+    "historicalContexts": [
+      "Es notable lo que la carta omite: hay resurrección y llamada, pero no condena ni infierno. El tarot recortó del Juicio Final solo el despertar."
+    ],
+    "socialContexts": [
+      "El Juicio Final era pedagogía visual masiva: la única imagen del más allá que toda la población, letrada o no, conocía en detalle."
+    ],
+    "longDescription": "El Juicio toma la escena más universalmente conocida de la pintura medieval —los muertos alzándose de sus tumbas a la llamada del ángel— y hace con ella algo inesperado: borra la condena. No hay infierno en la carta, solo despertar. Esa edición convierte el terror escatológico en pura llamada: algo suena y lo dormido se levanta.",
+    "academicSummary": "Recorte del Juicio Final iconográfico que conserva la resurrección y elimina la condena: la llamada y el despertar como núcleo semántico.",
+    "narrativeHooks": [
+      "Cuando la trompeta suena, lo enterrado responde",
+      "Hay llamadas que levantan hasta lo que se creía concluido"
+    ],
+    "sourceSegments": ["semilla:redaccion_curada"]
+  },
+  {
+    "cardId": "the_world",
+    "canonicalName": "El Mundo",
+    "alternativeNames": ["The World", "Le Monde"],
+    "symbolicKeywords": ["totalidad", "culminacion", "danza", "ciclo", "union"],
+    "visualMotifs": ["figura danzante en mandorla vegetal", "tetramorfos en las esquinas", "velo al vuelo"],
+    "literaryContexts": [
+      "La figura que danza dentro del óvalo del cosmos hereda el anima mundi de la tradición platónica y medieval: el alma que anima y enlaza la totalidad de lo creado."
+    ],
+    "pictorialContexts": [
+      "La composición calca la maiestas Domini: Cristo en la mandorla rodeado por los símbolos de los cuatro evangelistas; el tarot sustituye al juez por una danzarina."
+    ],
+    "historicalContexts": [
+      "Como triunfo más alto del juego, el Mundo vencía a todas las cartas: la teología del orden visual puesta al servicio de ganar bazas."
+    ],
+    "socialContexts": [
+      "Sustituir al Pantocrátor por una figura danzante es un gesto cultural mayor: la culminación ya no juzga, celebra."
+    ],
+    "longDescription": "El Mundo corona el mazo con una herejía amable: toma la composición de la maiestas Domini —la mandorla, los cuatro vivientes— y pone a danzar en el centro, donde la tradición sentaba al juez del universo, a una figura ligera con un velo. La totalidad ya no es tribunal sino coreografía. Como triunfo supremo del juego, la carta que todo lo vence resulta ser la que nada retiene.",
+    "academicSummary": "Reescritura de la maiestas Domini (mandorla y tetramorfos) con danzarina central: la totalidad como celebración; triunfo máximo del juego.",
+    "narrativeHooks": [
+      "En el centro del óvalo del mundo, alguien baila",
+      "La culminación verdadera no juzga: danza"
+    ],
+    "sourceSegments": ["semilla:redaccion_curada"]
+  }
+]

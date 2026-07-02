@@ -1,0 +1,95 @@
+package com.tarotcultural.ui
+
+import android.os.Bundle
+import androidx.activity.ComponentActivity
+import androidx.activity.compose.setContent
+import androidx.compose.material3.MaterialTheme
+import androidx.compose.material3.Surface
+import androidx.compose.runtime.Composable
+import androidx.lifecycle.viewmodel.compose.viewModel
+import androidx.navigation.NavHostController
+import androidx.navigation.compose.NavHost
+import androidx.navigation.compose.composable
+import androidx.navigation.compose.rememberNavController
+import com.tarotcultural.TarotApp
+import com.tarotcultural.di.AppContainer
+import com.tarotcultural.ui.carddetail.CardDetailScreen
+import com.tarotcultural.ui.corpus.CorpusScreen
+import com.tarotcultural.ui.narrative.NarrativeScreen
+import com.tarotcultural.ui.scan.RecognitionResultScreen
+import com.tarotcultural.ui.scan.ScanScreen
+
+object Routes {
+    const val SCAN = "scan"
+    const val RESULTS = "results"
+    const val CARD_DETAIL = "card/{cardId}"
+    const val NARRATIVE = "narrative"
+    const val CORPUS = "corpus"
+
+    fun cardDetail(cardId: String) = "card/$cardId"
+}
+
+class MainActivity : ComponentActivity() {
+    override fun onCreate(savedInstanceState: Bundle?) {
+        super.onCreate(savedInstanceState)
+        val container = (application as TarotApp).container
+        setContent {
+            MaterialTheme {
+                Surface {
+                    TarotNavHost(container)
+                }
+            }
+        }
+    }
+}
+
+@Composable
+fun TarotNavHost(container: AppContainer) {
+    val navController: NavHostController = rememberNavController()
+    // ViewModel compartido: la lectura (cartas reconocidas + narrativa) viaja
+    // entre pantallas sin re-reconocer.
+    val readingViewModel: ReadingViewModel = viewModel(
+        factory = ReadingViewModel.factory(container)
+    )
+
+    NavHost(navController = navController, startDestination = Routes.SCAN) {
+        composable(Routes.SCAN) {
+            ScanScreen(
+                viewModel = readingViewModel,
+                onRecognized = { navController.navigate(Routes.RESULTS) },
+                onOpenCorpus = { navController.navigate(Routes.CORPUS) }
+            )
+        }
+        composable(Routes.RESULTS) {
+            RecognitionResultScreen(
+                viewModel = readingViewModel,
+                onConfirmSingle = { cardId ->
+                    navController.navigate(Routes.cardDetail(cardId))
+                },
+                onConfirmMultiple = { navController.navigate(Routes.NARRATIVE) },
+                onBack = { navController.popBackStack() }
+            )
+        }
+        composable(Routes.CARD_DETAIL) { backStackEntry ->
+            val cardId = backStackEntry.arguments?.getString("cardId") ?: return@composable
+            CardDetailScreen(
+                cardId = cardId,
+                viewModel = readingViewModel,
+                onBack = { navController.popBackStack() }
+            )
+        }
+        composable(Routes.NARRATIVE) {
+            NarrativeScreen(
+                viewModel = readingViewModel,
+                onOpenCard = { cardId -> navController.navigate(Routes.cardDetail(cardId)) },
+                onBack = { navController.popBackStack() }
+            )
+        }
+        composable(Routes.CORPUS) {
+            CorpusScreen(
+                container = container,
+                onBack = { navController.popBackStack() }
+            )
+        }
+    }
+}

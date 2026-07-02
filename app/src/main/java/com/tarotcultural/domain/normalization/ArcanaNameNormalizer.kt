@@ -1,0 +1,94 @@
+package com.tarotcultural.domain.normalization
+
+import com.tarotcultural.domain.model.CanonicalArcana
+import java.text.Normalizer
+
+/**
+ * Normaliza cualquier nombre impreso u hablado de un arcano mayor a su
+ * `cardId` canónico: "Le Mat" → the_fool, "LA PAPESSE" → the_high_priestess,
+ * "El Loco" → the_fool. Tolera errores de OCR mediante distancia de edición.
+ */
+object ArcanaNameNormalizer {
+
+    /** Resultado con score para que el motor de reconocimiento derive confianza. */
+    data class Match(val cardId: String, val score: Float)
+
+    private val aliasIndex: Map<String, String> = buildMap {
+        for (card in CanonicalArcana.cards) {
+            put(fold(card.canonicalName), card.cardId)
+            for (alias in card.aliases) put(fold(alias), card.cardId)
+        }
+    }
+
+    private val romanNumerals = mapOf(
+        "0" to 0, "I" to 1, "II" to 2, "III" to 3, "IIII" to 4, "IV" to 4,
+        "V" to 5, "VI" to 6, "VII" to 7, "VIII" to 8, "IX" to 9, "VIIII" to 9,
+        "X" to 10, "XI" to 11, "XII" to 12, "XIII" to 13, "XIV" to 14, "XIIII" to 14,
+        "XV" to 15, "XVI" to 16, "XVII" to 17, "XVIII" to 18, "XIX" to 19, "XVIIII" to 19,
+        "XX" to 20, "XXI" to 21, "XXII" to 0
+    )
+
+    /** Pliega mayúsculas, acentos, puntuación y espacios redundantes. */
+    fun fold(raw: String): String {
+        val noAccents = Normalizer.normalize(raw, Normalizer.Form.NFD)
+            .replace(Regex("\\p{Mn}+"), "")
+        return noAccents.lowercase()
+            .replace(Regex("[^a-z0-9 ]"), " ")
+            .replace(Regex("\\s+"), " ")
+            .trim()
+    }
+
+    /** Coincidencia exacta de alias (tras plegado). */
+    fun normalize(raw: String): String? = aliasIndex[fold(raw)]
+
+    /**
+     * Coincidencia tolerante para texto de OCR: exacta primero; si no,
+     * la distancia de Levenshtein relativa más baja bajo el umbral.
+     */
+    fun normalizeFuzzy(raw: String, maxRelativeDistance: Float = 0.34f): Match? {
+        val folded = fold(raw)
+        if (folded.isBlank()) return null
+        aliasIndex[folded]?.let { return Match(it, 1.0f) }
+        romanNumerals[raw.trim().uppercase()]?.let { number ->
+            CanonicalArcana.byNumber(number)?.let { return Match(it.cardId, 0.7f) }
+        }
+
+        var best: Match? = null
+        for ((alias, cardId) in aliasIndex) {
+            val distance = levenshtein(folded, alias)
+            val relative = distance.toFloat() / maxOf(folded.length, alias.length)
+            if (relative <= maxRelativeDistance) {
+                val score = 1.0f - relative
+                if (best == null || score > best.score) best = Match(cardId, score)
+            }
+        }
+        return best
+    }
+
+    /** Busca menciones de arcanos dentro de un texto largo (transcripciones). */
+    fun findMentions(text: String): Set<String> {
+        val folded = fold(text)
+        val padded = " $folded "
+        return aliasIndex.entries
+            .filter { (alias, _) -> " $alias " in padded }
+            .map { it.value }
+            .toSet()
+    }
+
+    internal fun levenshtein(a: String, b: String): Int {
+        if (a == b) return 0
+        if (a.isEmpty()) return b.length
+        if (b.isEmpty()) return a.length
+        var previous = IntArray(b.length + 1) { it }
+        var current = IntArray(b.length + 1)
+        for (i in 1..a.length) {
+            current[0] = i
+            for (j in 1..b.length) {
+                val cost = if (a[i - 1] == b[j - 1]) 0 else 1
+                current[j] = minOf(current[j - 1] + 1, previous[j] + 1, previous[j - 1] + cost)
+            }
+            val swap = previous; previous = current; current = swap
+        }
+        return previous[b.length]
+    }
+}
