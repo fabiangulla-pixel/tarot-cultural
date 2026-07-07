@@ -81,6 +81,29 @@ def _candidatos(linea: str, max_palabras: int = 4) -> list[str]:
     return [linea, *ngramas]
 
 
+FRACCION_BANDA_ROTULO = 0.80
+
+
+def _extraer_texto(imagen, idiomas: str, psm: int) -> str:
+    import pytesseract
+
+    return pytesseract.image_to_string(imagen, lang=idiomas, config=f"--psm {psm}")
+
+
+def _lineas_candidatas(imagen, idiomas: str) -> list[str]:
+    """Texto de la imagen completa (psm 6, auto) más el de la banda inferior
+    donde el mazo RWS imprime el rótulo: la ilustración de la carta ahoga al
+    OCR en modo automático, así que recortar esa franja es lo que separa el
+    nombre del ruido gráfico."""
+    ancho, alto = imagen.size
+    banda = imagen.crop((0, int(alto * FRACCION_BANDA_ROTULO), ancho, alto))
+    salidas = [
+        _extraer_texto(imagen, idiomas, psm=6),
+        _extraer_texto(banda, idiomas, psm=6),
+    ]
+    return [linea for salida in salidas for linea in salida.splitlines()]
+
+
 def reconocer(ruta_imagen: Path) -> list[tuple[str, str, float]]:
     """[(cardId, texto_ocr, score)] de las cartas detectadas en la imagen."""
     import pytesseract
@@ -89,9 +112,9 @@ def reconocer(ruta_imagen: Path) -> list[tuple[str, str, float]]:
     _configurar_tesseract()
     disponibles = set(pytesseract.get_languages())
     idiomas = "+".join(x for x in ("spa", "eng", "fra") if x in disponibles) or "eng"
-    texto = pytesseract.image_to_string(Image.open(ruta_imagen), lang=idiomas)
+    lineas = _lineas_candidatas(Image.open(ruta_imagen), idiomas)
     mejores: dict[str, tuple[str, str, float]] = {}
-    for linea in texto.splitlines():
+    for linea in lineas:
         if not linea.strip():
             continue
         for candidato in _candidatos(linea.strip()):
