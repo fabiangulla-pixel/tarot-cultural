@@ -1,0 +1,46 @@
+# Changelog
+
+Formato basado en [Keep a Changelog](https://keepachangelog.com/es-ES/1.1.0/).
+
+## [Sin publicar]
+
+### Añadido
+- CI local en `scripts/check.py` (ruff, tests Python, tests y lint de Android);
+  `check.bat` lo envuelve y encuentra solo un JDK 17.
+- CI remota en GitHub Actions (`.github/workflows/ci.yml`).
+- CHANGELOG.
+
+### Corregido
+- El hook de pre-commit daba falso verde: `cmd.exe /c check.bat` desde Git Bash
+  no ejecutaba nada. Ahora llama a Python directamente y el instalador hace una
+  prueba negativa antes de instalarlo.
+- `check.bat` no encontraba `gradlew.bat` y usaba un JRE sin `jlink`.
+
+## [0.1.0] - 2026-12-26
+
+Primera versión funcional, compilada y probada en emulador (Android 17).
+
+### Añadido
+- Las 78 cartas: 56 arcanos menores con ficha propia, generada desde Waite
+  (1911, dominio público) por `corpus_pipeline/fuentes/generar_menores.py`.
+- «Elegir foto» de la galería además de la cámara.
+- Selector manual en dos niveles (grupo → carta) para corregir o añadir cartas.
+- Lectura OCR de rótulos sin el «of» diminuto del mazo Waite-Smith
+  («QUEEN CUPS»), solo para OCR y no para menciones en transcripciones.
+- Ícono adaptativo.
+
+### Corregido
+- La cámara cerraba la app (CameraX 1.3) o no abría (1.4) en Android 15+:
+  CameraX 1.5.3 (requiere AGP 8.7.3) y limitación a la cámara trasera.
+- «Volver a escanear» regresaba solo a los resultados.
+- El contenido quedaba bajo la barra de estado (edge-to-edge de Android 15).
+- Narrativa: artículos y enumeración en español («La Torre y la Reina de Copas»).
+- Palabras clave sin tilde en las fichas.
+
+### Cambiado
+- La ficha ya no muestra la sección «Fuentes» (clase, minuto) al usuario final.
+
+## Anteriores
+
+Historial previo en `git log` (scaffolding, app inicial con 22 mayores, banco
+de pruebas en PC, renombre a ArcanApp y pipeline de clases).

@@ -9,9 +9,22 @@ contexto social) en lugar de significados adivinatorios. Si se escanean **dos o
 más cartas** en una misma captura, genera además una **narración breve** que
 conecta sus historias y tensiones culturales.
 
-Fase 1: **solo arcanos mayores** (22 cartas), con identificadores canónicos
-agnósticos de mazo (`the_fool`, `the_tower`, …) y alias multilingües
-(ES/EN/FR/IT), listos para ampliar a otros tarots.
+**Versión 0.1.0 (primera funcional):** las **78 cartas** (22 mayores + 56
+menores) con ficha propia, identificadores canónicos agnósticos de mazo
+(`the_fool`, `queen_of_cups`, …) y alias multilingües (ES/EN/FR/IT). Se puede
+escanear con la cámara o **elegir una foto** de la galería; si el rótulo no se
+lee, la carta se elige a mano (palo → carta). APK instalable:
+`G:\Mi unidad\ArcanApp - app Android\ArcanApp-0.1.0.apk`.
+
+Límites conocidos de la 0.1.0:
+
+- El reconocimiento lee el **rótulo impreso**. En el mazo Waite-Smith funciona
+  con mayores, ases y figuras («QUEEN of CUPS»), pero las cartas numeradas del
+  2 al 10 solo traen un número romano arriba y en Marsella los menores no traen
+  nombre: esas se eligen a mano hasta que exista el motor visual
+  (`docs/PLAN_RECONOCIMIENTO_78.md`).
+- Probada en emulador (Android 17, foto y cámara virtual); falta probarla en un
+  teléfono con cartas físicas.
 
 ## Arquitectura
 
@@ -21,7 +34,7 @@ Coroutines/Flow. Sin API externa: todo el núcleo funciona offline.
 ```
 app/src/main/java/com/tarotcultural/
   domain/
-    model/          MajorArcanaCard (catálogo canónico 22), MajorArcanaKnowledge,
+    model/          CanonicalArcana (22) + MinorArcana (56) = TarotCatalog, MajorArcanaKnowledge,
                     RecognizedTarotCard, TarotNarrative, TranscriptSegment
     normalization/  ArcanaNameNormalizer (alias multilingües + fuzzy para OCR)
     recognition/    TarotRecognitionEngine (interfaz desacoplada)
@@ -61,17 +74,29 @@ corpus_pipeline/    pipeline Python LOCAL: video/audio → Whisper → segmentos
 
 ## Compilar y ejecutar
 
-1. Abrir la carpeta en **Android Studio** (Ladybug o posterior). El IDE genera
-   el wrapper de Gradle y descarga dependencias (AGP 8.5.2, Kotlin 2.0.21).
-2. `Run ▶` sobre un dispositivo con cámara (minSdk 26).
-3. Tests unitarios: `gradlew test` (o desde el IDE). Cubren: normalización de
-   nombres, segmentación/asignación de transcripciones, recuperación de fichas,
-   temas comunes, generación narrativa (2-3 cartas) y fallback de baja confianza.
+Requisitos: **JDK 17** (no basta un JRE: AGP necesita `jlink`) y el Android
+SDK con `platforms;android-35`. AGP 8.7.3, Kotlin 2.0.21, Gradle 8.9 (wrapper
+incluido), minSdk 26, targetSdk 35.
 
-> Esta máquina de desarrollo no tiene JDK/Android SDK: el código Kotlin quedó
-> escrito y razonado pero **sin compilar**; la primera apertura en Android
-> Studio puede pedir ajustes menores. `check.bat` corre lo verificable local
-> (lint + tests Python) y añade los tests Kotlin cuando detecta JDK.
+```powershell
+$env:JAVA_HOME = 'C:\ruta\a\jdk-17'
+.\gradlew.bat assembleDebug testDebugUnitTest lintDebug
+adb install -r app\build\outputs\apk\debug\app-debug.apk
+```
+
+`local.properties` (no versionado) debe apuntar al SDK: `sdk.dir=C\:\\...\\Sdk`.
+
+Tests Kotlin (43): normalización de nombres y rótulos OCR, catálogo de 78
+cartas, segmentación de transcripciones, recuperación de fichas, temas comunes,
+narrativa (artículos y enumeración en español) y fallback de baja confianza.
+
+Notas de versión de dependencias que ya costaron un fallo:
+
+- **CameraX ≥ 1.5**: la 1.3 cierra la app en Android 15+ y la 1.4 no abre la
+  cámara en Android 16+ (perfil de rango dinámico 8192 desconocido). La 1.5
+  exige AGP ≥ 8.6.
+- `TarotApp` limita CameraX a la cámara trasera: sin eso, en equipos sin cámara
+  frontal la inicialización falla.
 
 ## Corpus de clases grabadas (el corazón del proyecto)
 
@@ -131,18 +156,22 @@ en una sola línea de OCR → matching por n-gramas en ambos motores.
 
 ## Calidad
 
-- `check.bat` — ruff (lint+formato) + tests del pipeline (+ `gradlew test` si hay JDK).
-- Hook de pre-commit: `python scripts/install_hooks.py`.
-- Deuda consciente: sin ktlint/detekt (requieren JDK local); wrapper de Gradle
-  sin jar embebido (lo genera Android Studio).
+- `check.bat` (o `python scripts/check.py`): ruff (lint + formato), tests del
+  pipeline, tests Kotlin y lint de Android. Busca solo un JDK 17; sin él avisa
+  que Android quedó **sin verificar**.
+- Hook de pre-commit: `C:\venvs\arcanapp\Scripts\python.exe scripts/install_hooks.py`
+  (corre `check.py --rapido`, sin lint de Android, para no alargar cada commit).
+- CI remota: GitHub Actions corre `scripts/check.py` completo en cada push a master.
+- Cambios por versión: `CHANGELOG.md`.
+- `gradlew lintDebug`: sin errores; solo avisos de versiones nuevas de dependencias.
+- Deuda consciente: sin ktlint/detekt; APK de depuración (sin firma de publicación).
 
 ## Próximos pasos
 
-1. **Compilar en Android Studio** y correr los 6 grupos de tests Kotlin.
-2. Transcribir las clases reales con el pipeline y medir cobertura (22/22).
-3. Probar el OCR con el mazo físico del usuario; calibrar umbral 0.65.
-4. Clasificador visual TFLite (22 clases) para mazos sin rótulo; la interfaz ya existe.
-5. Detección de contorno (4-point transform) para multicarta robusto en mesas
+1. Probar la 0.1.0 en un teléfono con el mazo físico; calibrar el umbral 0.65.
+2. Motor visual (embeddings + conteo de símbolos para los menores numerados);
+   plan en `docs/PLAN_RECONOCIMIENTO_78.md`.
+3. Detección de contorno (4-point transform) para multicarta robusto en mesas
    con fondo cargado — ver `magic_card_detector` como referencia.
-6. Arcanos menores y mazos adicionales: ampliar catálogo + alias (el dominio no cambia).
-7. Exportar lecturas/fichas (Markdown/PDF) para uso docente.
+4. APK firmado para publicación (hoy es de depuración).
+5. Exportar lecturas/fichas (Markdown/PDF) para uso docente.
