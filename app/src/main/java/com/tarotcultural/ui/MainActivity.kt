@@ -3,10 +3,9 @@ package com.tarotcultural.ui
 import android.os.Bundle
 import androidx.activity.ComponentActivity
 import androidx.activity.compose.setContent
+import androidx.activity.SystemBarStyle
 import androidx.activity.enableEdgeToEdge
 import androidx.compose.foundation.layout.fillMaxSize
-import androidx.compose.foundation.layout.safeDrawingPadding
-import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.Surface
 import androidx.compose.runtime.Composable
 import androidx.compose.ui.Modifier
@@ -22,6 +21,7 @@ import com.tarotcultural.ui.corpus.CorpusScreen
 import com.tarotcultural.ui.narrative.NarrativeScreen
 import com.tarotcultural.ui.scan.RecognitionResultScreen
 import com.tarotcultural.ui.scan.ScanScreen
+import com.tarotcultural.ui.theme.ArcanTheme
 
 object Routes {
     const val SCAN = "scan"
@@ -37,11 +37,14 @@ class MainActivity : ComponentActivity() {
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
         // Desde Android 15 (targetSdk 35) la app dibuja bajo las barras del sistema:
-        // el contenido se retira de ellas con safeDrawingPadding en el NavHost.
-        enableEdgeToEdge()
+        // cada pantalla se retira de ellas (la cámara ocupa también la franja superior).
+        enableEdgeToEdge(
+            statusBarStyle = SystemBarStyle.dark(android.graphics.Color.TRANSPARENT),
+            navigationBarStyle = SystemBarStyle.dark(android.graphics.Color.TRANSPARENT)
+        )
         val container = (application as TarotApp).container
         setContent {
-            MaterialTheme {
+            ArcanTheme {
                 Surface(modifier = Modifier.fillMaxSize()) {
                     TarotNavHost(container)
                 }
@@ -61,8 +64,7 @@ fun TarotNavHost(container: AppContainer) {
 
     NavHost(
         navController = navController,
-        startDestination = Routes.SCAN,
-        modifier = Modifier.safeDrawingPadding()
+        startDestination = Routes.SCAN
     ) {
         composable(Routes.SCAN) {
             ScanScreen(

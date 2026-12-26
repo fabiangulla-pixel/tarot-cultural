@@ -4,6 +4,13 @@ Formato basado en [Keep a Changelog](https://keepachangelog.com/es-ES/1.1.0/).
 
 ## [Sin publicar]
 
+### Cambiado
+- Rediseño visual completo: tema oscuro propio (tinta, oro viejo, pergamino),
+  títulos en Cormorant Garamond (SIL OFL, licencia en `docs/licencias/`),
+  cámara a pantalla completa con marco de carta y obturador redondo, ficha
+  como página de catálogo, selector de cartas en hoja inferior con pestañas
+  por palo y emblemas propios (número romano o símbolo del palo + rango).
+
 ### Añadido
 - CI local en `scripts/check.py` (ruff, tests Python, tests y lint de Android);
   `check.bat` lo envuelve y encuentra solo un JDK 17.

@@ -1,34 +1,57 @@
 package com.tarotcultural.ui.carddetail
 
 import androidx.compose.animation.AnimatedVisibility
+import androidx.compose.animation.core.animateFloatAsState
+import androidx.compose.foundation.background
 import androidx.compose.foundation.clickable
+import androidx.compose.foundation.layout.Arrangement
+import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.Column
+import androidx.compose.foundation.layout.ExperimentalLayoutApi
+import androidx.compose.foundation.layout.FlowRow
+import androidx.compose.foundation.layout.Row
+import androidx.compose.foundation.layout.Spacer
 import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.layout.fillMaxWidth
+import androidx.compose.foundation.layout.height
 import androidx.compose.foundation.layout.padding
+import androidx.compose.foundation.layout.safeDrawingPadding
+import androidx.compose.foundation.layout.size
 import androidx.compose.foundation.rememberScrollState
+import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.foundation.verticalScroll
-import androidx.compose.material3.Card
-import androidx.compose.material3.HorizontalDivider
+import androidx.compose.material.icons.Icons
+import androidx.compose.material.icons.outlined.ExpandMore
+import androidx.compose.material3.Icon
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.Text
-import androidx.compose.material3.TextButton
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.LaunchedEffect
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.remember
 import androidx.compose.runtime.setValue
+import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
+import androidx.compose.ui.draw.rotate
+import androidx.compose.ui.text.font.FontStyle
+import androidx.compose.ui.text.style.TextAlign
 import androidx.compose.ui.unit.dp
 import androidx.lifecycle.compose.collectAsStateWithLifecycle
 import com.tarotcultural.domain.model.TarotCatalog
 import com.tarotcultural.ui.ReadingViewModel
+import com.tarotcultural.ui.theme.Arcan
+import com.tarotcultural.ui.theme.CardEmblem
+import com.tarotcultural.ui.theme.Cormorant
+import com.tarotcultural.ui.theme.Eyebrow
+import com.tarotcultural.ui.theme.Ornament
+import com.tarotcultural.ui.theme.TopBar
 
 /**
- * Ficha cultural de una carta: bloques expandibles por dimensión
- * (símbolos, historia, pintura, literatura, contexto social).
+ * Ficha cultural de una carta, compuesta como una página de catálogo:
+ * emblema, nombre, descripción y secciones plegables por dimensión.
  */
+@OptIn(ExperimentalLayoutApi::class)
 @Composable
 fun CardDetailScreen(
     cardId: String,
@@ -39,93 +62,137 @@ fun CardDetailScreen(
     val knowledge = viewModel.cardDetail.collectAsStateWithLifecycle().value
     val catalog = TarotCatalog.byId(cardId)
 
-    Column(
-        modifier = Modifier.fillMaxSize().verticalScroll(rememberScrollState()).padding(16.dp)
-    ) {
-        TextButton(onClick = onBack) { Text("← Volver") }
+    Column(modifier = Modifier.fillMaxSize().safeDrawingPadding()) {
+        TopBar(onBack = onBack)
+        Column(
+            modifier = Modifier.fillMaxSize().verticalScroll(rememberScrollState())
+                .padding(horizontal = 24.dp).padding(bottom = 32.dp)
+        ) {
+            if (knowledge == null || knowledge.cardId != cardId) {
+                Text(
+                    if (catalog == null) "Carta desconocida." else "Cargando ficha…",
+                    style = MaterialTheme.typography.bodyLarge,
+                    color = Arcan.Muted
+                )
+                return@Column
+            }
 
-        if (knowledge == null) {
-            Text(
-                if (TarotCatalog.byId(cardId) == null) "Carta desconocida."
-                else "Cargando ficha…"
-            )
-            return@Column
-        }
+            // Cabecera
+            Column(
+                modifier = Modifier.fillMaxWidth().padding(top = 8.dp),
+                horizontalAlignment = Alignment.CenterHorizontally
+            ) {
+                CardEmblem(cardId, width = 84.dp)
+                Spacer(Modifier.height(20.dp))
+                TarotCatalog.subtitle(cardId)?.let { Eyebrow(it.replace("·", " · ")) }
+                Spacer(Modifier.height(6.dp))
+                Text(
+                    knowledge.canonicalName,
+                    style = MaterialTheme.typography.displaySmall,
+                    textAlign = TextAlign.Center
+                )
+                if (knowledge.alternativeNames.isNotEmpty()) {
+                    Spacer(Modifier.height(6.dp))
+                    Text(
+                        knowledge.alternativeNames.joinToString(" · "),
+                        fontFamily = Cormorant,
+                        fontStyle = FontStyle.Italic,
+                        style = MaterialTheme.typography.titleMedium,
+                        color = Arcan.Muted,
+                        textAlign = TextAlign.Center
+                    )
+                }
+            }
 
-        Text(knowledge.canonicalName, style = MaterialTheme.typography.headlineMedium)
-        TarotCatalog.subtitle(cardId)?.let { subtitle ->
-            Text(
-                subtitle +
-                    if (knowledge.alternativeNames.isNotEmpty())
-                        " · " + knowledge.alternativeNames.joinToString(" · ")
-                    else "",
-                style = MaterialTheme.typography.bodyMedium,
-                color = MaterialTheme.colorScheme.onSurfaceVariant
-            )
-        }
-        HorizontalDivider(modifier = Modifier.padding(vertical = 12.dp))
+            Ornament()
 
-        Text(knowledge.longDescription, style = MaterialTheme.typography.bodyLarge)
+            Text(knowledge.longDescription, style = MaterialTheme.typography.bodyLarge)
 
-        ExpandableSection("Símbolos principales", initiallyExpanded = true) {
-            Text(
-                (catalog?.coreSymbols.orEmpty() + knowledge.symbolicKeywords)
-                    .distinct().joinToString(" · ")
-            )
+            val symbols = (catalog?.coreSymbols.orEmpty() + knowledge.symbolicKeywords).distinct()
+            if (symbols.isNotEmpty()) {
+                Spacer(Modifier.height(24.dp))
+                Eyebrow("Símbolos")
+                Spacer(Modifier.height(10.dp))
+                FlowRow(
+                    horizontalArrangement = Arrangement.spacedBy(8.dp),
+                    verticalArrangement = Arrangement.spacedBy(8.dp)
+                ) {
+                    symbols.forEach { SymbolTag(it) }
+                }
+            }
+
+            Spacer(Modifier.height(20.dp))
+            Section("Historia cultural", knowledge.historicalContexts, initiallyExpanded = true)
+            Section("Tradición pictórica", knowledge.pictorialContexts)
+            Section("Ecos literarios y filosóficos", knowledge.literaryContexts)
+            Section("Contexto social", knowledge.socialContexts)
+            if (knowledge.academicSummary.isNotBlank()) {
+                Section("En síntesis", listOf(knowledge.academicSummary), bullets = false)
+            }
+            // sourceSegments no se muestra: es trazabilidad interna del equipo
+            // editorial (de qué fragmento salió cada idea), no contenido para el usuario.
         }
-        ExpandableSection("Historia cultural") {
-            BulletList(knowledge.historicalContexts)
-        }
-        ExpandableSection("Tradición pictórica") {
-            BulletList(knowledge.pictorialContexts)
-        }
-        ExpandableSection("Ecos literarios y filosóficos") {
-            BulletList(knowledge.literaryContexts)
-        }
-        ExpandableSection("Contexto social") {
-            BulletList(knowledge.socialContexts)
-        }
-        ExpandableSection("Resumen interpretativo") {
-            Text(knowledge.academicSummary)
-        }
-        // sourceSegments no se muestra: es trazabilidad interna del equipo
-        // editorial (de qué fragmento salió cada idea), no contenido para el usuario.
     }
 }
 
 @Composable
-private fun ExpandableSection(
+private fun SymbolTag(text: String) {
+    Text(
+        text,
+        style = MaterialTheme.typography.bodyMedium,
+        color = Arcan.Parchment,
+        modifier = Modifier
+            .background(Arcan.InkRaised, RoundedCornerShape(50))
+            .padding(horizontal = 14.dp, vertical = 6.dp)
+    )
+}
+
+@Composable
+private fun Section(
     title: String,
+    items: List<String>,
     initiallyExpanded: Boolean = false,
-    content: @Composable () -> Unit
+    bullets: Boolean = true
 ) {
     var expanded by remember { mutableStateOf(initiallyExpanded) }
-    Card(
-        modifier = Modifier.fillMaxWidth().padding(vertical = 6.dp)
-            .clickable { expanded = !expanded }
-    ) {
-        Column(modifier = Modifier.padding(12.dp)) {
-            Text(
-                (if (expanded) "▾ " else "▸ ") + title,
-                style = MaterialTheme.typography.titleMedium
+    val arrow by animateFloatAsState(if (expanded) 180f else 0f, label = "flecha")
+    Column(modifier = Modifier.fillMaxWidth()) {
+        Box(Modifier.fillMaxWidth().height(1.dp).background(Arcan.Line))
+        Row(
+            modifier = Modifier.fillMaxWidth().clickable { expanded = !expanded }
+                .padding(vertical = 16.dp),
+            verticalAlignment = Alignment.CenterVertically
+        ) {
+            Text(title, style = MaterialTheme.typography.titleLarge, modifier = Modifier.weight(1f))
+            Icon(
+                Icons.Outlined.ExpandMore,
+                contentDescription = if (expanded) "Plegar" else "Desplegar",
+                tint = Arcan.Gold,
+                modifier = Modifier.rotate(arrow)
             )
-            AnimatedVisibility(visible = expanded) {
-                Column(modifier = Modifier.padding(top = 8.dp)) { content() }
+        }
+        AnimatedVisibility(visible = expanded) {
+            Column(modifier = Modifier.padding(bottom = 18.dp)) {
+                if (items.isEmpty()) {
+                    Text(
+                        "Aún sin contenido para esta sección.",
+                        style = MaterialTheme.typography.bodyMedium,
+                        color = Arcan.Faint
+                    )
+                }
+                items.forEach { item ->
+                    Row(modifier = Modifier.padding(bottom = 12.dp)) {
+                        if (bullets) {
+                            Box(
+                                Modifier.padding(top = 10.dp, end = 12.dp).size(5.dp)
+                                    .background(Arcan.Gold, RoundedCornerShape(1.dp))
+                            )
+                        }
+                        Text(item, style = MaterialTheme.typography.bodyLarge)
+                    }
+                }
             }
         }
     }
 }
 
-@Composable
-private fun BulletList(items: List<String>) {
-    if (items.isEmpty()) {
-        Text(
-            "Aún sin contenido del corpus para esta sección.",
-            color = MaterialTheme.colorScheme.onSurfaceVariant
-        )
-        return
-    }
-    Column {
-        items.forEach { Text("• $it", modifier = Modifier.padding(bottom = 6.dp)) }
-    }
-}

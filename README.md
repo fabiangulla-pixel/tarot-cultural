@@ -54,6 +54,14 @@ app/src/main/java/com/tarotcultural/
 corpus_pipeline/    pipeline Python LOCAL: video/audio → Whisper → segmentos JSON
 ```
 
+### Diseño visual
+
+Tema propio en `ui/theme/` (`Theme.kt`: colores y tipografía; `Ornaments.kt`:
+filetes, emblemas de carta, símbolos de los palos dibujados a trazo). Los
+emblemas no reproducen ningún mazo: son un número romano o el símbolo del palo
+dentro de un marco. Fuente de títulos: Cormorant Garamond, SIL Open Font License
+(`docs/licencias/OFL-CormorantGaramond.txt`).
+
 ### Decisiones técnicas clave
 
 - **Reconocimiento MVP = OCR del rótulo impreso** (ML Kit on-device, sin red):

@@ -19,18 +19,35 @@ import androidx.camera.core.ImageProxy
 import androidx.camera.core.Preview
 import androidx.camera.lifecycle.ProcessCameraProvider
 import androidx.camera.view.PreviewView
+import androidx.compose.foundation.Canvas
+import androidx.compose.foundation.background
+import androidx.compose.foundation.border
+import androidx.compose.foundation.clickable
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.Row
+import androidx.compose.foundation.layout.Spacer
 import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.layout.fillMaxWidth
+import androidx.compose.foundation.layout.height
+import androidx.compose.foundation.layout.navigationBarsPadding
 import androidx.compose.foundation.layout.padding
+import androidx.compose.foundation.layout.size
+import androidx.compose.foundation.layout.statusBarsPadding
+import androidx.compose.foundation.layout.width
+import androidx.compose.foundation.shape.CircleShape
+import androidx.compose.foundation.shape.RoundedCornerShape
+import androidx.compose.material.icons.Icons
+import androidx.compose.material.icons.automirrored.outlined.MenuBook
+import androidx.compose.material.icons.outlined.PhotoCamera
+import androidx.compose.material.icons.outlined.PhotoLibrary
 import androidx.compose.material3.Button
 import androidx.compose.material3.CircularProgressIndicator
+import androidx.compose.material3.Icon
+import androidx.compose.material3.IconButton
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.Text
-import androidx.compose.material3.TextButton
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.LaunchedEffect
 import androidx.compose.runtime.getValue
@@ -40,12 +57,31 @@ import androidx.compose.runtime.rememberUpdatedState
 import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
+import androidx.compose.ui.geometry.CornerRadius
+import androidx.compose.ui.geometry.Offset
+import androidx.compose.ui.geometry.Rect
+import androidx.compose.ui.geometry.RoundRect
+import androidx.compose.ui.geometry.Size
+import androidx.compose.ui.graphics.Brush
+import androidx.compose.ui.graphics.ClipOp
+import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.graphics.Path
+import androidx.compose.ui.graphics.drawscope.Stroke
+import androidx.compose.ui.graphics.drawscope.clipPath
+import androidx.compose.ui.graphics.vector.ImageVector
 import androidx.compose.ui.platform.LocalContext
+import androidx.compose.ui.semantics.Role
+import androidx.compose.ui.semantics.contentDescription
+import androidx.compose.ui.semantics.semantics
+import androidx.compose.ui.text.style.TextAlign
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.viewinterop.AndroidView
 import androidx.core.content.ContextCompat
 import androidx.lifecycle.compose.LocalLifecycleOwner
 import androidx.lifecycle.compose.collectAsStateWithLifecycle
+import com.tarotcultural.ui.theme.Arcan
+import com.tarotcultural.ui.theme.Eyebrow
+import com.tarotcultural.ui.theme.drawCornerMarks
 import com.tarotcultural.ui.ReadingViewModel
 
 /**
@@ -99,101 +135,218 @@ fun ScanScreen(
         }
     }
 
-    Column(modifier = Modifier.fillMaxSize()) {
-        Box(modifier = Modifier.weight(1f)) {
-            if (hasPermission) {
-                AndroidView(
-                    modifier = Modifier.fillMaxSize(),
-                    factory = { ctx ->
-                        val previewView = PreviewView(ctx)
-                        val providerFuture = ProcessCameraProvider.getInstance(ctx)
-                        providerFuture.addListener({
-                            val provider = providerFuture.get()
-                            val preview = Preview.Builder().build().also {
-                                it.setSurfaceProvider(previewView.surfaceProvider)
-                            }
-                            // Si la cámara falla en algún equipo, se avisa y queda
-                            // "Elegir foto" en vez de cerrar la app.
-                            try {
-                                provider.unbindAll()
-                                provider.bindToLifecycle(
-                                    lifecycleOwner,
-                                    CameraSelector.DEFAULT_BACK_CAMERA,
-                                    preview,
-                                    imageCapture
-                                )
-                            } catch (e: Exception) {
-                                android.util.Log.w("ArcanApp", "Fallo al abrir la cámara", e)
-                                viewModel.reportError(
-                                    "No se pudo abrir la cámara. Puedes elegir una foto."
-                                )
-                            }
-                        }, ContextCompat.getMainExecutor(ctx))
-                        previewView
-                    }
-                )
-            } else {
-                Column(
-                    modifier = Modifier.fillMaxSize().padding(24.dp),
-                    verticalArrangement = Arrangement.Center,
-                    horizontalAlignment = Alignment.CenterHorizontally
-                ) {
-                    Text("Se necesita permiso de cámara para escanear cartas.")
-                    Button(onClick = { permissionLauncher.launch(Manifest.permission.CAMERA) }) {
-                        Text("Conceder permiso")
-                    }
+    val processing = recognitionState.value is ReadingViewModel.RecognitionState.Processing
+    val error = (recognitionState.value as? ReadingViewModel.RecognitionState.Error)?.message
+
+    val capture: () -> Unit = {
+        imageCapture.takePicture(
+            ContextCompat.getMainExecutor(context),
+            object : ImageCapture.OnImageCapturedCallback() {
+                override fun onCaptureSuccess(image: ImageProxy) {
+                    val bitmap = image.toUprightBitmap()
+                    image.close()
+                    viewModel.recognize(bitmap)
+                }
+
+                override fun onError(exception: ImageCaptureException) {
+                    viewModel.reportError(
+                        "No se pudo tomar la foto. Intenta de nuevo o elige una foto."
+                    )
                 }
             }
-            if (recognitionState.value is ReadingViewModel.RecognitionState.Processing) {
-                CircularProgressIndicator(modifier = Modifier.align(Alignment.Center))
-            }
-            (recognitionState.value as? ReadingViewModel.RecognitionState.Error)?.let {
-                Text(
-                    text = it.message,
-                    color = MaterialTheme.colorScheme.error,
-                    modifier = Modifier.align(Alignment.BottomCenter).padding(16.dp)
-                )
-            }
+        )
+    }
+    val pickPhoto: () -> Unit = {
+        photoPicker.launch(PickVisualMediaRequest(ActivityResultContracts.PickVisualMedia.ImageOnly))
+    }
+
+    Box(modifier = Modifier.fillMaxSize().background(Color.Black)) {
+        if (hasPermission) {
+            AndroidView(
+                modifier = Modifier.fillMaxSize(),
+                factory = { ctx ->
+                    val previewView = PreviewView(ctx).apply {
+                        scaleType = PreviewView.ScaleType.FILL_CENTER
+                    }
+                    val providerFuture = ProcessCameraProvider.getInstance(ctx)
+                    providerFuture.addListener({
+                        val provider = providerFuture.get()
+                        val preview = Preview.Builder().build().also {
+                            it.setSurfaceProvider(previewView.surfaceProvider)
+                        }
+                        // Si la cámara falla en algún equipo, se avisa y queda
+                        // "Galería" en vez de cerrar la app.
+                        try {
+                            provider.unbindAll()
+                            provider.bindToLifecycle(
+                                lifecycleOwner,
+                                CameraSelector.DEFAULT_BACK_CAMERA,
+                                preview,
+                                imageCapture
+                            )
+                        } catch (e: Exception) {
+                            android.util.Log.w("ArcanApp", "Fallo al abrir la cámara", e)
+                            viewModel.reportError(
+                                "No se pudo abrir la cámara. Puedes elegir una foto."
+                            )
+                        }
+                    }, ContextCompat.getMainExecutor(ctx))
+                    previewView
+                }
+            )
+            CardFrameOverlay(Modifier.fillMaxSize())
+        } else {
+            PermissionRequest(
+                modifier = Modifier.align(Alignment.Center),
+                onRequest = { permissionLauncher.launch(Manifest.permission.CAMERA) }
+            )
         }
+
+        // Marca y acceso al corpus
         Row(
-            modifier = Modifier.fillMaxWidth().padding(16.dp),
-            horizontalArrangement = Arrangement.SpaceBetween,
+            modifier = Modifier.fillMaxWidth().align(Alignment.TopCenter)
+                .background(Brush.verticalGradient(listOf(Color.Black.copy(alpha = 0.7f), Color.Transparent)))
+                .statusBarsPadding()
+                .padding(start = 20.dp, end = 8.dp, top = 12.dp, bottom = 28.dp),
             verticalAlignment = Alignment.CenterVertically
         ) {
-            TextButton(onClick = onOpenCorpus) { Text("Corpus") }
-            TextButton(
-                enabled = recognitionState.value !is ReadingViewModel.RecognitionState.Processing,
-                onClick = {
-                    photoPicker.launch(
-                        PickVisualMediaRequest(ActivityResultContracts.PickVisualMedia.ImageOnly)
-                    )
-                }
-            ) { Text("Elegir foto") }
-            Button(
-                enabled = hasPermission &&
-                    recognitionState.value !is ReadingViewModel.RecognitionState.Processing,
-                onClick = {
-                    imageCapture.takePicture(
-                        ContextCompat.getMainExecutor(context),
-                        object : ImageCapture.OnImageCapturedCallback() {
-                            override fun onCaptureSuccess(image: ImageProxy) {
-                                val bitmap = image.toUprightBitmap()
-                                image.close()
-                                viewModel.recognize(bitmap)
-                            }
-
-                            override fun onError(exception: ImageCaptureException) {
-                                viewModel.reportError(
-                                    "No se pudo tomar la foto. Intenta de nuevo o elige una foto."
-                                )
-                            }
-                        }
-                    )
-                }
-            ) {
-                Text("Capturar")
+            Column(modifier = Modifier.weight(1f)) {
+                Text("ArcanApp", style = MaterialTheme.typography.headlineMedium, color = Arcan.Parchment)
+                Eyebrow("Historia de las cartas", color = Arcan.Gold)
+            }
+            IconButton(onClick = onOpenCorpus) {
+                Icon(Icons.AutoMirrored.Outlined.MenuBook, contentDescription = "Corpus de clases", tint = Arcan.Parchment)
             }
         }
+
+        // Controles inferiores
+        Column(
+            modifier = Modifier.fillMaxWidth().align(Alignment.BottomCenter)
+                .background(Brush.verticalGradient(listOf(Color.Transparent, Color.Black.copy(alpha = 0.85f))))
+                .navigationBarsPadding()
+                .padding(top = 40.dp, bottom = 24.dp),
+            horizontalAlignment = Alignment.CenterHorizontally
+        ) {
+            if (error != null) {
+                Text(
+                    error,
+                    style = MaterialTheme.typography.bodyMedium,
+                    color = Arcan.Parchment,
+                    textAlign = TextAlign.Center,
+                    modifier = Modifier.padding(horizontal = 24.dp, vertical = 12.dp)
+                        .background(Arcan.InkHigh.copy(alpha = 0.92f), RoundedCornerShape(12.dp))
+                        .border(1.dp, Arcan.Alert.copy(alpha = 0.6f), RoundedCornerShape(12.dp))
+                        .padding(horizontal = 16.dp, vertical = 10.dp)
+                )
+            } else if (hasPermission) {
+                Text(
+                    "Encuadra la carta con su nombre visible",
+                    style = MaterialTheme.typography.bodyMedium,
+                    color = Arcan.Parchment.copy(alpha = 0.85f),
+                    modifier = Modifier.padding(bottom = 18.dp)
+                )
+            }
+            Row(
+                modifier = Modifier.fillMaxWidth().padding(horizontal = 32.dp),
+                horizontalArrangement = Arrangement.SpaceBetween,
+                verticalAlignment = Alignment.CenterVertically
+            ) {
+                RoundAction(
+                    icon = Icons.Outlined.PhotoLibrary,
+                    label = "Galería",
+                    enabled = !processing,
+                    onClick = pickPhoto
+                )
+                ShutterButton(enabled = hasPermission && !processing, onClick = capture)
+                Spacer(Modifier.width(64.dp))
+            }
+        }
+
+        if (processing) {
+            Column(
+                modifier = Modifier.fillMaxSize().background(Arcan.Ink.copy(alpha = 0.75f)),
+                verticalArrangement = Arrangement.Center,
+                horizontalAlignment = Alignment.CenterHorizontally
+            ) {
+                CircularProgressIndicator(color = Arcan.Gold, strokeWidth = 2.dp)
+                Spacer(Modifier.height(16.dp))
+                Text("Leyendo la carta…", style = MaterialTheme.typography.titleMedium, color = Arcan.Parchment)
+            }
+        }
+    }
+}
+
+/** Oscurece todo menos un marco con proporción de carta y marca sus esquinas. */
+@Composable
+private fun CardFrameOverlay(modifier: Modifier) {
+    Canvas(modifier) {
+        val frameW = size.width * 0.64f
+        val frameH = frameW / 0.58f
+        val topLeft = Offset((size.width - frameW) / 2, (size.height - frameH) / 2 - size.height * 0.03f)
+        val frame = Size(frameW, frameH)
+        val radius = CornerRadius(frameW * 0.05f)
+        val hole = Path().apply { addRoundRect(RoundRect(Rect(topLeft, frame), radius)) }
+        clipPath(hole, clipOp = ClipOp.Difference) {
+            drawRect(Color.Black.copy(alpha = 0.45f))
+        }
+        drawRoundRect(Arcan.Gold.copy(alpha = 0.35f), topLeft, frame, radius, style = Stroke(1.dp.toPx()))
+        drawCornerMarks(topLeft, frame, Arcan.GoldBright, length = 26.dp.toPx(), width = 3.dp.toPx())
+    }
+}
+
+@Composable
+private fun ShutterButton(enabled: Boolean, onClick: () -> Unit) {
+    Box(
+        modifier = Modifier.size(78.dp)
+            .border(2.dp, if (enabled) Arcan.GoldBright else Arcan.GoldDim, CircleShape)
+            .padding(6.dp)
+            .background(if (enabled) Arcan.Parchment else Arcan.Faint, CircleShape)
+            .clickable(enabled = enabled, role = Role.Button, onClickLabel = "Capturar", onClick = onClick)
+            .semantics { contentDescription = "Capturar" }
+    )
+}
+
+@Composable
+private fun RoundAction(icon: ImageVector, label: String, enabled: Boolean, onClick: () -> Unit) {
+    Column(
+        modifier = Modifier.width(64.dp).clickable(enabled = enabled, role = Role.Button, onClick = onClick),
+        horizontalAlignment = Alignment.CenterHorizontally
+    ) {
+        Box(
+            modifier = Modifier.size(48.dp).background(Color.White.copy(alpha = 0.12f), CircleShape)
+                .border(1.dp, Arcan.Parchment.copy(alpha = 0.3f), CircleShape),
+            contentAlignment = Alignment.Center
+        ) {
+            Icon(icon, contentDescription = null, tint = Arcan.Parchment)
+        }
+        Spacer(Modifier.height(6.dp))
+        Text(label, style = MaterialTheme.typography.labelSmall, color = Arcan.Parchment)
+    }
+}
+
+@Composable
+private fun PermissionRequest(modifier: Modifier, onRequest: () -> Unit) {
+    Column(
+        modifier = modifier.padding(32.dp),
+        horizontalAlignment = Alignment.CenterHorizontally
+    ) {
+        Icon(Icons.Outlined.PhotoCamera, contentDescription = null, tint = Arcan.Gold, modifier = Modifier.size(40.dp))
+        Spacer(Modifier.height(16.dp))
+        Text(
+            "Para reconocer una carta, ArcanApp necesita la cámara.",
+            style = MaterialTheme.typography.titleLarge,
+            color = Arcan.Parchment,
+            textAlign = TextAlign.Center
+        )
+        Spacer(Modifier.height(8.dp))
+        Text(
+            "También puedes elegir una foto de la galería.",
+            style = MaterialTheme.typography.bodyMedium,
+            color = Arcan.Muted,
+            textAlign = TextAlign.Center
+        )
+        Spacer(Modifier.height(20.dp))
+        Button(onClick = onRequest) { Text("Permitir la cámara") }
     }
 }
 

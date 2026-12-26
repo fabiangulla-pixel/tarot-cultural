@@ -1,29 +1,47 @@
 package com.tarotcultural.ui.narrative
 
+import androidx.compose.foundation.background
+import androidx.compose.foundation.border
+import androidx.compose.foundation.clickable
+import androidx.compose.foundation.horizontalScroll
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Column
+import androidx.compose.foundation.layout.ExperimentalLayoutApi
+import androidx.compose.foundation.layout.FlowRow
 import androidx.compose.foundation.layout.Row
+import androidx.compose.foundation.layout.Spacer
 import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.layout.fillMaxWidth
+import androidx.compose.foundation.layout.height
 import androidx.compose.foundation.layout.padding
+import androidx.compose.foundation.layout.safeDrawingPadding
+import androidx.compose.foundation.layout.width
 import androidx.compose.foundation.rememberScrollState
+import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.foundation.verticalScroll
-import androidx.compose.material3.AssistChip
-import androidx.compose.material3.Card
-import androidx.compose.material3.HorizontalDivider
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.Text
-import androidx.compose.material3.TextButton
 import androidx.compose.runtime.Composable
+import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
+import androidx.compose.ui.text.font.FontStyle
+import androidx.compose.ui.text.style.TextAlign
+import androidx.compose.ui.text.style.TextOverflow
 import androidx.compose.ui.unit.dp
 import androidx.lifecycle.compose.collectAsStateWithLifecycle
 import com.tarotcultural.ui.ReadingViewModel
+import com.tarotcultural.ui.theme.Arcan
+import com.tarotcultural.ui.theme.CardEmblem
+import com.tarotcultural.ui.theme.Cormorant
+import com.tarotcultural.ui.theme.Eyebrow
+import com.tarotcultural.ui.theme.Ornament
+import com.tarotcultural.ui.theme.TopBar
 
 /**
- * Narrativa múltiple: cartas de la lectura, temas conectivos y la narración
- * generada; cada carta enlaza a su ficha individual.
+ * Narrativa de una lectura de varias cartas: las cartas en fila, el título,
+ * los temas que las unen y la narración; cada carta abre su ficha.
  */
+@OptIn(ExperimentalLayoutApi::class)
 @Composable
 fun NarrativeScreen(
     viewModel: ReadingViewModel,
@@ -32,47 +50,101 @@ fun NarrativeScreen(
 ) {
     val reading = viewModel.reading.collectAsStateWithLifecycle().value
 
-    Column(
-        modifier = Modifier.fillMaxSize().verticalScroll(rememberScrollState()).padding(16.dp)
-    ) {
-        TextButton(onClick = onBack) { Text("← Volver") }
-
-        if (reading == null || reading.narrative == null) {
-            Text("La lectura aún no está construida.")
-            return@Column
-        }
-        val narrative = reading.narrative
-
-        Text(narrative.title, style = MaterialTheme.typography.headlineSmall)
-        Text(
-            narrative.summary,
-            style = MaterialTheme.typography.bodyMedium,
-            color = MaterialTheme.colorScheme.onSurfaceVariant,
-            modifier = Modifier.padding(vertical = 8.dp)
-        )
-
-        Row(horizontalArrangement = Arrangement.spacedBy(6.dp)) {
-            narrative.connectiveThemes.take(4).forEach { theme ->
-                AssistChip(onClick = {}, label = { Text(theme) })
+    Column(modifier = Modifier.fillMaxSize().safeDrawingPadding()) {
+        TopBar(onBack = onBack)
+        Column(
+            modifier = Modifier.fillMaxSize().verticalScroll(rememberScrollState())
+                .padding(bottom = 32.dp)
+        ) {
+            if (reading == null || reading.narrative == null) {
+                Text(
+                    "La lectura aún no está construida.",
+                    style = MaterialTheme.typography.bodyLarge,
+                    color = Arcan.Muted,
+                    modifier = Modifier.padding(horizontal = 24.dp)
+                )
+                return@Column
             }
-        }
+            val narrative = reading.narrative
 
-        HorizontalDivider(modifier = Modifier.padding(vertical = 12.dp))
-        Text(narrative.fullNarrative, style = MaterialTheme.typography.bodyLarge)
-        HorizontalDivider(modifier = Modifier.padding(vertical = 12.dp))
-
-        Text("Fichas individuales", style = MaterialTheme.typography.titleMedium)
-        reading.cards.forEach { card ->
-            Card(
-                modifier = Modifier.fillMaxWidth().padding(vertical = 4.dp)
+            // Las cartas de la lectura, tocables
+            Row(
+                modifier = Modifier.fillMaxWidth().horizontalScroll(rememberScrollState())
+                    .padding(horizontal = 24.dp, vertical = 8.dp),
+                horizontalArrangement = Arrangement.spacedBy(14.dp, Alignment.CenterHorizontally)
             ) {
-                Row(
-                    modifier = Modifier.fillMaxWidth().padding(12.dp),
-                    horizontalArrangement = Arrangement.SpaceBetween
-                ) {
-                    Text(card.canonicalName)
-                    TextButton(onClick = { onOpenCard(card.cardId) }) { Text("Abrir ficha") }
+                reading.cards.forEach { card ->
+                    Column(
+                        modifier = Modifier.width(86.dp).clickable { onOpenCard(card.cardId) },
+                        horizontalAlignment = Alignment.CenterHorizontally
+                    ) {
+                        CardEmblem(card.cardId, width = 64.dp)
+                        Spacer(Modifier.height(8.dp))
+                        Text(
+                            card.canonicalName,
+                            style = MaterialTheme.typography.bodySmall,
+                            color = Arcan.Muted,
+                            textAlign = TextAlign.Center,
+                            maxLines = 2,
+                            overflow = TextOverflow.Ellipsis
+                        )
+                    }
                 }
+            }
+
+            Column(modifier = Modifier.padding(horizontal = 24.dp)) {
+                Spacer(Modifier.height(16.dp))
+                Eyebrow("Lectura cultural")
+                Spacer(Modifier.height(8.dp))
+                Text(narrative.title, style = MaterialTheme.typography.headlineLarge)
+                Spacer(Modifier.height(10.dp))
+                Text(
+                    narrative.summary,
+                    fontFamily = Cormorant,
+                    fontStyle = FontStyle.Italic,
+                    style = MaterialTheme.typography.titleMedium,
+                    color = Arcan.Muted
+                )
+
+                if (narrative.connectiveThemes.isNotEmpty()) {
+                    Spacer(Modifier.height(16.dp))
+                    FlowRow(
+                        horizontalArrangement = Arrangement.spacedBy(8.dp),
+                        verticalArrangement = Arrangement.spacedBy(8.dp)
+                    ) {
+                        narrative.connectiveThemes.take(4).forEach { theme ->
+                            Text(
+                                theme,
+                                style = MaterialTheme.typography.bodyMedium,
+                                color = Arcan.GoldBright,
+                                modifier = Modifier
+                                    .border(1.dp, Arcan.GoldDim, RoundedCornerShape(50))
+                                    .padding(horizontal = 14.dp, vertical = 6.dp)
+                            )
+                        }
+                    }
+                }
+
+                Ornament()
+
+                narrative.fullNarrative.split("\n\n").forEach { paragraph ->
+                    Text(
+                        paragraph,
+                        style = MaterialTheme.typography.bodyLarge,
+                        modifier = Modifier.padding(bottom = 14.dp)
+                    )
+                }
+
+                Spacer(Modifier.height(8.dp))
+                Text(
+                    "Toca una carta para abrir su ficha.",
+                    style = MaterialTheme.typography.bodySmall,
+                    color = Arcan.Faint,
+                    modifier = Modifier.fillMaxWidth()
+                        .background(Arcan.InkRaised, RoundedCornerShape(12.dp))
+                        .padding(14.dp),
+                    textAlign = TextAlign.Center
+                )
             }
         }
     }

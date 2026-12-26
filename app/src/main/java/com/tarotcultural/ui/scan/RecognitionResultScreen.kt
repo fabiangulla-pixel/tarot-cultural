@@ -1,32 +1,70 @@
 package com.tarotcultural.ui.scan
 
+import androidx.compose.foundation.BorderStroke
+import androidx.compose.foundation.background
+import androidx.compose.foundation.border
+import androidx.compose.foundation.clickable
+import androidx.compose.foundation.horizontalScroll
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.Row
+import androidx.compose.foundation.layout.Spacer
 import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.layout.fillMaxWidth
+import androidx.compose.foundation.layout.height
+import androidx.compose.foundation.layout.heightIn
 import androidx.compose.foundation.layout.padding
+import androidx.compose.foundation.layout.safeDrawingPadding
+import androidx.compose.foundation.layout.size
+import androidx.compose.foundation.layout.width
 import androidx.compose.foundation.lazy.LazyColumn
+import androidx.compose.foundation.lazy.grid.GridCells
+import androidx.compose.foundation.lazy.grid.LazyVerticalGrid
+import androidx.compose.foundation.lazy.grid.items
 import androidx.compose.foundation.lazy.itemsIndexed
+import androidx.compose.foundation.rememberScrollState
+import androidx.compose.foundation.shape.RoundedCornerShape
+import androidx.compose.material.icons.Icons
+import androidx.compose.material.icons.outlined.Add
+import androidx.compose.material.icons.outlined.Delete
+import androidx.compose.material.icons.outlined.Edit
 import androidx.compose.material3.Button
-import androidx.compose.material3.Card
-import androidx.compose.material3.DropdownMenu
-import androidx.compose.material3.DropdownMenuItem
+import androidx.compose.material3.ExperimentalMaterial3Api
+import androidx.compose.material3.FilterChip
+import androidx.compose.material3.FilterChipDefaults
+import androidx.compose.material3.Icon
+import androidx.compose.material3.IconButton
 import androidx.compose.material3.MaterialTheme
+import androidx.compose.material3.ModalBottomSheet
+import androidx.compose.material3.OutlinedButton
 import androidx.compose.material3.Text
 import androidx.compose.material3.TextButton
+import androidx.compose.material3.rememberModalBottomSheetState
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.getValue
+import androidx.compose.runtime.mutableIntStateOf
 import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.remember
 import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
+import androidx.compose.ui.text.style.TextAlign
+import androidx.compose.ui.text.style.TextOverflow
 import androidx.compose.ui.unit.dp
 import androidx.lifecycle.compose.collectAsStateWithLifecycle
 import com.tarotcultural.domain.model.MajorArcanaCard
 import com.tarotcultural.domain.model.TarotCatalog
 import com.tarotcultural.ui.ReadingViewModel
+import com.tarotcultural.ui.theme.Arcan
+import com.tarotcultural.ui.theme.CardEmblem
+import com.tarotcultural.ui.theme.Eyebrow
+import com.tarotcultural.ui.theme.TopBar
+
+/** Qué hará el selector al elegir: corregir una carta concreta o añadir otra. */
+private sealed interface PickerMode {
+    data class Correct(val index: Int) : PickerMode
+    data object Add : PickerMode
+}
 
 /**
  * Resultados del reconocimiento: cartas detectadas con confianza, corrección
@@ -42,47 +80,56 @@ fun RecognitionResultScreen(
     val state = viewModel.recognition.collectAsStateWithLifecycle()
     val cards = (state.value as? ReadingViewModel.RecognitionState.Done)?.cards.orEmpty()
     var noKnowledge by remember { mutableStateOf(false) }
+    var picker by remember { mutableStateOf<PickerMode?>(null) }
 
-    Column(modifier = Modifier.fillMaxSize().padding(16.dp)) {
-        Text("Cartas detectadas", style = MaterialTheme.typography.headlineSmall)
-        if (cards.isEmpty()) {
+    Column(modifier = Modifier.fillMaxSize().safeDrawingPadding()) {
+        TopBar(onBack = onBack, title = "Volver a escanear")
+
+        Column(modifier = Modifier.padding(horizontal = 24.dp).padding(top = 8.dp)) {
+            Eyebrow("Cartas reconocidas")
+            Spacer(Modifier.height(6.dp))
             Text(
-                "No se reconoció ninguna carta. Puedes añadirla manualmente " +
-                    "o volver a capturar con mejor luz y el rótulo visible.",
-                modifier = Modifier.padding(vertical = 12.dp)
+                when (cards.size) {
+                    0 -> "Ninguna carta"
+                    1 -> "Una carta"
+                    else -> "${cards.size} cartas"
+                },
+                style = MaterialTheme.typography.headlineLarge
             )
+            if (cards.isEmpty()) {
+                Spacer(Modifier.height(10.dp))
+                Text(
+                    "No se leyó el nombre de ninguna carta. Añádela a mano o vuelve " +
+                        "a intentarlo con buena luz y el rótulo visible.",
+                    style = MaterialTheme.typography.bodyMedium,
+                    color = Arcan.Muted
+                )
+            }
         }
 
-        LazyColumn(modifier = Modifier.weight(1f)) {
+        LazyColumn(
+            modifier = Modifier.weight(1f).padding(top = 16.dp),
+            verticalArrangement = Arrangement.spacedBy(10.dp)
+        ) {
             itemsIndexed(cards) { index, card ->
-                var menuOpen by remember { mutableStateOf(false) }
-                Card(modifier = Modifier.fillMaxWidth().padding(vertical = 4.dp)) {
-                    Row(
-                        modifier = Modifier.fillMaxWidth().padding(12.dp),
-                        horizontalArrangement = Arrangement.SpaceBetween,
-                        verticalAlignment = Alignment.CenterVertically
-                    ) {
-                        Column(modifier = Modifier.weight(1f)) {
-                            Text(card.name, style = MaterialTheme.typography.titleMedium)
-                            Text(
-                                "Confianza: ${(card.confidence * 100).toInt()} %" +
-                                    if (card.needsManualReview) " — revisar" else "",
-                                style = MaterialTheme.typography.bodySmall,
-                                color = if (card.needsManualReview)
-                                    MaterialTheme.colorScheme.error
-                                else MaterialTheme.colorScheme.onSurfaceVariant
-                            )
-                        }
-                        TextButton(onClick = { menuOpen = true }) { Text("Corregir") }
-                        CardPickerMenu(
-                            expanded = menuOpen,
-                            onDismiss = { menuOpen = false },
-                            onPick = { arcana ->
-                                viewModel.correctCard(index, arcana.cardId, arcana.canonicalName)
-                            },
-                            extraAction = "Quitar esta carta" to { viewModel.removeCard(index) }
-                        )
-                    }
+                RecognizedRow(
+                    cardId = card.cardId,
+                    name = card.name,
+                    confidence = card.confidence,
+                    needsReview = card.needsManualReview,
+                    onEdit = { picker = PickerMode.Correct(index) }
+                )
+            }
+            item {
+                OutlinedButton(
+                    onClick = { picker = PickerMode.Add },
+                    border = BorderStroke(1.dp, Arcan.Line),
+                    shape = RoundedCornerShape(14.dp),
+                    modifier = Modifier.fillMaxWidth().padding(horizontal = 24.dp).height(52.dp)
+                ) {
+                    Icon(Icons.Outlined.Add, contentDescription = null, tint = Arcan.Gold)
+                    Spacer(Modifier.width(8.dp))
+                    Text("Añadir una carta", color = Arcan.Parchment)
                 }
             }
         }
@@ -90,78 +137,175 @@ fun RecognitionResultScreen(
         if (noKnowledge) {
             Text(
                 "Todavía no hay ficha para esta carta.",
-                color = MaterialTheme.colorScheme.error,
-                modifier = Modifier.padding(vertical = 4.dp)
+                color = Arcan.Alert,
+                style = MaterialTheme.typography.bodyMedium,
+                modifier = Modifier.padding(horizontal = 24.dp, vertical = 4.dp)
             )
         }
 
-        AddCardRow(onAdd = { id, name -> viewModel.addCard(id, name) })
-
-        Row(
-            modifier = Modifier.fillMaxWidth().padding(top = 8.dp),
-            horizontalArrangement = Arrangement.SpaceBetween
-        ) {
-            TextButton(onClick = onBack) { Text("Volver a escanear") }
-            Button(
-                enabled = cards.isNotEmpty(),
-                onClick = {
-                    viewModel.buildReading { count ->
-                        when {
-                            count == 0 -> noKnowledge = true
-                            count == 1 -> onConfirmSingle(cards.first().cardId)
-                            else -> onConfirmMultiple()
-                        }
+        Button(
+            enabled = cards.isNotEmpty(),
+            shape = RoundedCornerShape(14.dp),
+            modifier = Modifier.fillMaxWidth().padding(24.dp).height(54.dp),
+            onClick = {
+                viewModel.buildReading { count ->
+                    when {
+                        count == 0 -> noKnowledge = true
+                        count == 1 -> onConfirmSingle(cards.first().cardId)
+                        else -> onConfirmMultiple()
                     }
                 }
-            ) {
-                Text(if (cards.size >= 2) "Leer narrativa" else "Ver ficha")
             }
+        ) {
+            Text(
+                if (cards.size >= 2) "Leer la narrativa" else "Ver la ficha",
+                style = MaterialTheme.typography.labelLarge
+            )
         }
     }
-}
 
-@Composable
-private fun AddCardRow(onAdd: (String, String) -> Unit) {
-    var menuOpen by remember { mutableStateOf(false) }
-    Row(verticalAlignment = Alignment.CenterVertically) {
-        TextButton(onClick = { menuOpen = true }) { Text("+ Añadir carta manualmente") }
-        CardPickerMenu(
-            expanded = menuOpen,
-            onDismiss = { menuOpen = false },
-            onPick = { arcana -> onAdd(arcana.cardId, arcana.canonicalName) }
+    picker?.let { mode ->
+        CardPickerSheet(
+            title = if (mode is PickerMode.Correct) "¿Qué carta es?" else "Añadir una carta",
+            onDismiss = { picker = null },
+            onPick = { arcana ->
+                when (mode) {
+                    is PickerMode.Correct ->
+                        viewModel.correctCard(mode.index, arcana.cardId, arcana.canonicalName)
+                    PickerMode.Add -> viewModel.addCard(arcana.cardId, arcana.canonicalName)
+                }
+                picker = null
+            },
+            onRemove = (mode as? PickerMode.Correct)?.let { m ->
+                { viewModel.removeCard(m.index); picker = null }
+            }
         )
     }
 }
 
-/**
- * Selector de las 78 cartas en dos niveles: primero el grupo (mayores o un
- * palo), luego la carta. Una sola lista de 78 sería inmanejable en un teléfono.
- */
 @Composable
-private fun CardPickerMenu(
-    expanded: Boolean,
+private fun RecognizedRow(
+    cardId: String,
+    name: String,
+    confidence: Float,
+    needsReview: Boolean,
+    onEdit: () -> Unit
+) {
+    val shape = RoundedCornerShape(16.dp)
+    Row(
+        modifier = Modifier.fillMaxWidth().padding(horizontal = 24.dp)
+            .background(Arcan.InkRaised, shape)
+            .border(1.dp, if (needsReview) Arcan.Alert.copy(alpha = 0.5f) else Arcan.Line, shape)
+            .clickable(onClick = onEdit)
+            .padding(14.dp),
+        verticalAlignment = Alignment.CenterVertically
+    ) {
+        CardEmblem(cardId, width = 46.dp)
+        Spacer(Modifier.width(16.dp))
+        Column(modifier = Modifier.weight(1f)) {
+            Text(name, style = MaterialTheme.typography.titleLarge)
+            Spacer(Modifier.height(2.dp))
+            Text(
+                TarotCatalog.subtitle(cardId).orEmpty().uppercase(),
+                style = MaterialTheme.typography.labelSmall,
+                color = Arcan.Faint
+            )
+            Spacer(Modifier.height(6.dp))
+            Text(
+                if (needsReview) "Revisa: lectura dudosa (${(confidence * 100).toInt()} %)"
+                else "Lectura segura · ${(confidence * 100).toInt()} %",
+                style = MaterialTheme.typography.bodySmall,
+                color = if (needsReview) Arcan.Alert else Arcan.Muted
+            )
+        }
+        IconButton(onClick = onEdit) {
+            Icon(Icons.Outlined.Edit, contentDescription = "Corregir $name", tint = Arcan.Gold)
+        }
+    }
+}
+
+/**
+ * Selector de las 78 cartas: pestañas por grupo (mayores y los cuatro palos)
+ * y una cuadrícula de emblemas. Una lista de 78 sería inmanejable en un teléfono.
+ */
+@OptIn(ExperimentalMaterial3Api::class)
+@Composable
+private fun CardPickerSheet(
+    title: String,
     onDismiss: () -> Unit,
     onPick: (MajorArcanaCard) -> Unit,
-    extraAction: Pair<String, () -> Unit>? = null
+    onRemove: (() -> Unit)?
 ) {
-    var group by remember { mutableStateOf<String?>(null) }
-    val close = { group = null; onDismiss() }
-    DropdownMenu(expanded = expanded, onDismissRequest = close) {
-        val selected = TarotCatalog.groups.firstOrNull { it.first == group }
-        if (selected == null) {
-            TarotCatalog.groups.forEach { (name, _) ->
-                DropdownMenuItem(text = { Text("$name  ›") }, onClick = { group = name })
+    val sheetState = rememberModalBottomSheetState(skipPartiallyExpanded = true)
+    var groupIndex by remember { mutableIntStateOf(0) }
+    val groups = TarotCatalog.groups
+
+    ModalBottomSheet(
+        onDismissRequest = onDismiss,
+        sheetState = sheetState,
+        containerColor = Arcan.InkRaised,
+        contentColor = Arcan.Parchment
+    ) {
+        Row(
+            modifier = Modifier.fillMaxWidth().padding(horizontal = 24.dp),
+            verticalAlignment = Alignment.CenterVertically
+        ) {
+            Text(title, style = MaterialTheme.typography.headlineSmall, modifier = Modifier.weight(1f))
+            if (onRemove != null) {
+                TextButton(onClick = onRemove) {
+                    Icon(Icons.Outlined.Delete, contentDescription = null, tint = Arcan.Alert, modifier = Modifier.size(18.dp))
+                    Spacer(Modifier.width(6.dp))
+                    Text("Quitar", color = Arcan.Alert)
+                }
             }
-            extraAction?.let { (label, action) ->
-                DropdownMenuItem(text = { Text(label) }, onClick = { action(); close() })
-            }
-        } else {
-            DropdownMenuItem(text = { Text("‹  ${selected.first}") }, onClick = { group = null })
-            selected.second.forEach { arcana ->
-                DropdownMenuItem(
-                    text = { Text(arcana.canonicalName) },
-                    onClick = { onPick(arcana); close() }
+        }
+        Row(
+            modifier = Modifier.fillMaxWidth().horizontalScroll(rememberScrollState())
+                .padding(horizontal = 20.dp, vertical = 12.dp),
+            horizontalArrangement = Arrangement.spacedBy(8.dp)
+        ) {
+            groups.forEachIndexed { i, (name, _) ->
+                FilterChip(
+                    selected = i == groupIndex,
+                    onClick = { groupIndex = i },
+                    label = { Text(name) },
+                    colors = FilterChipDefaults.filterChipColors(
+                        selectedContainerColor = Arcan.Gold,
+                        selectedLabelColor = Arcan.Ink,
+                        labelColor = Arcan.Parchment
+                    ),
+                    border = FilterChipDefaults.filterChipBorder(
+                        enabled = true,
+                        selected = i == groupIndex,
+                        borderColor = Arcan.Line
+                    )
                 )
+            }
+        }
+        LazyVerticalGrid(
+            columns = GridCells.Adaptive(minSize = 84.dp),
+            modifier = Modifier.fillMaxWidth().heightIn(max = 520.dp),
+            contentPadding = androidx.compose.foundation.layout.PaddingValues(
+                start = 16.dp, end = 16.dp, bottom = 32.dp
+            ),
+            verticalArrangement = Arrangement.spacedBy(14.dp)
+        ) {
+            items(groups[groupIndex].second, key = { it.cardId }) { arcana ->
+                Column(
+                    modifier = Modifier.clickable { onPick(arcana) }.padding(4.dp),
+                    horizontalAlignment = Alignment.CenterHorizontally
+                ) {
+                    CardEmblem(arcana.cardId, width = 52.dp)
+                    Spacer(Modifier.height(6.dp))
+                    Text(
+                        arcana.canonicalName,
+                        style = MaterialTheme.typography.bodySmall,
+                        color = Arcan.Parchment,
+                        textAlign = TextAlign.Center,
+                        maxLines = 2,
+                        overflow = TextOverflow.Ellipsis
+                    )
+                }
             }
         }
     }
