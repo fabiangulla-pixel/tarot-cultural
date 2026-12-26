@@ -27,7 +27,7 @@ import com.tarotcultural.ui.ReadingViewModel
 
 /**
  * Ficha cultural de una carta: bloques expandibles por dimensión
- * (símbolos, historia, pintura, literatura, contexto social, fuentes).
+ * (símbolos, historia, pintura, literatura, contexto social).
  */
 @Composable
 fun CardDetailScreen(
@@ -85,13 +85,8 @@ fun CardDetailScreen(
         ExpandableSection("Resumen interpretativo") {
             Text(knowledge.academicSummary)
         }
-        ExpandableSection("Fuentes (segmentos del corpus)") {
-            Text(
-                knowledge.sourceSegments.joinToString("\n"),
-                style = MaterialTheme.typography.bodySmall,
-                color = MaterialTheme.colorScheme.onSurfaceVariant
-            )
-        }
+        // sourceSegments no se muestra: es trazabilidad interna del equipo
+        // editorial (de qué fragmento salió cada idea), no contenido para el usuario.
     }
 }
 

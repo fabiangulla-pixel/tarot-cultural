@@ -14,5 +14,5 @@ dependencyResolutionManagement {
     }
 }
 
-rootProject.name = "TarotCultural"
+rootProject.name = "ArcanApp"
 include(":app")

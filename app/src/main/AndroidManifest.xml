@@ -9,7 +9,7 @@
     <application
         android:name=".TarotApp"
         android:allowBackup="true"
-        android:label="Tarot Cultural"
+        android:label="ArcanApp"
         android:supportsRtl="true"
         android:theme="@android:style/Theme.Material.Light.NoActionBar">
         <activity

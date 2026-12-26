@@ -1,5 +1,8 @@
 # Plan: motor de reconocimiento visual por embeddings
 
+> **Superado por [PLAN_RECONOCIMIENTO_78.md](PLAN_RECONOCIMIENTO_78.md)**
+> (25-dic-2026): la meta ahora es cualquier mazo y las 78 cartas.
+
 Estado actual (MVP): `TarotRecognitionEngine` (interfaz en
 `domain/recognition/TarotRecognitionEngine.kt`) lo implementa OCR con ML Kit
 sobre el rótulo impreso de la carta. Funciona bien para mazos con nombre

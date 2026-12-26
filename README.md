@@ -1,4 +1,7 @@
-# Tarot Cultural
+# ArcanApp
+
+> Antes llamada *Tarot Cultural*. El paquete interno (`com.tarotcultural`) y el
+> nombre del repositorio se conservan por ahora.
 
 App Android que identifica cartas del tarot con la cámara y devuelve una **ficha
 histórico-cultural** (historia simbólica, tradición pictórica, ecos literarios,
@@ -86,6 +89,25 @@ Luego, en la app: **Corpus → Importar transcripción** → elegir el
 sección (literaria/pictórica/histórica/social) y muestra el estado de
 indexación (arcanos con material propio N/22). Detalle completo en
 [docs/PIPELINE_CORPUS.md](docs/PIPELINE_CORPUS.md).
+
+### Diapositivas y RAG de las clases
+
+Con Python 3.12 y la GPU (todo local, costo $0):
+
+```bash
+python transcribir.py videos/*.mp4 -o corpus/transcripciones --modelo large-v3 --dispositivo cuda
+python extraer_diapositivas.py videos/*.mp4 -o corpus/diapositivas   # 1 imagen por diapositiva
+python describir_diapositivas.py corpus/diapositivas                 # visión local (Ollama qwen3.5:9b)
+python indexar_rag.py --corpus corpus                                # SQLite FTS5 + e5-large
+python consultar.py "¿qué se dijo de la Rueda de la Fortuna?" --responder
+python cobertura.py -o corpus/cobertura.md                           # material por cada una de las 78
+```
+
+Cada fragmento hablado queda ligado a la diapositiva en pantalla, y las
+respuestas citan clase y minuto (`[s2 1:15:41]`); las citas que no
+corresponden a la evidencia se marcan con un aviso. El corpus de clases es
+material privado del curso: vive fuera del repositorio y no se publica (ver
+[docs/PLAN_RECONOCIMIENTO_78.md](docs/PLAN_RECONOCIMIENTO_78.md)).
 
 ## Pruebas en el PC (antes de empaquetar para Android)
 

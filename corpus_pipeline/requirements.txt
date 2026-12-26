@@ -1,3 +1,18 @@
-# Transcripción local (Whisper). Solo necesario para transcribir.py;
-# segmentar.py y los tests corren con la biblioteca estándar.
-faster-whisper>=1.0
+# Pipeline del corpus de clases. segmentar.py y los tests básicos corren con la
+# biblioteca estándar; lo demás es para transcribir, ver diapositivas y el RAG.
+# Usar Python 3.12 (ctranslate2 no tiene ruedas para 3.14).
+
+# Transcripción local (Whisper)
+faster-whisper>=1.2
+av<16                     # PyAV 16+ rompe decode_audio de faster-whisper 1.2.1
+nvidia-cublas-cu12        # GPU NVIDIA en Windows (opcional)
+nvidia-cudnn-cu12==9.*
+
+# Diapositivas
+imageio-ffmpeg            # trae ffmpeg; no hace falta instalarlo aparte
+opencv-python-headless
+numpy
+requests                  # llamada a Ollama (modelo de visión local)
+
+# RAG
+sentence-transformers     # intfloat/multilingual-e5-large

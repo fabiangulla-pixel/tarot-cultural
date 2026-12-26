@@ -2,7 +2,14 @@
 
 import unittest
 
-from arcanos import cartas_mencionadas, plegar
+from arcanos import (
+    ALIAS_POR_ARCANO,
+    IDS_MAYORES,
+    IDS_MENORES,
+    cartas_mencionadas,
+    palo_de,
+    plegar,
+)
 from segmentar import asignar_cartas, fusionar_bloques, procesar
 
 
@@ -20,6 +27,43 @@ class TestArcanos(unittest.TestCase):
 
     def test_sin_menciones(self):
         self.assertEqual(cartas_mencionadas("Una frase sin naipes."), [])
+
+    def test_catalogo_completo_78(self):
+        self.assertEqual(len(IDS_MAYORES), 22)
+        self.assertEqual(len(IDS_MENORES), 56)
+        self.assertEqual(len(ALIAS_POR_ARCANO), 78)
+
+    def test_menores_multilingues(self):
+        texto = "El As de Copas, el Ten of Swords, la Sota de Oros y el Deux d'Épée."
+        cartas = cartas_mencionadas(texto)
+        for esperado in ("ace_of_cups", "ten_of_swords", "page_of_pentacles", "two_of_swords"):
+            self.assertIn(esperado, cartas)
+        self.assertEqual(palo_de("page_of_pentacles"), "pentacles")
+        self.assertIsNone(palo_de("the_sun"))
+        self.assertIsNone(palo_de("wheel_of_fortune"))
+
+    def test_ambiguos_en_habla(self):
+        frase = "porque el mundo es mutable y la luna cambia"
+        self.assertEqual(cartas_mencionadas(frase, aceptar_ambiguos=False), [])
+        # si el fragmento habla de cartas, sí cuentan
+        con_contexto = "en la carta de El Mundo aparece una mandorla"
+        self.assertEqual(cartas_mencionadas(con_contexto, aceptar_ambiguos=False), ["the_world"])
+        # contracción "del": la carta del mundo
+        self.assertEqual(
+            cartas_mencionadas("la carta del mundo habla de culminación", aceptar_ambiguos=False),
+            ["the_world"],
+        )
+        # "el mundo antiguo" en un fragmento que menciona el tarot lejos: no cuenta
+        lejos = "el tarot nace en Italia, pero sus raíces vienen de lejos, desde el mundo antiguo"
+        self.assertEqual(cartas_mencionadas(lejos, aceptar_ambiguos=False), [])
+        # nombres no ambiguos siempre cuentan
+        self.assertEqual(
+            cartas_mencionadas("El Colgado", aceptar_ambiguos=False), ["the_hanged_man"]
+        )
+
+    def test_menor_no_dispara_mayor(self):
+        # "Reina de Bastos" no debe confundirse con ningún arcano mayor
+        self.assertEqual(cartas_mencionadas("la Reina de Bastos"), ["queen_of_wands"])
 
 
 class TestSegmentar(unittest.TestCase):
