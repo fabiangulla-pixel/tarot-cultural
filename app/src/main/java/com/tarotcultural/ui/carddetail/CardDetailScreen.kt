@@ -22,7 +22,7 @@ import androidx.compose.runtime.setValue
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.unit.dp
 import androidx.lifecycle.compose.collectAsStateWithLifecycle
-import com.tarotcultural.domain.model.CanonicalArcana
+import com.tarotcultural.domain.model.TarotCatalog
 import com.tarotcultural.ui.ReadingViewModel
 
 /**
@@ -37,7 +37,7 @@ fun CardDetailScreen(
 ) {
     LaunchedEffect(cardId) { viewModel.loadCardDetail(cardId) }
     val knowledge = viewModel.cardDetail.collectAsStateWithLifecycle().value
-    val catalog = CanonicalArcana.byId(cardId)
+    val catalog = TarotCatalog.byId(cardId)
 
     Column(
         modifier = Modifier.fillMaxSize().verticalScroll(rememberScrollState()).padding(16.dp)
@@ -45,14 +45,17 @@ fun CardDetailScreen(
         TextButton(onClick = onBack) { Text("← Volver") }
 
         if (knowledge == null) {
-            Text("Cargando ficha…")
+            Text(
+                if (TarotCatalog.byId(cardId) == null) "Carta desconocida."
+                else "Cargando ficha…"
+            )
             return@Column
         }
 
         Text(knowledge.canonicalName, style = MaterialTheme.typography.headlineMedium)
-        catalog?.let {
+        TarotCatalog.subtitle(cardId)?.let { subtitle ->
             Text(
-                "Arcano ${it.number}" +
+                subtitle +
                     if (knowledge.alternativeNames.isNotEmpty())
                         " · " + knowledge.alternativeNames.joinToString(" · ")
                     else "",

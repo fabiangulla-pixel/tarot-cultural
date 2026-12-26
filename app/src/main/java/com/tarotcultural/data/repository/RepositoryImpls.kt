@@ -14,14 +14,22 @@ import kotlinx.coroutines.flow.Flow
 import kotlinx.coroutines.flow.map
 import kotlinx.serialization.json.Json
 
-/** Carga la semilla curada de conocimiento desde assets. */
+/** Carga la semilla curada de conocimiento desde assets (mayores + menores). */
 object SeedKnowledgeLoader {
     private val json = Json { ignoreUnknownKeys = true }
 
-    fun load(context: Context): List<MajorArcanaKnowledge> =
-        context.assets.open("seed_knowledge.json").bufferedReader().use { reader ->
-            json.decodeFromString(reader.readText())
+    /** Fichas de los 22 mayores (obligatoria) y de los 56 menores (si existe). */
+    private val assets = listOf("seed_knowledge.json" to true, "seed_minors.json" to false)
+
+    fun load(context: Context): List<MajorArcanaKnowledge> = assets.flatMap { (name, required) ->
+        try {
+            context.assets.open(name).bufferedReader().use { reader ->
+                json.decodeFromString<List<MajorArcanaKnowledge>>(reader.readText())
+            }
+        } catch (e: java.io.FileNotFoundException) {
+            if (required) throw e else emptyList()
         }
+    }
 }
 
 private fun KnowledgeEntity.toDomain() = MajorArcanaKnowledge(
@@ -53,10 +61,20 @@ class RoomCardKnowledgeRepository(
     private val seedProvider: () -> List<MajorArcanaKnowledge>
 ) : CardKnowledgeRepository {
 
+    @Volatile private var seeded = false
+
+    /**
+     * Siembra las fichas de la semilla que falten en la base. No pisa las que
+     * ya existen (pueden estar enriquecidas con el corpus); así una versión
+     * nueva que trae más cartas (p. ej. los menores) las agrega sin borrar nada.
+     */
     suspend fun seedIfEmpty() {
-        if (db.knowledgeDao().count() == 0) {
-            db.knowledgeDao().upsertAll(seedProvider().map { it.toEntity() })
-        }
+        if (seeded) return
+        val seed = seedProvider()
+        val existing = db.knowledgeDao().byIds(seed.map { it.cardId }).map { it.cardId }.toSet()
+        val missing = seed.filter { it.cardId !in existing }
+        if (missing.isNotEmpty()) db.knowledgeDao().upsertAll(missing.map { it.toEntity() })
+        seeded = true
     }
 
     override suspend fun knowledgeFor(cardId: String): MajorArcanaKnowledge? {

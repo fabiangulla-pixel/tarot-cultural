@@ -2,7 +2,13 @@ package com.tarotcultural.ui.scan
 
 import android.Manifest
 import android.content.pm.PackageManager
+import android.content.Context
 import android.graphics.Bitmap
+import android.graphics.BitmapFactory
+import android.graphics.ImageDecoder
+import android.net.Uri
+import android.os.Build
+import androidx.activity.result.PickVisualMediaRequest
 import android.graphics.Matrix
 import androidx.activity.compose.rememberLauncherForActivityResult
 import androidx.activity.result.contract.ActivityResultContracts
@@ -30,14 +36,15 @@ import androidx.compose.runtime.LaunchedEffect
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.remember
+import androidx.compose.runtime.rememberUpdatedState
 import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.platform.LocalContext
-import androidx.compose.ui.platform.LocalLifecycleOwner
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.viewinterop.AndroidView
 import androidx.core.content.ContextCompat
+import androidx.lifecycle.compose.LocalLifecycleOwner
 import androidx.lifecycle.compose.collectAsStateWithLifecycle
 import com.tarotcultural.ui.ReadingViewModel
 
@@ -64,18 +71,33 @@ fun ScanScreen(
         ActivityResultContracts.RequestPermission()
     ) { granted -> hasPermission = granted }
 
+    val recognitionState = viewModel.recognition.collectAsStateWithLifecycle()
+    val currentOnRecognized by rememberUpdatedState(onRecognized)
+
+    // Reiniciar y escuchar en la misma corrutina: así solo navega un
+    // reconocimiento nuevo. Con dos efectos separados, al volver a esta
+    // pantalla el estado Done anterior se veía antes del reinicio y la app
+    // regresaba sola a los resultados.
     LaunchedEffect(Unit) {
         if (!hasPermission) permissionLauncher.launch(Manifest.permission.CAMERA)
         viewModel.resetForNewScan()
-    }
-
-    val recognitionState = viewModel.recognition.collectAsStateWithLifecycle()
-
-    LaunchedEffect(recognitionState.value) {
-        if (recognitionState.value is ReadingViewModel.RecognitionState.Done) onRecognized()
+        viewModel.recognition.collect { state ->
+            if (state is ReadingViewModel.RecognitionState.Done) currentOnRecognized()
+        }
     }
 
     val imageCapture = remember { ImageCapture.Builder().build() }
+
+    // Elegir una foto ya tomada: el selector del sistema no requiere permisos.
+    val photoPicker = rememberLauncherForActivityResult(
+        ActivityResultContracts.PickVisualMedia()
+    ) { uri ->
+        if (uri != null) {
+            val bitmap = loadBitmap(context, uri)
+            if (bitmap != null) viewModel.recognize(bitmap)
+            else viewModel.reportError("No se pudo abrir la imagen elegida.")
+        }
+    }
 
     Column(modifier = Modifier.fillMaxSize()) {
         Box(modifier = Modifier.weight(1f)) {
@@ -90,13 +112,22 @@ fun ScanScreen(
                             val preview = Preview.Builder().build().also {
                                 it.setSurfaceProvider(previewView.surfaceProvider)
                             }
-                            provider.unbindAll()
-                            provider.bindToLifecycle(
-                                lifecycleOwner,
-                                CameraSelector.DEFAULT_BACK_CAMERA,
-                                preview,
-                                imageCapture
-                            )
+                            // Si la cámara falla en algún equipo, se avisa y queda
+                            // "Elegir foto" en vez de cerrar la app.
+                            try {
+                                provider.unbindAll()
+                                provider.bindToLifecycle(
+                                    lifecycleOwner,
+                                    CameraSelector.DEFAULT_BACK_CAMERA,
+                                    preview,
+                                    imageCapture
+                                )
+                            } catch (e: Exception) {
+                                android.util.Log.w("ArcanApp", "Fallo al abrir la cámara", e)
+                                viewModel.reportError(
+                                    "No se pudo abrir la cámara. Puedes elegir una foto."
+                                )
+                            }
                         }, ContextCompat.getMainExecutor(ctx))
                         previewView
                     }
@@ -130,6 +161,14 @@ fun ScanScreen(
             verticalAlignment = Alignment.CenterVertically
         ) {
             TextButton(onClick = onOpenCorpus) { Text("Corpus") }
+            TextButton(
+                enabled = recognitionState.value !is ReadingViewModel.RecognitionState.Processing,
+                onClick = {
+                    photoPicker.launch(
+                        PickVisualMediaRequest(ActivityResultContracts.PickVisualMedia.ImageOnly)
+                    )
+                }
+            ) { Text("Elegir foto") }
             Button(
                 enabled = hasPermission &&
                     recognitionState.value !is ReadingViewModel.RecognitionState.Processing,
@@ -144,8 +183,9 @@ fun ScanScreen(
                             }
 
                             override fun onError(exception: ImageCaptureException) {
-                                // El estado de error lo muestra el ViewModel en
-                                // el siguiente intento; aquí basta no romper.
+                                viewModel.reportError(
+                                    "No se pudo tomar la foto. Intenta de nuevo o elige una foto."
+                                )
                             }
                         }
                     )
@@ -155,6 +195,21 @@ fun ScanScreen(
             }
         }
     }
+}
+
+/** Decodifica la imagen elegida (respetando su orientación EXIF en API 28+). */
+private fun loadBitmap(context: Context, uri: Uri): Bitmap? = try {
+    if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.P) {
+        val source = ImageDecoder.createSource(context.contentResolver, uri)
+        ImageDecoder.decodeBitmap(source) { decoder, _, _ ->
+            // software: ML Kit necesita leer los píxeles del bitmap
+            decoder.allocator = ImageDecoder.ALLOCATOR_SOFTWARE
+        }
+    } else {
+        context.contentResolver.openInputStream(uri)?.use { BitmapFactory.decodeStream(it) }
+    }
+} catch (e: Exception) {
+    null
 }
 
 /** Convierte el ImageProxy a Bitmap corrigiendo la rotación del sensor. */

@@ -13,3 +13,10 @@ corpus_pipeline/__pycache__/
 corpus_pipeline/.venv/
 corpus_pipeline/salida/
 corpus_pipeline/_prueba_sintetica.png
+
+**/__pycache__/
+# libro completo de Gutenberg: se descarga con fuentes/descargar_fuentes.py (sha256 verificado)
+corpus_pipeline/fuentes/textos/pg43548.txt
+
+.kotlin/
+.ruff_cache/

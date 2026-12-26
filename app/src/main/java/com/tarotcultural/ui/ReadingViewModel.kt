@@ -53,6 +53,11 @@ class ReadingViewModel(private val container: AppContainer) : ViewModel() {
         }
     }
 
+    /** Muestra un error en la pantalla de escaneo (captura o imagen fallida). */
+    fun reportError(message: String) {
+        _recognition.value = RecognitionState.Error(message)
+    }
+
     /** Corrección manual: reemplaza la identificación de una carta detectada. */
     fun correctCard(index: Int, newCardId: String, newName: String) {
         val current = _recognition.value as? RecognitionState.Done ?: return

@@ -1,5 +1,6 @@
 package com.tarotcultural.ui.corpus
 
+import com.tarotcultural.domain.model.TarotCatalog
 import android.net.Uri
 import androidx.activity.compose.rememberLauncherForActivityResult
 import androidx.activity.result.contract.ActivityResultContracts
@@ -92,7 +93,7 @@ fun CorpusScreen(
                 } else {
                     Text("Segmentos totales: ${status!!.totalSegments}")
                     Text("Segmentos asignados a cartas: ${status!!.assignedSegments}")
-                    Text("Arcanos con material propio: ${status!!.cardsWithSegments} / 22")
+                    Text("Cartas con material propio: ${status!!.cardsWithSegments} / ${TarotCatalog.cards.size}")
                     if (status!!.sources.isNotEmpty()) {
                         Text("Fuentes: " + status!!.sources.joinToString(", "))
                     }

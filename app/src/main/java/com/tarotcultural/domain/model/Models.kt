@@ -14,7 +14,14 @@ data class MajorArcanaCard(
     val aliases: List<String>,
     val coreSymbols: List<String>,
     val iconographicMarkers: List<String>,
-    val culturalThemes: List<String>
+    val culturalThemes: List<String>,
+    /**
+     * Formas que solo valen para leer el rótulo de una carta con OCR, no para
+     * buscar menciones en el habla: «QUEEN CUPS» (el «of» diminuto del mazo
+     * Waite-Smith se pierde en el OCR) sí; en una transcripción, «dos copas»
+     * suele ser vino, no un arcano.
+     */
+    val ocrAliases: List<String> = emptyList()
 )
 
 /**

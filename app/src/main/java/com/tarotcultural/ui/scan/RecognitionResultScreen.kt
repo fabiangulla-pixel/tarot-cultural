@@ -24,7 +24,8 @@ import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.unit.dp
 import androidx.lifecycle.compose.collectAsStateWithLifecycle
-import com.tarotcultural.domain.model.CanonicalArcana
+import com.tarotcultural.domain.model.MajorArcanaCard
+import com.tarotcultural.domain.model.TarotCatalog
 import com.tarotcultural.ui.ReadingViewModel
 
 /**
@@ -40,6 +41,7 @@ fun RecognitionResultScreen(
 ) {
     val state = viewModel.recognition.collectAsStateWithLifecycle()
     val cards = (state.value as? ReadingViewModel.RecognitionState.Done)?.cards.orEmpty()
+    var noKnowledge by remember { mutableStateOf(false) }
 
     Column(modifier = Modifier.fillMaxSize().padding(16.dp)) {
         Text("Cartas detectadas", style = MaterialTheme.typography.headlineSmall)
@@ -72,27 +74,25 @@ fun RecognitionResultScreen(
                             )
                         }
                         TextButton(onClick = { menuOpen = true }) { Text("Corregir") }
-                        DropdownMenu(expanded = menuOpen, onDismissRequest = { menuOpen = false }) {
-                            CanonicalArcana.cards.forEach { arcana ->
-                                DropdownMenuItem(
-                                    text = { Text("${arcana.number} · ${arcana.canonicalName}") },
-                                    onClick = {
-                                        viewModel.correctCard(index, arcana.cardId, arcana.canonicalName)
-                                        menuOpen = false
-                                    }
-                                )
-                            }
-                            DropdownMenuItem(
-                                text = { Text("Quitar esta carta") },
-                                onClick = {
-                                    viewModel.removeCard(index)
-                                    menuOpen = false
-                                }
-                            )
-                        }
+                        CardPickerMenu(
+                            expanded = menuOpen,
+                            onDismiss = { menuOpen = false },
+                            onPick = { arcana ->
+                                viewModel.correctCard(index, arcana.cardId, arcana.canonicalName)
+                            },
+                            extraAction = "Quitar esta carta" to { viewModel.removeCard(index) }
+                        )
                     }
                 }
             }
+        }
+
+        if (noKnowledge) {
+            Text(
+                "Todavía no hay ficha para esta carta.",
+                color = MaterialTheme.colorScheme.error,
+                modifier = Modifier.padding(vertical = 4.dp)
+            )
         }
 
         AddCardRow(onAdd = { id, name -> viewModel.addCard(id, name) })
@@ -106,8 +106,11 @@ fun RecognitionResultScreen(
                 enabled = cards.isNotEmpty(),
                 onClick = {
                     viewModel.buildReading { count ->
-                        if (count == 1) onConfirmSingle(cards.first().cardId)
-                        else onConfirmMultiple()
+                        when {
+                            count == 0 -> noKnowledge = true
+                            count == 1 -> onConfirmSingle(cards.first().cardId)
+                            else -> onConfirmMultiple()
+                        }
                     }
                 }
             ) {
@@ -122,14 +125,42 @@ private fun AddCardRow(onAdd: (String, String) -> Unit) {
     var menuOpen by remember { mutableStateOf(false) }
     Row(verticalAlignment = Alignment.CenterVertically) {
         TextButton(onClick = { menuOpen = true }) { Text("+ Añadir carta manualmente") }
-        DropdownMenu(expanded = menuOpen, onDismissRequest = { menuOpen = false }) {
-            CanonicalArcana.cards.forEach { arcana ->
+        CardPickerMenu(
+            expanded = menuOpen,
+            onDismiss = { menuOpen = false },
+            onPick = { arcana -> onAdd(arcana.cardId, arcana.canonicalName) }
+        )
+    }
+}
+
+/**
+ * Selector de las 78 cartas en dos niveles: primero el grupo (mayores o un
+ * palo), luego la carta. Una sola lista de 78 sería inmanejable en un teléfono.
+ */
+@Composable
+private fun CardPickerMenu(
+    expanded: Boolean,
+    onDismiss: () -> Unit,
+    onPick: (MajorArcanaCard) -> Unit,
+    extraAction: Pair<String, () -> Unit>? = null
+) {
+    var group by remember { mutableStateOf<String?>(null) }
+    val close = { group = null; onDismiss() }
+    DropdownMenu(expanded = expanded, onDismissRequest = close) {
+        val selected = TarotCatalog.groups.firstOrNull { it.first == group }
+        if (selected == null) {
+            TarotCatalog.groups.forEach { (name, _) ->
+                DropdownMenuItem(text = { Text("$name  ›") }, onClick = { group = name })
+            }
+            extraAction?.let { (label, action) ->
+                DropdownMenuItem(text = { Text(label) }, onClick = { action(); close() })
+            }
+        } else {
+            DropdownMenuItem(text = { Text("‹  ${selected.first}") }, onClick = { group = null })
+            selected.second.forEach { arcana ->
                 DropdownMenuItem(
-                    text = { Text("${arcana.number} · ${arcana.canonicalName}") },
-                    onClick = {
-                        onAdd(arcana.cardId, arcana.canonicalName)
-                        menuOpen = false
-                    }
+                    text = { Text(arcana.canonicalName) },
+                    onClick = { onPick(arcana); close() }
                 )
             }
         }

@@ -5,7 +5,7 @@ import com.google.mlkit.vision.common.InputImage
 import com.google.mlkit.vision.text.TextRecognition
 import com.google.mlkit.vision.text.latin.TextRecognizerOptions
 import com.tarotcultural.domain.model.RecognizedTarotCard
-import com.tarotcultural.domain.model.CanonicalArcana
+import com.tarotcultural.domain.model.TarotCatalog
 import com.tarotcultural.domain.normalization.ArcanaNameNormalizer
 import com.tarotcultural.domain.recognition.TarotRecognitionEngine
 import kotlin.coroutines.resume
@@ -46,7 +46,7 @@ class OcrTarotRecognitionEngine : TarotRecognitionEngine {
                 // se prueba la línea completa y sus n-gramas de palabras.
                 for (candidateText in wordNgrams(line.text)) {
                     val match = ArcanaNameNormalizer.normalizeFuzzy(candidateText) ?: continue
-                    val card = CanonicalArcana.byId(match.cardId) ?: continue
+                    val card = TarotCatalog.byId(match.cardId) ?: continue
                     val box = line.boundingBox
                     val candidate = RecognizedTarotCard(
                         cardId = match.cardId,

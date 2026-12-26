@@ -1,10 +1,12 @@
 package com.tarotcultural.domain.normalization
 
 import com.tarotcultural.domain.model.CanonicalArcana
+import com.tarotcultural.domain.model.MinorArcana
+import com.tarotcultural.domain.model.TarotCatalog
 import java.text.Normalizer
 
 /**
- * Normaliza cualquier nombre impreso u hablado de un arcano mayor a su
+ * Normaliza cualquier nombre impreso u hablado de un arcano (mayor o menor) a su
  * `cardId` canónico: "Le Mat" → the_fool, "LA PAPESSE" → the_high_priestess,
  * "El Loco" → the_fool. Tolera errores de OCR mediante distancia de edición.
  */
@@ -14,9 +16,16 @@ object ArcanaNameNormalizer {
     data class Match(val cardId: String, val score: Float)
 
     private val aliasIndex: Map<String, String> = buildMap {
-        for (card in CanonicalArcana.cards) {
+        for (card in TarotCatalog.cards) {
             put(fold(card.canonicalName), card.cardId)
             for (alias in card.aliases) put(fold(alias), card.cardId)
+        }
+    }
+
+    /** Alias más formas exclusivas del OCR; solo para [normalizeFuzzy]. */
+    private val ocrIndex: Map<String, String> = aliasIndex + buildMap {
+        for (card in TarotCatalog.cards) {
+            for (alias in card.ocrAliases) putIfAbsent(fold(alias), card.cardId)
         }
     }
 
@@ -48,13 +57,24 @@ object ArcanaNameNormalizer {
     fun normalizeFuzzy(raw: String, maxRelativeDistance: Float = 0.34f): Match? {
         val folded = fold(raw)
         if (folded.isBlank()) return null
-        aliasIndex[folded]?.let { return Match(it, 1.0f) }
+        ocrIndex[folded]?.let { return Match(it, 1.0f) }
         romanNumerals[raw.trim().uppercase()]?.let { number ->
             CanonicalArcana.byNumber(number)?.let { return Match(it.cardId, 0.7f) }
         }
 
         var best: Match? = null
-        for ((alias, cardId) in aliasIndex) {
+        val words = folded.split(' ')
+        for ((alias, cardId) in ocrIndex) {
+            if (cardId in MinorArcana.ids) {
+                // Un menor solo se acepta si el texto tiene sus mismas palabras
+                // (rango + palo, con o sin conector): "de copas" no es "as de copas".
+                val aliasWords = alias.split(' ')
+                if (aliasWords.size != words.size) continue
+                // El rango admite como mucho un error de OCR ("KlNG"), y ninguno
+                // si es corto (as, re, rey, dos...): "de" no puede volverse "diez".
+                val rankTolerance = if (aliasWords[0].length <= 3) 0 else 1
+                if (levenshtein(aliasWords[0], words[0]) > rankTolerance) continue
+            }
             val distance = levenshtein(folded, alias)
             val relative = distance.toFloat() / maxOf(folded.length, alias.length)
             if (relative <= maxRelativeDistance) {

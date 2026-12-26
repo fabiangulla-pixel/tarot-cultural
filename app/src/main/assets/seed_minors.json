@@ -1,0 +1,2666 @@
+[
+  {
+    "cardId": "ace_of_cups",
+    "canonicalName": "As de Copas",
+    "alternativeNames": [
+      "Ace of Cups",
+      "As de Coupe",
+      "Asso di Coppe"
+    ],
+    "symbolicKeywords": [
+      "copa",
+      "ofrenda",
+      "rito",
+      "agua",
+      "comienzo"
+    ],
+    "visualMotifs": [
+      "mano que surge de una nube sosteniendo un cáliz",
+      "chorros de agua que caen sobre un estanque con nenúfares",
+      "paloma que desciende con una hostia marcada por una cruz"
+    ],
+    "literaryContexts": [
+      "La paloma que lleva la hostia al cáliz acerca esta carta a la imaginería del Grial, tema sobre el que Waite publicó *The Hidden Church of the Holy Graal* (1909), el mismo año del mazo.",
+      "Italo Calvino, en *El castillo de los destinos cruzados* (1973), usa las cartas del tarot —menores incluidos— como piezas para combinar relatos: una figura de corte o un número pueden volverse personaje, objeto o giro de la historia."
+    ],
+    "pictorialContexts": [
+      "Los ases de Pamela Colman Smith (1909) comparten una misma fórmula: una mano que surge de una nube y presenta el signo del palo sobre un paisaje.",
+      "En el tarot de Marsella las copas numeradas no tienen escena: se apilan en columnas simétricas entre follaje."
+    ],
+    "historicalContexts": [
+      "La copa ya era uno de los cuatro palos de los naipes mamelucos, de los que se conserva un mazo en el palacio de Topkapi; en los palos latinos de Italia y España se mantuvo casi intacta: coppe, copas.",
+      "En las barajas de palos latinos el as presenta un único signo del palo en gran tamaño; Waite y Smith lo convirtieron en una mano que surge de una nube.",
+      "En la tradición ocultista de fines del siglo XIX, a la que pertenecían Waite y Smith, las copas se asociaron al agua; Waite lo recuerda a propósito del rey del palo, en cuyas figuras el agua aparece siempre."
+    ],
+    "socialContexts": [
+      "La copa remite al banquete y a la liturgia: el vaso de la mesa cortesana y el cáliz del altar compartían forma y prestigio en la Europa medieval."
+    ],
+    "longDescription": "Una mano sale de una nube y ofrece un cáliz del que brotan chorros de agua hacia un estanque cubierto de nenúfares. Desde lo alto desciende una paloma con una hostia marcada por una cruz, a punto de depositarla en la copa, mientras caen gotas a su alrededor. Waite advierte que esta carta insinúa lo que podría haber detrás de todos los arcanos menores. En el mazo de Waite y Smith, las copas ponen en escena vínculos, fiestas, duelos e imaginación.",
+    "academicSummary": "Cáliz ofrecido desde una nube, con paloma y hostia: imaginería eucarística en el umbral de las copas.",
+    "narrativeHooks": [
+      "Toda serie empieza con una copa ofrecida desde lo alto",
+      "El rito de la paloma convierte el agua en promesa"
+    ],
+    "sourceSegments": [
+      "waite_1911:pictorial_key",
+      "capa_palo:cups",
+      "capa_tipo:ace"
+    ]
+  },
+  {
+    "cardId": "ace_of_swords",
+    "canonicalName": "As de Espadas",
+    "alternativeNames": [
+      "Ace of Swords",
+      "As d'Épée",
+      "Asso di Spade"
+    ],
+    "symbolicKeywords": [
+      "espada",
+      "corona",
+      "victoria",
+      "claridad",
+      "decisión"
+    ],
+    "visualMotifs": [
+      "mano que surge de una nube empuñando una espada",
+      "corona atravesada por la punta de la espada",
+      "ramas de olivo y de palma que cuelgan de la corona",
+      "gotas doradas que caen sobre montañas desnudas"
+    ],
+    "literaryContexts": [
+      "El romance caballeresco, de los ciclos artúricos a las novelas de caballerías, es el gran archivo literario de la espada como signo de rango y de prueba.",
+      "Italo Calvino, en *El castillo de los destinos cruzados* (1973), usa las cartas del tarot —menores incluidos— como piezas para combinar relatos: una figura de corte o un número pueden volverse personaje, objeto o giro de la historia."
+    ],
+    "pictorialContexts": [
+      "Los ases de Pamela Colman Smith (1909) comparten una misma fórmula: una mano que surge de una nube y presenta el signo del palo sobre un paisaje.",
+      "En el tarot de Marsella las espadas numeradas se dibujan como hojas curvas que forman un óvalo entrelazado; en los números impares, una espada recta ocupa el centro."
+    ],
+    "historicalContexts": [
+      "Las espadas proceden de los naipes mamelucos, donde eran hojas curvas; en Italia se dibujaron como largas hojas curvas que se entrecruzan y en España como espadas rectas.",
+      "En las barajas de palos latinos el as presenta un único signo del palo en gran tamaño; Waite y Smith lo convirtieron en una mano que surge de una nube.",
+      "En la tradición ocultista de fines del siglo XIX, a la que pertenecían Waite y Smith, las espadas se asociaron al aire."
+    ],
+    "socialContexts": [
+      "La espada era el arma y el signo de la nobleza caballeresca: ceñirla en la ceremonia de investidura marcaba el ingreso en el estamento guerrero."
+    ],
+    "longDescription": "Una mano surge de una nube y empuña una espada vertical cuya punta atraviesa una corona; de ella cuelgan una rama de olivo y una de palma. Gotas doradas caen a los lados y, abajo, se ven montañas desnudas. La corona y las ramas de olivo y palma, emblemas antiguos de paz y de victoria, rematan el filo. En el mazo de Waite y Smith, las espadas concentran las escenas de conflicto, juicio, duelo y decisión.",
+    "academicSummary": "Espada coronada que surge de una nube, con olivo y palma: el filo que decide y vence.",
+    "narrativeHooks": [
+      "La espada que sube coronada corta antes de gobernar",
+      "Olivo y palma cuelgan del mismo filo: paz y victoria nacen de una decisión"
+    ],
+    "sourceSegments": [
+      "waite_1911:pictorial_key",
+      "capa_palo:swords",
+      "capa_tipo:ace"
+    ]
+  },
+  {
+    "cardId": "ace_of_pentacles",
+    "canonicalName": "As de Oros",
+    "alternativeNames": [
+      "Ace of Pentacles",
+      "As de Denier",
+      "Asso di Denari"
+    ],
+    "symbolicKeywords": [
+      "tierra",
+      "jardín",
+      "comienzo",
+      "abundancia",
+      "camino"
+    ],
+    "visualMotifs": [
+      "mano que surge de una nube sosteniendo un pentáculo",
+      "jardín cultivado con lirios",
+      "arco de seto que se abre hacia montañas"
+    ],
+    "literaryContexts": [
+      "Italo Calvino, en *El castillo de los destinos cruzados* (1973), usa las cartas del tarot —menores incluidos— como piezas para combinar relatos: una figura de corte o un número pueden volverse personaje, objeto o giro de la historia."
+    ],
+    "pictorialContexts": [
+      "Los ases de Pamela Colman Smith (1909) comparten una misma fórmula: una mano que surge de una nube y presenta el signo del palo sobre un paisaje.",
+      "En el tarot de Marsella los oros (deniers) son discos ornamentados, con una flor en el centro, repartidos entre tallos y hojas."
+    ],
+    "historicalContexts": [
+      "Las monedas de los naipes mamelucos pasaron a Italia como denari y a España como oros; Waite las convirtió en pentáculos, discos con una estrella de cinco puntas grabada, y advierte que en los mazos antiguos este palo representaba el dinero.",
+      "En las barajas de palos latinos el as presenta un único signo del palo en gran tamaño; Waite y Smith lo convirtieron en una mano que surge de una nube.",
+      "En la tradición ocultista de fines del siglo XIX, a la que pertenecían Waite y Smith, los oros se asociaron a la tierra."
+    ],
+    "socialContexts": [
+      "La moneda alude al comercio y a la banca de las ciudades italianas donde se difundieron los naipes; el denaro era la moneda corriente de la Italia medieval."
+    ],
+    "longDescription": "Una mano surge, como de costumbre, de una nube y sostiene en la palma un gran pentáculo dorado. Debajo se extiende un jardín cultivado con lirios, y un arco de seto se abre hacia un sendero que lleva a montañas lejanas. En este mazo Waite grabó la estrella de cinco puntas en todos los oros, como signo de la correspondencia de los cuatro elementos en la naturaleza humana. En el mazo de Waite y Smith, los oros reúnen las escenas del oficio, la casa, la riqueza y la pobreza.",
+    "academicSummary": "Pentáculo ofrecido desde una nube sobre un jardín con arco: el comienzo de los bienes de la tierra.",
+    "narrativeHooks": [
+      "El jardín de los oros empieza con una moneda ofrecida desde lo alto",
+      "El arco del seto abre un camino hacia la abundancia"
+    ],
+    "sourceSegments": [
+      "waite_1911:pictorial_key",
+      "capa_palo:pentacles",
+      "capa_tipo:ace"
+    ]
+  },
+  {
+    "cardId": "ace_of_wands",
+    "canonicalName": "As de Bastos",
+    "alternativeNames": [
+      "Ace of Wands",
+      "As de Bâton",
+      "Asso di Bastoni"
+    ],
+    "symbolicKeywords": [
+      "brote",
+      "impulso",
+      "vida",
+      "comienzo",
+      "fuego"
+    ],
+    "visualMotifs": [
+      "mano que surge de una nube empuñando un basto con brotes",
+      "hojas que caen del basto",
+      "castillo en una colina y río"
+    ],
+    "literaryContexts": [
+      "Italo Calvino, en *El castillo de los destinos cruzados* (1973), usa las cartas del tarot —menores incluidos— como piezas para combinar relatos: una figura de corte o un número pueden volverse personaje, objeto o giro de la historia."
+    ],
+    "pictorialContexts": [
+      "Los ases de Pamela Colman Smith (1909) comparten una misma fórmula: una mano que surge de una nube y presenta el signo del palo sobre un paisaje.",
+      "En el tarot de Marsella los bastos numerados se cruzan en haces entrelazados; en los números impares, un basto vertical ocupa el centro."
+    ],
+    "historicalContexts": [
+      "Los palos de polo de los naipes mamelucos, juego desconocido en la Europa de la época, se transformaron en bastones y garrotes: bastoni en Italia, bastos en España.",
+      "En las barajas de palos latinos el as presenta un único signo del palo en gran tamaño; Waite y Smith lo convirtieron en una mano que surge de una nube.",
+      "En la tradición ocultista de fines del siglo XIX, a la que pertenecían Waite y Smith, los bastos se asociaron al fuego; Waite insiste en que siempre tienen hojas porque es un palo de vida y de animación."
+    ],
+    "socialContexts": [
+      "El basto es el instrumento del campo, del pastor y del caminante, y también la maza tosca: en la baraja quedó como el palo más rústico."
+    ],
+    "longDescription": "Una mano surge de una nube y empuña un basto grueso del que brotan hojas, algunas de las cuales caen al aire. Abajo se extiende un paisaje con un río, árboles y un castillo en lo alto de una colina. Waite advierte que en este palo los bastos siempre tienen hojas, porque es un palo de vida y de animación. En el mazo de Waite y Smith, los bastos ponen en escena el impulso, el viaje, la rivalidad y la carga.",
+    "academicSummary": "Basto con brotes ofrecido desde una nube: el impulso vital con que empieza el palo.",
+    "narrativeHooks": [
+      "El basto que brota anuncia un comienzo",
+      "Toda vida empieza en una rama que todavía no conoce su forma"
+    ],
+    "sourceSegments": [
+      "waite_1911:pictorial_key",
+      "capa_palo:wands",
+      "capa_tipo:ace"
+    ]
+  },
+  {
+    "cardId": "two_of_cups",
+    "canonicalName": "Dos de Copas",
+    "alternativeNames": [
+      "Two of Cups",
+      "Deux de Coupe",
+      "Due di Coppe"
+    ],
+    "symbolicKeywords": [
+      "pareja",
+      "alianza",
+      "encuentro",
+      "pacto",
+      "brindis"
+    ],
+    "visualMotifs": [
+      "joven y doncella que intercambian sus copas",
+      "caduceo de Hermes entre ambos",
+      "cabeza de león alada sobre el caduceo"
+    ],
+    "literaryContexts": [
+      "Italo Calvino, en *El castillo de los destinos cruzados* (1973), usa las cartas del tarot —menores incluidos— como piezas para combinar relatos: una figura de corte o un número pueden volverse personaje, objeto o giro de la historia."
+    ],
+    "pictorialContexts": [
+      "Pamela Colman Smith dio una escena con figuras a cada carta numerada, algo raro antes de 1909; el gran precedente es el mazo Sola Busca (c. 1490), el primero conservado completo con escenas en todos los menores.",
+      "En el tarot de Marsella las copas numeradas no tienen escena: se apilan en columnas simétricas entre follaje."
+    ],
+    "historicalContexts": [
+      "La copa ya era uno de los cuatro palos de los naipes mamelucos, de los que se conserva un mazo en el palacio de Topkapi; en los palos latinos de Italia y España se mantuvo casi intacta: coppe, copas.",
+      "Los números son la parte más antigua del tarot: la baraja de cuatro palos circulaba en Europa desde fines del siglo XIV, y los triunfos —los futuros arcanos mayores— se le añadieron en las cortes del norte de Italia hacia 1440.",
+      "En la tradición ocultista de fines del siglo XIX, a la que pertenecían Waite y Smith, las copas se asociaron al agua; Waite lo recuerda a propósito del rey del palo, en cuyas figuras el agua aparece siempre."
+    ],
+    "socialContexts": [
+      "La copa remite al banquete y a la liturgia: el vaso de la mesa cortesana y el cáliz del altar compartían forma y prestigio en la Europa medieval."
+    ],
+    "longDescription": "Un joven y una doncella, coronados de flores, se brindan mutuamente sus copas. Entre ellos se alza el caduceo de Hermes, rematado por una cabeza de león con grandes alas. Waite señala que es una variante de un signo presente en algunos ejemplares antiguos de esta carta, y deja a un lado sus lecturas emblemáticas. Al fondo, una casa sobre una colina verde. En el mazo de Waite y Smith, las copas ponen en escena vínculos, fiestas, duelos e imaginación.",
+    "academicSummary": "Brindis de una pareja bajo el caduceo y el león alado: pacto, alianza y encuentro.",
+    "narrativeHooks": [
+      "Dos copas que se encuentran sellan una alianza antes que un destino",
+      "El caduceo de Hermes preside el pacto como un puente entre dos"
+    ],
+    "sourceSegments": [
+      "waite_1911:pictorial_key",
+      "capa_palo:cups",
+      "capa_tipo:numero"
+    ]
+  },
+  {
+    "cardId": "two_of_swords",
+    "canonicalName": "Dos de Espadas",
+    "alternativeNames": [
+      "Two of Swords",
+      "Deux d'Épée",
+      "Due di Spade"
+    ],
+    "symbolicKeywords": [
+      "equilibrio",
+      "venda",
+      "tregua",
+      "dilema",
+      "luna"
+    ],
+    "visualMotifs": [
+      "mujer con los ojos vendados sentada en un banco de piedra",
+      "dos espadas cruzadas sobre su pecho",
+      "mar con rocas y luna creciente detrás"
+    ],
+    "literaryContexts": [
+      "El romance caballeresco, de los ciclos artúricos a las novelas de caballerías, es el gran archivo literario de la espada como signo de rango y de prueba.",
+      "Italo Calvino, en *El castillo de los destinos cruzados* (1973), usa las cartas del tarot —menores incluidos— como piezas para combinar relatos: una figura de corte o un número pueden volverse personaje, objeto o giro de la historia."
+    ],
+    "pictorialContexts": [
+      "Pamela Colman Smith dio una escena con figuras a cada carta numerada, algo raro antes de 1909; el gran precedente es el mazo Sola Busca (c. 1490), el primero conservado completo con escenas en todos los menores.",
+      "En el tarot de Marsella las espadas numeradas se dibujan como hojas curvas que forman un óvalo entrelazado; en los números impares, una espada recta ocupa el centro."
+    ],
+    "historicalContexts": [
+      "Las espadas proceden de los naipes mamelucos, donde eran hojas curvas; en Italia se dibujaron como largas hojas curvas que se entrecruzan y en España como espadas rectas.",
+      "Los números son la parte más antigua del tarot: la baraja de cuatro palos circulaba en Europa desde fines del siglo XIV, y los triunfos —los futuros arcanos mayores— se le añadieron en las cortes del norte de Italia hacia 1440.",
+      "En la tradición ocultista de fines del siglo XIX, a la que pertenecían Waite y Smith, las espadas se asociaron al aire."
+    ],
+    "socialContexts": [
+      "La espada era el arma y el signo de la nobleza caballeresca: ceñirla en la ceremonia de investidura marcaba el ingreso en el estamento guerrero."
+    ],
+    "longDescription": "Una mujer con los ojos vendados, sentada en un banco de piedra junto al mar, sostiene dos espadas que se cruzan sobre su pecho y se apoyan en sus hombros. Detrás, el agua con rocas y una luna creciente. La venda y los brazos cruzados la vuelven a la vez guardiana y prisionera de su propio equilibrio. En el mazo de Waite y Smith, las espadas concentran las escenas de conflicto, juicio, duelo y decisión.",
+    "academicSummary": "Mujer vendada que equilibra dos espadas cruzadas ante el mar nocturno: tregua y bloqueo.",
+    "narrativeHooks": [
+      "Dos espadas cruzadas sostienen un equilibrio que nadie se atreve a romper",
+      "La venda convierte la tregua en un dilema sin rostro"
+    ],
+    "sourceSegments": [
+      "waite_1911:pictorial_key",
+      "capa_palo:swords",
+      "capa_tipo:numero"
+    ]
+  },
+  {
+    "cardId": "two_of_pentacles",
+    "canonicalName": "Dos de Oros",
+    "alternativeNames": [
+      "Two of Pentacles",
+      "Deux de Denier",
+      "Due di Denari"
+    ],
+    "symbolicKeywords": [
+      "malabar",
+      "juego",
+      "equilibrio",
+      "danza",
+      "ciclo"
+    ],
+    "visualMotifs": [
+      "joven que baila con un pentáculo en cada mano",
+      "cinta en forma de ocho tendido que une los oros",
+      "barcos sobre olas altas al fondo"
+    ],
+    "literaryContexts": [
+      "Italo Calvino, en *El castillo de los destinos cruzados* (1973), usa las cartas del tarot —menores incluidos— como piezas para combinar relatos: una figura de corte o un número pueden volverse personaje, objeto o giro de la historia."
+    ],
+    "pictorialContexts": [
+      "Pamela Colman Smith dio una escena con figuras a cada carta numerada, algo raro antes de 1909; el gran precedente es el mazo Sola Busca (c. 1490), el primero conservado completo con escenas en todos los menores.",
+      "En el tarot de Marsella los oros (deniers) son discos ornamentados, con una flor en el centro, repartidos entre tallos y hojas."
+    ],
+    "historicalContexts": [
+      "Las monedas de los naipes mamelucos pasaron a Italia como denari y a España como oros; Waite las convirtió en pentáculos, discos con una estrella de cinco puntas grabada, y advierte que en los mazos antiguos este palo representaba el dinero.",
+      "Los números son la parte más antigua del tarot: la baraja de cuatro palos circulaba en Europa desde fines del siglo XIV, y los triunfos —los futuros arcanos mayores— se le añadieron en las cortes del norte de Italia hacia 1440.",
+      "En la tradición ocultista de fines del siglo XIX, a la que pertenecían Waite y Smith, los oros se asociaron a la tierra."
+    ],
+    "socialContexts": [
+      "La moneda alude al comercio y a la banca de las ciudades italianas donde se difundieron los naipes; el denaro era la moneda corriente de la Italia medieval."
+    ],
+    "longDescription": "Un joven con un alto gorro baila mientras sostiene un pentáculo en cada mano, unidos por una cinta sin fin que dibuja un ocho tendido, como el signo del infinito. Detrás, dos barcos suben y bajan sobre olas altas. La figura recuerda a los malabaristas de feria, que mantienen todo en movimiento. En el mazo de Waite y Smith, los oros reúnen las escenas del oficio, la casa, la riqueza y la pobreza.",
+    "academicSummary": "Joven que baila con dos oros unidos por un lazo infinito: juego y equilibrio.",
+    "narrativeHooks": [
+      "El malabarista mantiene dos oros en el aire con la destreza de un juego",
+      "Los barcos suben y bajan al ritmo de la misma danza"
+    ],
+    "sourceSegments": [
+      "waite_1911:pictorial_key",
+      "capa_palo:pentacles",
+      "capa_tipo:numero"
+    ]
+  },
+  {
+    "cardId": "two_of_wands",
+    "canonicalName": "Dos de Bastos",
+    "alternativeNames": [
+      "Two of Wands",
+      "Deux de Bâton",
+      "Due di Bastoni"
+    ],
+    "symbolicKeywords": [
+      "dominio",
+      "horizonte",
+      "ambición",
+      "mundo",
+      "decisión"
+    ],
+    "visualMotifs": [
+      "hombre en una azotea almenada con un globo en la mano",
+      "dos bastos, uno sujeto a la pared con un anillo",
+      "rosas y lirios cruzados en el muro"
+    ],
+    "literaryContexts": [
+      "Waite evoca aquí la melancolía de Alejandro Magno en medio de la grandeza terrenal, tópico moral de la literatura antigua y medieval.",
+      "Italo Calvino, en *El castillo de los destinos cruzados* (1973), usa las cartas del tarot —menores incluidos— como piezas para combinar relatos: una figura de corte o un número pueden volverse personaje, objeto o giro de la historia."
+    ],
+    "pictorialContexts": [
+      "Pamela Colman Smith dio una escena con figuras a cada carta numerada, algo raro antes de 1909; el gran precedente es el mazo Sola Busca (c. 1490), el primero conservado completo con escenas en todos los menores.",
+      "En el tarot de Marsella los bastos numerados se cruzan en haces entrelazados; en los números impares, un basto vertical ocupa el centro."
+    ],
+    "historicalContexts": [
+      "Los palos de polo de los naipes mamelucos, juego desconocido en la Europa de la época, se transformaron en bastones y garrotes: bastoni en Italia, bastos en España.",
+      "Los números son la parte más antigua del tarot: la baraja de cuatro palos circulaba en Europa desde fines del siglo XIV, y los triunfos —los futuros arcanos mayores— se le añadieron en las cortes del norte de Italia hacia 1440.",
+      "En la tradición ocultista de fines del siglo XIX, a la que pertenecían Waite y Smith, los bastos se asociaron al fuego; Waite insiste en que siempre tienen hojas porque es un palo de vida y de animación."
+    ],
+    "socialContexts": [
+      "El basto es el instrumento del campo, del pastor y del caminante, y también la maza tosca: en la baraja quedó como el palo más rústico."
+    ],
+    "longDescription": "Un hombre alto, de pie en una azotea almenada, mira el mar y la costa con un globo terráqueo en la mano derecha; con la izquierda sujeta un basto, y otro está fijado al muro con un anillo. En la pared aparecen rosas y lirios cruzados. Waite compara su melancolía con la de Alejandro ante la grandeza de las riquezas de este mundo. En el mazo de Waite y Smith, los bastos ponen en escena el impulso, el viaje, la rivalidad y la carga.",
+    "academicSummary": "Señor que contempla un globo desde su almena: dominio, ambición y horizonte.",
+    "narrativeHooks": [
+      "Quien sostiene el mundo en la mano descubre que no le alcanza",
+      "Desde la almena todo dominio parece una encrucijada"
+    ],
+    "sourceSegments": [
+      "waite_1911:pictorial_key",
+      "capa_palo:wands",
+      "capa_tipo:numero"
+    ]
+  },
+  {
+    "cardId": "three_of_cups",
+    "canonicalName": "Tres de Copas",
+    "alternativeNames": [
+      "Three of Cups",
+      "Trois de Coupe",
+      "Tre di Coppe"
+    ],
+    "symbolicKeywords": [
+      "fiesta",
+      "cosecha",
+      "abundancia",
+      "danza",
+      "comunidad"
+    ],
+    "visualMotifs": [
+      "tres doncellas en un jardín que alzan sus copas",
+      "calabazas, uvas y frutos a sus pies",
+      "ronda de figuras que se toman de las manos"
+    ],
+    "literaryContexts": [
+      "Italo Calvino, en *El castillo de los destinos cruzados* (1973), usa las cartas del tarot —menores incluidos— como piezas para combinar relatos: una figura de corte o un número pueden volverse personaje, objeto o giro de la historia."
+    ],
+    "pictorialContexts": [
+      "Pamela Colman Smith dio una escena con figuras a cada carta numerada, algo raro antes de 1909; el gran precedente es el mazo Sola Busca (c. 1490), el primero conservado completo con escenas en todos los menores.",
+      "En el tarot de Marsella las copas numeradas no tienen escena: se apilan en columnas simétricas entre follaje."
+    ],
+    "historicalContexts": [
+      "La copa ya era uno de los cuatro palos de los naipes mamelucos, de los que se conserva un mazo en el palacio de Topkapi; en los palos latinos de Italia y España se mantuvo casi intacta: coppe, copas.",
+      "Los números son la parte más antigua del tarot: la baraja de cuatro palos circulaba en Europa desde fines del siglo XIV, y los triunfos —los futuros arcanos mayores— se le añadieron en las cortes del norte de Italia hacia 1440.",
+      "En la tradición ocultista de fines del siglo XIX, a la que pertenecían Waite y Smith, las copas se asociaron al agua; Waite lo recuerda a propósito del rey del palo, en cuyas figuras el agua aparece siempre."
+    ],
+    "socialContexts": [
+      "La copa remite al banquete y a la liturgia: el vaso de la mesa cortesana y el cáliz del altar compartían forma y prestigio en la Europa medieval."
+    ],
+    "longDescription": "Tres doncellas, coronadas de flores y frutos, alzan sus copas en un jardín como si brindaran entre sí. A sus pies hay calabazas, uvas y otros frutos de la cosecha. La escena recuerda la iconografía de las Tres Gracias y las fiestas de la vendimia: una celebración compartida, sin una figura que mande sobre las otras. En el mazo de Waite y Smith, las copas ponen en escena vínculos, fiestas, duelos e imaginación.",
+    "academicSummary": "Brindis de tres mujeres en un jardín con frutos: fiesta de la cosecha y vínculo compartido.",
+    "narrativeHooks": [
+      "La cosecha se celebra en coro y con las copas en alto",
+      "Tres copas alzadas convierten la abundancia en danza"
+    ],
+    "sourceSegments": [
+      "waite_1911:pictorial_key",
+      "capa_palo:cups",
+      "capa_tipo:numero"
+    ]
+  },
+  {
+    "cardId": "three_of_swords",
+    "canonicalName": "Tres de Espadas",
+    "alternativeNames": [
+      "Three of Swords",
+      "Trois d'Épée",
+      "Tre di Spade"
+    ],
+    "symbolicKeywords": [
+      "corazón",
+      "herida",
+      "ruptura",
+      "martirio",
+      "tormenta"
+    ],
+    "visualMotifs": [
+      "corazón rojo atravesado por tres espadas",
+      "nubes cargadas y lluvia al fondo"
+    ],
+    "literaryContexts": [
+      "El romance caballeresco, de los ciclos artúricos a las novelas de caballerías, es el gran archivo literario de la espada como signo de rango y de prueba.",
+      "Italo Calvino, en *El castillo de los destinos cruzados* (1973), usa las cartas del tarot —menores incluidos— como piezas para combinar relatos: una figura de corte o un número pueden volverse personaje, objeto o giro de la historia."
+    ],
+    "pictorialContexts": [
+      "Pamela Colman Smith tomó este emblema casi literalmente del tres de espadas del mazo Sola Busca (c. 1490), uno de los préstamos más claros entre ambos mazos.",
+      "Pamela Colman Smith dio una escena con figuras a cada carta numerada, algo raro antes de 1909; el gran precedente es el mazo Sola Busca (c. 1490), el primero conservado completo con escenas en todos los menores.",
+      "En el tarot de Marsella las espadas numeradas se dibujan como hojas curvas que forman un óvalo entrelazado; en los números impares, una espada recta ocupa el centro."
+    ],
+    "historicalContexts": [
+      "Las espadas proceden de los naipes mamelucos, donde eran hojas curvas; en Italia se dibujaron como largas hojas curvas que se entrecruzan y en España como espadas rectas.",
+      "Los números son la parte más antigua del tarot: la baraja de cuatro palos circulaba en Europa desde fines del siglo XIV, y los triunfos —los futuros arcanos mayores— se le añadieron en las cortes del norte de Italia hacia 1440.",
+      "En la tradición ocultista de fines del siglo XIX, a la que pertenecían Waite y Smith, las espadas se asociaron al aire."
+    ],
+    "socialContexts": [
+      "La espada era el arma y el signo de la nobleza caballeresca: ceñirla en la ceremonia de investidura marcaba el ingreso en el estamento guerrero."
+    ],
+    "longDescription": "Tres espadas atraviesan un corazón rojo suspendido en el aire; detrás, nubes cargadas y lluvia en diagonal. No hay figura humana: la imagen es emblema puro. El corazón traspasado tiene antecedentes en la devoción a la Virgen Dolorosa y, en la historia del tarot, en el tres de espadas del mazo Sola Busca, que ya mostraba un corazón atravesado por tres espadas. En el mazo de Waite y Smith, las espadas concentran las escenas de conflicto, juicio, duelo y decisión.",
+    "academicSummary": "Corazón atravesado por tres espadas bajo la lluvia: emblema del dolor heredado del Sola Busca.",
+    "narrativeHooks": [
+      "Un corazón atravesado no necesita rostro para contar su ruptura",
+      "La lluvia detrás de la herida repite el duelo sin palabras"
+    ],
+    "sourceSegments": [
+      "waite_1911:pictorial_key",
+      "capa_palo:swords",
+      "capa_tipo:numero"
+    ]
+  },
+  {
+    "cardId": "three_of_pentacles",
+    "canonicalName": "Tres de Oros",
+    "alternativeNames": [
+      "Three of Pentacles",
+      "Trois de Denier",
+      "Tre di Denari"
+    ],
+    "symbolicKeywords": [
+      "oficio",
+      "arquitectura",
+      "iglesia",
+      "colaboración",
+      "maestría"
+    ],
+    "visualMotifs": [
+      "escultor que trabaja en la arquería de una iglesia",
+      "monje y personaje con un plano que observan la obra",
+      "tres pentáculos tallados en la bóveda gótica"
+    ],
+    "literaryContexts": [
+      "Italo Calvino, en *El castillo de los destinos cruzados* (1973), usa las cartas del tarot —menores incluidos— como piezas para combinar relatos: una figura de corte o un número pueden volverse personaje, objeto o giro de la historia."
+    ],
+    "pictorialContexts": [
+      "Pamela Colman Smith dio una escena con figuras a cada carta numerada, algo raro antes de 1909; el gran precedente es el mazo Sola Busca (c. 1490), el primero conservado completo con escenas en todos los menores.",
+      "En el tarot de Marsella los oros (deniers) son discos ornamentados, con una flor en el centro, repartidos entre tallos y hojas."
+    ],
+    "historicalContexts": [
+      "Las monedas de los naipes mamelucos pasaron a Italia como denari y a España como oros; Waite las convirtió en pentáculos, discos con una estrella de cinco puntas grabada, y advierte que en los mazos antiguos este palo representaba el dinero.",
+      "Los números son la parte más antigua del tarot: la baraja de cuatro palos circulaba en Europa desde fines del siglo XIV, y los triunfos —los futuros arcanos mayores— se le añadieron en las cortes del norte de Italia hacia 1440.",
+      "En la tradición ocultista de fines del siglo XIX, a la que pertenecían Waite y Smith, los oros se asociaron a la tierra."
+    ],
+    "socialContexts": [
+      "La moneda alude al comercio y a la banca de las ciudades italianas donde se difundieron los naipes; el denaro era la moneda corriente de la Italia medieval."
+    ],
+    "longDescription": "Un escultor, subido a un banco, trabaja en la arquería de un monasterio o iglesia gótica, donde tres pentáculos están tallados en la bóveda. A su lado, un monje y un personaje que sostiene un plano consultan con él la obra. Waite pide compararla con el Ocho de Oros: el aprendiz ha recibido su recompensa y ahora trabaja en serio. En el mazo de Waite y Smith, los oros reúnen las escenas del oficio, la casa, la riqueza y la pobreza.",
+    "academicSummary": "Escultor que trabaja en una iglesia ante un monje y un comitente con planos: el oficio y la obra colectiva.",
+    "narrativeHooks": [
+      "El oficio se vuelve arquitectura cuando otros miran el plano",
+      "En la iglesia gótica la piedra tallada es tradición compartida"
+    ],
+    "sourceSegments": [
+      "waite_1911:pictorial_key",
+      "capa_palo:pentacles",
+      "capa_tipo:numero"
+    ]
+  },
+  {
+    "cardId": "three_of_wands",
+    "canonicalName": "Tres de Bastos",
+    "alternativeNames": [
+      "Three of Wands",
+      "Trois de Bâton",
+      "Tre di Bastoni"
+    ],
+    "symbolicKeywords": [
+      "horizonte",
+      "comercio",
+      "espera",
+      "viaje",
+      "exploración"
+    ],
+    "visualMotifs": [
+      "figura de espaldas en un acantilado que mira el mar",
+      "tres bastos plantados en el suelo",
+      "barcos que navegan"
+    ],
+    "literaryContexts": [
+      "Italo Calvino, en *El castillo de los destinos cruzados* (1973), usa las cartas del tarot —menores incluidos— como piezas para combinar relatos: una figura de corte o un número pueden volverse personaje, objeto o giro de la historia."
+    ],
+    "pictorialContexts": [
+      "Pamela Colman Smith dio una escena con figuras a cada carta numerada, algo raro antes de 1909; el gran precedente es el mazo Sola Busca (c. 1490), el primero conservado completo con escenas en todos los menores.",
+      "En el tarot de Marsella los bastos numerados se cruzan en haces entrelazados; en los números impares, un basto vertical ocupa el centro."
+    ],
+    "historicalContexts": [
+      "Los palos de polo de los naipes mamelucos, juego desconocido en la Europa de la época, se transformaron en bastones y garrotes: bastoni en Italia, bastos en España.",
+      "Los números son la parte más antigua del tarot: la baraja de cuatro palos circulaba en Europa desde fines del siglo XIV, y los triunfos —los futuros arcanos mayores— se le añadieron en las cortes del norte de Italia hacia 1440.",
+      "En la tradición ocultista de fines del siglo XIX, a la que pertenecían Waite y Smith, los bastos se asociaron al fuego; Waite insiste en que siempre tienen hojas porque es un palo de vida y de animación."
+    ],
+    "socialContexts": [
+      "El basto es el instrumento del campo, del pastor y del caminante, y también la maza tosca: en la baraja quedó como el palo más rústico."
+    ],
+    "longDescription": "Un personaje sereno y majestuoso, de espaldas, mira desde el borde de un acantilado los barcos que cruzan el mar; tres bastos están plantados en el suelo y él se apoya levemente en uno de ellos. Es una imagen del comercio marítimo y de la espera de lo que llega por el agua. En el mazo de Waite y Smith, los bastos ponen en escena el impulso, el viaje, la rivalidad y la carga.",
+    "academicSummary": "Figura en un acantilado que mira pasar barcos: comercio, exploración y espera.",
+    "narrativeHooks": [
+      "Los barcos que pasan llevan algo de quien los mira alejarse",
+      "La espera en el acantilado tiene la forma de un viaje"
+    ],
+    "sourceSegments": [
+      "waite_1911:pictorial_key",
+      "capa_palo:wands",
+      "capa_tipo:numero"
+    ]
+  },
+  {
+    "cardId": "four_of_cups",
+    "canonicalName": "Cuatro de Copas",
+    "alternativeNames": [
+      "Four of Cups",
+      "Quatre de Coupe",
+      "Quattro di Coppe"
+    ],
+    "symbolicKeywords": [
+      "hastío",
+      "contemplación",
+      "pausa",
+      "rechazo",
+      "espera"
+    ],
+    "visualMotifs": [
+      "joven sentado bajo un árbol con los brazos cruzados",
+      "tres copas sobre la hierba ante él",
+      "brazo que sale de una nube y le ofrece una cuarta copa"
+    ],
+    "literaryContexts": [
+      "Italo Calvino, en *El castillo de los destinos cruzados* (1973), usa las cartas del tarot —menores incluidos— como piezas para combinar relatos: una figura de corte o un número pueden volverse personaje, objeto o giro de la historia."
+    ],
+    "pictorialContexts": [
+      "Pamela Colman Smith dio una escena con figuras a cada carta numerada, algo raro antes de 1909; el gran precedente es el mazo Sola Busca (c. 1490), el primero conservado completo con escenas en todos los menores.",
+      "En el tarot de Marsella las copas numeradas no tienen escena: se apilan en columnas simétricas entre follaje."
+    ],
+    "historicalContexts": [
+      "La copa ya era uno de los cuatro palos de los naipes mamelucos, de los que se conserva un mazo en el palacio de Topkapi; en los palos latinos de Italia y España se mantuvo casi intacta: coppe, copas.",
+      "Los números son la parte más antigua del tarot: la baraja de cuatro palos circulaba en Europa desde fines del siglo XIV, y los triunfos —los futuros arcanos mayores— se le añadieron en las cortes del norte de Italia hacia 1440.",
+      "En la tradición ocultista de fines del siglo XIX, a la que pertenecían Waite y Smith, las copas se asociaron al agua; Waite lo recuerda a propósito del rey del palo, en cuyas figuras el agua aparece siempre."
+    ],
+    "socialContexts": [
+      "La copa remite al banquete y a la liturgia: el vaso de la mesa cortesana y el cáliz del altar compartían forma y prestigio en la Europa medieval."
+    ],
+    "longDescription": "Un joven está sentado bajo un árbol, con los brazos cruzados, y contempla tres copas puestas sobre la hierba. Desde una nube, un brazo le ofrece una cuarta copa, pero su gesto es de desgana. Waite lo describe descontento con su entorno. La imagen dramatiza la indiferencia ante lo que se ofrece. En el mazo de Waite y Smith, las copas ponen en escena vínculos, fiestas, duelos e imaginación.",
+    "academicSummary": "Joven hastiado bajo un árbol que no mira la copa ofrecida desde una nube.",
+    "narrativeHooks": [
+      "La copa ofrecida también puede quedarse sin respuesta",
+      "Hay pausas que se parecen al retiro y otras al cansancio"
+    ],
+    "sourceSegments": [
+      "waite_1911:pictorial_key",
+      "capa_palo:cups",
+      "capa_tipo:numero"
+    ]
+  },
+  {
+    "cardId": "four_of_swords",
+    "canonicalName": "Cuatro de Espadas",
+    "alternativeNames": [
+      "Four of Swords",
+      "Quatre d'Épée",
+      "Quattro di Spade"
+    ],
+    "symbolicKeywords": [
+      "reposo",
+      "tumba",
+      "retiro",
+      "oración",
+      "pausa"
+    ],
+    "visualMotifs": [
+      "efigie de un caballero yacente sobre su tumba en actitud de oración",
+      "tres espadas colgadas en la pared y una a lo largo del sepulcro",
+      "vitral en lo alto"
+    ],
+    "literaryContexts": [
+      "El romance caballeresco, de los ciclos artúricos a las novelas de caballerías, es el gran archivo literario de la espada como signo de rango y de prueba.",
+      "Italo Calvino, en *El castillo de los destinos cruzados* (1973), usa las cartas del tarot —menores incluidos— como piezas para combinar relatos: una figura de corte o un número pueden volverse personaje, objeto o giro de la historia."
+    ],
+    "pictorialContexts": [
+      "Pamela Colman Smith dio una escena con figuras a cada carta numerada, algo raro antes de 1909; el gran precedente es el mazo Sola Busca (c. 1490), el primero conservado completo con escenas en todos los menores.",
+      "En el tarot de Marsella las espadas numeradas se dibujan como hojas curvas que forman un óvalo entrelazado; en los números impares, una espada recta ocupa el centro."
+    ],
+    "historicalContexts": [
+      "Las espadas proceden de los naipes mamelucos, donde eran hojas curvas; en Italia se dibujaron como largas hojas curvas que se entrecruzan y en España como espadas rectas.",
+      "Los números son la parte más antigua del tarot: la baraja de cuatro palos circulaba en Europa desde fines del siglo XIV, y los triunfos —los futuros arcanos mayores— se le añadieron en las cortes del norte de Italia hacia 1440.",
+      "En la tradición ocultista de fines del siglo XIX, a la que pertenecían Waite y Smith, las espadas se asociaron al aire."
+    ],
+    "socialContexts": [
+      "La espada era el arma y el signo de la nobleza caballeresca: ceñirla en la ceremonia de investidura marcaba el ingreso en el estamento guerrero."
+    ],
+    "longDescription": "La efigie de un caballero yace sobre su tumba con las manos juntas en oración. Tres espadas cuelgan de la pared con las puntas hacia abajo y una cuarta reposa a lo largo del sepulcro. En lo alto, un vitral muestra una escena religiosa. Waite explica que la tumba y el ataúd sugirieron el diseño, que remite a los sepulcros góticos con caballero yacente. En el mazo de Waite y Smith, las espadas concentran las escenas de conflicto, juicio, duelo y decisión.",
+    "academicSummary": "Yacente de caballero en oración bajo un vitral: reposo, retiro y memoria funeraria.",
+    "narrativeHooks": [
+      "El caballero yacente descansa sin rendir sus espadas",
+      "Toda pausa larga tiene algo de claustro y de tumba"
+    ],
+    "sourceSegments": [
+      "waite_1911:pictorial_key",
+      "capa_palo:swords",
+      "capa_tipo:numero"
+    ]
+  },
+  {
+    "cardId": "four_of_pentacles",
+    "canonicalName": "Cuatro de Oros",
+    "alternativeNames": [
+      "Four of Pentacles",
+      "Quatre de Denier",
+      "Quattro di Denari"
+    ],
+    "symbolicKeywords": [
+      "posesión",
+      "control",
+      "corona",
+      "ciudad",
+      "avaricia"
+    ],
+    "visualMotifs": [
+      "figura coronada que abraza un pentáculo contra el pecho",
+      "un pentáculo sobre la corona y dos bajo los pies",
+      "ciudad al fondo"
+    ],
+    "literaryContexts": [
+      "Italo Calvino, en *El castillo de los destinos cruzados* (1973), usa las cartas del tarot —menores incluidos— como piezas para combinar relatos: una figura de corte o un número pueden volverse personaje, objeto o giro de la historia."
+    ],
+    "pictorialContexts": [
+      "Pamela Colman Smith dio una escena con figuras a cada carta numerada, algo raro antes de 1909; el gran precedente es el mazo Sola Busca (c. 1490), el primero conservado completo con escenas en todos los menores.",
+      "En el tarot de Marsella los oros (deniers) son discos ornamentados, con una flor en el centro, repartidos entre tallos y hojas."
+    ],
+    "historicalContexts": [
+      "Las monedas de los naipes mamelucos pasaron a Italia como denari y a España como oros; Waite las convirtió en pentáculos, discos con una estrella de cinco puntas grabada, y advierte que en los mazos antiguos este palo representaba el dinero.",
+      "Los números son la parte más antigua del tarot: la baraja de cuatro palos circulaba en Europa desde fines del siglo XIV, y los triunfos —los futuros arcanos mayores— se le añadieron en las cortes del norte de Italia hacia 1440.",
+      "En la tradición ocultista de fines del siglo XIX, a la que pertenecían Waite y Smith, los oros se asociaron a la tierra."
+    ],
+    "socialContexts": [
+      "La moneda alude al comercio y a la banca de las ciudades italianas donde se difundieron los naipes; el denaro era la moneda corriente de la Italia medieval."
+    ],
+    "longDescription": "Una figura coronada está sentada con un pentáculo sobre la corona, otro apretado entre brazos y manos contra el pecho y dos más bajo los pies. Detrás se extiende una ciudad. Waite lo resume en una frase: retiene lo que tiene. Es el retrato del avaro, figura moral de larga tradición en la literatura y la pintura europeas. En el mazo de Waite y Smith, los oros reúnen las escenas del oficio, la casa, la riqueza y la pobreza.",
+    "academicSummary": "Figura coronada que aferra sus oros ante la ciudad: posesión, retención y avaricia.",
+    "narrativeHooks": [
+      "El que abraza su oro con todo el cuerpo ya no tiene manos para otra cosa",
+      "La corona sobre la moneda convierte la posesión en atadura"
+    ],
+    "sourceSegments": [
+      "waite_1911:pictorial_key",
+      "capa_palo:pentacles",
+      "capa_tipo:numero"
+    ]
+  },
+  {
+    "cardId": "four_of_wands",
+    "canonicalName": "Cuatro de Bastos",
+    "alternativeNames": [
+      "Four of Wands",
+      "Quatre de Bâton",
+      "Quattro di Bastoni"
+    ],
+    "symbolicKeywords": [
+      "fiesta",
+      "guirnalda",
+      "cosecha",
+      "hogar",
+      "umbral"
+    ],
+    "visualMotifs": [
+      "cuatro bastos con una guirnalda colgada",
+      "dos mujeres que alzan ramos de flores",
+      "puente sobre un foso y casa señorial al fondo"
+    ],
+    "literaryContexts": [
+      "Italo Calvino, en *El castillo de los destinos cruzados* (1973), usa las cartas del tarot —menores incluidos— como piezas para combinar relatos: una figura de corte o un número pueden volverse personaje, objeto o giro de la historia."
+    ],
+    "pictorialContexts": [
+      "Pamela Colman Smith dio una escena con figuras a cada carta numerada, algo raro antes de 1909; el gran precedente es el mazo Sola Busca (c. 1490), el primero conservado completo con escenas en todos los menores.",
+      "En el tarot de Marsella los bastos numerados se cruzan en haces entrelazados; en los números impares, un basto vertical ocupa el centro."
+    ],
+    "historicalContexts": [
+      "Los palos de polo de los naipes mamelucos, juego desconocido en la Europa de la época, se transformaron en bastones y garrotes: bastoni en Italia, bastos en España.",
+      "Los números son la parte más antigua del tarot: la baraja de cuatro palos circulaba en Europa desde fines del siglo XIV, y los triunfos —los futuros arcanos mayores— se le añadieron en las cortes del norte de Italia hacia 1440.",
+      "En la tradición ocultista de fines del siglo XIX, a la que pertenecían Waite y Smith, los bastos se asociaron al fuego; Waite insiste en que siempre tienen hojas porque es un palo de vida y de animación."
+    ],
+    "socialContexts": [
+      "El basto es el instrumento del campo, del pastor y del caminante, y también la maza tosca: en la baraja quedó como el palo más rústico."
+    ],
+    "longDescription": "De cuatro grandes bastos plantados en primer plano cuelga una gran guirnalda; dos figuras femeninas alzan ramos de flores y, a su lado, un puente sobre un foso lleva a una antigua casa señorial. La escena tiene aire de fiesta campestre, de cosecha celebrada o de boda a las puertas de una casa. En el mazo de Waite y Smith, los bastos ponen en escena el impulso, el viaje, la rivalidad y la carga.",
+    "academicSummary": "Guirnalda entre cuatro bastos y figuras que celebran ante una casa: fiesta, refugio y cosecha.",
+    "narrativeHooks": [
+      "La guirnalda convierte cuatro bastos en el umbral de una fiesta",
+      "La cosecha se celebra a las puertas de la casa"
+    ],
+    "sourceSegments": [
+      "waite_1911:pictorial_key",
+      "capa_palo:wands",
+      "capa_tipo:numero"
+    ]
+  },
+  {
+    "cardId": "five_of_cups",
+    "canonicalName": "Cinco de Copas",
+    "alternativeNames": [
+      "Five of Cups",
+      "Cinq de Coupe",
+      "Cinque di Coppe"
+    ],
+    "symbolicKeywords": [
+      "duelo",
+      "pérdida",
+      "sombra",
+      "puente",
+      "memoria"
+    ],
+    "visualMotifs": [
+      "figura envuelta en un manto negro",
+      "tres copas volcadas en el suelo",
+      "dos copas en pie a su espalda",
+      "puente hacia un castillo al fondo"
+    ],
+    "literaryContexts": [
+      "Italo Calvino, en *El castillo de los destinos cruzados* (1973), usa las cartas del tarot —menores incluidos— como piezas para combinar relatos: una figura de corte o un número pueden volverse personaje, objeto o giro de la historia."
+    ],
+    "pictorialContexts": [
+      "Pamela Colman Smith dio una escena con figuras a cada carta numerada, algo raro antes de 1909; el gran precedente es el mazo Sola Busca (c. 1490), el primero conservado completo con escenas en todos los menores.",
+      "En el tarot de Marsella las copas numeradas no tienen escena: se apilan en columnas simétricas entre follaje."
+    ],
+    "historicalContexts": [
+      "La copa ya era uno de los cuatro palos de los naipes mamelucos, de los que se conserva un mazo en el palacio de Topkapi; en los palos latinos de Italia y España se mantuvo casi intacta: coppe, copas.",
+      "Los números son la parte más antigua del tarot: la baraja de cuatro palos circulaba en Europa desde fines del siglo XIV, y los triunfos —los futuros arcanos mayores— se le añadieron en las cortes del norte de Italia hacia 1440.",
+      "En la tradición ocultista de fines del siglo XIX, a la que pertenecían Waite y Smith, las copas se asociaron al agua; Waite lo recuerda a propósito del rey del palo, en cuyas figuras el agua aparece siempre."
+    ],
+    "socialContexts": [
+      "La copa remite al banquete y a la liturgia: el vaso de la mesa cortesana y el cáliz del altar compartían forma y prestigio en la Europa medieval."
+    ],
+    "longDescription": "Una figura envuelta en un manto oscuro mira de lado tres copas volcadas en el suelo; a su espalda quedan dos en pie, que no parece ver. Al fondo, un río y un puente conducen a una pequeña torre. La composición pone en escena el duelo: lo derramado ocupa toda la mirada y lo que permanece queda detrás. En el mazo de Waite y Smith, las copas ponen en escena vínculos, fiestas, duelos e imaginación.",
+    "academicSummary": "Figura enlutada ante copas volcadas, con dos aún en pie y un puente al fondo: duelo y pérdida.",
+    "narrativeHooks": [
+      "Lo derramado ocupa la mirada; lo que queda en pie espera detrás",
+      "Todo duelo tiene un puente que todavía no se cruza"
+    ],
+    "sourceSegments": [
+      "waite_1911:pictorial_key",
+      "capa_palo:cups",
+      "capa_tipo:numero"
+    ]
+  },
+  {
+    "cardId": "five_of_swords",
+    "canonicalName": "Cinco de Espadas",
+    "alternativeNames": [
+      "Five of Swords",
+      "Cinq d'Épée",
+      "Cinque di Spade"
+    ],
+    "symbolicKeywords": [
+      "derrota",
+      "victoria",
+      "humillación",
+      "desdén",
+      "ruptura"
+    ],
+    "visualMotifs": [
+      "hombre que recoge espadas con gesto desdeñoso",
+      "dos figuras que se alejan abatidas",
+      "espadas abandonadas en el suelo",
+      "cielo de nubes rasgadas"
+    ],
+    "literaryContexts": [
+      "El romance caballeresco, de los ciclos artúricos a las novelas de caballerías, es el gran archivo literario de la espada como signo de rango y de prueba.",
+      "Italo Calvino, en *El castillo de los destinos cruzados* (1973), usa las cartas del tarot —menores incluidos— como piezas para combinar relatos: una figura de corte o un número pueden volverse personaje, objeto o giro de la historia."
+    ],
+    "pictorialContexts": [
+      "Pamela Colman Smith dio una escena con figuras a cada carta numerada, algo raro antes de 1909; el gran precedente es el mazo Sola Busca (c. 1490), el primero conservado completo con escenas en todos los menores.",
+      "En el tarot de Marsella las espadas numeradas se dibujan como hojas curvas que forman un óvalo entrelazado; en los números impares, una espada recta ocupa el centro."
+    ],
+    "historicalContexts": [
+      "Las espadas proceden de los naipes mamelucos, donde eran hojas curvas; en Italia se dibujaron como largas hojas curvas que se entrecruzan y en España como espadas rectas.",
+      "Los números son la parte más antigua del tarot: la baraja de cuatro palos circulaba en Europa desde fines del siglo XIV, y los triunfos —los futuros arcanos mayores— se le añadieron en las cortes del norte de Italia hacia 1440.",
+      "En la tradición ocultista de fines del siglo XIX, a la que pertenecían Waite y Smith, las espadas se asociaron al aire."
+    ],
+    "socialContexts": [
+      "La espada era el arma y el signo de la nobleza caballeresca: ceñirla en la ceremonia de investidura marcaba el ingreso en el estamento guerrero."
+    ],
+    "longDescription": "Un hombre de gesto desdeñoso mira alejarse a dos figuras abatidas hacia la orilla. Sus espadas han quedado en el suelo; él carga dos sobre el hombro izquierdo y sostiene una tercera con la punta hacia la tierra. Waite lo llama dueño del campo; el cielo, rasgado por nubes, acompaña una victoria sin gloria. En el mazo de Waite y Smith, las espadas concentran las escenas de conflicto, juicio, duelo y decisión.",
+    "academicSummary": "Vencedor desdeñoso que recoge las espadas de los vencidos: victoria sin honor.",
+    "narrativeHooks": [
+      "Hay victorias que dejan el campo más vacío que la derrota",
+      "Quien recoge todas las espadas se queda con la ruptura"
+    ],
+    "sourceSegments": [
+      "waite_1911:pictorial_key",
+      "capa_palo:swords",
+      "capa_tipo:numero"
+    ]
+  },
+  {
+    "cardId": "five_of_pentacles",
+    "canonicalName": "Cinco de Oros",
+    "alternativeNames": [
+      "Five of Pentacles",
+      "Cinq de Denier",
+      "Cinque di Denari"
+    ],
+    "symbolicKeywords": [
+      "pobreza",
+      "nieve",
+      "exclusión",
+      "margen",
+      "vagabundo"
+    ],
+    "visualMotifs": [
+      "dos mendigos que caminan bajo la nieve",
+      "vitral iluminado con cinco pentáculos",
+      "muletas y pies descalzos"
+    ],
+    "literaryContexts": [
+      "Italo Calvino, en *El castillo de los destinos cruzados* (1973), usa las cartas del tarot —menores incluidos— como piezas para combinar relatos: una figura de corte o un número pueden volverse personaje, objeto o giro de la historia."
+    ],
+    "pictorialContexts": [
+      "Pamela Colman Smith dio una escena con figuras a cada carta numerada, algo raro antes de 1909; el gran precedente es el mazo Sola Busca (c. 1490), el primero conservado completo con escenas en todos los menores.",
+      "En el tarot de Marsella los oros (deniers) son discos ornamentados, con una flor en el centro, repartidos entre tallos y hojas."
+    ],
+    "historicalContexts": [
+      "Las monedas de los naipes mamelucos pasaron a Italia como denari y a España como oros; Waite las convirtió en pentáculos, discos con una estrella de cinco puntas grabada, y advierte que en los mazos antiguos este palo representaba el dinero.",
+      "Los números son la parte más antigua del tarot: la baraja de cuatro palos circulaba en Europa desde fines del siglo XIV, y los triunfos —los futuros arcanos mayores— se le añadieron en las cortes del norte de Italia hacia 1440.",
+      "En la tradición ocultista de fines del siglo XIX, a la que pertenecían Waite y Smith, los oros se asociaron a la tierra."
+    ],
+    "socialContexts": [
+      "La moneda alude al comercio y a la banca de las ciudades italianas donde se difundieron los naipes; el denaro era la moneda corriente de la Italia medieval."
+    ],
+    "longDescription": "Dos mendigos atraviesan una tormenta de nieve frente a un ventanal iluminado; uno avanza con muletas y el otro se envuelve en un chal. El vitral, encendido desde dentro, muestra cinco pentáculos. La escena pone a la pobreza junto a la luz de una iglesia o de una casa en la que no entran. En el mazo de Waite y Smith, los oros reúnen las escenas del oficio, la casa, la riqueza y la pobreza.",
+    "academicSummary": "Mendigos bajo la nieve junto a un vitral iluminado: pobreza, exclusión y caridad no alcanzada.",
+    "narrativeHooks": [
+      "La luz del vitral no llega a quienes caminan en el margen",
+      "La nieve borra el camino de los que no tienen techo"
+    ],
+    "sourceSegments": [
+      "waite_1911:pictorial_key",
+      "capa_palo:pentacles",
+      "capa_tipo:numero"
+    ]
+  },
+  {
+    "cardId": "five_of_wands",
+    "canonicalName": "Cinco de Bastos",
+    "alternativeNames": [
+      "Five of Wands",
+      "Cinq de Bâton",
+      "Cinque di Bastoni"
+    ],
+    "symbolicKeywords": [
+      "rivalidad",
+      "juego",
+      "combate",
+      "desorden",
+      "destreza"
+    ],
+    "visualMotifs": [
+      "cinco jóvenes que blanden bastos",
+      "combate fingido",
+      "terreno pedregoso"
+    ],
+    "literaryContexts": [
+      "Italo Calvino, en *El castillo de los destinos cruzados* (1973), usa las cartas del tarot —menores incluidos— como piezas para combinar relatos: una figura de corte o un número pueden volverse personaje, objeto o giro de la historia."
+    ],
+    "pictorialContexts": [
+      "Pamela Colman Smith dio una escena con figuras a cada carta numerada, algo raro antes de 1909; el gran precedente es el mazo Sola Busca (c. 1490), el primero conservado completo con escenas en todos los menores.",
+      "En el tarot de Marsella los bastos numerados se cruzan en haces entrelazados; en los números impares, un basto vertical ocupa el centro."
+    ],
+    "historicalContexts": [
+      "Los palos de polo de los naipes mamelucos, juego desconocido en la Europa de la época, se transformaron en bastones y garrotes: bastoni en Italia, bastos en España.",
+      "Los números son la parte más antigua del tarot: la baraja de cuatro palos circulaba en Europa desde fines del siglo XIV, y los triunfos —los futuros arcanos mayores— se le añadieron en las cortes del norte de Italia hacia 1440.",
+      "En la tradición ocultista de fines del siglo XIX, a la que pertenecían Waite y Smith, los bastos se asociaron al fuego; Waite insiste en que siempre tienen hojas porque es un palo de vida y de animación."
+    ],
+    "socialContexts": [
+      "El basto es el instrumento del campo, del pastor y del caminante, y también la maza tosca: en la baraja quedó como el palo más rústico."
+    ],
+    "longDescription": "Un grupo de cinco jóvenes blande sus bastos en todas direcciones, como en un juego o una pelea. Waite lo llama guerra de imitación, un simulacro de combate. La escena recuerda los juegos de destreza y los torneos de las fiestas populares, donde la lucha es a la vez entrenamiento y espectáculo. En el mazo de Waite y Smith, los bastos ponen en escena el impulso, el viaje, la rivalidad y la carga.",
+    "academicSummary": "Jóvenes que se enfrentan con bastos en un combate fingido: rivalidad y juego.",
+    "narrativeHooks": [
+      "El combate fingido es un juego que se toma en serio",
+      "Cinco bastos cruzados no dibujan ningún orden"
+    ],
+    "sourceSegments": [
+      "waite_1911:pictorial_key",
+      "capa_palo:wands",
+      "capa_tipo:numero"
+    ]
+  },
+  {
+    "cardId": "six_of_cups",
+    "canonicalName": "Seis de Copas",
+    "alternativeNames": [
+      "Six of Cups",
+      "Six de Coupe",
+      "Sei di Coppe"
+    ],
+    "symbolicKeywords": [
+      "infancia",
+      "recuerdo",
+      "regalo",
+      "jardín",
+      "hogar"
+    ],
+    "visualMotifs": [
+      "dos niños en un jardín antiguo",
+      "copas llenas de flores blancas",
+      "casona y torre al fondo"
+    ],
+    "literaryContexts": [
+      "Italo Calvino, en *El castillo de los destinos cruzados* (1973), usa las cartas del tarot —menores incluidos— como piezas para combinar relatos: una figura de corte o un número pueden volverse personaje, objeto o giro de la historia."
+    ],
+    "pictorialContexts": [
+      "Pamela Colman Smith dio una escena con figuras a cada carta numerada, algo raro antes de 1909; el gran precedente es el mazo Sola Busca (c. 1490), el primero conservado completo con escenas en todos los menores.",
+      "En el tarot de Marsella las copas numeradas no tienen escena: se apilan en columnas simétricas entre follaje."
+    ],
+    "historicalContexts": [
+      "La copa ya era uno de los cuatro palos de los naipes mamelucos, de los que se conserva un mazo en el palacio de Topkapi; en los palos latinos de Italia y España se mantuvo casi intacta: coppe, copas.",
+      "Los números son la parte más antigua del tarot: la baraja de cuatro palos circulaba en Europa desde fines del siglo XIV, y los triunfos —los futuros arcanos mayores— se le añadieron en las cortes del norte de Italia hacia 1440.",
+      "En la tradición ocultista de fines del siglo XIX, a la que pertenecían Waite y Smith, las copas se asociaron al agua; Waite lo recuerda a propósito del rey del palo, en cuyas figuras el agua aparece siempre."
+    ],
+    "socialContexts": [
+      "La copa remite al banquete y a la liturgia: el vaso de la mesa cortesana y el cáliz del altar compartían forma y prestigio en la Europa medieval."
+    ],
+    "longDescription": "Dos niños están en un viejo jardín ante una casona; el mayor ofrece al menor una copa llena de flores blancas, y otras copas floridas se alinean a su alrededor. Es una de las imágenes más domésticas del mazo: el patio, la casa antigua y el regalo. La escena evoca la infancia y la memoria del hogar. En el mazo de Waite y Smith, las copas ponen en escena vínculos, fiestas, duelos e imaginación.",
+    "academicSummary": "Niños que intercambian copas floridas en un jardín antiguo: memoria e infancia.",
+    "narrativeHooks": [
+      "La infancia guarda el tiempo en una copa de flores",
+      "Todo retorno a la casa antigua empieza en el jardín"
+    ],
+    "sourceSegments": [
+      "waite_1911:pictorial_key",
+      "capa_palo:cups",
+      "capa_tipo:numero"
+    ]
+  },
+  {
+    "cardId": "six_of_swords",
+    "canonicalName": "Seis de Espadas",
+    "alternativeNames": [
+      "Six of Swords",
+      "Six d'Épée",
+      "Sei di Spade"
+    ],
+    "symbolicKeywords": [
+      "travesia",
+      "viaje",
+      "exilio",
+      "puente",
+      "orilla"
+    ],
+    "visualMotifs": [
+      "barquero que impulsa una barca con una pértiga",
+      "mujer encapuchada y niño sentados en la barca",
+      "seis espadas clavadas en la embarcación",
+      "orilla lejana"
+    ],
+    "literaryContexts": [
+      "El romance caballeresco, de los ciclos artúricos a las novelas de caballerías, es el gran archivo literario de la espada como signo de rango y de prueba.",
+      "Italo Calvino, en *El castillo de los destinos cruzados* (1973), usa las cartas del tarot —menores incluidos— como piezas para combinar relatos: una figura de corte o un número pueden volverse personaje, objeto o giro de la historia."
+    ],
+    "pictorialContexts": [
+      "Pamela Colman Smith dio una escena con figuras a cada carta numerada, algo raro antes de 1909; el gran precedente es el mazo Sola Busca (c. 1490), el primero conservado completo con escenas en todos los menores.",
+      "En el tarot de Marsella las espadas numeradas se dibujan como hojas curvas que forman un óvalo entrelazado; en los números impares, una espada recta ocupa el centro."
+    ],
+    "historicalContexts": [
+      "Las espadas proceden de los naipes mamelucos, donde eran hojas curvas; en Italia se dibujaron como largas hojas curvas que se entrecruzan y en España como espadas rectas.",
+      "Los números son la parte más antigua del tarot: la baraja de cuatro palos circulaba en Europa desde fines del siglo XIV, y los triunfos —los futuros arcanos mayores— se le añadieron en las cortes del norte de Italia hacia 1440.",
+      "En la tradición ocultista de fines del siglo XIX, a la que pertenecían Waite y Smith, las espadas se asociaron al aire."
+    ],
+    "socialContexts": [
+      "La espada era el arma y el signo de la nobleza caballeresca: ceñirla en la ceremonia de investidura marcaba el ingreso en el estamento guerrero."
+    ],
+    "longDescription": "Un barquero impulsa con una pértiga una barca en la que viajan una mujer encapuchada y un niño; seis espadas van clavadas de pie en la embarcación. Se dirigen hacia la otra orilla, que se ve a lo lejos. Waite subraya que el trayecto es tranquilo, que la carga es ligera y que el trabajo no excede las fuerzas del barquero. La escena tiene la quietud de un exilio. En el mazo de Waite y Smith, las espadas concentran las escenas de conflicto, juicio, duelo y decisión.",
+    "academicSummary": "Barquero que lleva a una mujer y un niño a la otra orilla: travesía y exilio.",
+    "narrativeHooks": [
+      "El barquero es el puente entre dos orillas",
+      "Todo viaje por agua deja una orilla en la memoria"
+    ],
+    "sourceSegments": [
+      "waite_1911:pictorial_key",
+      "capa_palo:swords",
+      "capa_tipo:numero"
+    ]
+  },
+  {
+    "cardId": "six_of_pentacles",
+    "canonicalName": "Seis de Oros",
+    "alternativeNames": [
+      "Six of Pentacles",
+      "Six de Denier",
+      "Sei di Denari"
+    ],
+    "symbolicKeywords": [
+      "limosna",
+      "balanza",
+      "medida",
+      "generosidad",
+      "jerarquía"
+    ],
+    "visualMotifs": [
+      "mercader que sostiene una balanza",
+      "monedas que reparte a dos mendigos arrodillados",
+      "seis pentáculos alrededor"
+    ],
+    "literaryContexts": [
+      "Italo Calvino, en *El castillo de los destinos cruzados* (1973), usa las cartas del tarot —menores incluidos— como piezas para combinar relatos: una figura de corte o un número pueden volverse personaje, objeto o giro de la historia."
+    ],
+    "pictorialContexts": [
+      "Pamela Colman Smith dio una escena con figuras a cada carta numerada, algo raro antes de 1909; el gran precedente es el mazo Sola Busca (c. 1490), el primero conservado completo con escenas en todos los menores.",
+      "En el tarot de Marsella los oros (deniers) son discos ornamentados, con una flor en el centro, repartidos entre tallos y hojas."
+    ],
+    "historicalContexts": [
+      "Las monedas de los naipes mamelucos pasaron a Italia como denari y a España como oros; Waite las convirtió en pentáculos, discos con una estrella de cinco puntas grabada, y advierte que en los mazos antiguos este palo representaba el dinero.",
+      "Los números son la parte más antigua del tarot: la baraja de cuatro palos circulaba en Europa desde fines del siglo XIV, y los triunfos —los futuros arcanos mayores— se le añadieron en las cortes del norte de Italia hacia 1440.",
+      "En la tradición ocultista de fines del siglo XIX, a la que pertenecían Waite y Smith, los oros se asociaron a la tierra."
+    ],
+    "socialContexts": [
+      "La moneda alude al comercio y a la banca de las ciudades italianas donde se difundieron los naipes; el denaro era la moneda corriente de la Italia medieval."
+    ],
+    "longDescription": "Un personaje vestido de mercader sostiene una balanza en una mano y con la otra deja caer monedas a uno de los dos necesitados arrodillados a sus pies. Seis pentáculos flotan alrededor. Waite lo presenta como testimonio de su éxito y de su buen corazón; la balanza introduce, sin embargo, la medida del don: quién recibe y cuánto. En el mazo de Waite y Smith, los oros reúnen las escenas del oficio, la casa, la riqueza y la pobreza.",
+    "academicSummary": "Mercader con balanza que reparte monedas a dos mendigos: limosna, medida y jerarquía.",
+    "narrativeHooks": [
+      "La balanza del mercader pesa también la mano que da",
+      "Toda limosna dibuja una jerarquía entre quien está de pie y quien se arrodilla"
+    ],
+    "sourceSegments": [
+      "waite_1911:pictorial_key",
+      "capa_palo:pentacles",
+      "capa_tipo:numero"
+    ]
+  },
+  {
+    "cardId": "six_of_wands",
+    "canonicalName": "Seis de Bastos",
+    "alternativeNames": [
+      "Six of Wands",
+      "Six de Bâton",
+      "Sei di Bastoni"
+    ],
+    "symbolicKeywords": [
+      "victoria",
+      "laurel",
+      "procesión",
+      "triunfo",
+      "gloria"
+    ],
+    "visualMotifs": [
+      "jinete coronado de laurel",
+      "basto adornado con una corona de laurel",
+      "hombres a pie con bastos alrededor"
+    ],
+    "literaryContexts": [
+      "Italo Calvino, en *El castillo de los destinos cruzados* (1973), usa las cartas del tarot —menores incluidos— como piezas para combinar relatos: una figura de corte o un número pueden volverse personaje, objeto o giro de la historia."
+    ],
+    "pictorialContexts": [
+      "Pamela Colman Smith dio una escena con figuras a cada carta numerada, algo raro antes de 1909; el gran precedente es el mazo Sola Busca (c. 1490), el primero conservado completo con escenas en todos los menores.",
+      "En el tarot de Marsella los bastos numerados se cruzan en haces entrelazados; en los números impares, un basto vertical ocupa el centro."
+    ],
+    "historicalContexts": [
+      "Los palos de polo de los naipes mamelucos, juego desconocido en la Europa de la época, se transformaron en bastones y garrotes: bastoni en Italia, bastos en España.",
+      "Los números son la parte más antigua del tarot: la baraja de cuatro palos circulaba en Europa desde fines del siglo XIV, y los triunfos —los futuros arcanos mayores— se le añadieron en las cortes del norte de Italia hacia 1440.",
+      "En la tradición ocultista de fines del siglo XIX, a la que pertenecían Waite y Smith, los bastos se asociaron al fuego; Waite insiste en que siempre tienen hojas porque es un palo de vida y de animación."
+    ],
+    "socialContexts": [
+      "El basto es el instrumento del campo, del pastor y del caminante, y también la maza tosca: en la baraja quedó como el palo más rústico."
+    ],
+    "longDescription": "Un jinete coronado de laurel lleva un basto adornado con otra corona de laurel; a su lado marchan hombres a pie con sus bastos. El caballo, cubierto con una gualdrapa, avanza entre la multitud. Es la iconografía del triunfo a la romana: el regreso del vencedor en procesión. En el mazo de Waite y Smith, los bastos ponen en escena el impulso, el viaje, la rivalidad y la carga.",
+    "academicSummary": "Jinete laureado que avanza entre la gente: el triunfo y la procesión del vencedor.",
+    "narrativeHooks": [
+      "El laurel convierte el retorno en procesión",
+      "Toda victoria necesita quien la mire pasar"
+    ],
+    "sourceSegments": [
+      "waite_1911:pictorial_key",
+      "capa_palo:wands",
+      "capa_tipo:numero"
+    ]
+  },
+  {
+    "cardId": "seven_of_cups",
+    "canonicalName": "Siete de Copas",
+    "alternativeNames": [
+      "Seven of Cups",
+      "Sept de Coupe",
+      "Sette di Coppe"
+    ],
+    "symbolicKeywords": [
+      "visión",
+      "espejismo",
+      "ilusión",
+      "elección",
+      "fantasía"
+    ],
+    "visualMotifs": [
+      "figura de espaldas ante siete copas sobre nubes",
+      "una cabeza, una figura velada, una serpiente, un castillo, joyas, una corona de laurel y un dragón en las copas",
+      "visiones flotando en el aire"
+    ],
+    "literaryContexts": [
+      "Italo Calvino, en *El castillo de los destinos cruzados* (1973), usa las cartas del tarot —menores incluidos— como piezas para combinar relatos: una figura de corte o un número pueden volverse personaje, objeto o giro de la historia."
+    ],
+    "pictorialContexts": [
+      "Pamela Colman Smith dio una escena con figuras a cada carta numerada, algo raro antes de 1909; el gran precedente es el mazo Sola Busca (c. 1490), el primero conservado completo con escenas en todos los menores.",
+      "En el tarot de Marsella las copas numeradas no tienen escena: se apilan en columnas simétricas entre follaje."
+    ],
+    "historicalContexts": [
+      "La copa ya era uno de los cuatro palos de los naipes mamelucos, de los que se conserva un mazo en el palacio de Topkapi; en los palos latinos de Italia y España se mantuvo casi intacta: coppe, copas.",
+      "Los números son la parte más antigua del tarot: la baraja de cuatro palos circulaba en Europa desde fines del siglo XIV, y los triunfos —los futuros arcanos mayores— se le añadieron en las cortes del norte de Italia hacia 1440.",
+      "En la tradición ocultista de fines del siglo XIX, a la que pertenecían Waite y Smith, las copas se asociaron al agua; Waite lo recuerda a propósito del rey del palo, en cuyas figuras el agua aparece siempre."
+    ],
+    "socialContexts": [
+      "La copa remite al banquete y a la liturgia: el vaso de la mesa cortesana y el cáliz del altar compartían forma y prestigio en la Europa medieval."
+    ],
+    "longDescription": "Una figura, vista de espaldas y casi en silueta, contempla siete copas que flotan sobre nubes. En cada una aparece algo distinto: una cabeza, una figura velada y luminosa, una serpiente, un castillo, joyas, una corona de laurel y un dragón. Waite habla de cálices extraños de visión, imágenes del espíritu fantástico. La carta convierte la imaginación en una galería de espejismos. En el mazo de Waite y Smith, las copas ponen en escena vínculos, fiestas, duelos e imaginación.",
+    "academicSummary": "Siete copas sobre nubes con visiones dispares ante una figura en silueta: la imaginación y sus espejismos.",
+    "narrativeHooks": [
+      "Siete copas en el aire son siete promesas que no pesan nada",
+      "La imaginación abre una galería donde todo espejismo brilla igual"
+    ],
+    "sourceSegments": [
+      "waite_1911:pictorial_key",
+      "capa_palo:cups",
+      "capa_tipo:numero"
+    ]
+  },
+  {
+    "cardId": "seven_of_swords",
+    "canonicalName": "Siete de Espadas",
+    "alternativeNames": [
+      "Seven of Swords",
+      "Sept d'Épée",
+      "Sette di Spade"
+    ],
+    "symbolicKeywords": [
+      "astucia",
+      "sigilo",
+      "engaño",
+      "truco",
+      "secreto"
+    ],
+    "visualMotifs": [
+      "hombre que se aleja de puntillas cargando cinco espadas",
+      "dos espadas que quedan clavadas en el suelo",
+      "campamento de tiendas al fondo"
+    ],
+    "literaryContexts": [
+      "El romance caballeresco, de los ciclos artúricos a las novelas de caballerías, es el gran archivo literario de la espada como signo de rango y de prueba.",
+      "Italo Calvino, en *El castillo de los destinos cruzados* (1973), usa las cartas del tarot —menores incluidos— como piezas para combinar relatos: una figura de corte o un número pueden volverse personaje, objeto o giro de la historia."
+    ],
+    "pictorialContexts": [
+      "Pamela Colman Smith dio una escena con figuras a cada carta numerada, algo raro antes de 1909; el gran precedente es el mazo Sola Busca (c. 1490), el primero conservado completo con escenas en todos los menores.",
+      "En el tarot de Marsella las espadas numeradas se dibujan como hojas curvas que forman un óvalo entrelazado; en los números impares, una espada recta ocupa el centro."
+    ],
+    "historicalContexts": [
+      "Las espadas proceden de los naipes mamelucos, donde eran hojas curvas; en Italia se dibujaron como largas hojas curvas que se entrecruzan y en España como espadas rectas.",
+      "Los números son la parte más antigua del tarot: la baraja de cuatro palos circulaba en Europa desde fines del siglo XIV, y los triunfos —los futuros arcanos mayores— se le añadieron en las cortes del norte de Italia hacia 1440.",
+      "En la tradición ocultista de fines del siglo XIX, a la que pertenecían Waite y Smith, las espadas se asociaron al aire."
+    ],
+    "socialContexts": [
+      "La espada era el arma y el signo de la nobleza caballeresca: ceñirla en la ceremonia de investidura marcaba el ingreso en el estamento guerrero."
+    ],
+    "longDescription": "Un hombre se aleja con paso rápido, casi de puntillas, cargando cinco espadas mientras mira hacia atrás con una sonrisa; dos quedan clavadas en el suelo. Al fondo hay un campamento de tiendas. La escena tiene algo de picaresca: el robo, el sigilo y la burla en un mismo gesto. En el mazo de Waite y Smith, las espadas concentran las escenas de conflicto, juicio, duelo y decisión.",
+    "academicSummary": "Hombre que se escabulle de un campamento con cinco espadas: astucia, sigilo y picaresca.",
+    "narrativeHooks": [
+      "El que se lleva las espadas de puntillas convierte el campamento en escenario de su truco",
+      "Todo engaño tiene la sonrisa de quien mira hacia atrás"
+    ],
+    "sourceSegments": [
+      "waite_1911:pictorial_key",
+      "capa_palo:swords",
+      "capa_tipo:numero"
+    ]
+  },
+  {
+    "cardId": "seven_of_pentacles",
+    "canonicalName": "Siete de Oros",
+    "alternativeNames": [
+      "Seven of Pentacles",
+      "Sept de Denier",
+      "Sette di Denari"
+    ],
+    "symbolicKeywords": [
+      "espera",
+      "cosecha",
+      "trabajo",
+      "paciencia",
+      "tiempo"
+    ],
+    "visualMotifs": [
+      "joven apoyado en su azada que mira sus pentáculos",
+      "siete pentáculos que cuelgan de una mata verde",
+      "campo cultivado"
+    ],
+    "literaryContexts": [
+      "Italo Calvino, en *El castillo de los destinos cruzados* (1973), usa las cartas del tarot —menores incluidos— como piezas para combinar relatos: una figura de corte o un número pueden volverse personaje, objeto o giro de la historia."
+    ],
+    "pictorialContexts": [
+      "Pamela Colman Smith dio una escena con figuras a cada carta numerada, algo raro antes de 1909; el gran precedente es el mazo Sola Busca (c. 1490), el primero conservado completo con escenas en todos los menores.",
+      "En el tarot de Marsella los oros (deniers) son discos ornamentados, con una flor en el centro, repartidos entre tallos y hojas."
+    ],
+    "historicalContexts": [
+      "Las monedas de los naipes mamelucos pasaron a Italia como denari y a España como oros; Waite las convirtió en pentáculos, discos con una estrella de cinco puntas grabada, y advierte que en los mazos antiguos este palo representaba el dinero.",
+      "Los números son la parte más antigua del tarot: la baraja de cuatro palos circulaba en Europa desde fines del siglo XIV, y los triunfos —los futuros arcanos mayores— se le añadieron en las cortes del norte de Italia hacia 1440.",
+      "En la tradición ocultista de fines del siglo XIX, a la que pertenecían Waite y Smith, los oros se asociaron a la tierra."
+    ],
+    "socialContexts": [
+      "La moneda alude al comercio y a la banca de las ciudades italianas donde se difundieron los naipes; el denaro era la moneda corriente de la Italia medieval."
+    ],
+    "longDescription": "Un joven, apoyado en su bastón o azada, contempla con atención siete pentáculos que cuelgan de una mata verde a su derecha. Waite comenta que parecen ser sus tesoros y que su corazón está allí. Es la escena del agricultor que espera: el trabajo ya está hecho y la cosecha todavía sigue en la planta. En el mazo de Waite y Smith, los oros reúnen las escenas del oficio, la casa, la riqueza y la pobreza.",
+    "academicSummary": "Labrador que contempla siete oros en la mata: el trabajo hecho y la espera de la cosecha.",
+    "narrativeHooks": [
+      "La cosecha enseña que todo trabajo tiene su tiempo de espera",
+      "El labrador mira la planta como quien mide el porvenir"
+    ],
+    "sourceSegments": [
+      "waite_1911:pictorial_key",
+      "capa_palo:pentacles",
+      "capa_tipo:numero"
+    ]
+  },
+  {
+    "cardId": "seven_of_wands",
+    "canonicalName": "Siete de Bastos",
+    "alternativeNames": [
+      "Seven of Wands",
+      "Sept de Bâton",
+      "Sette di Bastoni"
+    ],
+    "symbolicKeywords": [
+      "resistencia",
+      "defensa",
+      "altura",
+      "combate",
+      "voluntad"
+    ],
+    "visualMotifs": [
+      "joven en una altura que blande un basto",
+      "seis bastos que se alzan contra él desde abajo",
+      "terreno escarpado"
+    ],
+    "literaryContexts": [
+      "Italo Calvino, en *El castillo de los destinos cruzados* (1973), usa las cartas del tarot —menores incluidos— como piezas para combinar relatos: una figura de corte o un número pueden volverse personaje, objeto o giro de la historia."
+    ],
+    "pictorialContexts": [
+      "Pamela Colman Smith dio una escena con figuras a cada carta numerada, algo raro antes de 1909; el gran precedente es el mazo Sola Busca (c. 1490), el primero conservado completo con escenas en todos los menores.",
+      "En el tarot de Marsella los bastos numerados se cruzan en haces entrelazados; en los números impares, un basto vertical ocupa el centro."
+    ],
+    "historicalContexts": [
+      "Los palos de polo de los naipes mamelucos, juego desconocido en la Europa de la época, se transformaron en bastones y garrotes: bastoni en Italia, bastos en España.",
+      "Los números son la parte más antigua del tarot: la baraja de cuatro palos circulaba en Europa desde fines del siglo XIV, y los triunfos —los futuros arcanos mayores— se le añadieron en las cortes del norte de Italia hacia 1440.",
+      "En la tradición ocultista de fines del siglo XIX, a la que pertenecían Waite y Smith, los bastos se asociaron al fuego; Waite insiste en que siempre tienen hojas porque es un palo de vida y de animación."
+    ],
+    "socialContexts": [
+      "El basto es el instrumento del campo, del pastor y del caminante, y también la maza tosca: en la baraja quedó como el palo más rústico."
+    ],
+    "longDescription": "Un joven, de pie sobre una altura escarpada, blande un basto con ambas manos mientras seis bastos se alzan contra él desde abajo. Waite lo describe así: son seis contra uno, pero el que está arriba ocupa la posición ventajosa. Es la imagen de una defensa sostenida desde lo alto. En el mazo de Waite y Smith, los bastos ponen en escena el impulso, el viaje, la rivalidad y la carga.",
+    "academicSummary": "Joven que defiende una altura frente a seis bastos: resistencia y ventaja.",
+    "narrativeHooks": [
+      "La altura le da al que resiste un poder que el número no tiene",
+      "La defensa es una forma de voluntad que no retrocede"
+    ],
+    "sourceSegments": [
+      "waite_1911:pictorial_key",
+      "capa_palo:wands",
+      "capa_tipo:numero"
+    ]
+  },
+  {
+    "cardId": "eight_of_cups",
+    "canonicalName": "Ocho de Copas",
+    "alternativeNames": [
+      "Eight of Cups",
+      "Huit de Coupe",
+      "Otto di Coppe"
+    ],
+    "symbolicKeywords": [
+      "partida",
+      "abandono",
+      "noche",
+      "camino",
+      "renuncia"
+    ],
+    "visualMotifs": [
+      "figura de manto rojo que se aleja con un bastón",
+      "ocho copas apiladas en primer plano",
+      "luna con rostro sobre montañas y agua"
+    ],
+    "literaryContexts": [
+      "Italo Calvino, en *El castillo de los destinos cruzados* (1973), usa las cartas del tarot —menores incluidos— como piezas para combinar relatos: una figura de corte o un número pueden volverse personaje, objeto o giro de la historia."
+    ],
+    "pictorialContexts": [
+      "Pamela Colman Smith dio una escena con figuras a cada carta numerada, algo raro antes de 1909; el gran precedente es el mazo Sola Busca (c. 1490), el primero conservado completo con escenas en todos los menores.",
+      "En el tarot de Marsella las copas numeradas no tienen escena: se apilan en columnas simétricas entre follaje."
+    ],
+    "historicalContexts": [
+      "La copa ya era uno de los cuatro palos de los naipes mamelucos, de los que se conserva un mazo en el palacio de Topkapi; en los palos latinos de Italia y España se mantuvo casi intacta: coppe, copas.",
+      "Los números son la parte más antigua del tarot: la baraja de cuatro palos circulaba en Europa desde fines del siglo XIV, y los triunfos —los futuros arcanos mayores— se le añadieron en las cortes del norte de Italia hacia 1440.",
+      "En la tradición ocultista de fines del siglo XIX, a la que pertenecían Waite y Smith, las copas se asociaron al agua; Waite lo recuerda a propósito del rey del palo, en cuyas figuras el agua aparece siempre."
+    ],
+    "socialContexts": [
+      "La copa remite al banquete y a la liturgia: el vaso de la mesa cortesana y el cáliz del altar compartían forma y prestigio en la Europa medieval."
+    ],
+    "longDescription": "Bajo una luna con rostro, una figura con manto rojo y bastón se aleja hacia montañas y agua, de espaldas a ocho copas apiladas en primer plano. Waite la describe abandonando las copas de su dicha o de su empresa anterior. Es una de las pocas cartas del mazo en que el gesto central es partir y dejar atrás lo construido. En el mazo de Waite y Smith, las copas ponen en escena vínculos, fiestas, duelos e imaginación.",
+    "academicSummary": "Figura que se aleja de noche dejando ocho copas apiladas: partida y abandono de lo construido.",
+    "narrativeHooks": [
+      "Hay noches que se atraviesan dejando las copas atrás",
+      "El viaje empieza cuando lo construido deja de retener"
+    ],
+    "sourceSegments": [
+      "waite_1911:pictorial_key",
+      "capa_palo:cups",
+      "capa_tipo:numero"
+    ]
+  },
+  {
+    "cardId": "eight_of_swords",
+    "canonicalName": "Ocho de Espadas",
+    "alternativeNames": [
+      "Eight of Swords",
+      "Huit d'Épée",
+      "Otto di Spade"
+    ],
+    "symbolicKeywords": [
+      "atadura",
+      "venda",
+      "encierro",
+      "espera",
+      "prisión"
+    ],
+    "visualMotifs": [
+      "mujer atada y con los ojos vendados",
+      "ocho espadas clavadas a su alrededor",
+      "suelo encharcado y castillo sobre una roca al fondo"
+    ],
+    "literaryContexts": [
+      "El romance caballeresco, de los ciclos artúricos a las novelas de caballerías, es el gran archivo literario de la espada como signo de rango y de prueba.",
+      "Italo Calvino, en *El castillo de los destinos cruzados* (1973), usa las cartas del tarot —menores incluidos— como piezas para combinar relatos: una figura de corte o un número pueden volverse personaje, objeto o giro de la historia."
+    ],
+    "pictorialContexts": [
+      "Pamela Colman Smith dio una escena con figuras a cada carta numerada, algo raro antes de 1909; el gran precedente es el mazo Sola Busca (c. 1490), el primero conservado completo con escenas en todos los menores.",
+      "En el tarot de Marsella las espadas numeradas se dibujan como hojas curvas que forman un óvalo entrelazado; en los números impares, una espada recta ocupa el centro."
+    ],
+    "historicalContexts": [
+      "Las espadas proceden de los naipes mamelucos, donde eran hojas curvas; en Italia se dibujaron como largas hojas curvas que se entrecruzan y en España como espadas rectas.",
+      "Los números son la parte más antigua del tarot: la baraja de cuatro palos circulaba en Europa desde fines del siglo XIV, y los triunfos —los futuros arcanos mayores— se le añadieron en las cortes del norte de Italia hacia 1440.",
+      "En la tradición ocultista de fines del siglo XIX, a la que pertenecían Waite y Smith, las espadas se asociaron al aire."
+    ],
+    "socialContexts": [
+      "La espada era el arma y el signo de la nobleza caballeresca: ceñirla en la ceremonia de investidura marcaba el ingreso en el estamento guerrero."
+    ],
+    "longDescription": "Una mujer atada y con los ojos vendados está de pie entre ocho espadas clavadas en un suelo encharcado; al fondo, un castillo sobre una roca. Waite precisa que se trata más de una sujeción pasajera que de una esclavitud sin remedio: las espadas no la encierran del todo y nadie la vigila. En el mazo de Waite y Smith, las espadas concentran las escenas de conflicto, juicio, duelo y decisión.",
+    "academicSummary": "Mujer atada y vendada entre espadas: encierro pasajero más que esclavitud.",
+    "narrativeHooks": [
+      "La atadura más fuerte es la venda, no la cuerda",
+      "Ocho espadas dibujan una prisión con una salida que no se ve"
+    ],
+    "sourceSegments": [
+      "waite_1911:pictorial_key",
+      "capa_palo:swords",
+      "capa_tipo:numero"
+    ]
+  },
+  {
+    "cardId": "eight_of_pentacles",
+    "canonicalName": "Ocho de Oros",
+    "alternativeNames": [
+      "Eight of Pentacles",
+      "Huit de Denier",
+      "Otto di Denari"
+    ],
+    "symbolicKeywords": [
+      "oficio",
+      "aprendizaje",
+      "destreza",
+      "repetición",
+      "disciplina"
+    ],
+    "visualMotifs": [
+      "artesano que cincela pentáculos en su banco",
+      "pentáculos terminados expuestos en un poste",
+      "pueblo lejano"
+    ],
+    "literaryContexts": [
+      "Italo Calvino, en *El castillo de los destinos cruzados* (1973), usa las cartas del tarot —menores incluidos— como piezas para combinar relatos: una figura de corte o un número pueden volverse personaje, objeto o giro de la historia."
+    ],
+    "pictorialContexts": [
+      "Pamela Colman Smith dio una escena con figuras a cada carta numerada, algo raro antes de 1909; el gran precedente es el mazo Sola Busca (c. 1490), el primero conservado completo con escenas en todos los menores.",
+      "En el tarot de Marsella los oros (deniers) son discos ornamentados, con una flor en el centro, repartidos entre tallos y hojas."
+    ],
+    "historicalContexts": [
+      "Las monedas de los naipes mamelucos pasaron a Italia como denari y a España como oros; Waite las convirtió en pentáculos, discos con una estrella de cinco puntas grabada, y advierte que en los mazos antiguos este palo representaba el dinero.",
+      "Los números son la parte más antigua del tarot: la baraja de cuatro palos circulaba en Europa desde fines del siglo XIV, y los triunfos —los futuros arcanos mayores— se le añadieron en las cortes del norte de Italia hacia 1440.",
+      "En la tradición ocultista de fines del siglo XIX, a la que pertenecían Waite y Smith, los oros se asociaron a la tierra."
+    ],
+    "socialContexts": [
+      "La moneda alude al comercio y a la banca de las ciudades italianas donde se difundieron los naipes; el denaro era la moneda corriente de la Italia medieval."
+    ],
+    "longDescription": "Un artesano sentado en su banco cincela un pentáculo; los que ya ha terminado están expuestos en un poste a su lado, como trofeos de su trabajo. Al fondo se adivina un pueblo. Waite relaciona esta carta con el Tres de Oros: aquí el oficio está todavía en su etapa de aprendizaje y repetición. En el mazo de Waite y Smith, los oros reúnen las escenas del oficio, la casa, la riqueza y la pobreza.",
+    "academicSummary": "Artesano que repite su obra en el banco: aprendizaje, oficio y perseverancia.",
+    "narrativeHooks": [
+      "La destreza nace de repetir la misma moneda hasta que sale perfecta",
+      "El taller tiene su propio tiempo, lento y paciente"
+    ],
+    "sourceSegments": [
+      "waite_1911:pictorial_key",
+      "capa_palo:pentacles",
+      "capa_tipo:numero"
+    ]
+  },
+  {
+    "cardId": "eight_of_wands",
+    "canonicalName": "Ocho de Bastos",
+    "alternativeNames": [
+      "Eight of Wands",
+      "Huit de Bâton",
+      "Otto di Bastoni"
+    ],
+    "symbolicKeywords": [
+      "velocidad",
+      "vuelo",
+      "mensaje",
+      "llegada",
+      "marcha"
+    ],
+    "visualMotifs": [
+      "ocho bastos que vuelan en diagonal",
+      "campo abierto con un río y una colina",
+      "cielo despejado"
+    ],
+    "literaryContexts": [
+      "Italo Calvino, en *El castillo de los destinos cruzados* (1973), usa las cartas del tarot —menores incluidos— como piezas para combinar relatos: una figura de corte o un número pueden volverse personaje, objeto o giro de la historia."
+    ],
+    "pictorialContexts": [
+      "Pamela Colman Smith dio una escena con figuras a cada carta numerada, algo raro antes de 1909; el gran precedente es el mazo Sola Busca (c. 1490), el primero conservado completo con escenas en todos los menores.",
+      "En el tarot de Marsella los bastos numerados se cruzan en haces entrelazados; en los números impares, un basto vertical ocupa el centro."
+    ],
+    "historicalContexts": [
+      "Los palos de polo de los naipes mamelucos, juego desconocido en la Europa de la época, se transformaron en bastones y garrotes: bastoni en Italia, bastos en España.",
+      "Los números son la parte más antigua del tarot: la baraja de cuatro palos circulaba en Europa desde fines del siglo XIV, y los triunfos —los futuros arcanos mayores— se le añadieron en las cortes del norte de Italia hacia 1440.",
+      "En la tradición ocultista de fines del siglo XIX, a la que pertenecían Waite y Smith, los bastos se asociaron al fuego; Waite insiste en que siempre tienen hojas porque es un palo de vida y de animación."
+    ],
+    "socialContexts": [
+      "El basto es el instrumento del campo, del pastor y del caminante, y también la maza tosca: en la baraja quedó como el palo más rústico."
+    ],
+    "longDescription": "Ocho bastos vuelan en diagonal sobre un campo abierto con un río y una colina, todos en la misma dirección y a punto de tocar tierra. Waite lo describe como movimiento a través de lo inmóvil. No hay figuras: la carta entera es vuelo, una de las pocas del mazo sin presencia humana. En el mazo de Waite y Smith, los bastos ponen en escena el impulso, el viaje, la rivalidad y la carga.",
+    "academicSummary": "Ocho bastos en vuelo sobre un paisaje abierto: velocidad y llegada inminente.",
+    "narrativeHooks": [
+      "Ocho bastos en el aire son un mensaje que ya está en camino",
+      "La velocidad termina siempre en tierra"
+    ],
+    "sourceSegments": [
+      "waite_1911:pictorial_key",
+      "capa_palo:wands",
+      "capa_tipo:numero"
+    ]
+  },
+  {
+    "cardId": "nine_of_cups",
+    "canonicalName": "Nueve de Copas",
+    "alternativeNames": [
+      "Nine of Cups",
+      "Neuf de Coupe",
+      "Nove di Coppe"
+    ],
+    "symbolicKeywords": [
+      "banquete",
+      "abundancia",
+      "satisfacción",
+      "hospitalidad",
+      "dicha"
+    ],
+    "visualMotifs": [
+      "hombre satisfecho sentado con los brazos cruzados",
+      "nueve copas alineadas sobre un mostrador curvo cubierto de tela",
+      "gorro rojo"
+    ],
+    "literaryContexts": [
+      "Italo Calvino, en *El castillo de los destinos cruzados* (1973), usa las cartas del tarot —menores incluidos— como piezas para combinar relatos: una figura de corte o un número pueden volverse personaje, objeto o giro de la historia."
+    ],
+    "pictorialContexts": [
+      "Pamela Colman Smith dio una escena con figuras a cada carta numerada, algo raro antes de 1909; el gran precedente es el mazo Sola Busca (c. 1490), el primero conservado completo con escenas en todos los menores.",
+      "En el tarot de Marsella las copas numeradas no tienen escena: se apilan en columnas simétricas entre follaje."
+    ],
+    "historicalContexts": [
+      "La copa ya era uno de los cuatro palos de los naipes mamelucos, de los que se conserva un mazo en el palacio de Topkapi; en los palos latinos de Italia y España se mantuvo casi intacta: coppe, copas.",
+      "Los números son la parte más antigua del tarot: la baraja de cuatro palos circulaba en Europa desde fines del siglo XIV, y los triunfos —los futuros arcanos mayores— se le añadieron en las cortes del norte de Italia hacia 1440.",
+      "En la tradición ocultista de fines del siglo XIX, a la que pertenecían Waite y Smith, las copas se asociaron al agua; Waite lo recuerda a propósito del rey del palo, en cuyas figuras el agua aparece siempre."
+    ],
+    "socialContexts": [
+      "La copa remite al banquete y a la liturgia: el vaso de la mesa cortesana y el cáliz del altar compartían forma y prestigio en la Europa medieval."
+    ],
+    "longDescription": "Un personaje bien alimentado está sentado con los brazos cruzados y gesto satisfecho; detrás de él, sobre un mostrador curvo cubierto con un paño azul, se alinean nueve copas. Waite dice que ha festejado a gusto y que la provisión de vino parece asegurada. La imagen se acerca a la figura del anfitrión: el banquete como signo de bienestar. En el mazo de Waite y Smith, las copas ponen en escena vínculos, fiestas, duelos e imaginación.",
+    "academicSummary": "Anfitrión satisfecho ante nueve copas en hilera: banquete y bienestar material.",
+    "narrativeHooks": [
+      "El banquete exhibe la abundancia como quien exhibe un trofeo",
+      "Toda dicha servida en hilera pide un anfitrión"
+    ],
+    "sourceSegments": [
+      "waite_1911:pictorial_key",
+      "capa_palo:cups",
+      "capa_tipo:numero"
+    ]
+  },
+  {
+    "cardId": "nine_of_swords",
+    "canonicalName": "Nueve de Espadas",
+    "alternativeNames": [
+      "Nine of Swords",
+      "Neuf d'Épée",
+      "Nove di Spade"
+    ],
+    "symbolicKeywords": [
+      "noche",
+      "insomnio",
+      "angustia",
+      "desolación",
+      "sombra"
+    ],
+    "visualMotifs": [
+      "mujer sentada en la cama con el rostro entre las manos",
+      "nueve espadas horizontales sobre fondo negro",
+      "colcha con rosas y signos astrológicos"
+    ],
+    "literaryContexts": [
+      "El romance caballeresco, de los ciclos artúricos a las novelas de caballerías, es el gran archivo literario de la espada como signo de rango y de prueba.",
+      "Italo Calvino, en *El castillo de los destinos cruzados* (1973), usa las cartas del tarot —menores incluidos— como piezas para combinar relatos: una figura de corte o un número pueden volverse personaje, objeto o giro de la historia."
+    ],
+    "pictorialContexts": [
+      "Pamela Colman Smith dio una escena con figuras a cada carta numerada, algo raro antes de 1909; el gran precedente es el mazo Sola Busca (c. 1490), el primero conservado completo con escenas en todos los menores.",
+      "En el tarot de Marsella las espadas numeradas se dibujan como hojas curvas que forman un óvalo entrelazado; en los números impares, una espada recta ocupa el centro."
+    ],
+    "historicalContexts": [
+      "Las espadas proceden de los naipes mamelucos, donde eran hojas curvas; en Italia se dibujaron como largas hojas curvas que se entrecruzan y en España como espadas rectas.",
+      "Los números son la parte más antigua del tarot: la baraja de cuatro palos circulaba en Europa desde fines del siglo XIV, y los triunfos —los futuros arcanos mayores— se le añadieron en las cortes del norte de Italia hacia 1440.",
+      "En la tradición ocultista de fines del siglo XIX, a la que pertenecían Waite y Smith, las espadas se asociaron al aire."
+    ],
+    "socialContexts": [
+      "La espada era el arma y el signo de la nobleza caballeresca: ceñirla en la ceremonia de investidura marcaba el ingreso en el estamento guerrero."
+    ],
+    "longDescription": "Una mujer, sentada en su lecho, se cubre el rostro con las manos; sobre ella, nueve espadas horizontales cruzan un fondo negro. La colcha está decorada con rosas y signos astrológicos, y el costado de la cama muestra una escena tallada de combate. Waite la llama carta de desolación completa: un dolor que no admite comparación. En el mazo de Waite y Smith, las espadas concentran las escenas de conflicto, juicio, duelo y decisión.",
+    "academicSummary": "Mujer que llora en su lecho bajo nueve espadas en la oscuridad: insomnio y desolación.",
+    "narrativeHooks": [
+      "En la noche cada espada pesa como un pensamiento",
+      "La desolación se sienta en la cama y no deja dormir"
+    ],
+    "sourceSegments": [
+      "waite_1911:pictorial_key",
+      "capa_palo:swords",
+      "capa_tipo:numero"
+    ]
+  },
+  {
+    "cardId": "nine_of_pentacles",
+    "canonicalName": "Nueve de Oros",
+    "alternativeNames": [
+      "Nine of Pentacles",
+      "Neuf de Denier",
+      "Nove di Denari"
+    ],
+    "symbolicKeywords": [
+      "abundancia",
+      "viñedo",
+      "cosecha",
+      "dominio",
+      "refinamiento"
+    ],
+    "visualMotifs": [
+      "dama con un halcón en la muñeca",
+      "viñedo cargado de uvas",
+      "casa señorial al fondo"
+    ],
+    "literaryContexts": [
+      "Italo Calvino, en *El castillo de los destinos cruzados* (1973), usa las cartas del tarot —menores incluidos— como piezas para combinar relatos: una figura de corte o un número pueden volverse personaje, objeto o giro de la historia."
+    ],
+    "pictorialContexts": [
+      "Pamela Colman Smith dio una escena con figuras a cada carta numerada, algo raro antes de 1909; el gran precedente es el mazo Sola Busca (c. 1490), el primero conservado completo con escenas en todos los menores.",
+      "En el tarot de Marsella los oros (deniers) son discos ornamentados, con una flor en el centro, repartidos entre tallos y hojas."
+    ],
+    "historicalContexts": [
+      "Las monedas de los naipes mamelucos pasaron a Italia como denari y a España como oros; Waite las convirtió en pentáculos, discos con una estrella de cinco puntas grabada, y advierte que en los mazos antiguos este palo representaba el dinero.",
+      "Los números son la parte más antigua del tarot: la baraja de cuatro palos circulaba en Europa desde fines del siglo XIV, y los triunfos —los futuros arcanos mayores— se le añadieron en las cortes del norte de Italia hacia 1440.",
+      "En la tradición ocultista de fines del siglo XIX, a la que pertenecían Waite y Smith, los oros se asociaron a la tierra."
+    ],
+    "socialContexts": [
+      "La moneda alude al comercio y a la banca de las ciudades italianas donde se difundieron los naipes; el denaro era la moneda corriente de la Italia medieval."
+    ],
+    "longDescription": "Una dama con un ave de cetrería en la muñeca enguantada está de pie entre parras cargadas de uvas, en el jardín de una casa señorial. Viste un manto bordado con flores. Waite subraya la amplitud del dominio, que sugiere abundancia en todo y quizá sea posesión de ella misma. La cetrería fue un privilegio aristocrático en la Europa medieval y renacentista. En el mazo de Waite y Smith, los oros reúnen las escenas del oficio, la casa, la riqueza y la pobreza.",
+    "academicSummary": "Dama con halcón en su viñedo señorial: abundancia, autonomía y refinamiento.",
+    "narrativeHooks": [
+      "La abundancia del viñedo es también la de un dominio propio",
+      "El halcón aguarda la orden de su dueña"
+    ],
+    "sourceSegments": [
+      "waite_1911:pictorial_key",
+      "capa_palo:pentacles",
+      "capa_tipo:numero"
+    ]
+  },
+  {
+    "cardId": "nine_of_wands",
+    "canonicalName": "Nueve de Bastos",
+    "alternativeNames": [
+      "Nine of Wands",
+      "Neuf de Bâton",
+      "Nove di Bastoni"
+    ],
+    "symbolicKeywords": [
+      "vigilancia",
+      "herida",
+      "espera",
+      "defensa",
+      "resistencia"
+    ],
+    "visualMotifs": [
+      "hombre con la cabeza vendada que se apoya en su basto",
+      "ocho bastos alineados detrás como una empalizada",
+      "mirada de alerta"
+    ],
+    "literaryContexts": [
+      "Italo Calvino, en *El castillo de los destinos cruzados* (1973), usa las cartas del tarot —menores incluidos— como piezas para combinar relatos: una figura de corte o un número pueden volverse personaje, objeto o giro de la historia."
+    ],
+    "pictorialContexts": [
+      "Pamela Colman Smith dio una escena con figuras a cada carta numerada, algo raro antes de 1909; el gran precedente es el mazo Sola Busca (c. 1490), el primero conservado completo con escenas en todos los menores.",
+      "En el tarot de Marsella los bastos numerados se cruzan en haces entrelazados; en los números impares, un basto vertical ocupa el centro."
+    ],
+    "historicalContexts": [
+      "Los palos de polo de los naipes mamelucos, juego desconocido en la Europa de la época, se transformaron en bastones y garrotes: bastoni en Italia, bastos en España.",
+      "Los números son la parte más antigua del tarot: la baraja de cuatro palos circulaba en Europa desde fines del siglo XIV, y los triunfos —los futuros arcanos mayores— se le añadieron en las cortes del norte de Italia hacia 1440.",
+      "En la tradición ocultista de fines del siglo XIX, a la que pertenecían Waite y Smith, los bastos se asociaron al fuego; Waite insiste en que siempre tienen hojas porque es un palo de vida y de animación."
+    ],
+    "socialContexts": [
+      "El basto es el instrumento del campo, del pastor y del caminante, y también la maza tosca: en la baraja quedó como el palo más rústico."
+    ],
+    "longDescription": "Un hombre con la cabeza vendada se apoya en su basto y mira con expresión expectante, como si aguardara a un enemigo. Detrás de él, ocho bastos se alinean erguidos y ordenados como una empalizada. Es la imagen del centinela herido que sigue en su puesto. En el mazo de Waite y Smith, los bastos ponen en escena el impulso, el viaje, la rivalidad y la carga.",
+    "academicSummary": "Centinela herido junto a una empalizada de bastos: resistencia y vigilancia.",
+    "narrativeHooks": [
+      "El centinela herido espera detrás de su empalizada",
+      "Ocho bastos en orden son la última muralla"
+    ],
+    "sourceSegments": [
+      "waite_1911:pictorial_key",
+      "capa_palo:wands",
+      "capa_tipo:numero"
+    ]
+  },
+  {
+    "cardId": "ten_of_cups",
+    "canonicalName": "Diez de Copas",
+    "alternativeNames": [
+      "Ten of Cups",
+      "Dix de Coupe",
+      "Dieci di Coppe"
+    ],
+    "symbolicKeywords": [
+      "familia",
+      "hogar",
+      "plenitud",
+      "armonía",
+      "culminación"
+    ],
+    "visualMotifs": [
+      "arco iris formado por diez copas",
+      "pareja abrazada que alza los brazos",
+      "dos niños que bailan",
+      "casa entre árboles junto a un río"
+    ],
+    "literaryContexts": [
+      "Italo Calvino, en *El castillo de los destinos cruzados* (1973), usa las cartas del tarot —menores incluidos— como piezas para combinar relatos: una figura de corte o un número pueden volverse personaje, objeto o giro de la historia."
+    ],
+    "pictorialContexts": [
+      "Pamela Colman Smith dio una escena con figuras a cada carta numerada, algo raro antes de 1909; el gran precedente es el mazo Sola Busca (c. 1490), el primero conservado completo con escenas en todos los menores.",
+      "En el tarot de Marsella las copas numeradas no tienen escena: se apilan en columnas simétricas entre follaje."
+    ],
+    "historicalContexts": [
+      "La copa ya era uno de los cuatro palos de los naipes mamelucos, de los que se conserva un mazo en el palacio de Topkapi; en los palos latinos de Italia y España se mantuvo casi intacta: coppe, copas.",
+      "Los números son la parte más antigua del tarot: la baraja de cuatro palos circulaba en Europa desde fines del siglo XIV, y los triunfos —los futuros arcanos mayores— se le añadieron en las cortes del norte de Italia hacia 1440.",
+      "En la tradición ocultista de fines del siglo XIX, a la que pertenecían Waite y Smith, las copas se asociaron al agua; Waite lo recuerda a propósito del rey del palo, en cuyas figuras el agua aparece siempre."
+    ],
+    "socialContexts": [
+      "La copa remite al banquete y a la liturgia: el vaso de la mesa cortesana y el cáliz del altar compartían forma y prestigio en la Europa medieval."
+    ],
+    "longDescription": "Diez copas forman un arco iris en el cielo, contemplado con asombro por un hombre y una mujer abrazados que alzan un brazo cada uno. A su lado, dos niños bailan sin reparar en el prodigio, felices a su manera. Al fondo, una casa entre árboles junto a un río. Waite insiste en que los niños no han visto el arco: la escena distingue entre maravillarse y simplemente vivir. En el mazo de Waite y Smith, las copas ponen en escena vínculos, fiestas, duelos e imaginación.",
+    "academicSummary": "Arco iris de copas sobre una familia: el hogar y la plenitud como escena final del palo.",
+    "narrativeHooks": [
+      "El arco iris de copas cierra el palo como una culminación doméstica",
+      "Los niños bailan sin mirar el prodigio, y esa también es una forma de plenitud"
+    ],
+    "sourceSegments": [
+      "waite_1911:pictorial_key",
+      "capa_palo:cups",
+      "capa_tipo:numero"
+    ]
+  },
+  {
+    "cardId": "ten_of_swords",
+    "canonicalName": "Diez de Espadas",
+    "alternativeNames": [
+      "Ten of Swords",
+      "Dix d'Épée",
+      "Dieci di Spade"
+    ],
+    "symbolicKeywords": [
+      "final",
+      "dolor",
+      "ruina",
+      "aurora",
+      "ciclo"
+    ],
+    "visualMotifs": [
+      "figura tendida boca abajo atravesada por diez espadas",
+      "cielo negro sobre un horizonte amarillo",
+      "agua en calma al fondo"
+    ],
+    "literaryContexts": [
+      "El romance caballeresco, de los ciclos artúricos a las novelas de caballerías, es el gran archivo literario de la espada como signo de rango y de prueba.",
+      "Italo Calvino, en *El castillo de los destinos cruzados* (1973), usa las cartas del tarot —menores incluidos— como piezas para combinar relatos: una figura de corte o un número pueden volverse personaje, objeto o giro de la historia."
+    ],
+    "pictorialContexts": [
+      "Pamela Colman Smith dio una escena con figuras a cada carta numerada, algo raro antes de 1909; el gran precedente es el mazo Sola Busca (c. 1490), el primero conservado completo con escenas en todos los menores.",
+      "En el tarot de Marsella las espadas numeradas se dibujan como hojas curvas que forman un óvalo entrelazado; en los números impares, una espada recta ocupa el centro."
+    ],
+    "historicalContexts": [
+      "Las espadas proceden de los naipes mamelucos, donde eran hojas curvas; en Italia se dibujaron como largas hojas curvas que se entrecruzan y en España como espadas rectas.",
+      "Los números son la parte más antigua del tarot: la baraja de cuatro palos circulaba en Europa desde fines del siglo XIV, y los triunfos —los futuros arcanos mayores— se le añadieron en las cortes del norte de Italia hacia 1440.",
+      "En la tradición ocultista de fines del siglo XIX, a la que pertenecían Waite y Smith, las espadas se asociaron al aire."
+    ],
+    "socialContexts": [
+      "La espada era el arma y el signo de la nobleza caballeresca: ceñirla en la ceremonia de investidura marcaba el ingreso en el estamento guerrero."
+    ],
+    "longDescription": "Una figura yace boca abajo en la orilla, atravesada por diez espadas clavadas en su espalda; un paño rojo la cubre en parte. El cielo es negro, pero en el horizonte asoma una franja amarilla sobre agua en calma. La escena es una de las más crudas del mazo y, a la vez, deja una luz en el horizonte. En el mazo de Waite y Smith, las espadas concentran las escenas de conflicto, juicio, duelo y decisión.",
+    "academicSummary": "Figura atravesada por diez espadas bajo un cielo negro con horizonte claro: el fin de un ciclo de dolor.",
+    "narrativeHooks": [
+      "Diez espadas cierran un ciclo; el horizonte amarillo anuncia la aurora",
+      "Después de la ruina, el agua del fondo sigue en calma"
+    ],
+    "sourceSegments": [
+      "waite_1911:pictorial_key",
+      "capa_palo:swords",
+      "capa_tipo:numero"
+    ]
+  },
+  {
+    "cardId": "ten_of_pentacles",
+    "canonicalName": "Diez de Oros",
+    "alternativeNames": [
+      "Ten of Pentacles",
+      "Dix de Denier",
+      "Dieci di Denari"
+    ],
+    "symbolicKeywords": [
+      "linaje",
+      "herencia",
+      "casa",
+      "vejez",
+      "generaciones"
+    ],
+    "visualMotifs": [
+      "anciano sentado junto a dos perros blancos",
+      "pareja y niño bajo un arco que da entrada a una casa",
+      "diez pentáculos dispuestos como el Árbol de la Vida"
+    ],
+    "literaryContexts": [
+      "Italo Calvino, en *El castillo de los destinos cruzados* (1973), usa las cartas del tarot —menores incluidos— como piezas para combinar relatos: una figura de corte o un número pueden volverse personaje, objeto o giro de la historia."
+    ],
+    "pictorialContexts": [
+      "Pamela Colman Smith dio una escena con figuras a cada carta numerada, algo raro antes de 1909; el gran precedente es el mazo Sola Busca (c. 1490), el primero conservado completo con escenas en todos los menores.",
+      "En el tarot de Marsella los oros (deniers) son discos ornamentados, con una flor en el centro, repartidos entre tallos y hojas."
+    ],
+    "historicalContexts": [
+      "Las monedas de los naipes mamelucos pasaron a Italia como denari y a España como oros; Waite las convirtió en pentáculos, discos con una estrella de cinco puntas grabada, y advierte que en los mazos antiguos este palo representaba el dinero.",
+      "Los números son la parte más antigua del tarot: la baraja de cuatro palos circulaba en Europa desde fines del siglo XIV, y los triunfos —los futuros arcanos mayores— se le añadieron en las cortes del norte de Italia hacia 1440.",
+      "En la tradición ocultista de fines del siglo XIX, a la que pertenecían Waite y Smith, los oros se asociaron a la tierra."
+    ],
+    "socialContexts": [
+      "La moneda alude al comercio y a la banca de las ciudades italianas donde se difundieron los naipes; el denaro era la moneda corriente de la Italia medieval."
+    ],
+    "longDescription": "Bajo un arco que da entrada a una casa y a su dominio, un hombre y una mujer están acompañados por un niño, que mira con curiosidad a dos perros que se acercan a un anciano sentado en primer plano; la mano del niño descansa sobre uno de ellos. Diez pentáculos se reparten por la escena siguiendo el esquema del Árbol de la Vida cabalístico. Es el retrato de tres generaciones y de una casa. En el mazo de Waite y Smith, los oros reúnen las escenas del oficio, la casa, la riqueza y la pobreza.",
+    "academicSummary": "Tres generaciones bajo el arco de una casa señorial: linaje, herencia y patrimonio.",
+    "narrativeHooks": [
+      "La herencia pasa de la vejez a la infancia bajo el mismo arco",
+      "Una casa es un linaje que se transmite piedra a piedra"
+    ],
+    "sourceSegments": [
+      "waite_1911:pictorial_key",
+      "capa_palo:pentacles",
+      "capa_tipo:numero"
+    ]
+  },
+  {
+    "cardId": "ten_of_wands",
+    "canonicalName": "Diez de Bastos",
+    "alternativeNames": [
+      "Ten of Wands",
+      "Dix de Bâton",
+      "Dieci di Bastoni"
+    ],
+    "symbolicKeywords": [
+      "carga",
+      "esfuerzo",
+      "peso",
+      "cansancio",
+      "ciclo"
+    ],
+    "visualMotifs": [
+      "hombre encorvado que carga diez bastos",
+      "camino hacia una casa o un pueblo",
+      "campos de labranza"
+    ],
+    "literaryContexts": [
+      "Italo Calvino, en *El castillo de los destinos cruzados* (1973), usa las cartas del tarot —menores incluidos— como piezas para combinar relatos: una figura de corte o un número pueden volverse personaje, objeto o giro de la historia."
+    ],
+    "pictorialContexts": [
+      "Pamela Colman Smith dio una escena con figuras a cada carta numerada, algo raro antes de 1909; el gran precedente es el mazo Sola Busca (c. 1490), el primero conservado completo con escenas en todos los menores.",
+      "En el tarot de Marsella los bastos numerados se cruzan en haces entrelazados; en los números impares, un basto vertical ocupa el centro."
+    ],
+    "historicalContexts": [
+      "Los palos de polo de los naipes mamelucos, juego desconocido en la Europa de la época, se transformaron en bastones y garrotes: bastoni en Italia, bastos en España.",
+      "Los números son la parte más antigua del tarot: la baraja de cuatro palos circulaba en Europa desde fines del siglo XIV, y los triunfos —los futuros arcanos mayores— se le añadieron en las cortes del norte de Italia hacia 1440.",
+      "En la tradición ocultista de fines del siglo XIX, a la que pertenecían Waite y Smith, los bastos se asociaron al fuego; Waite insiste en que siempre tienen hojas porque es un palo de vida y de animación."
+    ],
+    "socialContexts": [
+      "El basto es el instrumento del campo, del pastor y del caminante, y también la maza tosca: en la baraja quedó como el palo más rústico."
+    ],
+    "longDescription": "Un hombre avanza encorvado bajo el peso de los diez bastos que carga en brazos, con la cara casi oculta tras ellos. Se dirige hacia una casa o un pueblo al fondo, entre campos. Es la imagen del esfuerzo llevado al límite: la carga ya no deja ver el camino. En el mazo de Waite y Smith, los bastos ponen en escena el impulso, el viaje, la rivalidad y la carga.",
+    "academicSummary": "Hombre que avanza agobiado por diez bastos hacia un pueblo: carga, esfuerzo y fin de un ciclo.",
+    "narrativeHooks": [
+      "La carga ya no deja ver el camino",
+      "Diez bastos al hombro son una atadura que uno mismo eligió"
+    ],
+    "sourceSegments": [
+      "waite_1911:pictorial_key",
+      "capa_palo:wands",
+      "capa_tipo:numero"
+    ]
+  },
+  {
+    "cardId": "page_of_cups",
+    "canonicalName": "Sota de Copas",
+    "alternativeNames": [
+      "Page of Cups",
+      "Valet de Coupe",
+      "Fante di Coppe",
+      "Paje de Copas"
+    ],
+    "symbolicKeywords": [
+      "imaginación",
+      "asombro",
+      "mensaje",
+      "agua",
+      "visión"
+    ],
+    "visualMotifs": [
+      "paje de pie junto al mar",
+      "pez que asoma de la copa y lo mira",
+      "túnica estampada con flores"
+    ],
+    "literaryContexts": [
+      "Italo Calvino, en *El castillo de los destinos cruzados* (1973), usa las cartas del tarot —menores incluidos— como piezas para combinar relatos: una figura de corte o un número pueden volverse personaje, objeto o giro de la historia."
+    ],
+    "pictorialContexts": [
+      "En el mazo de Pamela Colman Smith (1909) las figuras de corte aparecen en paisajes propios de su palo: el agua para las copas, el viento y las nubes para las espadas, el jardín y el campo para los oros, el desierto para los bastos.",
+      "En el tarot de Marsella las copas numeradas no tienen escena: se apilan en columnas simétricas entre follaje."
+    ],
+    "historicalContexts": [
+      "La copa ya era uno de los cuatro palos de los naipes mamelucos, de los que se conserva un mazo en el palacio de Topkapi; en los palos latinos de Italia y España se mantuvo casi intacta: coppe, copas.",
+      "Los naipes mamelucos tenían tres figuras por palo; en Italia se fijaron el rey, el caballo y la sota, y el tarot añadió la reina, de modo que cada palo tiene cuatro. La baraja española conserva las tres antiguas: sota, caballo y rey.",
+      "En la tradición ocultista de fines del siglo XIX, a la que pertenecían Waite y Smith, las copas se asociaron al agua; Waite lo recuerda a propósito del rey del palo, en cuyas figuras el agua aparece siempre."
+    ],
+    "socialContexts": [
+      "La copa remite al banquete y a la liturgia: el vaso de la mesa cortesana y el cáliz del altar compartían forma y prestigio en la Europa medieval."
+    ],
+    "longDescription": "Un paje joven, de aire estudioso y delicado, sostiene una copa de la que asoma un pez que lo mira. Viste una túnica estampada con flores y un tocado con caída de tela; detrás, el mar con olas suaves. Waite lo lee como las imágenes de la mente que toman forma: lo imaginado se vuelve visible. En el mazo de Waite y Smith, las copas ponen en escena vínculos, fiestas, duelos e imaginación.",
+    "academicSummary": "Paje ante el mar con un pez que surge de su copa: la imaginación que toma cuerpo.",
+    "narrativeHooks": [
+      "Un pez que asoma de la copa es una visión que pide nombre",
+      "El paje mira lo que su copa le devuelve como quien recibe un mensaje del sueño"
+    ],
+    "sourceSegments": [
+      "waite_1911:pictorial_key",
+      "capa_palo:cups",
+      "capa_tipo:figura"
+    ]
+  },
+  {
+    "cardId": "page_of_swords",
+    "canonicalName": "Sota de Espadas",
+    "alternativeNames": [
+      "Page of Swords",
+      "Valet d'Épée",
+      "Fante di Spade",
+      "Paje de Espadas"
+    ],
+    "symbolicKeywords": [
+      "vigilancia",
+      "alerta",
+      "control",
+      "viento",
+      "marcha"
+    ],
+    "visualMotifs": [
+      "joven que avanza con la espada en alto sobre terreno áspero",
+      "nubes agitadas y pájaros en el cielo",
+      "mirada vigilante hacia un lado"
+    ],
+    "literaryContexts": [
+      "El romance caballeresco, de los ciclos artúricos a las novelas de caballerías, es el gran archivo literario de la espada como signo de rango y de prueba.",
+      "Italo Calvino, en *El castillo de los destinos cruzados* (1973), usa las cartas del tarot —menores incluidos— como piezas para combinar relatos: una figura de corte o un número pueden volverse personaje, objeto o giro de la historia."
+    ],
+    "pictorialContexts": [
+      "En el mazo de Pamela Colman Smith (1909) las figuras de corte aparecen en paisajes propios de su palo: el agua para las copas, el viento y las nubes para las espadas, el jardín y el campo para los oros, el desierto para los bastos.",
+      "En el tarot de Marsella las espadas numeradas se dibujan como hojas curvas que forman un óvalo entrelazado; en los números impares, una espada recta ocupa el centro."
+    ],
+    "historicalContexts": [
+      "Las espadas proceden de los naipes mamelucos, donde eran hojas curvas; en Italia se dibujaron como largas hojas curvas que se entrecruzan y en España como espadas rectas.",
+      "Los naipes mamelucos tenían tres figuras por palo; en Italia se fijaron el rey, el caballo y la sota, y el tarot añadió la reina, de modo que cada palo tiene cuatro. La baraja española conserva las tres antiguas: sota, caballo y rey.",
+      "En la tradición ocultista de fines del siglo XIX, a la que pertenecían Waite y Smith, las espadas se asociaron al aire."
+    ],
+    "socialContexts": [
+      "La espada era el arma y el signo de la nobleza caballeresca: ceñirla en la ceremonia de investidura marcaba el ingreso en el estamento guerrero."
+    ],
+    "longDescription": "Un joven ágil camina con paso rápido sobre un terreno áspero, sosteniendo una espada en alto con ambas manos. Las nubes se agolpan a su alrededor y unos pájaros vuelan en el cielo. Waite lo describe alerta, mirando a uno y otro lado como si esperara la aparición de un enemigo en cualquier momento. En el mazo de Waite y Smith, las espadas concentran las escenas de conflicto, juicio, duelo y decisión.",
+    "academicSummary": "Paje vigilante con la espada en alto en un paisaje ventoso: alerta y observación.",
+    "narrativeHooks": [
+      "El paje de espadas camina como quien espera ser atacado",
+      "Toda vigilancia es una marcha que no se permite descansar"
+    ],
+    "sourceSegments": [
+      "waite_1911:pictorial_key",
+      "capa_palo:swords",
+      "capa_tipo:figura"
+    ]
+  },
+  {
+    "cardId": "page_of_pentacles",
+    "canonicalName": "Sota de Oros",
+    "alternativeNames": [
+      "Page of Pentacles",
+      "Valet de Denier",
+      "Fante di Denari",
+      "Paje de Oros"
+    ],
+    "symbolicKeywords": [
+      "estudio",
+      "aplicación",
+      "contemplación",
+      "tierra",
+      "paciencia"
+    ],
+    "visualMotifs": [
+      "joven que contempla un pentáculo sostenido en alto",
+      "campo arado y arboleda",
+      "montaña al fondo"
+    ],
+    "literaryContexts": [
+      "Italo Calvino, en *El castillo de los destinos cruzados* (1973), usa las cartas del tarot —menores incluidos— como piezas para combinar relatos: una figura de corte o un número pueden volverse personaje, objeto o giro de la historia."
+    ],
+    "pictorialContexts": [
+      "En el mazo de Pamela Colman Smith (1909) las figuras de corte aparecen en paisajes propios de su palo: el agua para las copas, el viento y las nubes para las espadas, el jardín y el campo para los oros, el desierto para los bastos.",
+      "En el tarot de Marsella los oros (deniers) son discos ornamentados, con una flor en el centro, repartidos entre tallos y hojas."
+    ],
+    "historicalContexts": [
+      "Las monedas de los naipes mamelucos pasaron a Italia como denari y a España como oros; Waite las convirtió en pentáculos, discos con una estrella de cinco puntas grabada, y advierte que en los mazos antiguos este palo representaba el dinero.",
+      "Los naipes mamelucos tenían tres figuras por palo; en Italia se fijaron el rey, el caballo y la sota, y el tarot añadió la reina, de modo que cada palo tiene cuatro. La baraja española conserva las tres antiguas: sota, caballo y rey.",
+      "En la tradición ocultista de fines del siglo XIX, a la que pertenecían Waite y Smith, los oros se asociaron a la tierra."
+    ],
+    "socialContexts": [
+      "La moneda alude al comercio y a la banca de las ciudades italianas donde se difundieron los naipes; el denaro era la moneda corriente de la Italia medieval."
+    ],
+    "longDescription": "Un joven de pie en un prado florido contempla con atención el pentáculo que sostiene en alto entre sus manos. Waite dice que avanza despacio, ajeno a lo que lo rodea, absorto en su objeto. Detrás se ven surcos arados, una arboleda y una montaña. Es la figura del estudiante concentrado en lo que tiene entre manos. En el mazo de Waite y Smith, los oros reúnen las escenas del oficio, la casa, la riqueza y la pobreza.",
+    "academicSummary": "Joven absorto en el pentáculo que sostiene: el estudio y la aplicación.",
+    "narrativeHooks": [
+      "El paje de oros mira su moneda como quien estudia un misterio",
+      "Cada paso lento sobre el campo arado es parte del aprendizaje"
+    ],
+    "sourceSegments": [
+      "waite_1911:pictorial_key",
+      "capa_palo:pentacles",
+      "capa_tipo:figura"
+    ]
+  },
+  {
+    "cardId": "page_of_wands",
+    "canonicalName": "Sota de Bastos",
+    "alternativeNames": [
+      "Page of Wands",
+      "Valet de Bâton",
+      "Fante di Bastoni",
+      "Paje de Bastos"
+    ],
+    "symbolicKeywords": [
+      "mensaje",
+      "anuncio",
+      "fuego",
+      "desierto",
+      "juventud"
+    ],
+    "visualMotifs": [
+      "joven de pie que sostiene un basto y lo mira",
+      "pirámides o montículos en un desierto",
+      "túnica estampada con salamandras"
+    ],
+    "literaryContexts": [
+      "Italo Calvino, en *El castillo de los destinos cruzados* (1973), usa las cartas del tarot —menores incluidos— como piezas para combinar relatos: una figura de corte o un número pueden volverse personaje, objeto o giro de la historia."
+    ],
+    "pictorialContexts": [
+      "En el mazo de Pamela Colman Smith (1909) las figuras de corte aparecen en paisajes propios de su palo: el agua para las copas, el viento y las nubes para las espadas, el jardín y el campo para los oros, el desierto para los bastos.",
+      "En el tarot de Marsella los bastos numerados se cruzan en haces entrelazados; en los números impares, un basto vertical ocupa el centro."
+    ],
+    "historicalContexts": [
+      "Los palos de polo de los naipes mamelucos, juego desconocido en la Europa de la época, se transformaron en bastones y garrotes: bastoni en Italia, bastos en España.",
+      "Los naipes mamelucos tenían tres figuras por palo; en Italia se fijaron el rey, el caballo y la sota, y el tarot añadió la reina, de modo que cada palo tiene cuatro. La baraja española conserva las tres antiguas: sota, caballo y rey.",
+      "En la tradición ocultista de fines del siglo XIX, a la que pertenecían Waite y Smith, los bastos se asociaron al fuego; Waite insiste en que siempre tienen hojas porque es un palo de vida y de animación."
+    ],
+    "socialContexts": [
+      "El basto es el instrumento del campo, del pastor y del caminante, y también la maza tosca: en la baraja quedó como el palo más rústico."
+    ],
+    "longDescription": "En un paisaje parecido al del caballero, con montículos o pirámides al fondo, un joven de pie sostiene su basto y lo contempla, en actitud de proclamar algo. Su túnica está estampada con salamandras, el animal que la tradición alquímica asociaba al fuego. Waite lo describe desconocido pero fiel, portador de noticias extrañas. En el mazo de Waite y Smith, los bastos ponen en escena el impulso, el viaje, la rivalidad y la carga.",
+    "academicSummary": "Paje en un paisaje desértico con salamandras en la túnica: el anuncio y el impulso juvenil.",
+    "narrativeHooks": [
+      "El paje de bastos proclama noticias que nadie esperaba",
+      "Las salamandras de su túnica recuerdan la alquimia del fuego"
+    ],
+    "sourceSegments": [
+      "waite_1911:pictorial_key",
+      "capa_palo:wands",
+      "capa_tipo:figura"
+    ]
+  },
+  {
+    "cardId": "knight_of_cups",
+    "canonicalName": "Caballo de Copas",
+    "alternativeNames": [
+      "Knight of Cups",
+      "Cavalier de Coupe",
+      "Cavallo di Coppe",
+      "Caballero de Copas"
+    ],
+    "symbolicKeywords": [
+      "cortesía",
+      "ofrenda",
+      "sueño",
+      "mensajero",
+      "paso"
+    ],
+    "visualMotifs": [
+      "caballero sobre un caballo blanco que avanza al paso",
+      "casco con alas",
+      "copa sostenida al frente"
+    ],
+    "literaryContexts": [
+      "Italo Calvino, en *El castillo de los destinos cruzados* (1973), usa las cartas del tarot —menores incluidos— como piezas para combinar relatos: una figura de corte o un número pueden volverse personaje, objeto o giro de la historia."
+    ],
+    "pictorialContexts": [
+      "En el mazo de Pamela Colman Smith (1909) las figuras de corte aparecen en paisajes propios de su palo: el agua para las copas, el viento y las nubes para las espadas, el jardín y el campo para los oros, el desierto para los bastos.",
+      "En el tarot de Marsella las copas numeradas no tienen escena: se apilan en columnas simétricas entre follaje."
+    ],
+    "historicalContexts": [
+      "La copa ya era uno de los cuatro palos de los naipes mamelucos, de los que se conserva un mazo en el palacio de Topkapi; en los palos latinos de Italia y España se mantuvo casi intacta: coppe, copas.",
+      "Los naipes mamelucos tenían tres figuras por palo; en Italia se fijaron el rey, el caballo y la sota, y el tarot añadió la reina, de modo que cada palo tiene cuatro. La baraja española conserva las tres antiguas: sota, caballo y rey.",
+      "En la tradición ocultista de fines del siglo XIX, a la que pertenecían Waite y Smith, las copas se asociaron al agua; Waite lo recuerda a propósito del rey del palo, en cuyas figuras el agua aparece siempre."
+    ],
+    "socialContexts": [
+      "La copa remite al banquete y a la liturgia: el vaso de la mesa cortesana y el cáliz del altar compartían forma y prestigio en la Europa medieval."
+    ],
+    "longDescription": "Un caballero avanza al paso en un caballo blanco, sosteniendo una copa ante sí como quien porta una ofrenda. Lleva un casco alado y cruza un paisaje con un río. Waite lo describe gracioso pero no guerrero, un soñador cuyo casco alado alude a las gracias más altas de la imaginación. En el mazo de Waite y Smith, las copas ponen en escena vínculos, fiestas, duelos e imaginación.",
+    "academicSummary": "Caballero no guerrero que porta una copa como ofrenda: la cortesía y la imaginación.",
+    "narrativeHooks": [
+      "El caballero de copas no conquista: porta una ofrenda",
+      "Su marcha lenta es la de quien avanza dentro de un sueño"
+    ],
+    "sourceSegments": [
+      "waite_1911:pictorial_key",
+      "capa_palo:cups",
+      "capa_tipo:figura"
+    ]
+  },
+  {
+    "cardId": "knight_of_swords",
+    "canonicalName": "Caballo de Espadas",
+    "alternativeNames": [
+      "Knight of Swords",
+      "Cavalier d'Épée",
+      "Cavallo di Spade",
+      "Caballero de Espadas"
+    ],
+    "symbolicKeywords": [
+      "ímpetu",
+      "carga",
+      "héroe",
+      "determinación",
+      "marcha"
+    ],
+    "visualMotifs": [
+      "caballero lanzado al galope con la espada en alto",
+      "caballo blanco en plena carrera",
+      "árboles doblados por el viento"
+    ],
+    "literaryContexts": [
+      "Waite compara a este caballero con Galahad, el héroe puro de la búsqueda del Grial en los romances artúricos.",
+      "El romance caballeresco, de los ciclos artúricos a las novelas de caballerías, es el gran archivo literario de la espada como signo de rango y de prueba.",
+      "Italo Calvino, en *El castillo de los destinos cruzados* (1973), usa las cartas del tarot —menores incluidos— como piezas para combinar relatos: una figura de corte o un número pueden volverse personaje, objeto o giro de la historia."
+    ],
+    "pictorialContexts": [
+      "En el mazo de Pamela Colman Smith (1909) las figuras de corte aparecen en paisajes propios de su palo: el agua para las copas, el viento y las nubes para las espadas, el jardín y el campo para los oros, el desierto para los bastos.",
+      "En el tarot de Marsella las espadas numeradas se dibujan como hojas curvas que forman un óvalo entrelazado; en los números impares, una espada recta ocupa el centro."
+    ],
+    "historicalContexts": [
+      "Las espadas proceden de los naipes mamelucos, donde eran hojas curvas; en Italia se dibujaron como largas hojas curvas que se entrecruzan y en España como espadas rectas.",
+      "Los naipes mamelucos tenían tres figuras por palo; en Italia se fijaron el rey, el caballo y la sota, y el tarot añadió la reina, de modo que cada palo tiene cuatro. La baraja española conserva las tres antiguas: sota, caballo y rey.",
+      "En la tradición ocultista de fines del siglo XIX, a la que pertenecían Waite y Smith, las espadas se asociaron al aire."
+    ],
+    "socialContexts": [
+      "La espada era el arma y el signo de la nobleza caballeresca: ceñirla en la ceremonia de investidura marcaba el ingreso en el estamento guerrero."
+    ],
+    "longDescription": "Un caballero armado se lanza al galope con la espada en alto, como si dispersara a sus enemigos; el caballo blanco corre en plena carrera y el viento dobla los árboles y deshace las nubes. Waite ve en él al héroe arquetípico del romance caballeresco y llega a compararlo con Galahad, cuya espada es veloz y certera porque su corazón es limpio. En el mazo de Waite y Smith, las espadas concentran las escenas de conflicto, juicio, duelo y decisión.",
+    "academicSummary": "Caballero al galope con la espada en alto: el ímpetu del héroe caballeresco.",
+    "narrativeHooks": [
+      "El caballero de espadas no se detiene: carga contra el viento",
+      "Galahad corre con la espada en alto y la determinación como estandarte"
+    ],
+    "sourceSegments": [
+      "waite_1911:pictorial_key",
+      "capa_palo:swords",
+      "capa_tipo:figura"
+    ]
+  },
+  {
+    "cardId": "knight_of_pentacles",
+    "canonicalName": "Caballo de Oros",
+    "alternativeNames": [
+      "Knight of Pentacles",
+      "Cavalier de Denier",
+      "Cavallo di Denari",
+      "Caballero de Oros"
+    ],
+    "symbolicKeywords": [
+      "constancia",
+      "paciencia",
+      "tierra",
+      "deber",
+      "pausa"
+    ],
+    "visualMotifs": [
+      "caballero inmóvil sobre un caballo negro y pesado",
+      "pentáculo sostenido en la mano",
+      "campo arado en surcos"
+    ],
+    "literaryContexts": [
+      "Italo Calvino, en *El castillo de los destinos cruzados* (1973), usa las cartas del tarot —menores incluidos— como piezas para combinar relatos: una figura de corte o un número pueden volverse personaje, objeto o giro de la historia."
+    ],
+    "pictorialContexts": [
+      "En el mazo de Pamela Colman Smith (1909) las figuras de corte aparecen en paisajes propios de su palo: el agua para las copas, el viento y las nubes para las espadas, el jardín y el campo para los oros, el desierto para los bastos.",
+      "En el tarot de Marsella los oros (deniers) son discos ornamentados, con una flor en el centro, repartidos entre tallos y hojas."
+    ],
+    "historicalContexts": [
+      "Las monedas de los naipes mamelucos pasaron a Italia como denari y a España como oros; Waite las convirtió en pentáculos, discos con una estrella de cinco puntas grabada, y advierte que en los mazos antiguos este palo representaba el dinero.",
+      "Los naipes mamelucos tenían tres figuras por palo; en Italia se fijaron el rey, el caballo y la sota, y el tarot añadió la reina, de modo que cada palo tiene cuatro. La baraja española conserva las tres antiguas: sota, caballo y rey.",
+      "En la tradición ocultista de fines del siglo XIX, a la que pertenecían Waite y Smith, los oros se asociaron a la tierra."
+    ],
+    "socialContexts": [
+      "La moneda alude al comercio y a la banca de las ciudades italianas donde se difundieron los naipes; el denaro era la moneda corriente de la Italia medieval."
+    ],
+    "longDescription": "Un caballero monta un caballo negro, macizo y quieto, sobre un campo arado en surcos; sostiene su pentáculo y lo muestra sin mirarlo. Waite describe al caballo como lento, resistente y pesado, y a su jinete con un aspecto que le corresponde. Es el único caballero del mazo que no se mueve: la paciencia y el trabajo de la tierra en lugar de la aventura. En el mazo de Waite y Smith, los oros reúnen las escenas del oficio, la casa, la riqueza y la pobreza.",
+    "academicSummary": "Caballero quieto sobre un caballo pesado ante campos arados: constancia y trabajo.",
+    "narrativeHooks": [
+      "El caballero de oros no corre: su marcha es la del arado",
+      "La pausa del caballo pesado guarda la fuerza de la cosecha"
+    ],
+    "sourceSegments": [
+      "waite_1911:pictorial_key",
+      "capa_palo:pentacles",
+      "capa_tipo:figura"
+    ]
+  },
+  {
+    "cardId": "knight_of_wands",
+    "canonicalName": "Caballo de Bastos",
+    "alternativeNames": [
+      "Knight of Wands",
+      "Cavalier de Bâton",
+      "Cavallo di Bastoni",
+      "Caballero de Bastos"
+    ],
+    "symbolicKeywords": [
+      "viaje",
+      "ímpetu",
+      "partida",
+      "fuego",
+      "aventura"
+    ],
+    "visualMotifs": [
+      "caballero sobre un caballo encabritado",
+      "basto corto en la mano",
+      "pirámides o montículos al fondo",
+      "túnica estampada con salamandras"
+    ],
+    "literaryContexts": [
+      "Italo Calvino, en *El castillo de los destinos cruzados* (1973), usa las cartas del tarot —menores incluidos— como piezas para combinar relatos: una figura de corte o un número pueden volverse personaje, objeto o giro de la historia."
+    ],
+    "pictorialContexts": [
+      "En el mazo de Pamela Colman Smith (1909) las figuras de corte aparecen en paisajes propios de su palo: el agua para las copas, el viento y las nubes para las espadas, el jardín y el campo para los oros, el desierto para los bastos.",
+      "En el tarot de Marsella los bastos numerados se cruzan en haces entrelazados; en los números impares, un basto vertical ocupa el centro."
+    ],
+    "historicalContexts": [
+      "Los palos de polo de los naipes mamelucos, juego desconocido en la Europa de la época, se transformaron en bastones y garrotes: bastoni en Italia, bastos en España.",
+      "Los naipes mamelucos tenían tres figuras por palo; en Italia se fijaron el rey, el caballo y la sota, y el tarot añadió la reina, de modo que cada palo tiene cuatro. La baraja española conserva las tres antiguas: sota, caballo y rey.",
+      "En la tradición ocultista de fines del siglo XIX, a la que pertenecían Waite y Smith, los bastos se asociaron al fuego; Waite insiste en que siempre tienen hojas porque es un palo de vida y de animación."
+    ],
+    "socialContexts": [
+      "El basto es el instrumento del campo, del pastor y del caminante, y también la maza tosca: en la baraja quedó como el palo más rústico."
+    ],
+    "longDescription": "Un caballero armado, con túnica estampada de salamandras y penacho rojo, monta un caballo encabritado y sostiene un basto corto. Waite lo describe de viaje, armado pero no en misión guerrera, pasando junto a montículos o pirámides; el movimiento del caballo revela el carácter precipitado del jinete. En el mazo de Waite y Smith, los bastos ponen en escena el impulso, el viaje, la rivalidad y la carga.",
+    "academicSummary": "Caballero de viaje sobre un caballo encabritado junto a pirámides: el ímpetu y la partida.",
+    "narrativeHooks": [
+      "El caballero de bastos se lanza a la partida antes de saber adónde",
+      "Su viaje es una marcha precipitada hacia el horizonte"
+    ],
+    "sourceSegments": [
+      "waite_1911:pictorial_key",
+      "capa_palo:wands",
+      "capa_tipo:figura"
+    ]
+  },
+  {
+    "cardId": "queen_of_cups",
+    "canonicalName": "Reina de Copas",
+    "alternativeNames": [
+      "Queen of Cups",
+      "Reine de Coupe",
+      "Regina di Coppe"
+    ],
+    "symbolicKeywords": [
+      "reina",
+      "visión",
+      "contemplación",
+      "agua",
+      "misterio"
+    ],
+    "visualMotifs": [
+      "reina sentada en un trono a la orilla del mar",
+      "copa cerrada y labrada con asas en forma de ángeles",
+      "niños marinos tallados en el trono"
+    ],
+    "literaryContexts": [
+      "Italo Calvino, en *El castillo de los destinos cruzados* (1973), usa las cartas del tarot —menores incluidos— como piezas para combinar relatos: una figura de corte o un número pueden volverse personaje, objeto o giro de la historia."
+    ],
+    "pictorialContexts": [
+      "En el mazo de Pamela Colman Smith (1909) las figuras de corte aparecen en paisajes propios de su palo: el agua para las copas, el viento y las nubes para las espadas, el jardín y el campo para los oros, el desierto para los bastos.",
+      "En el tarot de Marsella las copas numeradas no tienen escena: se apilan en columnas simétricas entre follaje."
+    ],
+    "historicalContexts": [
+      "La copa ya era uno de los cuatro palos de los naipes mamelucos, de los que se conserva un mazo en el palacio de Topkapi; en los palos latinos de Italia y España se mantuvo casi intacta: coppe, copas.",
+      "Los naipes mamelucos tenían tres figuras por palo; en Italia se fijaron el rey, el caballo y la sota, y el tarot añadió la reina, de modo que cada palo tiene cuatro. La baraja española conserva las tres antiguas: sota, caballo y rey.",
+      "En la tradición ocultista de fines del siglo XIX, a la que pertenecían Waite y Smith, las copas se asociaron al agua; Waite lo recuerda a propósito del rey del palo, en cuyas figuras el agua aparece siempre."
+    ],
+    "socialContexts": [
+      "La copa remite al banquete y a la liturgia: el vaso de la mesa cortesana y el cáliz del altar compartían forma y prestigio en la Europa medieval."
+    ],
+    "longDescription": "Una reina sentada en un trono a la orilla del agua contempla una copa cerrada y muy labrada, con asas en forma de ángeles; a diferencia de las demás copas del palo, esta tiene tapa. Su trono está tallado con figuras de niños marinos. Waite la describe como alguien que ve visiones en una copa, pero que también actúa: su actividad alimenta su sueño. En el mazo de Waite y Smith, las copas ponen en escena vínculos, fiestas, duelos e imaginación.",
+    "academicSummary": "Reina junto al mar que contempla una copa cerrada: visión interior y acción.",
+    "narrativeHooks": [
+      "La copa cerrada guarda su misterio incluso ante quien la contempla",
+      "Ver y actuar caben en el mismo trono"
+    ],
+    "sourceSegments": [
+      "waite_1911:pictorial_key",
+      "capa_palo:cups",
+      "capa_tipo:figura"
+    ]
+  },
+  {
+    "cardId": "queen_of_swords",
+    "canonicalName": "Reina de Espadas",
+    "alternativeNames": [
+      "Queen of Swords",
+      "Reine d'Épée",
+      "Regina di Spade"
+    ],
+    "symbolicKeywords": [
+      "juicio",
+      "claridad",
+      "severidad",
+      "reina",
+      "duelo"
+    ],
+    "visualMotifs": [
+      "reina de perfil que alza una espada vertical",
+      "mano izquierda extendida",
+      "trono tallado con mariposas y una cabeza alada",
+      "nubes bajas y un pájaro en lo alto"
+    ],
+    "literaryContexts": [
+      "El romance caballeresco, de los ciclos artúricos a las novelas de caballerías, es el gran archivo literario de la espada como signo de rango y de prueba.",
+      "Italo Calvino, en *El castillo de los destinos cruzados* (1973), usa las cartas del tarot —menores incluidos— como piezas para combinar relatos: una figura de corte o un número pueden volverse personaje, objeto o giro de la historia."
+    ],
+    "pictorialContexts": [
+      "En el mazo de Pamela Colman Smith (1909) las figuras de corte aparecen en paisajes propios de su palo: el agua para las copas, el viento y las nubes para las espadas, el jardín y el campo para los oros, el desierto para los bastos.",
+      "En el tarot de Marsella las espadas numeradas se dibujan como hojas curvas que forman un óvalo entrelazado; en los números impares, una espada recta ocupa el centro."
+    ],
+    "historicalContexts": [
+      "Las espadas proceden de los naipes mamelucos, donde eran hojas curvas; en Italia se dibujaron como largas hojas curvas que se entrecruzan y en España como espadas rectas.",
+      "Los naipes mamelucos tenían tres figuras por palo; en Italia se fijaron el rey, el caballo y la sota, y el tarot añadió la reina, de modo que cada palo tiene cuatro. La baraja española conserva las tres antiguas: sota, caballo y rey.",
+      "En la tradición ocultista de fines del siglo XIX, a la que pertenecían Waite y Smith, las espadas se asociaron al aire."
+    ],
+    "socialContexts": [
+      "La espada era el arma y el signo de la nobleza caballeresca: ceñirla en la ceremonia de investidura marcaba el ingreso en el estamento guerrero."
+    ],
+    "longDescription": "Una reina sentada de perfil alza con la mano derecha una espada vertical cuya empuñadura descansa en el brazo del trono; la izquierda se extiende hacia delante. Su trono está tallado con mariposas y una cabeza alada, y un pájaro vuela sobre las nubes. Waite describe su rostro severo pero sereno, como el de quien conoce el dolor. En el mazo de Waite y Smith, las espadas concentran las escenas de conflicto, juicio, duelo y decisión.",
+    "academicSummary": "Reina de rostro severo con la espada erguida: juicio claro templado por la experiencia del dolor.",
+    "narrativeHooks": [
+      "La reina de espadas juzga con la claridad de quien ya conoció el duelo",
+      "Su mano tendida corrige lo que la espada sentencia"
+    ],
+    "sourceSegments": [
+      "waite_1911:pictorial_key",
+      "capa_palo:swords",
+      "capa_tipo:figura"
+    ]
+  },
+  {
+    "cardId": "queen_of_pentacles",
+    "canonicalName": "Reina de Oros",
+    "alternativeNames": [
+      "Queen of Pentacles",
+      "Reine de Denier",
+      "Regina di Denari"
+    ],
+    "symbolicKeywords": [
+      "reina",
+      "jardín",
+      "fertilidad",
+      "cuidado",
+      "abundancia"
+    ],
+    "visualMotifs": [
+      "reina sentada en un trono labrado en un jardín",
+      "pentáculo sostenido en el regazo",
+      "rosas en arco y un conejo a sus pies"
+    ],
+    "literaryContexts": [
+      "Italo Calvino, en *El castillo de los destinos cruzados* (1973), usa las cartas del tarot —menores incluidos— como piezas para combinar relatos: una figura de corte o un número pueden volverse personaje, objeto o giro de la historia."
+    ],
+    "pictorialContexts": [
+      "En el mazo de Pamela Colman Smith (1909) las figuras de corte aparecen en paisajes propios de su palo: el agua para las copas, el viento y las nubes para las espadas, el jardín y el campo para los oros, el desierto para los bastos.",
+      "En el tarot de Marsella los oros (deniers) son discos ornamentados, con una flor en el centro, repartidos entre tallos y hojas."
+    ],
+    "historicalContexts": [
+      "Las monedas de los naipes mamelucos pasaron a Italia como denari y a España como oros; Waite las convirtió en pentáculos, discos con una estrella de cinco puntas grabada, y advierte que en los mazos antiguos este palo representaba el dinero.",
+      "Los naipes mamelucos tenían tres figuras por palo; en Italia se fijaron el rey, el caballo y la sota, y el tarot añadió la reina, de modo que cada palo tiene cuatro. La baraja española conserva las tres antiguas: sota, caballo y rey.",
+      "En la tradición ocultista de fines del siglo XIX, a la que pertenecían Waite y Smith, los oros se asociaron a la tierra."
+    ],
+    "socialContexts": [
+      "La moneda alude al comercio y a la banca de las ciudades italianas donde se difundieron los naipes; el denaro era la moneda corriente de la Italia medieval."
+    ],
+    "longDescription": "Una reina, sentada en un trono de piedra labrado, sostiene en el regazo un pentáculo que contempla. La rodea un jardín frondoso con rosas en arco, y a sus pies asoma un conejo. Waite le atribuye grandeza de alma y una seriedad inteligente: contempla su símbolo y quizá ve en él mundos enteros. En el mazo de Waite y Smith, los oros reúnen las escenas del oficio, la casa, la riqueza y la pobreza.",
+    "academicSummary": "Reina que contempla el oro en su regazo, en un jardín fértil: cuidado y abundancia.",
+    "narrativeHooks": [
+      "La reina de oros sostiene la abundancia en el regazo como a una cosecha",
+      "En su jardín la fertilidad se cuida antes de mostrarse"
+    ],
+    "sourceSegments": [
+      "waite_1911:pictorial_key",
+      "capa_palo:pentacles",
+      "capa_tipo:figura"
+    ]
+  },
+  {
+    "cardId": "queen_of_wands",
+    "canonicalName": "Reina de Bastos",
+    "alternativeNames": [
+      "Queen of Wands",
+      "Reine de Bâton",
+      "Regina di Bastoni"
+    ],
+    "symbolicKeywords": [
+      "reina",
+      "vitalidad",
+      "girasol",
+      "fuego",
+      "presencia"
+    ],
+    "visualMotifs": [
+      "reina en un trono decorado con leones",
+      "basto con hojas en una mano y girasol en la otra",
+      "gato negro a sus pies"
+    ],
+    "literaryContexts": [
+      "Italo Calvino, en *El castillo de los destinos cruzados* (1973), usa las cartas del tarot —menores incluidos— como piezas para combinar relatos: una figura de corte o un número pueden volverse personaje, objeto o giro de la historia."
+    ],
+    "pictorialContexts": [
+      "En el mazo de Pamela Colman Smith (1909) las figuras de corte aparecen en paisajes propios de su palo: el agua para las copas, el viento y las nubes para las espadas, el jardín y el campo para los oros, el desierto para los bastos.",
+      "En el tarot de Marsella los bastos numerados se cruzan en haces entrelazados; en los números impares, un basto vertical ocupa el centro."
+    ],
+    "historicalContexts": [
+      "Los palos de polo de los naipes mamelucos, juego desconocido en la Europa de la época, se transformaron en bastones y garrotes: bastoni en Italia, bastos en España.",
+      "Los naipes mamelucos tenían tres figuras por palo; en Italia se fijaron el rey, el caballo y la sota, y el tarot añadió la reina, de modo que cada palo tiene cuatro. La baraja española conserva las tres antiguas: sota, caballo y rey.",
+      "En la tradición ocultista de fines del siglo XIX, a la que pertenecían Waite y Smith, los bastos se asociaron al fuego; Waite insiste en que siempre tienen hojas porque es un palo de vida y de animación."
+    ],
+    "socialContexts": [
+      "El basto es el instrumento del campo, del pastor y del caminante, y también la maza tosca: en la baraja quedó como el palo más rústico."
+    ],
+    "longDescription": "Una reina sentada de frente en un trono decorado con leones sostiene un basto con hojas en una mano y un girasol en la otra; a sus pies hay un gato negro. Waite recuerda que en todo este palo los bastos tienen hojas porque es un palo de vida y animación, y que la personalidad de la reina corresponde a la del rey, aunque es más magnética. En el mazo de Waite y Smith, los bastos ponen en escena el impulso, el viaje, la rivalidad y la carga.",
+    "academicSummary": "Reina con girasol, leones y gato negro: la vitalidad del fuego hecha presencia.",
+    "narrativeHooks": [
+      "El girasol en su mano sigue al sol como la corte sigue a su reina",
+      "El gato negro a sus pies guarda la sombra del fuego"
+    ],
+    "sourceSegments": [
+      "waite_1911:pictorial_key",
+      "capa_palo:wands",
+      "capa_tipo:figura"
+    ]
+  },
+  {
+    "cardId": "king_of_cups",
+    "canonicalName": "Rey de Copas",
+    "alternativeNames": [
+      "King of Cups",
+      "Roi de Coupe",
+      "Re di Coppe"
+    ],
+    "symbolicKeywords": [
+      "rey",
+      "agua",
+      "serenidad",
+      "dominio",
+      "autoridad"
+    ],
+    "visualMotifs": [
+      "rey en un trono que flota sobre el mar",
+      "copa en la mano derecha y cetro corto en la izquierda",
+      "barco a un lado y delfín que salta al otro"
+    ],
+    "literaryContexts": [
+      "Italo Calvino, en *El castillo de los destinos cruzados* (1973), usa las cartas del tarot —menores incluidos— como piezas para combinar relatos: una figura de corte o un número pueden volverse personaje, objeto o giro de la historia."
+    ],
+    "pictorialContexts": [
+      "En el mazo de Pamela Colman Smith (1909) las figuras de corte aparecen en paisajes propios de su palo: el agua para las copas, el viento y las nubes para las espadas, el jardín y el campo para los oros, el desierto para los bastos.",
+      "En el tarot de Marsella las copas numeradas no tienen escena: se apilan en columnas simétricas entre follaje."
+    ],
+    "historicalContexts": [
+      "La copa ya era uno de los cuatro palos de los naipes mamelucos, de los que se conserva un mazo en el palacio de Topkapi; en los palos latinos de Italia y España se mantuvo casi intacta: coppe, copas.",
+      "Los naipes mamelucos tenían tres figuras por palo; en Italia se fijaron el rey, el caballo y la sota, y el tarot añadió la reina, de modo que cada palo tiene cuatro. La baraja española conserva las tres antiguas: sota, caballo y rey.",
+      "En la tradición ocultista de fines del siglo XIX, a la que pertenecían Waite y Smith, las copas se asociaron al agua; Waite lo recuerda a propósito del rey del palo, en cuyas figuras el agua aparece siempre."
+    ],
+    "socialContexts": [
+      "La copa remite al banquete y a la liturgia: el vaso de la mesa cortesana y el cáliz del altar compartían forma y prestigio en la Europa medieval."
+    ],
+    "longDescription": "Un rey sostiene un cetro corto en la mano izquierda y una gran copa en la derecha; su trono está asentado sobre el mar. A un lado navega un barco y al otro salta un delfín. Waite recuerda que el signo de la copa remite al agua, presente en todas las cartas de corte de este palo. Es la imagen de una autoridad serena en medio de un elemento que no se queda quieto. En el mazo de Waite y Smith, las copas ponen en escena vínculos, fiestas, duelos e imaginación.",
+    "academicSummary": "Rey sereno sobre un trono en el mar, entre un barco y un delfín: el dominio del agua.",
+    "narrativeHooks": [
+      "El rey de copas reina sobre aguas que no se quedan quietas",
+      "Toda autoridad sobre el mar es un equilibrio entre el barco y el delfín"
+    ],
+    "sourceSegments": [
+      "waite_1911:pictorial_key",
+      "capa_palo:cups",
+      "capa_tipo:figura"
+    ]
+  },
+  {
+    "cardId": "king_of_swords",
+    "canonicalName": "Rey de Espadas",
+    "alternativeNames": [
+      "King of Swords",
+      "Roi d'Épée",
+      "Re di Spade"
+    ],
+    "symbolicKeywords": [
+      "juicio",
+      "ley",
+      "autoridad",
+      "sentencia",
+      "trono"
+    ],
+    "visualMotifs": [
+      "rey sentado de frente con la espada desenvainada",
+      "trono decorado con mariposas y lunas crecientes",
+      "árboles bajos y cielo con nubes"
+    ],
+    "literaryContexts": [
+      "El romance caballeresco, de los ciclos artúricos a las novelas de caballerías, es el gran archivo literario de la espada como signo de rango y de prueba.",
+      "Italo Calvino, en *El castillo de los destinos cruzados* (1973), usa las cartas del tarot —menores incluidos— como piezas para combinar relatos: una figura de corte o un número pueden volverse personaje, objeto o giro de la historia."
+    ],
+    "pictorialContexts": [
+      "En el mazo de Pamela Colman Smith (1909) las figuras de corte aparecen en paisajes propios de su palo: el agua para las copas, el viento y las nubes para las espadas, el jardín y el campo para los oros, el desierto para los bastos.",
+      "En el tarot de Marsella las espadas numeradas se dibujan como hojas curvas que forman un óvalo entrelazado; en los números impares, una espada recta ocupa el centro."
+    ],
+    "historicalContexts": [
+      "Las espadas proceden de los naipes mamelucos, donde eran hojas curvas; en Italia se dibujaron como largas hojas curvas que se entrecruzan y en España como espadas rectas.",
+      "Los naipes mamelucos tenían tres figuras por palo; en Italia se fijaron el rey, el caballo y la sota, y el tarot añadió la reina, de modo que cada palo tiene cuatro. La baraja española conserva las tres antiguas: sota, caballo y rey.",
+      "En la tradición ocultista de fines del siglo XIX, a la que pertenecían Waite y Smith, las espadas se asociaron al aire."
+    ],
+    "socialContexts": [
+      "La espada era el arma y el signo de la nobleza caballeresca: ceñirla en la ceremonia de investidura marcaba el ingreso en el estamento guerrero."
+    ],
+    "longDescription": "Un rey está sentado de frente, en actitud de juicio, con la espada desenvainada e inclinada levemente. El respaldo alto de su trono está decorado con mariposas y lunas crecientes. Waite recuerda que evoca la figura de la Justicia de los arcanos mayores, aunque representa más bien el poder de vida y muerte propio de su cargo. En el mazo de Waite y Smith, las espadas concentran las escenas de conflicto, juicio, duelo y decisión.",
+    "academicSummary": "Rey en juicio con la espada desnuda, eco de la Justicia: el poder de sentenciar.",
+    "narrativeHooks": [
+      "El rey de espadas sentencia desde el trono",
+      "La ley tiene filo y el rey lo sostiene sin vacilar"
+    ],
+    "sourceSegments": [
+      "waite_1911:pictorial_key",
+      "capa_palo:swords",
+      "capa_tipo:figura"
+    ]
+  },
+  {
+    "cardId": "king_of_pentacles",
+    "canonicalName": "Rey de Oros",
+    "alternativeNames": [
+      "King of Pentacles",
+      "Roi de Denier",
+      "Re di Denari"
+    ],
+    "symbolicKeywords": [
+      "prosperidad",
+      "tierra",
+      "trono",
+      "vid",
+      "abundancia"
+    ],
+    "visualMotifs": [
+      "rey en un trono decorado con cabezas de toro",
+      "manto bordado con racimos de uvas y hojas de vid",
+      "castillo al fondo"
+    ],
+    "literaryContexts": [
+      "Italo Calvino, en *El castillo de los destinos cruzados* (1973), usa las cartas del tarot —menores incluidos— como piezas para combinar relatos: una figura de corte o un número pueden volverse personaje, objeto o giro de la historia."
+    ],
+    "pictorialContexts": [
+      "En el mazo de Pamela Colman Smith (1909) las figuras de corte aparecen en paisajes propios de su palo: el agua para las copas, el viento y las nubes para las espadas, el jardín y el campo para los oros, el desierto para los bastos.",
+      "En el tarot de Marsella los oros (deniers) son discos ornamentados, con una flor en el centro, repartidos entre tallos y hojas."
+    ],
+    "historicalContexts": [
+      "Las monedas de los naipes mamelucos pasaron a Italia como denari y a España como oros; Waite las convirtió en pentáculos, discos con una estrella de cinco puntas grabada, y advierte que en los mazos antiguos este palo representaba el dinero.",
+      "Los naipes mamelucos tenían tres figuras por palo; en Italia se fijaron el rey, el caballo y la sota, y el tarot añadió la reina, de modo que cada palo tiene cuatro. La baraja española conserva las tres antiguas: sota, caballo y rey.",
+      "En la tradición ocultista de fines del siglo XIX, a la que pertenecían Waite y Smith, los oros se asociaron a la tierra."
+    ],
+    "socialContexts": [
+      "La moneda alude al comercio y a la banca de las ciudades italianas donde se difundieron los naipes; el denaro era la moneda corriente de la Italia medieval."
+    ],
+    "longDescription": "Un rey de rostro oscuro está sentado en un trono adornado con cabezas de toro, que Waite señala como símbolo recurrente. Su manto está bordado con racimos de uvas y hojas de vid, que casi lo funden con el jardín, y detrás se levanta un castillo. Sostiene un cetro y un pentáculo apoyado sobre la rodilla. En el mazo de Waite y Smith, los oros reúnen las escenas del oficio, la casa, la riqueza y la pobreza.",
+    "academicSummary": "Rey entre vides y cabezas de toro: la riqueza de la tierra ya consolidada.",
+    "narrativeHooks": [
+      "El rey de oros viste la cosecha como un manto",
+      "Su trono de toros afirma el poder de lo que crece despacio"
+    ],
+    "sourceSegments": [
+      "waite_1911:pictorial_key",
+      "capa_palo:pentacles",
+      "capa_tipo:figura"
+    ]
+  },
+  {
+    "cardId": "king_of_wands",
+    "canonicalName": "Rey de Bastos",
+    "alternativeNames": [
+      "King of Wands",
+      "Roi de Bâton",
+      "Re di Bastoni"
+    ],
+    "symbolicKeywords": [
+      "rey",
+      "fuego",
+      "autoridad",
+      "nobleza",
+      "impulso"
+    ],
+    "visualMotifs": [
+      "rey sentado con un basto florido",
+      "leones y salamandras en el respaldo del trono",
+      "salamandra viva a sus pies"
+    ],
+    "literaryContexts": [
+      "Italo Calvino, en *El castillo de los destinos cruzados* (1973), usa las cartas del tarot —menores incluidos— como piezas para combinar relatos: una figura de corte o un número pueden volverse personaje, objeto o giro de la historia."
+    ],
+    "pictorialContexts": [
+      "En el mazo de Pamela Colman Smith (1909) las figuras de corte aparecen en paisajes propios de su palo: el agua para las copas, el viento y las nubes para las espadas, el jardín y el campo para los oros, el desierto para los bastos.",
+      "En el tarot de Marsella los bastos numerados se cruzan en haces entrelazados; en los números impares, un basto vertical ocupa el centro."
+    ],
+    "historicalContexts": [
+      "Los palos de polo de los naipes mamelucos, juego desconocido en la Europa de la época, se transformaron en bastones y garrotes: bastoni en Italia, bastos en España.",
+      "Los naipes mamelucos tenían tres figuras por palo; en Italia se fijaron el rey, el caballo y la sota, y el tarot añadió la reina, de modo que cada palo tiene cuatro. La baraja española conserva las tres antiguas: sota, caballo y rey.",
+      "En la tradición ocultista de fines del siglo XIX, a la que pertenecían Waite y Smith, los bastos se asociaron al fuego; Waite insiste en que siempre tienen hojas porque es un palo de vida y de animación."
+    ],
+    "socialContexts": [
+      "El basto es el instrumento del campo, del pastor y del caminante, y también la maza tosca: en la baraja quedó como el palo más rústico."
+    ],
+    "longDescription": "Un rey alza un basto florido y lleva, como sus correspondientes de los otros palos, un gorro de dignidad bajo la corona. El león, emblema con el que Waite lo vincula, está pintado en el respaldo de su trono junto con salamandras, y una salamandra viva asoma a sus pies. Waite describe su naturaleza como ardiente, ágil, animada y noble. En el mazo de Waite y Smith, los bastos ponen en escena el impulso, el viaje, la rivalidad y la carga.",
+    "academicSummary": "Rey con basto florido y emblemas de león y salamandra: el fuego hecho autoridad.",
+    "narrativeHooks": [
+      "Su gobierno arde como un fuego que no se apaga",
+      "El león de su trono y la salamandra a sus pies sostienen la misma corona"
+    ],
+    "sourceSegments": [
+      "waite_1911:pictorial_key",
+      "capa_palo:wands",
+      "capa_tipo:figura"
+    ]
+  }
+]

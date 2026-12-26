@@ -58,7 +58,7 @@
     "cardId": "the_high_priestess",
     "canonicalName": "La Sacerdotisa",
     "alternativeNames": ["The High Priestess", "La Papesse", "La Papisa"],
-    "symbolicKeywords": ["saber_oculto", "velo", "libro", "margen", "revelacion"],
+    "symbolicKeywords": ["saber oculto", "velo", "libro", "margen", "revelación"],
     "visualMotifs": ["mujer entronizada con libro abierto", "tiara papal", "velo entre columnas"],
     "literaryContexts": [
       "La leyenda medieval de la papisa Juana —la mujer que habría ocupado el trono de Pedro disfrazada de hombre— alimentó crónicas, sátiras y, siglos después, novelas y dramas sobre el saber femenino prohibido."
@@ -84,7 +84,7 @@
     "cardId": "the_empress",
     "canonicalName": "La Emperatriz",
     "alternativeNames": ["The Empress", "L'Impératrice"],
-    "symbolicKeywords": ["soberania", "fecundidad", "abundancia", "orden"],
+    "symbolicKeywords": ["soberanía", "fecundidad", "abundancia", "orden"],
     "visualMotifs": ["mujer coronada en trono", "escudo con águila", "cetro con orbe", "campo fértil"],
     "literaryContexts": [
       "La soberana fecunda enlaza con la tradición de la Natura genetrix medieval: la naturaleza como señora legisladora y madre, del 'De planctu Naturae' de Alain de Lille en adelante."
@@ -136,7 +136,7 @@
     "cardId": "the_hierophant",
     "canonicalName": "El Papa",
     "alternativeNames": ["The Hierophant", "Le Pape", "El Sumo Sacerdote"],
-    "symbolicKeywords": ["tradicion", "ley", "mediacion", "transmision"],
+    "symbolicKeywords": ["tradición", "ley", "mediación", "transmisión"],
     "visualMotifs": ["figura pontificia bendiciendo", "tiara de tres coronas", "llaves", "dos acólitos arrodillados"],
     "literaryContexts": [
       "La figura del pontífice como mediador y como blanco de sátira atraviesa de Dante (que puso papas en el infierno) a la literatura anticlerical moderna."
@@ -162,7 +162,7 @@
     "cardId": "the_lovers",
     "canonicalName": "Los Enamorados",
     "alternativeNames": ["The Lovers", "L'Amoureux", "Los Amantes"],
-    "symbolicKeywords": ["deseo", "eleccion", "encrucijada", "union"],
+    "symbolicKeywords": ["deseo", "elección", "encrucijada", "unión"],
     "visualMotifs": ["joven entre dos mujeres", "cupido que apunta", "pareja bajo un ángel", "jardín"],
     "literaryContexts": [
       "La carta de Marsella pinta la 'elección de Hércules' entre la Virtud y el Placer, tópico moral que la literatura humanista repitió de Jenofonte a los emblemas del Barroco."
@@ -188,7 +188,7 @@
     "cardId": "the_chariot",
     "canonicalName": "El Carro",
     "alternativeNames": ["The Chariot", "Le Chariot"],
-    "symbolicKeywords": ["triunfo", "voluntad", "transito", "poder"],
+    "symbolicKeywords": ["triunfo", "voluntad", "tránsito", "poder"],
     "visualMotifs": ["auriga coronado bajo dosel", "dos caballos o esfinges en direcciones opuestas", "carro triunfal"],
     "literaryContexts": [
       "Los 'Trionfi' de Petrarca —desfiles alegóricos del Amor, la Castidad, la Muerte, la Fama, el Tiempo y la Eternidad— dieron nombre y gramática visual al propio juego del tarot: cada triunfo vence al anterior como los carros de un desfile."
@@ -240,7 +240,7 @@
     "cardId": "the_hermit",
     "canonicalName": "El Ermitaño",
     "alternativeNames": ["The Hermit", "L'Hermite", "El Eremita"],
-    "symbolicKeywords": ["tiempo", "retiro", "saber_oculto", "peregrinacion", "vejez"],
+    "symbolicKeywords": ["tiempo", "retiro", "saber oculto", "peregrinación", "vejez"],
     "visualMotifs": ["anciano encapuchado con linterna", "bastón de peregrino", "reloj de arena en los mazos antiguos"],
     "literaryContexts": [
       "Detrás del anciano de la lámpara está Diógenes buscando un hombre a plena luz, y toda la literatura eremítica del desierto: el retiro como forma superior de conocimiento."
@@ -266,7 +266,7 @@
     "cardId": "wheel_of_fortune",
     "canonicalName": "La Rueda de la Fortuna",
     "alternativeNames": ["Wheel of Fortune", "La Roue de Fortune"],
-    "symbolicKeywords": ["ciclo", "fortuna", "caida", "ascenso", "tiempo"],
+    "symbolicKeywords": ["ciclo", "fortuna", "caída", "ascenso", "tiempo"],
     "visualMotifs": ["rueda con criaturas que suben y caen", "figura coronada en la cúspide", "manivela"],
     "literaryContexts": [
       "La rota Fortunae viene de la 'Consolación de la filosofía' de Boecio (s. VI) y culmina en el códice de los Carmina Burana, cuya miniatura inicial —regnabo, regno, regnavi, sum sine regno— es casi el dibujo de la carta."
@@ -318,7 +318,7 @@
     "cardId": "the_hanged_man",
     "canonicalName": "El Colgado",
     "alternativeNames": ["The Hanged Man", "Le Pendu", "El Ahorcado"],
-    "symbolicKeywords": ["suspension", "sacrificio", "inversion", "margen", "traicion"],
+    "symbolicKeywords": ["suspensión", "sacrificio", "inversión", "margen", "traición"],
     "visualMotifs": ["figura suspendida por un pie", "pierna cruzada en cuatro", "rostro sereno invertido", "monedas que caen"],
     "literaryContexts": [
       "En 'La tierra baldía' de T. S. Eliot, Madame Sosostris no encuentra al Colgado en su baraja ('I do not find / The Hanged Man'): la ausencia de la carta del sacrificio diagnostica un mundo sin redención."
@@ -344,7 +344,7 @@
     "cardId": "death",
     "canonicalName": "La Muerte",
     "alternativeNames": ["Death", "La Mort", "El Arcano Sin Nombre"],
-    "symbolicKeywords": ["muerte", "transformacion", "ciclo", "siega", "igualdad"],
+    "symbolicKeywords": ["muerte", "transformación", "ciclo", "siega", "igualdad"],
     "visualMotifs": ["esqueleto con guadaña", "cabezas y manos brotando del campo", "caballo blanco en Waite"],
     "literaryContexts": [
       "La danza macabra —ese cortejo donde la Muerte saca a bailar a papa, emperador y campesino por igual— es el gran texto visual y poético detrás de la carta."
@@ -370,7 +370,7 @@
     "cardId": "temperance",
     "canonicalName": "La Templanza",
     "alternativeNames": ["Temperance", "Tempérance"],
-    "symbolicKeywords": ["medida", "mezcla", "transito", "equilibrio", "alquimia"],
+    "symbolicKeywords": ["medida", "mezcla", "tránsito", "equilibrio", "alquimia"],
     "visualMotifs": ["figura alada vertiendo agua entre dos vasijas", "un pie en el agua y otro en tierra", "iris en flor"],
     "literaryContexts": [
       "Templar era mezclar: el agua en el vino, los humores del cuerpo, las cuerdas del instrumento. La literatura médica y musical antigua vive de esa palabra."
@@ -422,7 +422,7 @@
     "cardId": "the_tower",
     "canonicalName": "La Torre",
     "alternativeNames": ["The Tower", "La Maison Dieu", "La Casa de Dios"],
-    "symbolicKeywords": ["caida", "fractura", "rayo", "ruina", "orgullo"],
+    "symbolicKeywords": ["caída", "fractura", "rayo", "ruina", "orgullo"],
     "visualMotifs": ["torre almenada golpeada por fuego celeste", "corona desprendida", "dos figuras cayendo"],
     "literaryContexts": [
       "Babel es su texto matriz: la torre que el cielo interrumpe por exceso de proyecto. Toda la literatura de la hybris —de los profetas a la ciencia ficción de catástrofes— resuena en la carta."
@@ -448,7 +448,7 @@
     "cardId": "the_star",
     "canonicalName": "La Estrella",
     "alternativeNames": ["The Star", "L'Étoile"],
-    "symbolicKeywords": ["esperanza", "renovacion", "agua", "desnudez", "promesa"],
+    "symbolicKeywords": ["esperanza", "renovación", "agua", "desnudez", "promesa"],
     "visualMotifs": ["mujer desnuda arrodillada junto al agua", "dos cántaros vertidos", "estrella de ocho puntas", "ave en el árbol"],
     "literaryContexts": [
       "André Breton tituló 'Arcane 17' (1944) su libro de guerra y renacimiento: escrito frente al desastre europeo, toma esta carta como cifra de la esperanza que renace y de lo femenino como principio reparador."
@@ -474,7 +474,7 @@
     "cardId": "the_moon",
     "canonicalName": "La Luna",
     "alternativeNames": ["The Moon", "La Lune"],
-    "symbolicKeywords": ["noche", "incertidumbre", "sombra", "umbral", "sueno"],
+    "symbolicKeywords": ["noche", "incertidumbre", "sombra", "umbral", "sueño"],
     "visualMotifs": ["luna con rostro que gotea rocío", "camino entre dos torres", "dos perros o lobos aullando", "cangrejo en el agua"],
     "literaryContexts": [
       "La luna gobierna el vocabulario de la locura (lunático) y del sueño; la literatura romántica y simbolista hizo de sus paisajes nocturnos el territorio de lo que la razón no administra."
@@ -500,7 +500,7 @@
     "cardId": "the_sun",
     "canonicalName": "El Sol",
     "alternativeNames": ["The Sun", "Le Soleil"],
-    "symbolicKeywords": ["luz", "plenitud", "union", "infancia", "claridad"],
+    "symbolicKeywords": ["luz", "plenitud", "unión", "infancia", "claridad"],
     "visualMotifs": ["sol frontal radiante con rostro", "dos niños o gemelos ante un muro", "gotas de luz"],
     "literaryContexts": [
       "El sol como fuente de verdad y medida atraviesa de Platón al 'Cántico de las criaturas' de Francisco de Asís ('hermano sol'); los gemelos evocan las parejas solares del mito, de Cástor y Pólux en adelante."
@@ -526,7 +526,7 @@
     "cardId": "judgement",
     "canonicalName": "El Juicio",
     "alternativeNames": ["Judgement", "Le Jugement", "El Ángel"],
-    "symbolicKeywords": ["despertar", "llamada", "juicio", "resurreccion", "revelacion"],
+    "symbolicKeywords": ["despertar", "llamada", "juicio", "resurrección", "revelación"],
     "visualMotifs": ["ángel entre nubes con trompeta", "sepulcros abiertos", "figuras que se alzan", "estandarte con cruz"],
     "literaryContexts": [
       "El 'Dies irae' y toda la himnodia del juicio final laten en la carta; la literatura moderna laicizó la trompeta como metáfora de todo despertar histórico o personal."
@@ -552,7 +552,7 @@
     "cardId": "the_world",
     "canonicalName": "El Mundo",
     "alternativeNames": ["The World", "Le Monde"],
-    "symbolicKeywords": ["totalidad", "culminacion", "danza", "ciclo", "union"],
+    "symbolicKeywords": ["totalidad", "culminación", "danza", "ciclo", "unión"],
     "visualMotifs": ["figura danzante en mandorla vegetal", "tetramorfos en las esquinas", "velo al vuelo"],
     "literaryContexts": [
       "La figura que danza dentro del óvalo del cosmos hereda el anima mundi de la tradición platónica y medieval: el alma que anima y enlaza la totalidad de lo creado."

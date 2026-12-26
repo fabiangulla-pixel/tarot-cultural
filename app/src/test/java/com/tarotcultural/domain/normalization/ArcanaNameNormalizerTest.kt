@@ -68,4 +68,18 @@ class ArcanaNameNormalizerTest {
         assertTrue("the_tower" in mentions)
         assertTrue("the_star" in mentions)
     }
+
+    @Test
+    fun `rotulo de menor sin el of diminuto del mazo Waite-Smith`() {
+        // ML Kit lee «QUEEN of CUPS.» como «QUEEN CUPS.»: el «of» es muy pequeño.
+        assertEquals("queen_of_cups", ArcanaNameNormalizer.normalizeFuzzy("QUEEN CUPS.")?.cardId)
+        assertEquals("ace_of_wands", ArcanaNameNormalizer.normalizeFuzzy("ACE WANDS")?.cardId)
+        assertEquals("king_of_swords", ArcanaNameNormalizer.normalizeFuzzy("KING & SWORDS")?.cardId)
+    }
+
+    @Test
+    fun `las formas sin conector no cuentan como mencion en el habla`() {
+        val mentions = ArcanaNameNormalizer.findMentions("Pedimos dos copas de vino y luego tres copas más")
+        assertTrue(mentions.isEmpty())
+    }
 }

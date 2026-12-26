@@ -3,9 +3,13 @@ package com.tarotcultural.ui
 import android.os.Bundle
 import androidx.activity.ComponentActivity
 import androidx.activity.compose.setContent
+import androidx.activity.enableEdgeToEdge
+import androidx.compose.foundation.layout.fillMaxSize
+import androidx.compose.foundation.layout.safeDrawingPadding
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.Surface
 import androidx.compose.runtime.Composable
+import androidx.compose.ui.Modifier
 import androidx.lifecycle.viewmodel.compose.viewModel
 import androidx.navigation.NavHostController
 import androidx.navigation.compose.NavHost
@@ -32,10 +36,13 @@ object Routes {
 class MainActivity : ComponentActivity() {
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
+        // Desde Android 15 (targetSdk 35) la app dibuja bajo las barras del sistema:
+        // el contenido se retira de ellas con safeDrawingPadding en el NavHost.
+        enableEdgeToEdge()
         val container = (application as TarotApp).container
         setContent {
             MaterialTheme {
-                Surface {
+                Surface(modifier = Modifier.fillMaxSize()) {
                     TarotNavHost(container)
                 }
             }
@@ -52,7 +59,11 @@ fun TarotNavHost(container: AppContainer) {
         factory = ReadingViewModel.factory(container)
     )
 
-    NavHost(navController = navController, startDestination = Routes.SCAN) {
+    NavHost(
+        navController = navController,
+        startDestination = Routes.SCAN,
+        modifier = Modifier.safeDrawingPadding()
+    ) {
         composable(Routes.SCAN) {
             ScanScreen(
                 viewModel = readingViewModel,

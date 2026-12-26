@@ -67,11 +67,12 @@ dependencies {
     implementation("androidx.room:room-ktx:2.6.1")
     ksp("androidx.room:room-compiler:2.6.1")
 
-    // CameraX (captura)
-    implementation("androidx.camera:camera-core:1.3.4")
-    implementation("androidx.camera:camera-camera2:1.3.4")
-    implementation("androidx.camera:camera-lifecycle:1.3.4")
-    implementation("androidx.camera:camera-view:1.3.4")
+    // CameraX (captura). 1.5+: las anteriores fallan al abrir la cámara en Android 16+
+    // (perfil de rango dinámico 8192 desconocido); la 1.3 incluso cierra la app.
+    implementation("androidx.camera:camera-core:1.5.3")
+    implementation("androidx.camera:camera-camera2:1.5.3")
+    implementation("androidx.camera:camera-lifecycle:1.5.3")
+    implementation("androidx.camera:camera-view:1.5.3")
 
     // ML Kit Text Recognition ON-DEVICE (motor OCR del MVP; sin red)
     implementation("com.google.mlkit:text-recognition:16.0.1")

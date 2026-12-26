@@ -121,4 +121,34 @@ class NarrativeEngineTest {
         assertTrue("umbral" in themes)     // en el catálogo y en "camino" del hook
         assertTrue("transito" in themes)   // del catálogo canónico del Loco
     }
+
+    @Test
+    fun `los menores reciben articulo y los nombres se enumeran con y`() {
+        val queen = ficha("queen_of_cups", "Reina de Copas", listOf("copa"), emptyList())
+        val ace = ficha("ace_of_swords", "As de Espadas", listOf("espada"), emptyList())
+        assertEquals("La Reina de Copas", engine.withArticle("Reina de Copas"))
+        assertEquals("El As de Espadas", engine.withArticle("As de Espadas"))
+        assertEquals("La Torre", engine.withArticle("La Torre"))
+        assertEquals("La Torre y la Reina de Copas", engine.joinNames(listOf(tower, queen)))
+        assertEquals(
+            "El Loco, la Torre y el As de Espadas",
+            engine.joinNames(listOf(fool, tower, ace))
+        )
+        assertEquals(
+            "El Loco, la Torre, la Reina de Copas y otra carta",
+            engine.joinNames(listOf(fool, tower, queen, ace), limit = 3)
+        )
+    }
+
+    @Test
+    fun `la narrativa con un menor no deja nombres pegados por coma`() {
+        val queen = ficha(
+            "queen_of_cups", "Reina de Copas", listOf("vision", "misterio"),
+            listOf("La copa cerrada guarda su misterio")
+        )
+        val reading = engine.buildNarrative(listOf(tower, queen))
+        assertTrue(reading.title.startsWith("La Torre y la Reina de Copas"))
+        assertFalse(reading.fullNarrative.contains("Torre, Reina"))
+        assertTrue(reading.fullNarrative.contains("La Reina de Copas responde"))
+    }
 }

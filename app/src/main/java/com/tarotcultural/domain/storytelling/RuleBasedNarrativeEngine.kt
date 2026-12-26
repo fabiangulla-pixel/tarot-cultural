@@ -1,6 +1,6 @@
 package com.tarotcultural.domain.storytelling
 
-import com.tarotcultural.domain.model.CanonicalArcana
+import com.tarotcultural.domain.model.TarotCatalog
 import com.tarotcultural.domain.model.MajorArcanaKnowledge
 import com.tarotcultural.domain.model.TarotNarrative
 import com.tarotcultural.domain.normalization.ArcanaNameNormalizer
@@ -24,7 +24,7 @@ class RuleBasedNarrativeEngine : TarotNarrativeEngine {
     override fun buildNarrative(cards: List<MajorArcanaKnowledge>): TarotNarrative {
         require(cards.size >= 2) { "La narrativa relacional requiere al menos 2 cartas" }
 
-        val ordered = cards.sortedBy { CanonicalArcana.byId(it.cardId)?.number ?: Int.MAX_VALUE }
+        val ordered = cards.sortedBy { TarotCatalog.byId(it.cardId)?.number ?: Int.MAX_VALUE }
         val themesByCard = ordered.associate { it.cardId to themesFor(it) }
 
         val shared = sharedThemes(themesByCard)
@@ -46,7 +46,7 @@ class RuleBasedNarrativeEngine : TarotNarrativeEngine {
 
     /** Temas de una carta: los del catálogo canónico más los detectados en su ficha. */
     internal fun themesFor(card: MajorArcanaKnowledge): Set<String> {
-        val catalogThemes = CanonicalArcana.byId(card.cardId)?.culturalThemes.orEmpty()
+        val catalogThemes = TarotCatalog.byId(card.cardId)?.culturalThemes.orEmpty()
         val fichaText = (card.symbolicKeywords + card.narrativeHooks + card.visualMotifs)
             .joinToString(" ")
         return (catalogThemes + detectThemes(fichaText)).toSet()
@@ -110,7 +110,7 @@ class RuleBasedNarrativeEngine : TarotNarrativeEngine {
             shared.isNotEmpty() -> "bajo el signo de ${ThemeLexicon.readable(shared.first())}"
             else -> "en diálogo"
         }
-        return cards.joinToString(", ") { it.canonicalName } + ": " + axis
+        return joinNames(cards) + ": " + axis
     }
 
     private fun buildSummary(
@@ -118,7 +118,7 @@ class RuleBasedNarrativeEngine : TarotNarrativeEngine {
         shared: List<String>,
         contrasts: List<Pair<String, String>>
     ): String {
-        val names = cards.joinToString(", ", limit = 3) { it.canonicalName }
+        val names = joinNames(cards, limit = 3)
         return when {
             contrasts.isNotEmpty() -> {
                 val (a, b) = contrasts.first()
@@ -142,12 +142,12 @@ class RuleBasedNarrativeEngine : TarotNarrativeEngine {
         // Párrafo 1: apertura con la primera carta y su gancho documentado.
         val first = cards.first()
         val opening = buildString {
-            append(cards.joinToString(", ") { it.canonicalName })
+            append(joinNames(cards))
             append(
                 if (cards.size == 2) " se encuentran en esta lectura como dos figuras de un mismo relato cultural. "
                 else " componen una secuencia que la tradición de los triunfos permite leer como un recorrido. "
             )
-            append("${first.canonicalName} abre la escena")
+            append("${withArticle(first.canonicalName)} abre la escena")
             firstHook(first)?.let { append(": ").append(lowercaseFirst(it)) } ?: append(".")
         }
         paragraphs += opening
@@ -155,7 +155,7 @@ class RuleBasedNarrativeEngine : TarotNarrativeEngine {
         // Párrafo 2: desarrollo con las cartas intermedias/última y las tensiones.
         val development = buildString {
             for (card in cards.drop(1)) {
-                append("${card.canonicalName} responde")
+                append("${withArticle(card.canonicalName)} responde")
                 firstHook(card)?.let { append(": ").append(lowercaseFirst(it)) } ?: append(".")
                 append(" ")
             }
@@ -172,7 +172,7 @@ class RuleBasedNarrativeEngine : TarotNarrativeEngine {
 
         // Párrafo 3: cierre con la convergencia documentada.
         if (shared.isNotEmpty()) {
-            val sharedReadable = shared.take(3).joinToString(", ") { ThemeLexicon.readable(it) }
+            val sharedReadable = joinList(shared.take(3).map { ThemeLexicon.readable(it) })
             paragraphs += "Leídas juntas, estas cartas no predicen: conversan. Comparten " +
                 sharedReadable + ", y en esa conversación el conjunto reorienta lo que cada " +
                 "imagen dice por separado hacia una historia común."
@@ -180,6 +180,40 @@ class RuleBasedNarrativeEngine : TarotNarrativeEngine {
 
         return paragraphs.take(3)
     }
+
+    /**
+     * Nombre con artículo para usar en una frase. Los mayores ya lo traen
+     * («La Torre»); los menores no («Reina de Copas» → «La Reina de Copas»).
+     */
+    internal fun withArticle(name: String): String = when {
+        ARTICLES.any { name.startsWith("$it ") } -> name
+        FEMININE_RANKS.any { name.startsWith("$it ") } -> "La $name"
+        else -> "El $name"
+    }
+
+    /** «La Torre», «La Torre y la Reina de Copas», «A, b y c y otras 2 cartas». */
+    internal fun joinNames(cards: List<MajorArcanaKnowledge>, limit: Int = Int.MAX_VALUE): String {
+        val names = cards.take(limit).mapIndexed { i, card ->
+            val n = withArticle(card.canonicalName)
+            if (i == 0) n else n.replaceFirstChar { it.lowercaseChar() }
+        }
+        val rest = cards.size - names.size
+        return when {
+            rest == 1 -> names.joinToString(", ") + " y otra carta"
+            rest > 1 -> names.joinToString(", ") + " y otras $rest cartas"
+            else -> joinList(names)
+        }
+    }
+
+    /** Enumeración en español: «a», «a y b», «a, b y c». */
+    internal fun joinList(items: List<String>): String = when (items.size) {
+        0 -> ""
+        1 -> items[0]
+        else -> items.dropLast(1).joinToString(", ") + " y " + items.last()
+    }
+
+    private val ARTICLES = listOf("El", "La", "Los", "Las")
+    private val FEMININE_RANKS = listOf("Sota", "Reina")
 
     private fun firstHook(card: MajorArcanaKnowledge): String? =
         card.narrativeHooks.firstOrNull()?.trim()?.trimEnd('.')?.plus(".")
