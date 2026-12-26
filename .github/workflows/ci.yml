@@ -1,5 +1,5 @@
 # CI remota: lo mismo que check.bat (scripts/check.py) en una máquina limpia.
-# El pipeline Python se prueba solo con la biblioteca estándar + ruff; las
+# Los tests del pipeline solo necesitan la biblioteca estándar + numpy; las
 # dependencias pesadas (Whisper, RAG) no hacen falta para los tests.
 name: CI
 
@@ -26,8 +26,8 @@ jobs:
 
       - uses: gradle/actions/setup-gradle@v4
 
-      - name: Instalar ruff
-        run: pip install "ruff==0.17.8"
+      - name: Instalar ruff y numpy (lo único que piden los tests)
+        run: pip install "ruff==0.17.8" numpy
 
       - name: Verificación completa
         run: python scripts/check.py
