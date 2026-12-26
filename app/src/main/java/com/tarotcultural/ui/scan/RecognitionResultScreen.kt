@@ -57,6 +57,7 @@ import com.tarotcultural.domain.model.TarotCatalog
 import com.tarotcultural.ui.ReadingViewModel
 import com.tarotcultural.ui.theme.Arcan
 import com.tarotcultural.ui.theme.CardEmblem
+import com.tarotcultural.ui.theme.reveal
 import com.tarotcultural.ui.theme.Eyebrow
 import com.tarotcultural.ui.theme.TopBar
 
@@ -111,8 +112,9 @@ fun RecognitionResultScreen(
             modifier = Modifier.weight(1f).padding(top = 16.dp),
             verticalArrangement = Arrangement.spacedBy(10.dp)
         ) {
-            itemsIndexed(cards) { index, card ->
+            itemsIndexed(cards, key = { i, c -> "$i:${c.cardId}" }) { index, card ->
                 RecognizedRow(
+                    modifier = Modifier.reveal(index, card.cardId).animateItem(),
                     cardId = card.cardId,
                     name = card.name,
                     confidence = card.confidence,
@@ -189,11 +191,12 @@ private fun RecognizedRow(
     name: String,
     confidence: Float,
     needsReview: Boolean,
-    onEdit: () -> Unit
+    onEdit: () -> Unit,
+    modifier: Modifier = Modifier
 ) {
     val shape = RoundedCornerShape(16.dp)
     Row(
-        modifier = Modifier.fillMaxWidth().padding(horizontal = 24.dp)
+        modifier = modifier.fillMaxWidth().padding(horizontal = 24.dp)
             .background(Arcan.InkRaised, shape)
             .border(1.dp, if (needsReview) Arcan.Alert.copy(alpha = 0.5f) else Arcan.Line, shape)
             .clickable(onClick = onEdit)

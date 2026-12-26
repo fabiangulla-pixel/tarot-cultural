@@ -1,5 +1,13 @@
 package com.tarotcultural.ui.scan
 
+import androidx.compose.animation.AnimatedVisibility
+import androidx.compose.animation.core.RepeatMode
+import androidx.compose.animation.core.animateFloat
+import androidx.compose.animation.core.infiniteRepeatable
+import androidx.compose.animation.core.rememberInfiniteTransition
+import androidx.compose.animation.core.tween
+import androidx.compose.animation.fadeIn
+import androidx.compose.animation.fadeOut
 import android.Manifest
 import android.content.pm.PackageManager
 import android.content.Context
@@ -80,6 +88,8 @@ import androidx.core.content.ContextCompat
 import androidx.lifecycle.compose.LocalLifecycleOwner
 import androidx.lifecycle.compose.collectAsStateWithLifecycle
 import com.tarotcultural.ui.theme.Arcan
+import com.tarotcultural.ui.theme.ArcanMotion
+import com.tarotcultural.ui.theme.rememberReducedMotion
 import com.tarotcultural.ui.theme.Eyebrow
 import com.tarotcultural.ui.theme.drawCornerMarks
 import com.tarotcultural.ui.ReadingViewModel
@@ -262,7 +272,11 @@ fun ScanScreen(
             }
         }
 
-        if (processing) {
+        AnimatedVisibility(
+            visible = processing,
+            enter = fadeIn(ArcanMotion.enter(260)),
+            exit = fadeOut(ArcanMotion.exit(200))
+        ) {
             Column(
                 modifier = Modifier.fillMaxSize().background(Arcan.Ink.copy(alpha = 0.75f)),
                 verticalArrangement = Arrangement.Center,
@@ -279,6 +293,17 @@ fun ScanScreen(
 /** Oscurece todo menos un marco con proporción de carta y marca sus esquinas. */
 @Composable
 private fun CardFrameOverlay(modifier: Modifier) {
+    // Las esquinas «respiran» despacio: invitan a encuadrar sin distraer.
+    val reduced = rememberReducedMotion()
+    val breath = rememberInfiniteTransition(label = "marco")
+    val glow by breath.animateFloat(
+        initialValue = if (reduced) 1f else 0.55f,
+        targetValue = 1f,
+        animationSpec = infiniteRepeatable(
+            tween(1600, easing = ArcanMotion.Emphasized), RepeatMode.Reverse
+        ),
+        label = "brillo"
+    )
     Canvas(modifier) {
         val frameW = size.width * 0.64f
         val frameH = frameW / 0.58f
@@ -290,7 +315,10 @@ private fun CardFrameOverlay(modifier: Modifier) {
             drawRect(Color.Black.copy(alpha = 0.45f))
         }
         drawRoundRect(Arcan.Gold.copy(alpha = 0.35f), topLeft, frame, radius, style = Stroke(1.dp.toPx()))
-        drawCornerMarks(topLeft, frame, Arcan.GoldBright, length = 26.dp.toPx(), width = 3.dp.toPx())
+        drawCornerMarks(
+            topLeft, frame, Arcan.GoldBright.copy(alpha = glow),
+            length = (22f + 6f * glow).dp.toPx(), width = 3.dp.toPx()
+        )
     }
 }
 

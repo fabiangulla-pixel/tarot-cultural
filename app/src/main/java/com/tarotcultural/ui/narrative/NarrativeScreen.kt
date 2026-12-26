@@ -32,6 +32,8 @@ import androidx.lifecycle.compose.collectAsStateWithLifecycle
 import com.tarotcultural.ui.ReadingViewModel
 import com.tarotcultural.ui.theme.Arcan
 import com.tarotcultural.ui.theme.CardEmblem
+import com.tarotcultural.ui.theme.cardFlipIn
+import com.tarotcultural.ui.theme.reveal
 import com.tarotcultural.ui.theme.Cormorant
 import com.tarotcultural.ui.theme.Eyebrow
 import com.tarotcultural.ui.theme.Ornament
@@ -73,9 +75,10 @@ fun NarrativeScreen(
                     .padding(horizontal = 24.dp, vertical = 8.dp),
                 horizontalArrangement = Arrangement.spacedBy(14.dp, Alignment.CenterHorizontally)
             ) {
-                reading.cards.forEach { card ->
+                reading.cards.forEachIndexed { i, card ->
                     Column(
-                        modifier = Modifier.width(86.dp).clickable { onOpenCard(card.cardId) },
+                        modifier = Modifier.width(86.dp).cardFlipIn(card.cardId, i)
+                            .clickable { onOpenCard(card.cardId) },
                         horizontalAlignment = Alignment.CenterHorizontally
                     ) {
                         CardEmblem(card.cardId, width = 64.dp)
@@ -96,7 +99,11 @@ fun NarrativeScreen(
                 Spacer(Modifier.height(16.dp))
                 Eyebrow("Lectura cultural")
                 Spacer(Modifier.height(8.dp))
-                Text(narrative.title, style = MaterialTheme.typography.headlineLarge)
+                Text(
+                    narrative.title,
+                    style = MaterialTheme.typography.headlineLarge,
+                    modifier = Modifier.reveal(1, narrative.title)
+                )
                 Spacer(Modifier.height(10.dp))
                 Text(
                     narrative.summary,
@@ -127,11 +134,11 @@ fun NarrativeScreen(
 
                 Ornament()
 
-                narrative.fullNarrative.split("\n\n").forEach { paragraph ->
+                narrative.fullNarrative.split("\n\n").forEachIndexed { i, paragraph ->
                     Text(
                         paragraph,
                         style = MaterialTheme.typography.bodyLarge,
-                        modifier = Modifier.padding(bottom = 14.dp)
+                        modifier = Modifier.reveal(3 + i, narrative.title).padding(bottom = 14.dp)
                     )
                 }
 

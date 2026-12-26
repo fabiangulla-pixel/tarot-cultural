@@ -22,11 +22,26 @@ object ArcanaNameNormalizer {
         }
     }
 
-    /** Alias más formas exclusivas del OCR; solo para [normalizeFuzzy]. */
-    private val ocrIndex: Map<String, String> = aliasIndex + buildMap {
+    /**
+     * Alias más formas exclusivas del OCR, en plegado epigráfico ([ocrFold]);
+     * solo para [normalizeFuzzy].
+     */
+    private val ocrIndex: Map<String, String> = buildMap {
         for (card in TarotCatalog.cards) {
-            for (alias in card.ocrAliases) putIfAbsent(fold(alias), card.cardId)
+            put(ocrFold(card.canonicalName), card.cardId)
+            for (alias in card.aliases) putIfAbsent(ocrFold(alias), card.cardId)
         }
+        for (card in TarotCatalog.cards) {
+            for (alias in card.ocrAliases) putIfAbsent(ocrFold(alias), card.cardId)
+        }
+    }
+
+    /**
+     * Los mismos alias sin espacios: los rótulos de Marsella pegan el artículo
+     * («LAMOVREVX», «LEMPEREVR») y el OCR a veces junta o parte palabras.
+     */
+    private val compactIndex: Map<String, String> = buildMap {
+        for ((alias, cardId) in ocrIndex) putIfAbsent(alias.replace(" ", ""), cardId)
     }
 
     private val romanNumerals = mapOf(
@@ -47,6 +62,15 @@ object ArcanaNameNormalizer {
             .trim()
     }
 
+    /**
+     * Plegado para rótulos impresos: además de [fold], iguala V/U e I/J, como
+     * hacen las grafías antiguas de Marsella («LE BATELEVR», «LA LVNE»,
+     * «LE IUGEMENT»), y ß/ss («Die Mäßigkeit»). Se aplica igual al alias y al
+     * texto leído, así que no altera ninguna otra coincidencia.
+     */
+    fun ocrFold(raw: String): String =
+        fold(raw.replace("ß", "ss")).replace('v', 'u').replace('j', 'i')
+
     /** Coincidencia exacta de alias (tras plegado). */
     fun normalize(raw: String): String? = aliasIndex[fold(raw)]
 
@@ -55,9 +79,12 @@ object ArcanaNameNormalizer {
      * la distancia de Levenshtein relativa más baja bajo el umbral.
      */
     fun normalizeFuzzy(raw: String, maxRelativeDistance: Float = 0.34f): Match? {
-        val folded = fold(raw)
+        val folded = ocrFold(raw)
         if (folded.isBlank()) return null
         ocrIndex[folded]?.let { return Match(it, 1.0f) }
+        // Sin espacios solo si queda una palabra larga: «la» + «lune» sí, «de» no.
+        val compact = folded.replace(" ", "")
+        if (compact.length >= 6) compactIndex[compact]?.let { return Match(it, 0.95f) }
         romanNumerals[raw.trim().uppercase()]?.let { number ->
             CanonicalArcana.byNumber(number)?.let { return Match(it.cardId, 0.7f) }
         }

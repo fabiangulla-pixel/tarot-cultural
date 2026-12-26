@@ -5,8 +5,11 @@ package com.tarotcultural.domain.model
  *
  * Los `cardId` son agnósticos de mazo: un Rider-Waite, un Marsella o un
  * Visconti-Sforza mapean al mismo identificador. Los alias cubren español,
- * inglés, francés (patrón de Marsella) e italiano (denominaciones históricas
- * de los trionfi), para que el normalizador soporte mazos multilingües.
+ * inglés (también los nombres del Thoth), francés (patrón de Marsella),
+ * italiano (denominaciones históricas de los trionfi), alemán, portugués y
+ * catalán, para que el normalizador lea mazos de cualquiera de esas lenguas.
+ * Las grafías antiguas de Marsella (V por U, I por J: «LE BATELEVR») se
+ * resuelven al plegar el texto, no aquí.
  *
  * `culturalThemes` usa los identificadores de [ThemeLexicon]; los ejes
  * compartidos entre cartas son deliberados: de sus intersecciones nace la
@@ -14,7 +17,7 @@ package com.tarotcultural.domain.model
  */
 object CanonicalArcana {
 
-    val cards: List<MajorArcanaCard> = listOf(
+    private val baseCards: List<MajorArcanaCard> = listOf(
         MajorArcanaCard(
             cardId = "the_fool",
             canonicalName = "El Loco",
@@ -214,6 +217,36 @@ object CanonicalArcana {
             culturalThemes = listOf("totalidad", "culminacion", "union", "ciclo")
         )
     )
+
+    /** Nombres en alemán (de), portugués (pt), catalán (ca) y variantes. */
+    private val moreAliases: Map<String, List<String>> = mapOf(
+        "the_fool" to listOf("Der Narr", "Der Narren", "O Louco", "O Bobo", "El Boig", "Il Folle", "Le Fou"),
+        "the_magician" to listOf("Der Magier", "Der Gaukler", "The Magus", "O Mago", "O Mágico", "El Mag", "Il Mago"),
+        "the_high_priestess" to listOf("Die Hohepriesterin", "Die Päpstin", "A Sacerdotisa", "A Papisa", "La Papessa", "La Sacerdotessa", "La Grande Prêtresse"),
+        "the_empress" to listOf("Die Herrscherin", "Die Kaiserin", "A Imperatriz", "L'Emperadriu"),
+        "the_emperor" to listOf("Der Herrscher", "Der Kaiser", "O Imperador", "L'Emperador"),
+        "the_hierophant" to listOf("Der Hierophant", "Der Hohepriester", "Der Papst", "O Hierofante", "O Papa", "L'Hiérophante", "Il Gran Sacerdote", "Il Ierofante"),
+        "the_lovers" to listOf("Die Liebenden", "Os Enamorados", "Os Amantes", "Els Enamorats", "Els Amants", "Gli Innamorati", "Les Amoureux", "L'Amoureux"),
+        "the_chariot" to listOf("Der Wagen", "O Carro", "El Carro"),
+        "justice" to listOf("Die Gerechtigkeit", "A Justiça", "La Justícia", "Adjustment"),
+        "the_hermit" to listOf("Der Eremit", "Der Einsiedler", "O Eremita", "L'Ermità"),
+        "wheel_of_fortune" to listOf("Das Rad des Schicksals", "Das Glücksrad", "Rad des Schicksals", "A Roda da Fortuna", "La Roda de la Fortuna", "La Roue de la Fortune", "Fortune", "La Ruota"),
+        "strength" to listOf("Die Kraft", "A Força", "La Força"),
+        "the_hanged_man" to listOf("Der Gehängte", "Der Gehenkte", "O Enforcado", "O Pendurado", "El Penjat", "Il Penduto"),
+        "death" to listOf("Der Tod", "A Morte", "La Mort"),
+        "temperance" to listOf("Die Mäßigkeit", "Die Mässigkeit", "Die Mäßigung", "A Temperança", "La Temprança", "La Tempérance"),
+        "the_devil" to listOf("Der Teufel", "O Diabo", "El Diable"),
+        "the_tower" to listOf("Der Turm", "A Torre", "La Tour", "La Maison de Dieu", "La Torre"),
+        "the_star" to listOf("Der Stern", "A Estrela", "L'Estel", "Les Étoiles"),
+        "the_moon" to listOf("Der Mond", "A Lua", "La Lluna"),
+        "the_sun" to listOf("Die Sonne", "O Sol", "El Sol"),
+        "judgement" to listOf("Das Gericht", "Das Jüngste Gericht", "Das Letzte Gericht", "O Julgamento", "O Juízo Final", "El Judici", "The Aeon", "L'Angelo"),
+        "the_world" to listOf("Die Welt", "O Mundo", "El Món", "The Universe", "L'Univers")
+    )
+
+    val cards: List<MajorArcanaCard> = baseCards.map { card ->
+        card.copy(aliases = (card.aliases + moreAliases[card.cardId].orEmpty()).distinct())
+    }
 
     private val byId: Map<String, MajorArcanaCard> = cards.associateBy { it.cardId }
 

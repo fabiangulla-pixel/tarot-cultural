@@ -42,11 +42,14 @@ import androidx.lifecycle.compose.collectAsStateWithLifecycle
 import com.tarotcultural.domain.model.TarotCatalog
 import com.tarotcultural.ui.ReadingViewModel
 import com.tarotcultural.ui.theme.Arcan
+import com.tarotcultural.ui.theme.ArcanMotion
 import com.tarotcultural.ui.theme.CardEmblem
 import com.tarotcultural.ui.theme.Cormorant
 import com.tarotcultural.ui.theme.Eyebrow
 import com.tarotcultural.ui.theme.Ornament
 import com.tarotcultural.ui.theme.TopBar
+import com.tarotcultural.ui.theme.cardFlipIn
+import com.tarotcultural.ui.theme.reveal
 
 /**
  * Ficha cultural de una carta, compuesta como una página de catálogo:
@@ -83,14 +86,17 @@ fun CardDetailScreen(
                 modifier = Modifier.fillMaxWidth().padding(top = 8.dp),
                 horizontalAlignment = Alignment.CenterHorizontally
             ) {
-                CardEmblem(cardId, width = 84.dp)
+                Box(Modifier.cardFlipIn(cardId)) { CardEmblem(cardId, width = 84.dp) }
                 Spacer(Modifier.height(20.dp))
-                TarotCatalog.subtitle(cardId)?.let { Eyebrow(it.replace("·", " · ")) }
+                TarotCatalog.subtitle(cardId)?.let {
+                    Box(Modifier.reveal(1, cardId)) { Eyebrow(it.replace("·", " · ")) }
+                }
                 Spacer(Modifier.height(6.dp))
                 Text(
                     knowledge.canonicalName,
                     style = MaterialTheme.typography.displaySmall,
-                    textAlign = TextAlign.Center
+                    textAlign = TextAlign.Center,
+                    modifier = Modifier.reveal(2, cardId)
                 )
                 if (knowledge.alternativeNames.isNotEmpty()) {
                     Spacer(Modifier.height(6.dp))
@@ -105,9 +111,13 @@ fun CardDetailScreen(
                 }
             }
 
-            Ornament()
+            Box(Modifier.reveal(3, cardId)) { Ornament() }
 
-            Text(knowledge.longDescription, style = MaterialTheme.typography.bodyLarge)
+            Text(
+                knowledge.longDescription,
+                style = MaterialTheme.typography.bodyLarge,
+                modifier = Modifier.reveal(4, cardId)
+            )
 
             val symbols = (catalog?.coreSymbols.orEmpty() + knowledge.symbolicKeywords).distinct()
             if (symbols.isNotEmpty()) {
@@ -118,29 +128,33 @@ fun CardDetailScreen(
                     horizontalArrangement = Arrangement.spacedBy(8.dp),
                     verticalArrangement = Arrangement.spacedBy(8.dp)
                 ) {
-                    symbols.forEach { SymbolTag(it) }
+                    symbols.forEachIndexed { i, symbol ->
+                        Box(Modifier.reveal(5 + i, cardId)) { SymbolTag(symbol) }
+                    }
                 }
             }
 
             Spacer(Modifier.height(20.dp))
-            Section("Historia cultural", knowledge.historicalContexts, initiallyExpanded = true)
-            Section("Tradición pictórica", knowledge.pictorialContexts)
-            Section("Ecos literarios y filosóficos", knowledge.literaryContexts)
-            Section("Contexto social", knowledge.socialContexts)
-            if (knowledge.mythologicalContexts.isNotEmpty()) {
-                Section("Mitología", knowledge.mythologicalContexts)
-            }
-            if (knowledge.esotericContexts.isNotEmpty()) {
-                Section("Tradición esotérica", knowledge.esotericContexts)
-            }
-            if (knowledge.classNotes.isNotEmpty()) {
-                Section("Según la academia", knowledge.classNotes)
-            }
-            if (knowledge.academicSummary.isNotBlank()) {
-                Section("En síntesis", listOf(knowledge.academicSummary), bullets = false)
-            }
-            if (knowledge.furtherReading.isNotEmpty()) {
-                ReadingSection(knowledge.furtherReading)
+            Column(Modifier.reveal(6, cardId)) {
+                Section("Historia cultural", knowledge.historicalContexts, initiallyExpanded = true)
+                Section("Tradición pictórica", knowledge.pictorialContexts)
+                Section("Ecos literarios y filosóficos", knowledge.literaryContexts)
+                Section("Contexto social", knowledge.socialContexts)
+                if (knowledge.mythologicalContexts.isNotEmpty()) {
+                    Section("Mitología", knowledge.mythologicalContexts)
+                }
+                if (knowledge.esotericContexts.isNotEmpty()) {
+                    Section("Tradición esotérica", knowledge.esotericContexts)
+                }
+                if (knowledge.classNotes.isNotEmpty()) {
+                    Section("Según la academia", knowledge.classNotes, bullets = false)
+                }
+                if (knowledge.academicSummary.isNotBlank()) {
+                    Section("En síntesis", listOf(knowledge.academicSummary), bullets = false)
+                }
+                if (knowledge.furtherReading.isNotEmpty()) {
+                    ReadingSection(knowledge.furtherReading)
+                }
             }
             // sourceSegments no se muestra: es trazabilidad interna del equipo
             // editorial (de qué fragmento salió cada idea), no contenido para el usuario.
@@ -168,7 +182,9 @@ private fun Section(
     bullets: Boolean = true
 ) {
     var expanded by remember { mutableStateOf(initiallyExpanded) }
-    val arrow by animateFloatAsState(if (expanded) 180f else 0f, label = "flecha")
+    val arrow by animateFloatAsState(
+        if (expanded) 180f else 0f, ArcanMotion.enter(360), label = "flecha"
+    )
     Column(modifier = Modifier.fillMaxWidth()) {
         Box(Modifier.fillMaxWidth().height(1.dp).background(Arcan.Line))
         Row(
@@ -184,7 +200,9 @@ private fun Section(
                 modifier = Modifier.rotate(arrow)
             )
         }
-        AnimatedVisibility(visible = expanded) {
+        AnimatedVisibility(
+            visible = expanded, enter = ArcanMotion.expand, exit = ArcanMotion.collapse
+        ) {
             Column(modifier = Modifier.padding(bottom = 18.dp)) {
                 if (items.isEmpty()) {
                     Text(
@@ -224,7 +242,9 @@ internal fun hostOf(url: String): String =
 @Composable
 private fun ReadingSection(references: List<String>) {
     var expanded by remember { mutableStateOf(false) }
-    val arrow by animateFloatAsState(if (expanded) 180f else 0f, label = "flecha")
+    val arrow by animateFloatAsState(
+        if (expanded) 180f else 0f, ArcanMotion.enter(360), label = "flecha"
+    )
     val uriHandler = LocalUriHandler.current
     Column(modifier = Modifier.fillMaxWidth()) {
         Box(Modifier.fillMaxWidth().height(1.dp).background(Arcan.Line))
@@ -245,7 +265,9 @@ private fun ReadingSection(references: List<String>) {
                 modifier = Modifier.rotate(arrow)
             )
         }
-        AnimatedVisibility(visible = expanded) {
+        AnimatedVisibility(
+            visible = expanded, enter = ArcanMotion.expand, exit = ArcanMotion.collapse
+        ) {
             Column(modifier = Modifier.padding(bottom = 18.dp)) {
                 references.forEach { reference ->
                     val (citation, url) = splitReference(reference)

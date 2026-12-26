@@ -22,16 +22,46 @@ object SeedKnowledgeLoader {
     /** Fichas de los 22 mayores (obligatoria) y de los 56 menores (si existe). */
     private val assets = listOf("seed_knowledge.json" to true, "seed_minors.json" to false)
 
-    fun load(context: Context): List<MajorArcanaKnowledge> = assets.flatMap { (name, required) ->
-        try {
-            context.assets.open(name).bufferedReader().use { reader ->
-                json.decodeFromString<List<MajorArcanaKnowledge>>(reader.readText())
-            }
-        } catch (e: java.io.FileNotFoundException) {
-            if (required) throw e else emptyList()
+    /**
+     * Notas «Según la academia», redactadas a partir del material del curso.
+     * Es material privado: el archivo no se versiona (está en .gitignore) y
+     * solo viaja dentro del APK; sin él la app funciona igual, sin la sección.
+     */
+    internal const val ACADEMIA_ASSET = "seed_academia.json"
+
+    fun load(context: Context): List<MajorArcanaKnowledge> {
+        val seed = assets.flatMap { (name, required) ->
+            readAsset(context, name, required)?.let {
+                json.decodeFromString<List<MajorArcanaKnowledge>>(it)
+            } ?: emptyList()
         }
+        val notes = readAsset(context, ACADEMIA_ASSET, required = false)
+            ?.let { parseClassNotes(it) } ?: emptyMap()
+        return applyClassNotes(seed, notes)
+    }
+
+    private fun readAsset(context: Context, name: String, required: Boolean): String? = try {
+        context.assets.open(name).bufferedReader().use { it.readText() }
+    } catch (e: java.io.FileNotFoundException) {
+        if (required) throw e else null
+    }
+
+    internal fun parseClassNotes(text: String): Map<String, List<String>> =
+        json.decodeFromString<List<ClassNotesEntry>>(text)
+            .filter { it.classNotes.isNotEmpty() }
+            .associate { it.cardId to it.classNotes }
+
+    /** Superpone las notas de clase por cardId; las cartas sin nota quedan intactas. */
+    internal fun applyClassNotes(
+        seed: List<MajorArcanaKnowledge>,
+        notes: Map<String, List<String>>
+    ): List<MajorArcanaKnowledge> = seed.map { card ->
+        notes[card.cardId]?.let { card.copy(classNotes = it) } ?: card
     }
 }
+
+@kotlinx.serialization.Serializable
+internal data class ClassNotesEntry(val cardId: String, val classNotes: List<String> = emptyList())
 
 private fun KnowledgeEntity.toDomain() = MajorArcanaKnowledge(
     cardId, canonicalName, alternativeNames, symbolicKeywords, visualMotifs,

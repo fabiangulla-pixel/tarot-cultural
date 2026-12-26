@@ -20,3 +20,6 @@ corpus_pipeline/fuentes/textos/pg43548.txt
 
 .kotlin/
 .ruff_cache/
+
+# notas de clase (material privado del curso): solo dentro del APK
+app/src/main/assets/seed_academia.json

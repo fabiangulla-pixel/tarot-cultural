@@ -4,6 +4,27 @@ Formato basado en [Keep a Changelog](https://keepachangelog.com/es-ES/1.1.0/).
 
 ## [Sin publicar]
 
+## [0.2.0] - 2026-12-26
+
+### Añadido
+- «Según la academia» con contenido: notas narrativas, en voz de clase de
+  literatura, para 27 cartas (los 22 mayores y 5 menores). Se redactan a partir
+  del material privado del curso, con autorización de la docente, y por eso no
+  se versionan: `python -m fuentes.cargar_academia` las valida (sin teléfonos,
+  correos, citas de minuto ni voseo) y genera `seed_academia.json`, que está en
+  `.gitignore` y solo viaja dentro del APK. Sin ese archivo la app funciona
+  igual, sin la sección.
+- Reconocimiento multilingüe: alemán, portugués y catalán además de español,
+  inglés, francés e italiano, en mayores y menores («Der Narr», «O Enforcado»,
+  «König der Kelche», «Vuit d'Espases»); nombres del Thoth («Adjustment»,
+  «The Aeon», «The Universe»); grafías antiguas de Marsella con V por U e I por
+  J («LE BATELEVR», «LE IUGEMENT») y rótulos con el artículo pegado
+  («LAMOVREVX»). La interfaz sigue en español.
+- Movimiento: transiciones suaves entre pantallas, la carta se voltea al abrir
+  su ficha, las secciones aparecen en cascada, las cartas de una lectura se
+  reparten una tras otra y las esquinas del marco de la cámara «respiran».
+  Todo se desactiva si el sistema tiene «Quitar animaciones».
+
 ### Cambiado
 - Rediseño visual completo: tema oscuro propio (tinta, oro viejo, pergamino),
   títulos en Cormorant Garamond (SIL OFL, licencia en `docs/licencias/`),

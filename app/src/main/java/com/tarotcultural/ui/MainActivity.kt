@@ -21,6 +21,7 @@ import com.tarotcultural.ui.corpus.CorpusScreen
 import com.tarotcultural.ui.narrative.NarrativeScreen
 import com.tarotcultural.ui.scan.RecognitionResultScreen
 import com.tarotcultural.ui.scan.ScanScreen
+import com.tarotcultural.ui.theme.ArcanMotion
 import com.tarotcultural.ui.theme.ArcanTheme
 
 object Routes {
@@ -64,7 +65,11 @@ fun TarotNavHost(container: AppContainer) {
 
     NavHost(
         navController = navController,
-        startDestination = Routes.SCAN
+        startDestination = Routes.SCAN,
+        enterTransition = ArcanMotion.navEnter,
+        exitTransition = ArcanMotion.navExit,
+        popEnterTransition = ArcanMotion.navPopEnter,
+        popExitTransition = ArcanMotion.navPopExit
     ) {
         composable(Routes.SCAN) {
             ScanScreen(
