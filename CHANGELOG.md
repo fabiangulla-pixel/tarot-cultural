@@ -4,6 +4,30 @@ Formato basado en [Keep a Changelog](https://keepachangelog.com/es-ES/1.1.0/).
 
 ## [Sin publicar]
 
+## [0.3.0] - 2026-12-26
+
+### Añadido
+- **La red**: grafo de conocimiento en memoria, sin servidor ni tablas nuevas
+  (la base de datos no cambia). Nodos tipados con identificador estable
+  (carta, eje, símbolo, letra hebrea, sendero, séfira, astro, signo, elemento,
+  palo, decanato, obra, autor, mazo, tradición) y afirmaciones con tradición,
+  evidencia (obra + localizador, o «sin localizador»), estado editorial,
+  origen (fuente, curaduría, inferencia) y versión. Los desacuerdos se
+  conservan: el Loco lleva Álef según la Golden Dawn y Shin según Lévi.
+  - `corpus_pipeline/grafo/construir.py` genera `graph_seed.json` desde las
+    tablas verificadas (442 afirmaciones; las 78 cartas cubiertas) y lo valida;
+    `grafo/proponer.py` propone relaciones desde los fragmentos del curso sin
+    publicarlas (fuera del repo); `grafo/curaduria.json` recoge lo revisado.
+  - En la app: «Relaciones en la red» en cada ficha (filtros por tradición y
+    semilla, hoja de evidencia con fuente y enlace), explorador con búsqueda,
+    tipos, grado (con su advertencia) y diagrama de la red inmediata que se lee
+    por formas y trazos, no solo por color; y «Lo que la documentación une» en
+    la lectura: caminos cortos justificados paso a paso, primero los de una
+    sola tradición, los mezclados marcados, la bibliografía sin hacer de puente.
+  - Por defecto solo se muestra lo revisado con fuente verificable; la semilla
+    del catálogo (ejes y símbolos sin cita) va aparte y rotulada.
+  - Diseño, esquema, comandos, cobertura y límites en `docs/GRAFO.md`.
+
 ## [0.2.0] - 2026-12-26
 
 ### Añadido

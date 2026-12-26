@@ -14,6 +14,11 @@ import androidx.navigation.NavHostController
 import androidx.navigation.compose.NavHost
 import androidx.navigation.compose.composable
 import androidx.navigation.compose.rememberNavController
+import androidx.navigation.navArgument
+import androidx.navigation.NavType
+import androidx.lifecycle.compose.collectAsStateWithLifecycle
+import com.tarotcultural.ui.graph.ExplorerScreen
+import com.tarotcultural.ui.graph.GraphViewModel
 import com.tarotcultural.TarotApp
 import com.tarotcultural.di.AppContainer
 import com.tarotcultural.ui.carddetail.CardDetailScreen
@@ -30,8 +35,11 @@ object Routes {
     const val CARD_DETAIL = "card/{cardId}"
     const val NARRATIVE = "narrative"
     const val CORPUS = "corpus"
+    const val EXPLORE = "explore?node={node}"
 
     fun cardDetail(cardId: String) = "card/$cardId"
+    fun explore(nodeId: String? = null) =
+        if (nodeId == null) "explore" else "explore?node=${android.net.Uri.encode(nodeId)}"
 }
 
 class MainActivity : ComponentActivity() {
@@ -62,6 +70,8 @@ fun TarotNavHost(container: AppContainer) {
     val readingViewModel: ReadingViewModel = viewModel(
         factory = ReadingViewModel.factory(container)
     )
+    val graphViewModel: GraphViewModel = viewModel(factory = GraphViewModel.factory(container))
+    val graph = graphViewModel.graph.collectAsStateWithLifecycle().value
 
     NavHost(
         navController = navController,
@@ -75,7 +85,8 @@ fun TarotNavHost(container: AppContainer) {
             ScanScreen(
                 viewModel = readingViewModel,
                 onRecognized = { navController.navigate(Routes.RESULTS) },
-                onOpenCorpus = { navController.navigate(Routes.CORPUS) }
+                onOpenCorpus = { navController.navigate(Routes.CORPUS) },
+                onOpenGraph = { navController.navigate(Routes.explore()) }
             )
         }
         composable(Routes.RESULTS) {
@@ -93,12 +104,27 @@ fun TarotNavHost(container: AppContainer) {
             CardDetailScreen(
                 cardId = cardId,
                 viewModel = readingViewModel,
+                graph = graph,
+                onExplore = { nodeId -> navController.navigate(Routes.explore(nodeId)) },
                 onBack = { navController.popBackStack() }
             )
         }
         composable(Routes.NARRATIVE) {
             NarrativeScreen(
                 viewModel = readingViewModel,
+                onOpenCard = { cardId -> navController.navigate(Routes.cardDetail(cardId)) },
+                graph = graph,
+                onExplore = { nodeId -> navController.navigate(Routes.explore(nodeId)) },
+                onBack = { navController.popBackStack() }
+            )
+        }
+        composable(
+            Routes.EXPLORE,
+            arguments = listOf(navArgument("node") { type = NavType.StringType; nullable = true; defaultValue = null })
+        ) { entry ->
+            ExplorerScreen(
+                graph = graph,
+                startNode = entry.arguments?.getString("node"),
                 onOpenCard = { cardId -> navController.navigate(Routes.cardDetail(cardId)) },
                 onBack = { navController.popBackStack() }
             )

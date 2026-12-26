@@ -1,6 +1,7 @@
 package com.tarotcultural.di
 
 import android.content.Context
+import com.tarotcultural.data.graph.GraphLoader
 import com.tarotcultural.data.local.TarotDatabase
 import com.tarotcultural.data.parser.TranscriptSegmenter
 import com.tarotcultural.data.recognition.OcrTarotRecognitionEngine
@@ -37,4 +38,7 @@ class AppContainer(context: Context) {
     val getCardKnowledge = GetCardKnowledgeUseCase(knowledgeRepository)
     val buildReading = BuildReadingUseCase(knowledgeRepository, narrativeEngine)
     val ingestTranscript = IngestTranscriptUseCase(corpusRepository)
+
+    /** Grafo de conocimiento: se arma una vez, fuera del hilo principal (ver GraphViewModel). */
+    val knowledgeGraph by lazy { GraphLoader.load(appContext) }
 }

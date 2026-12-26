@@ -1,0 +1,9098 @@
+{
+ "schemaVersion": 1,
+ "generatedBy": "corpus_pipeline/grafo/construir.py",
+ "nodes": [
+  {
+   "id": "author:boecio",
+   "type": "author",
+   "label": "Boecio"
+  },
+  {
+   "id": "author:crowley",
+   "type": "author",
+   "label": "Aleister Crowley"
+  },
+  {
+   "id": "author:decker",
+   "type": "author",
+   "label": "Ronald Decker"
+  },
+  {
+   "id": "author:depaulis",
+   "type": "author",
+   "label": "Thierry Depaulis"
+  },
+  {
+   "id": "author:dummett",
+   "type": "author",
+   "label": "Michael Dummett"
+  },
+  {
+   "id": "author:farley",
+   "type": "author",
+   "label": "Helen Farley"
+  },
+  {
+   "id": "author:gebelin",
+   "type": "author",
+   "label": "Antoine Court de Gébelin"
+  },
+  {
+   "id": "author:harris",
+   "type": "author",
+   "label": "Frieda Harris"
+  },
+  {
+   "id": "author:levi",
+   "type": "author",
+   "label": "Éliphas Lévi"
+  },
+  {
+   "id": "author:mathers",
+   "type": "author",
+   "label": "Samuel L. MacGregor Mathers"
+  },
+  {
+   "id": "author:regardie",
+   "type": "author",
+   "label": "Israel Regardie"
+  },
+  {
+   "id": "author:ripa",
+   "type": "author",
+   "label": "Cesare Ripa"
+  },
+  {
+   "id": "author:scholem",
+   "type": "author",
+   "label": "Gershom Scholem"
+  },
+  {
+   "id": "author:seznec",
+   "type": "author",
+   "label": "Jean Seznec"
+  },
+  {
+   "id": "author:smith",
+   "type": "author",
+   "label": "Pamela Colman Smith"
+  },
+  {
+   "id": "author:waite",
+   "type": "author",
+   "label": "Arthur Edward Waite"
+  },
+  {
+   "id": "decan:jupiter_en_capricornio",
+   "type": "decan",
+   "label": "Júpiter en Capricornio"
+  },
+  {
+   "id": "decan:jupiter_en_geminis",
+   "type": "decan",
+   "label": "Júpiter en Géminis"
+  },
+  {
+   "id": "decan:jupiter_en_leo",
+   "type": "decan",
+   "label": "Júpiter en Leo"
+  },
+  {
+   "id": "decan:jupiter_en_libra",
+   "type": "decan",
+   "label": "Júpiter en Libra"
+  },
+  {
+   "id": "decan:jupiter_en_piscis",
+   "type": "decan",
+   "label": "Júpiter en Piscis"
+  },
+  {
+   "id": "decan:luna_en_acuario",
+   "type": "decan",
+   "label": "Luna en Acuario"
+  },
+  {
+   "id": "decan:luna_en_cancer",
+   "type": "decan",
+   "label": "Luna en Cáncer"
+  },
+  {
+   "id": "decan:luna_en_libra",
+   "type": "decan",
+   "label": "Luna en Libra"
+  },
+  {
+   "id": "decan:luna_en_sagitario",
+   "type": "decan",
+   "label": "Luna en Sagitario"
+  },
+  {
+   "id": "decan:luna_en_tauro",
+   "type": "decan",
+   "label": "Luna en Tauro"
+  },
+  {
+   "id": "decan:marte_en_aries",
+   "type": "decan",
+   "label": "Marte en Aries"
+  },
+  {
+   "id": "decan:marte_en_capricornio",
+   "type": "decan",
+   "label": "Marte en Capricornio"
+  },
+  {
+   "id": "decan:marte_en_escorpio",
+   "type": "decan",
+   "label": "Marte en Escorpio"
+  },
+  {
+   "id": "decan:marte_en_geminis",
+   "type": "decan",
+   "label": "Marte en Géminis"
+  },
+  {
+   "id": "decan:marte_en_leo",
+   "type": "decan",
+   "label": "Marte en Leo"
+  },
+  {
+   "id": "decan:marte_en_piscis",
+   "type": "decan",
+   "label": "Marte en Piscis"
+  },
+  {
+   "id": "decan:mercurio_en_acuario",
+   "type": "decan",
+   "label": "Mercurio en Acuario"
+  },
+  {
+   "id": "decan:mercurio_en_cancer",
+   "type": "decan",
+   "label": "Mercurio en Cáncer"
+  },
+  {
+   "id": "decan:mercurio_en_sagitario",
+   "type": "decan",
+   "label": "Mercurio en Sagitario"
+  },
+  {
+   "id": "decan:mercurio_en_tauro",
+   "type": "decan",
+   "label": "Mercurio en Tauro"
+  },
+  {
+   "id": "decan:mercurio_en_virgo",
+   "type": "decan",
+   "label": "Mercurio en Virgo"
+  },
+  {
+   "id": "decan:saturno_en_leo",
+   "type": "decan",
+   "label": "Saturno en Leo"
+  },
+  {
+   "id": "decan:saturno_en_libra",
+   "type": "decan",
+   "label": "Saturno en Libra"
+  },
+  {
+   "id": "decan:saturno_en_piscis",
+   "type": "decan",
+   "label": "Saturno en Piscis"
+  },
+  {
+   "id": "decan:saturno_en_sagitario",
+   "type": "decan",
+   "label": "Saturno en Sagitario"
+  },
+  {
+   "id": "decan:saturno_en_tauro",
+   "type": "decan",
+   "label": "Saturno en Tauro"
+  },
+  {
+   "id": "decan:sol_en_aries",
+   "type": "decan",
+   "label": "Sol en Aries"
+  },
+  {
+   "id": "decan:sol_en_capricornio",
+   "type": "decan",
+   "label": "Sol en Capricornio"
+  },
+  {
+   "id": "decan:sol_en_escorpio",
+   "type": "decan",
+   "label": "Sol en Escorpio"
+  },
+  {
+   "id": "decan:sol_en_geminis",
+   "type": "decan",
+   "label": "Sol en Géminis"
+  },
+  {
+   "id": "decan:sol_en_virgo",
+   "type": "decan",
+   "label": "Sol en Virgo"
+  },
+  {
+   "id": "decan:venus_en_acuario",
+   "type": "decan",
+   "label": "Venus en Acuario"
+  },
+  {
+   "id": "decan:venus_en_aries",
+   "type": "decan",
+   "label": "Venus en Aries"
+  },
+  {
+   "id": "decan:venus_en_cancer",
+   "type": "decan",
+   "label": "Venus en Cáncer"
+  },
+  {
+   "id": "decan:venus_en_escorpio",
+   "type": "decan",
+   "label": "Venus en Escorpio"
+  },
+  {
+   "id": "decan:venus_en_virgo",
+   "type": "decan",
+   "label": "Venus en Virgo"
+  },
+  {
+   "id": "deck:rider_waite_smith",
+   "type": "deck",
+   "label": "Rider-Waite-Smith (1909)"
+  },
+  {
+   "id": "deck:thoth",
+   "type": "deck",
+   "label": "Thoth (Crowley y Harris, 1944)"
+  },
+  {
+   "id": "element:agua",
+   "type": "element",
+   "label": "Agua"
+  },
+  {
+   "id": "element:aire",
+   "type": "element",
+   "label": "Aire"
+  },
+  {
+   "id": "element:fuego",
+   "type": "element",
+   "label": "Fuego"
+  },
+  {
+   "id": "element:tierra",
+   "type": "element",
+   "label": "Tierra"
+  },
+  {
+   "id": "letter:alef",
+   "type": "letter",
+   "label": "Álef"
+  },
+  {
+   "id": "letter:ayin",
+   "type": "letter",
+   "label": "Ayin"
+  },
+  {
+   "id": "letter:bet",
+   "type": "letter",
+   "label": "Bet"
+  },
+  {
+   "id": "letter:dalet",
+   "type": "letter",
+   "label": "Dálet"
+  },
+  {
+   "id": "letter:guimel",
+   "type": "letter",
+   "label": "Guímel"
+  },
+  {
+   "id": "letter:he",
+   "type": "letter",
+   "label": "He"
+  },
+  {
+   "id": "letter:jet",
+   "type": "letter",
+   "label": "Jet"
+  },
+  {
+   "id": "letter:kaf",
+   "type": "letter",
+   "label": "Kaf"
+  },
+  {
+   "id": "letter:lamed",
+   "type": "letter",
+   "label": "Lámed"
+  },
+  {
+   "id": "letter:mem",
+   "type": "letter",
+   "label": "Mem"
+  },
+  {
+   "id": "letter:nun",
+   "type": "letter",
+   "label": "Nun"
+  },
+  {
+   "id": "letter:pe",
+   "type": "letter",
+   "label": "Pe"
+  },
+  {
+   "id": "letter:qof",
+   "type": "letter",
+   "label": "Qof"
+  },
+  {
+   "id": "letter:resh",
+   "type": "letter",
+   "label": "Resh"
+  },
+  {
+   "id": "letter:samej",
+   "type": "letter",
+   "label": "Sámej"
+  },
+  {
+   "id": "letter:shin",
+   "type": "letter",
+   "label": "Shin"
+  },
+  {
+   "id": "letter:tav",
+   "type": "letter",
+   "label": "Tav"
+  },
+  {
+   "id": "letter:tet",
+   "type": "letter",
+   "label": "Tet"
+  },
+  {
+   "id": "letter:tsadi",
+   "type": "letter",
+   "label": "Tsadi"
+  },
+  {
+   "id": "letter:vav",
+   "type": "letter",
+   "label": "Vav"
+  },
+  {
+   "id": "letter:yod",
+   "type": "letter",
+   "label": "Yod"
+  },
+  {
+   "id": "letter:zayin",
+   "type": "letter",
+   "label": "Zayin"
+  },
+  {
+   "id": "path:p11",
+   "type": "path",
+   "label": "Sendero 11"
+  },
+  {
+   "id": "path:p12",
+   "type": "path",
+   "label": "Sendero 12"
+  },
+  {
+   "id": "path:p13",
+   "type": "path",
+   "label": "Sendero 13"
+  },
+  {
+   "id": "path:p14",
+   "type": "path",
+   "label": "Sendero 14"
+  },
+  {
+   "id": "path:p15",
+   "type": "path",
+   "label": "Sendero 15"
+  },
+  {
+   "id": "path:p16",
+   "type": "path",
+   "label": "Sendero 16"
+  },
+  {
+   "id": "path:p17",
+   "type": "path",
+   "label": "Sendero 17"
+  },
+  {
+   "id": "path:p18",
+   "type": "path",
+   "label": "Sendero 18"
+  },
+  {
+   "id": "path:p19",
+   "type": "path",
+   "label": "Sendero 19"
+  },
+  {
+   "id": "path:p20",
+   "type": "path",
+   "label": "Sendero 20"
+  },
+  {
+   "id": "path:p21",
+   "type": "path",
+   "label": "Sendero 21"
+  },
+  {
+   "id": "path:p22",
+   "type": "path",
+   "label": "Sendero 22"
+  },
+  {
+   "id": "path:p23",
+   "type": "path",
+   "label": "Sendero 23"
+  },
+  {
+   "id": "path:p24",
+   "type": "path",
+   "label": "Sendero 24"
+  },
+  {
+   "id": "path:p25",
+   "type": "path",
+   "label": "Sendero 25"
+  },
+  {
+   "id": "path:p26",
+   "type": "path",
+   "label": "Sendero 26"
+  },
+  {
+   "id": "path:p27",
+   "type": "path",
+   "label": "Sendero 27"
+  },
+  {
+   "id": "path:p28",
+   "type": "path",
+   "label": "Sendero 28"
+  },
+  {
+   "id": "path:p29",
+   "type": "path",
+   "label": "Sendero 29"
+  },
+  {
+   "id": "path:p30",
+   "type": "path",
+   "label": "Sendero 30"
+  },
+  {
+   "id": "path:p31",
+   "type": "path",
+   "label": "Sendero 31"
+  },
+  {
+   "id": "path:p32",
+   "type": "path",
+   "label": "Sendero 32"
+  },
+  {
+   "id": "planet:jupiter",
+   "type": "planet",
+   "label": "Júpiter"
+  },
+  {
+   "id": "planet:luna",
+   "type": "planet",
+   "label": "Luna"
+  },
+  {
+   "id": "planet:marte",
+   "type": "planet",
+   "label": "Marte"
+  },
+  {
+   "id": "planet:mercurio",
+   "type": "planet",
+   "label": "Mercurio"
+  },
+  {
+   "id": "planet:saturno",
+   "type": "planet",
+   "label": "Saturno"
+  },
+  {
+   "id": "planet:sol",
+   "type": "planet",
+   "label": "Sol"
+  },
+  {
+   "id": "planet:venus",
+   "type": "planet",
+   "label": "Venus"
+  },
+  {
+   "id": "sefira:bina",
+   "type": "sefira",
+   "label": "Biná",
+   "description": "el entendimiento"
+  },
+  {
+   "id": "sefira:guevura",
+   "type": "sefira",
+   "label": "Guevurá",
+   "description": "el rigor"
+  },
+  {
+   "id": "sefira:hod",
+   "type": "sefira",
+   "label": "Hod",
+   "description": "el esplendor"
+  },
+  {
+   "id": "sefira:jesed",
+   "type": "sefira",
+   "label": "Jésed",
+   "description": "la misericordia"
+  },
+  {
+   "id": "sefira:jojma",
+   "type": "sefira",
+   "label": "Jojmá",
+   "description": "la sabiduría"
+  },
+  {
+   "id": "sefira:keter",
+   "type": "sefira",
+   "label": "Kéter",
+   "description": "la corona"
+  },
+  {
+   "id": "sefira:maljut",
+   "type": "sefira",
+   "label": "Maljut",
+   "description": "el reino"
+  },
+  {
+   "id": "sefira:netsaj",
+   "type": "sefira",
+   "label": "Nétsaj",
+   "description": "la victoria"
+  },
+  {
+   "id": "sefira:tiferet",
+   "type": "sefira",
+   "label": "Tiféret",
+   "description": "la belleza"
+  },
+  {
+   "id": "sefira:yesod",
+   "type": "sefira",
+   "label": "Yesod",
+   "description": "el fundamento"
+  },
+  {
+   "id": "sign:acuario",
+   "type": "sign",
+   "label": "Acuario"
+  },
+  {
+   "id": "sign:aries",
+   "type": "sign",
+   "label": "Aries"
+  },
+  {
+   "id": "sign:cancer",
+   "type": "sign",
+   "label": "Cáncer"
+  },
+  {
+   "id": "sign:capricornio",
+   "type": "sign",
+   "label": "Capricornio"
+  },
+  {
+   "id": "sign:escorpio",
+   "type": "sign",
+   "label": "Escorpio"
+  },
+  {
+   "id": "sign:geminis",
+   "type": "sign",
+   "label": "Géminis"
+  },
+  {
+   "id": "sign:leo",
+   "type": "sign",
+   "label": "Leo"
+  },
+  {
+   "id": "sign:libra",
+   "type": "sign",
+   "label": "Libra"
+  },
+  {
+   "id": "sign:piscis",
+   "type": "sign",
+   "label": "Piscis"
+  },
+  {
+   "id": "sign:sagitario",
+   "type": "sign",
+   "label": "Sagitario"
+  },
+  {
+   "id": "sign:tauro",
+   "type": "sign",
+   "label": "Tauro"
+  },
+  {
+   "id": "sign:virgo",
+   "type": "sign",
+   "label": "Virgo"
+  },
+  {
+   "id": "suit:cups",
+   "type": "suit",
+   "label": "Copas"
+  },
+  {
+   "id": "suit:pentacles",
+   "type": "suit",
+   "label": "Oros"
+  },
+  {
+   "id": "suit:swords",
+   "type": "suit",
+   "label": "Espadas"
+  },
+  {
+   "id": "suit:wands",
+   "type": "suit",
+   "label": "Bastos"
+  },
+  {
+   "id": "tradition:golden_dawn",
+   "type": "tradition",
+   "label": "Golden Dawn («Libro T»)"
+  },
+  {
+   "id": "tradition:levi",
+   "type": "tradition",
+   "label": "Sistema francés (Lévi, Papus, Wirth)"
+  },
+  {
+   "id": "work:boecio",
+   "type": "work",
+   "label": "Boecio, La consolación de la filosofía",
+   "citation": "Boecio, La consolación de la filosofía (c. 524), libro II: la rueda de Fortuna. Trad. inglesa",
+   "url": "https://www.gutenberg.org/ebooks/14328",
+   "rights": "dominio_publico"
+  },
+  {
+   "id": "work:crowley",
+   "type": "work",
+   "label": "Aleister Crowley, The Book of Thoth",
+   "citation": "Aleister Crowley, The Book of Thoth (1944)",
+   "url": null,
+   "rights": "derechos_vigentes"
+  },
+  {
+   "id": "work:farley",
+   "type": "work",
+   "label": "Helen Farley, A Cultural History of Tarot",
+   "citation": "Helen Farley, A Cultural History of Tarot (Londres: I. B. Tauris, 2009)",
+   "url": null,
+   "rights": "derechos_vigentes"
+  },
+  {
+   "id": "work:gebelin",
+   "type": "work",
+   "label": "Antoine Court de Gébelin, Monde primitif, t. VIII",
+   "citation": "Antoine Court de Gébelin, Monde primitif, t. VIII (1781): el ensayo que inventó el origen egipcio del tarot. Facsímil",
+   "url": "https://archive.org/details/mondeprimitifana08cour",
+   "rights": "dominio_publico"
+  },
+  {
+   "id": "work:levi",
+   "type": "work",
+   "label": "Éliphas Lévi, Dogme et rituel de la haute magie",
+   "citation": "Éliphas Lévi, Dogme et rituel de la haute magie (1854-1856), t. II, ed. de 1861. Facsímil",
+   "url": "https://archive.org/details/dogmeetrituelde01lvgoog",
+   "rights": "dominio_publico"
+  },
+  {
+   "id": "work:mathers",
+   "type": "work",
+   "label": "S. L. MacGregor Mathers, The Tarot",
+   "citation": "S. L. MacGregor Mathers, The Tarot (1888), folleto de uno de los fundadores de la Golden Dawn",
+   "url": "https://sacred-texts.com/tarot/mathers/index.htm",
+   "rights": "dominio_publico"
+  },
+  {
+   "id": "work:regardie",
+   "type": "work",
+   "label": "Israel Regardie, The Golden Dawn",
+   "citation": "Israel Regardie, The Golden Dawn (1937-1940): publica el «Libro T» con las correspondencias de la orden",
+   "url": null,
+   "rights": "derechos_vigentes"
+  },
+  {
+   "id": "work:ripa",
+   "type": "work",
+   "label": "Cesare Ripa, Iconologia",
+   "citation": "Cesare Ripa, Iconologia (ed. 1611): el gran repertorio de alegorías del Barroco. Facsímil",
+   "url": "https://archive.org/details/bub_gb_04fGx0rKtX4C",
+   "rights": "dominio_publico"
+  },
+  {
+   "id": "work:scholem",
+   "type": "work",
+   "label": "Gershom Scholem, Las grandes tendencias de la mística judía",
+   "citation": "Gershom Scholem, Las grandes tendencias de la mística judía (Madrid: Siruela)",
+   "url": null,
+   "rights": "derechos_vigentes"
+  },
+  {
+   "id": "work:seznec",
+   "type": "work",
+   "label": "Jean Seznec, Los dioses de la Antigüedad en la Edad Media y el Renacimiento",
+   "citation": "Jean Seznec, Los dioses de la Antigüedad en la Edad Media y el Renacimiento (Madrid: Taurus)",
+   "url": null,
+   "rights": "derechos_vigentes"
+  },
+  {
+   "id": "work:w_arbol",
+   "type": "work",
+   "label": "Wikipedia: Árbol de la vida (Cábala)",
+   "citation": "Wikipedia: Árbol de la vida (Cábala)",
+   "url": "https://es.wikipedia.org/wiki/Arbol_de_la_vida_(Cabala)",
+   "rights": "enciclopedia"
+  },
+  {
+   "id": "work:w_astrea",
+   "type": "work",
+   "label": "Wikipedia: Astrea",
+   "citation": "Wikipedia: Astrea",
+   "url": "https://es.wikipedia.org/wiki/Astrea",
+   "rights": "enciclopedia"
+  },
+  {
+   "id": "work:w_babel",
+   "type": "work",
+   "label": "Wikipedia: Torre de Babel",
+   "citation": "Wikipedia: Torre de Babel",
+   "url": "https://es.wikipedia.org/wiki/Torre_de_Babel",
+   "rights": "enciclopedia"
+  },
+  {
+   "id": "work:w_baphomet",
+   "type": "work",
+   "label": "Wikipedia: Baphomet",
+   "citation": "Wikipedia: Baphomet",
+   "url": "https://es.wikipedia.org/wiki/Baphomet",
+   "rights": "enciclopedia"
+  },
+  {
+   "id": "work:w_boecio",
+   "type": "work",
+   "label": "Wikipedia: La consolación de la filosofía",
+   "citation": "Wikipedia: La consolación de la filosofía",
+   "url": "https://es.wikipedia.org/wiki/Consolacion_de_la_filosofia",
+   "rights": "enciclopedia"
+  },
+  {
+   "id": "work:w_danza",
+   "type": "work",
+   "label": "Wikipedia: Danza de la muerte",
+   "citation": "Wikipedia: Danza de la muerte",
+   "url": "https://es.wikipedia.org/wiki/Danza_de_la_muerte",
+   "rights": "enciclopedia"
+  },
+  {
+   "id": "work:w_fortuna",
+   "type": "work",
+   "label": "Wikipedia: Fortuna (diosa)",
+   "citation": "Wikipedia: Fortuna (diosa)",
+   "url": "https://es.wikipedia.org/wiki/Fortuna_(diosa)",
+   "rights": "enciclopedia"
+  },
+  {
+   "id": "work:w_hecate",
+   "type": "work",
+   "label": "Wikipedia: Hécate",
+   "citation": "Wikipedia: Hécate",
+   "url": "https://es.wikipedia.org/wiki/Hecate",
+   "rights": "enciclopedia"
+  },
+  {
+   "id": "work:w_hermetismo",
+   "type": "work",
+   "label": "Wikipedia: Hermetismo",
+   "citation": "Wikipedia: Hermetismo",
+   "url": "https://es.wikipedia.org/wiki/Hermetismo",
+   "rights": "enciclopedia"
+  },
+  {
+   "id": "work:w_ishtar",
+   "type": "work",
+   "label": "Wikipedia: Ishtar",
+   "citation": "Wikipedia: Ishtar",
+   "url": "https://es.wikipedia.org/wiki/Ishtar",
+   "rights": "enciclopedia"
+  },
+  {
+   "id": "work:w_juana",
+   "type": "work",
+   "label": "Wikipedia: Papisa Juana",
+   "citation": "Wikipedia: Papisa Juana",
+   "url": "https://es.wikipedia.org/wiki/Papisa_Juana",
+   "rights": "enciclopedia"
+  },
+  {
+   "id": "work:w_marsella",
+   "type": "work",
+   "label": "Wikipedia: Tarot de Marsella",
+   "citation": "Wikipedia: Tarot de Marsella",
+   "url": "https://es.wikipedia.org/wiki/Tarot_de_Marsella",
+   "rights": "enciclopedia"
+  },
+  {
+   "id": "work:w_menores",
+   "type": "work",
+   "label": "Wikipedia: Arcanos menores",
+   "citation": "Wikipedia: Arcanos menores",
+   "url": "https://es.wikipedia.org/wiki/Arcanos_menores",
+   "rights": "enciclopedia"
+  },
+  {
+   "id": "work:w_rueda",
+   "type": "work",
+   "label": "Wikipedia: Rueda de la Fortuna",
+   "citation": "Wikipedia: Rueda de la Fortuna",
+   "url": "https://es.wikipedia.org/wiki/Rueda_de_la_Fortuna",
+   "rights": "enciclopedia"
+  },
+  {
+   "id": "work:w_rws",
+   "type": "work",
+   "label": "Wikipedia: Tarot Rider-Waite",
+   "citation": "Wikipedia: Tarot Rider-Waite",
+   "url": "https://es.wikipedia.org/wiki/Tarot_Rider-Waite",
+   "rights": "enciclopedia"
+  },
+  {
+   "id": "work:w_tetramorfos",
+   "type": "work",
+   "label": "Wikipedia: Tetramorfos",
+   "citation": "Wikipedia: Tetramorfos",
+   "url": "https://es.wikipedia.org/wiki/Tetramorfos",
+   "rights": "enciclopedia"
+  },
+  {
+   "id": "work:w_thoth",
+   "type": "work",
+   "label": "Wikipedia: Tarot Thoth",
+   "citation": "Wikipedia: Tarot Thoth",
+   "url": "https://es.wikipedia.org/wiki/Tarot_Thoth",
+   "rights": "enciclopedia"
+  },
+  {
+   "id": "work:w_virtudes",
+   "type": "work",
+   "label": "Wikipedia: Virtudes cardinales",
+   "citation": "Wikipedia: Virtudes cardinales",
+   "url": "https://es.wikipedia.org/wiki/Virtudes_cardinales",
+   "rights": "enciclopedia"
+  },
+  {
+   "id": "work:w_visconti",
+   "type": "work",
+   "label": "Wikipedia: Tarot Visconti-Sforza",
+   "citation": "Wikipedia: Tarot Visconti-Sforza",
+   "url": "https://es.wikipedia.org/wiki/Tarot_Visconti-Sforza",
+   "rights": "enciclopedia"
+  },
+  {
+   "id": "work:waite",
+   "type": "work",
+   "label": "A. E. Waite, The Pictorial Key to the Tarot",
+   "citation": "A. E. Waite, The Pictorial Key to the Tarot (1910). Texto completo en inglés",
+   "url": "https://www.gutenberg.org/ebooks/43548",
+   "rights": "dominio_publico"
+  },
+  {
+   "id": "work:wicked",
+   "type": "work",
+   "label": "Ronald Decker, Thierry Depaulis y Michael Dummett, A Wicked Pack of Cards",
+   "citation": "Ronald Decker, Thierry Depaulis y Michael Dummett, A Wicked Pack of Cards: The Origins of the Occult Tarot (1996)",
+   "url": null,
+   "rights": "derechos_vigentes"
+  },
+  {
+   "id": "work:yetzira",
+   "type": "work",
+   "label": "Séfer Yetzirá",
+   "citation": "Séfer Yetzirá, trad. inglesa de W. W. Westcott (1887): el libro de las 22 letras que la tradición ocultista unió a los triunfos",
+   "url": "https://sacred-texts.com/jud/yetzirah.htm",
+   "rights": "dominio_publico"
+  }
+ ],
+ "assertions": [
+  {
+   "id": "base:creado_por:deck:rider_waite_smith->author:smith",
+   "type": "creado_por",
+   "from": "deck:rider_waite_smith",
+   "to": "author:smith",
+   "directed": true,
+   "tradition": null,
+   "deck": null,
+   "evidence": [
+    {
+     "work": "work:w_rws",
+     "locator": null
+    }
+   ],
+   "status": "revisada",
+   "origin": "fuente",
+   "version": 1
+  },
+  {
+   "id": "base:creado_por:deck:rider_waite_smith->author:waite",
+   "type": "creado_por",
+   "from": "deck:rider_waite_smith",
+   "to": "author:waite",
+   "directed": true,
+   "tradition": null,
+   "deck": null,
+   "evidence": [
+    {
+     "work": "work:w_rws",
+     "locator": null
+    }
+   ],
+   "status": "revisada",
+   "origin": "fuente",
+   "version": 1
+  },
+  {
+   "id": "base:creado_por:deck:thoth->author:crowley",
+   "type": "creado_por",
+   "from": "deck:thoth",
+   "to": "author:crowley",
+   "directed": true,
+   "tradition": null,
+   "deck": null,
+   "evidence": [
+    {
+     "work": "work:crowley",
+     "locator": null
+    },
+    {
+     "work": "work:w_thoth",
+     "locator": null
+    }
+   ],
+   "status": "revisada",
+   "origin": "fuente",
+   "version": 1
+  },
+  {
+   "id": "base:creado_por:deck:thoth->author:harris",
+   "type": "creado_por",
+   "from": "deck:thoth",
+   "to": "author:harris",
+   "directed": true,
+   "tradition": null,
+   "deck": null,
+   "evidence": [
+    {
+     "work": "work:w_thoth",
+     "locator": null
+    }
+   ],
+   "status": "revisada",
+   "origin": "fuente",
+   "version": 1
+  },
+  {
+   "id": "base:escrita_por:work:boecio->author:boecio",
+   "type": "escrita_por",
+   "from": "work:boecio",
+   "to": "author:boecio",
+   "directed": true,
+   "tradition": null,
+   "deck": null,
+   "evidence": [
+    {
+     "work": "work:boecio",
+     "locator": null
+    }
+   ],
+   "status": "revisada",
+   "origin": "fuente",
+   "version": 1
+  },
+  {
+   "id": "base:escrita_por:work:crowley->author:crowley",
+   "type": "escrita_por",
+   "from": "work:crowley",
+   "to": "author:crowley",
+   "directed": true,
+   "tradition": null,
+   "deck": null,
+   "evidence": [
+    {
+     "work": "work:crowley",
+     "locator": null
+    }
+   ],
+   "status": "revisada",
+   "origin": "fuente",
+   "version": 1
+  },
+  {
+   "id": "base:escrita_por:work:farley->author:farley",
+   "type": "escrita_por",
+   "from": "work:farley",
+   "to": "author:farley",
+   "directed": true,
+   "tradition": null,
+   "deck": null,
+   "evidence": [
+    {
+     "work": "work:farley",
+     "locator": null
+    }
+   ],
+   "status": "revisada",
+   "origin": "fuente",
+   "version": 1
+  },
+  {
+   "id": "base:escrita_por:work:gebelin->author:gebelin",
+   "type": "escrita_por",
+   "from": "work:gebelin",
+   "to": "author:gebelin",
+   "directed": true,
+   "tradition": null,
+   "deck": null,
+   "evidence": [
+    {
+     "work": "work:gebelin",
+     "locator": null
+    }
+   ],
+   "status": "revisada",
+   "origin": "fuente",
+   "version": 1
+  },
+  {
+   "id": "base:escrita_por:work:levi->author:levi",
+   "type": "escrita_por",
+   "from": "work:levi",
+   "to": "author:levi",
+   "directed": true,
+   "tradition": null,
+   "deck": null,
+   "evidence": [
+    {
+     "work": "work:levi",
+     "locator": null
+    }
+   ],
+   "status": "revisada",
+   "origin": "fuente",
+   "version": 1
+  },
+  {
+   "id": "base:escrita_por:work:mathers->author:mathers",
+   "type": "escrita_por",
+   "from": "work:mathers",
+   "to": "author:mathers",
+   "directed": true,
+   "tradition": null,
+   "deck": null,
+   "evidence": [
+    {
+     "work": "work:mathers",
+     "locator": null
+    }
+   ],
+   "status": "revisada",
+   "origin": "fuente",
+   "version": 1
+  },
+  {
+   "id": "base:escrita_por:work:regardie->author:regardie",
+   "type": "escrita_por",
+   "from": "work:regardie",
+   "to": "author:regardie",
+   "directed": true,
+   "tradition": null,
+   "deck": null,
+   "evidence": [
+    {
+     "work": "work:regardie",
+     "locator": null
+    }
+   ],
+   "status": "revisada",
+   "origin": "fuente",
+   "version": 1
+  },
+  {
+   "id": "base:escrita_por:work:ripa->author:ripa",
+   "type": "escrita_por",
+   "from": "work:ripa",
+   "to": "author:ripa",
+   "directed": true,
+   "tradition": null,
+   "deck": null,
+   "evidence": [
+    {
+     "work": "work:ripa",
+     "locator": null
+    }
+   ],
+   "status": "revisada",
+   "origin": "fuente",
+   "version": 1
+  },
+  {
+   "id": "base:escrita_por:work:scholem->author:scholem",
+   "type": "escrita_por",
+   "from": "work:scholem",
+   "to": "author:scholem",
+   "directed": true,
+   "tradition": null,
+   "deck": null,
+   "evidence": [
+    {
+     "work": "work:scholem",
+     "locator": null
+    }
+   ],
+   "status": "revisada",
+   "origin": "fuente",
+   "version": 1
+  },
+  {
+   "id": "base:escrita_por:work:seznec->author:seznec",
+   "type": "escrita_por",
+   "from": "work:seznec",
+   "to": "author:seznec",
+   "directed": true,
+   "tradition": null,
+   "deck": null,
+   "evidence": [
+    {
+     "work": "work:seznec",
+     "locator": null
+    }
+   ],
+   "status": "revisada",
+   "origin": "fuente",
+   "version": 1
+  },
+  {
+   "id": "base:escrita_por:work:waite->author:waite",
+   "type": "escrita_por",
+   "from": "work:waite",
+   "to": "author:waite",
+   "directed": true,
+   "tradition": null,
+   "deck": null,
+   "evidence": [
+    {
+     "work": "work:waite",
+     "locator": null
+    }
+   ],
+   "status": "revisada",
+   "origin": "fuente",
+   "version": 1
+  },
+  {
+   "id": "base:escrita_por:work:wicked->author:decker",
+   "type": "escrita_por",
+   "from": "work:wicked",
+   "to": "author:decker",
+   "directed": true,
+   "tradition": null,
+   "deck": null,
+   "evidence": [
+    {
+     "work": "work:wicked",
+     "locator": null
+    }
+   ],
+   "status": "revisada",
+   "origin": "fuente",
+   "version": 1
+  },
+  {
+   "id": "base:escrita_por:work:wicked->author:depaulis",
+   "type": "escrita_por",
+   "from": "work:wicked",
+   "to": "author:depaulis",
+   "directed": true,
+   "tradition": null,
+   "deck": null,
+   "evidence": [
+    {
+     "work": "work:wicked",
+     "locator": null
+    }
+   ],
+   "status": "revisada",
+   "origin": "fuente",
+   "version": 1
+  },
+  {
+   "id": "base:escrita_por:work:wicked->author:dummett",
+   "type": "escrita_por",
+   "from": "work:wicked",
+   "to": "author:dummett",
+   "directed": true,
+   "tradition": null,
+   "deck": null,
+   "evidence": [
+    {
+     "work": "work:wicked",
+     "locator": null
+    }
+   ],
+   "status": "revisada",
+   "origin": "fuente",
+   "version": 1
+  },
+  {
+   "id": "base:estudiada_en:card:death->work:seznec",
+   "type": "estudiada_en",
+   "from": "card:death",
+   "to": "work:seznec",
+   "directed": true,
+   "tradition": null,
+   "deck": null,
+   "evidence": [
+    {
+     "work": "work:seznec",
+     "locator": null
+    }
+   ],
+   "status": "revisada",
+   "origin": "curaduria",
+   "version": 1
+  },
+  {
+   "id": "base:estudiada_en:card:death->work:w_danza",
+   "type": "estudiada_en",
+   "from": "card:death",
+   "to": "work:w_danza",
+   "directed": true,
+   "tradition": null,
+   "deck": null,
+   "evidence": [
+    {
+     "work": "work:w_danza",
+     "locator": null
+    }
+   ],
+   "status": "revisada",
+   "origin": "curaduria",
+   "version": 1
+  },
+  {
+   "id": "base:estudiada_en:card:death->work:waite",
+   "type": "estudiada_en",
+   "from": "card:death",
+   "to": "work:waite",
+   "directed": true,
+   "tradition": null,
+   "deck": null,
+   "evidence": [
+    {
+     "work": "work:waite",
+     "locator": null
+    }
+   ],
+   "status": "revisada",
+   "origin": "curaduria",
+   "version": 1
+  },
+  {
+   "id": "base:estudiada_en:card:judgement->work:crowley",
+   "type": "estudiada_en",
+   "from": "card:judgement",
+   "to": "work:crowley",
+   "directed": true,
+   "tradition": null,
+   "deck": null,
+   "evidence": [
+    {
+     "work": "work:crowley",
+     "locator": null
+    }
+   ],
+   "status": "revisada",
+   "origin": "curaduria",
+   "version": 1
+  },
+  {
+   "id": "base:estudiada_en:card:judgement->work:w_tetramorfos",
+   "type": "estudiada_en",
+   "from": "card:judgement",
+   "to": "work:w_tetramorfos",
+   "directed": true,
+   "tradition": null,
+   "deck": null,
+   "evidence": [
+    {
+     "work": "work:w_tetramorfos",
+     "locator": null
+    }
+   ],
+   "status": "revisada",
+   "origin": "curaduria",
+   "version": 1
+  },
+  {
+   "id": "base:estudiada_en:card:judgement->work:w_thoth",
+   "type": "estudiada_en",
+   "from": "card:judgement",
+   "to": "work:w_thoth",
+   "directed": true,
+   "tradition": null,
+   "deck": null,
+   "evidence": [
+    {
+     "work": "work:w_thoth",
+     "locator": null
+    }
+   ],
+   "status": "revisada",
+   "origin": "curaduria",
+   "version": 1
+  },
+  {
+   "id": "base:estudiada_en:card:justice->work:mathers",
+   "type": "estudiada_en",
+   "from": "card:justice",
+   "to": "work:mathers",
+   "directed": true,
+   "tradition": null,
+   "deck": null,
+   "evidence": [
+    {
+     "work": "work:mathers",
+     "locator": null
+    }
+   ],
+   "status": "revisada",
+   "origin": "curaduria",
+   "version": 1
+  },
+  {
+   "id": "base:estudiada_en:card:justice->work:ripa",
+   "type": "estudiada_en",
+   "from": "card:justice",
+   "to": "work:ripa",
+   "directed": true,
+   "tradition": null,
+   "deck": null,
+   "evidence": [
+    {
+     "work": "work:ripa",
+     "locator": null
+    }
+   ],
+   "status": "revisada",
+   "origin": "curaduria",
+   "version": 1
+  },
+  {
+   "id": "base:estudiada_en:card:justice->work:w_astrea",
+   "type": "estudiada_en",
+   "from": "card:justice",
+   "to": "work:w_astrea",
+   "directed": true,
+   "tradition": null,
+   "deck": null,
+   "evidence": [
+    {
+     "work": "work:w_astrea",
+     "locator": null
+    }
+   ],
+   "status": "revisada",
+   "origin": "curaduria",
+   "version": 1
+  },
+  {
+   "id": "base:estudiada_en:card:justice->work:w_virtudes",
+   "type": "estudiada_en",
+   "from": "card:justice",
+   "to": "work:w_virtudes",
+   "directed": true,
+   "tradition": null,
+   "deck": null,
+   "evidence": [
+    {
+     "work": "work:w_virtudes",
+     "locator": null
+    }
+   ],
+   "status": "revisada",
+   "origin": "curaduria",
+   "version": 1
+  },
+  {
+   "id": "base:estudiada_en:card:strength->work:crowley",
+   "type": "estudiada_en",
+   "from": "card:strength",
+   "to": "work:crowley",
+   "directed": true,
+   "tradition": null,
+   "deck": null,
+   "evidence": [
+    {
+     "work": "work:crowley",
+     "locator": null
+    }
+   ],
+   "status": "revisada",
+   "origin": "curaduria",
+   "version": 1
+  },
+  {
+   "id": "base:estudiada_en:card:strength->work:ripa",
+   "type": "estudiada_en",
+   "from": "card:strength",
+   "to": "work:ripa",
+   "directed": true,
+   "tradition": null,
+   "deck": null,
+   "evidence": [
+    {
+     "work": "work:ripa",
+     "locator": null
+    }
+   ],
+   "status": "revisada",
+   "origin": "curaduria",
+   "version": 1
+  },
+  {
+   "id": "base:estudiada_en:card:strength->work:w_virtudes",
+   "type": "estudiada_en",
+   "from": "card:strength",
+   "to": "work:w_virtudes",
+   "directed": true,
+   "tradition": null,
+   "deck": null,
+   "evidence": [
+    {
+     "work": "work:w_virtudes",
+     "locator": null
+    }
+   ],
+   "status": "revisada",
+   "origin": "curaduria",
+   "version": 1
+  },
+  {
+   "id": "base:estudiada_en:card:strength->work:w_visconti",
+   "type": "estudiada_en",
+   "from": "card:strength",
+   "to": "work:w_visconti",
+   "directed": true,
+   "tradition": null,
+   "deck": null,
+   "evidence": [
+    {
+     "work": "work:w_visconti",
+     "locator": null
+    }
+   ],
+   "status": "revisada",
+   "origin": "curaduria",
+   "version": 1
+  },
+  {
+   "id": "base:estudiada_en:card:temperance->work:crowley",
+   "type": "estudiada_en",
+   "from": "card:temperance",
+   "to": "work:crowley",
+   "directed": true,
+   "tradition": null,
+   "deck": null,
+   "evidence": [
+    {
+     "work": "work:crowley",
+     "locator": null
+    }
+   ],
+   "status": "revisada",
+   "origin": "curaduria",
+   "version": 1
+  },
+  {
+   "id": "base:estudiada_en:card:temperance->work:ripa",
+   "type": "estudiada_en",
+   "from": "card:temperance",
+   "to": "work:ripa",
+   "directed": true,
+   "tradition": null,
+   "deck": null,
+   "evidence": [
+    {
+     "work": "work:ripa",
+     "locator": null
+    }
+   ],
+   "status": "revisada",
+   "origin": "curaduria",
+   "version": 1
+  },
+  {
+   "id": "base:estudiada_en:card:temperance->work:w_virtudes",
+   "type": "estudiada_en",
+   "from": "card:temperance",
+   "to": "work:w_virtudes",
+   "directed": true,
+   "tradition": null,
+   "deck": null,
+   "evidence": [
+    {
+     "work": "work:w_virtudes",
+     "locator": null
+    }
+   ],
+   "status": "revisada",
+   "origin": "curaduria",
+   "version": 1
+  },
+  {
+   "id": "base:estudiada_en:card:temperance->work:waite",
+   "type": "estudiada_en",
+   "from": "card:temperance",
+   "to": "work:waite",
+   "directed": true,
+   "tradition": null,
+   "deck": null,
+   "evidence": [
+    {
+     "work": "work:waite",
+     "locator": null
+    }
+   ],
+   "status": "revisada",
+   "origin": "curaduria",
+   "version": 1
+  },
+  {
+   "id": "base:estudiada_en:card:the_chariot->work:farley",
+   "type": "estudiada_en",
+   "from": "card:the_chariot",
+   "to": "work:farley",
+   "directed": true,
+   "tradition": null,
+   "deck": null,
+   "evidence": [
+    {
+     "work": "work:farley",
+     "locator": null
+    }
+   ],
+   "status": "revisada",
+   "origin": "curaduria",
+   "version": 1
+  },
+  {
+   "id": "base:estudiada_en:card:the_chariot->work:levi",
+   "type": "estudiada_en",
+   "from": "card:the_chariot",
+   "to": "work:levi",
+   "directed": true,
+   "tradition": null,
+   "deck": null,
+   "evidence": [
+    {
+     "work": "work:levi",
+     "locator": null
+    }
+   ],
+   "status": "revisada",
+   "origin": "curaduria",
+   "version": 1
+  },
+  {
+   "id": "base:estudiada_en:card:the_chariot->work:waite",
+   "type": "estudiada_en",
+   "from": "card:the_chariot",
+   "to": "work:waite",
+   "directed": true,
+   "tradition": null,
+   "deck": null,
+   "evidence": [
+    {
+     "work": "work:waite",
+     "locator": null
+    }
+   ],
+   "status": "revisada",
+   "origin": "curaduria",
+   "version": 1
+  },
+  {
+   "id": "base:estudiada_en:card:the_devil->work:gebelin",
+   "type": "estudiada_en",
+   "from": "card:the_devil",
+   "to": "work:gebelin",
+   "directed": true,
+   "tradition": null,
+   "deck": null,
+   "evidence": [
+    {
+     "work": "work:gebelin",
+     "locator": null
+    }
+   ],
+   "status": "revisada",
+   "origin": "curaduria",
+   "version": 1
+  },
+  {
+   "id": "base:estudiada_en:card:the_devil->work:levi",
+   "type": "estudiada_en",
+   "from": "card:the_devil",
+   "to": "work:levi",
+   "directed": true,
+   "tradition": null,
+   "deck": null,
+   "evidence": [
+    {
+     "work": "work:levi",
+     "locator": null
+    }
+   ],
+   "status": "revisada",
+   "origin": "curaduria",
+   "version": 1
+  },
+  {
+   "id": "base:estudiada_en:card:the_devil->work:w_baphomet",
+   "type": "estudiada_en",
+   "from": "card:the_devil",
+   "to": "work:w_baphomet",
+   "directed": true,
+   "tradition": null,
+   "deck": null,
+   "evidence": [
+    {
+     "work": "work:w_baphomet",
+     "locator": null
+    }
+   ],
+   "status": "revisada",
+   "origin": "curaduria",
+   "version": 1
+  },
+  {
+   "id": "base:estudiada_en:card:the_devil->work:waite",
+   "type": "estudiada_en",
+   "from": "card:the_devil",
+   "to": "work:waite",
+   "directed": true,
+   "tradition": null,
+   "deck": null,
+   "evidence": [
+    {
+     "work": "work:waite",
+     "locator": null
+    }
+   ],
+   "status": "revisada",
+   "origin": "curaduria",
+   "version": 1
+  },
+  {
+   "id": "base:estudiada_en:card:the_emperor->work:crowley",
+   "type": "estudiada_en",
+   "from": "card:the_emperor",
+   "to": "work:crowley",
+   "directed": true,
+   "tradition": null,
+   "deck": null,
+   "evidence": [
+    {
+     "work": "work:crowley",
+     "locator": null
+    }
+   ],
+   "status": "revisada",
+   "origin": "curaduria",
+   "version": 1
+  },
+  {
+   "id": "base:estudiada_en:card:the_emperor->work:w_thoth",
+   "type": "estudiada_en",
+   "from": "card:the_emperor",
+   "to": "work:w_thoth",
+   "directed": true,
+   "tradition": null,
+   "deck": null,
+   "evidence": [
+    {
+     "work": "work:w_thoth",
+     "locator": null
+    }
+   ],
+   "status": "revisada",
+   "origin": "curaduria",
+   "version": 1
+  },
+  {
+   "id": "base:estudiada_en:card:the_emperor->work:waite",
+   "type": "estudiada_en",
+   "from": "card:the_emperor",
+   "to": "work:waite",
+   "directed": true,
+   "tradition": null,
+   "deck": null,
+   "evidence": [
+    {
+     "work": "work:waite",
+     "locator": null
+    }
+   ],
+   "status": "revisada",
+   "origin": "curaduria",
+   "version": 1
+  },
+  {
+   "id": "base:estudiada_en:card:the_empress->work:farley",
+   "type": "estudiada_en",
+   "from": "card:the_empress",
+   "to": "work:farley",
+   "directed": true,
+   "tradition": null,
+   "deck": null,
+   "evidence": [
+    {
+     "work": "work:farley",
+     "locator": null
+    }
+   ],
+   "status": "revisada",
+   "origin": "curaduria",
+   "version": 1
+  },
+  {
+   "id": "base:estudiada_en:card:the_empress->work:seznec",
+   "type": "estudiada_en",
+   "from": "card:the_empress",
+   "to": "work:seznec",
+   "directed": true,
+   "tradition": null,
+   "deck": null,
+   "evidence": [
+    {
+     "work": "work:seznec",
+     "locator": null
+    }
+   ],
+   "status": "revisada",
+   "origin": "curaduria",
+   "version": 1
+  },
+  {
+   "id": "base:estudiada_en:card:the_empress->work:waite",
+   "type": "estudiada_en",
+   "from": "card:the_empress",
+   "to": "work:waite",
+   "directed": true,
+   "tradition": null,
+   "deck": null,
+   "evidence": [
+    {
+     "work": "work:waite",
+     "locator": null
+    }
+   ],
+   "status": "revisada",
+   "origin": "curaduria",
+   "version": 1
+  },
+  {
+   "id": "base:estudiada_en:card:the_fool->work:gebelin",
+   "type": "estudiada_en",
+   "from": "card:the_fool",
+   "to": "work:gebelin",
+   "directed": true,
+   "tradition": null,
+   "deck": null,
+   "evidence": [
+    {
+     "work": "work:gebelin",
+     "locator": null
+    }
+   ],
+   "status": "revisada",
+   "origin": "curaduria",
+   "version": 1
+  },
+  {
+   "id": "base:estudiada_en:card:the_fool->work:levi",
+   "type": "estudiada_en",
+   "from": "card:the_fool",
+   "to": "work:levi",
+   "directed": true,
+   "tradition": null,
+   "deck": null,
+   "evidence": [
+    {
+     "work": "work:levi",
+     "locator": null
+    }
+   ],
+   "status": "revisada",
+   "origin": "curaduria",
+   "version": 1
+  },
+  {
+   "id": "base:estudiada_en:card:the_fool->work:wicked",
+   "type": "estudiada_en",
+   "from": "card:the_fool",
+   "to": "work:wicked",
+   "directed": true,
+   "tradition": null,
+   "deck": null,
+   "evidence": [
+    {
+     "work": "work:wicked",
+     "locator": null
+    }
+   ],
+   "status": "revisada",
+   "origin": "curaduria",
+   "version": 1
+  },
+  {
+   "id": "base:estudiada_en:card:the_hanged_man->work:farley",
+   "type": "estudiada_en",
+   "from": "card:the_hanged_man",
+   "to": "work:farley",
+   "directed": true,
+   "tradition": null,
+   "deck": null,
+   "evidence": [
+    {
+     "work": "work:farley",
+     "locator": null
+    }
+   ],
+   "status": "revisada",
+   "origin": "curaduria",
+   "version": 1
+  },
+  {
+   "id": "base:estudiada_en:card:the_hanged_man->work:gebelin",
+   "type": "estudiada_en",
+   "from": "card:the_hanged_man",
+   "to": "work:gebelin",
+   "directed": true,
+   "tradition": null,
+   "deck": null,
+   "evidence": [
+    {
+     "work": "work:gebelin",
+     "locator": null
+    }
+   ],
+   "status": "revisada",
+   "origin": "curaduria",
+   "version": 1
+  },
+  {
+   "id": "base:estudiada_en:card:the_hermit->work:seznec",
+   "type": "estudiada_en",
+   "from": "card:the_hermit",
+   "to": "work:seznec",
+   "directed": true,
+   "tradition": null,
+   "deck": null,
+   "evidence": [
+    {
+     "work": "work:seznec",
+     "locator": null
+    }
+   ],
+   "status": "revisada",
+   "origin": "curaduria",
+   "version": 1
+  },
+  {
+   "id": "base:estudiada_en:card:the_hermit->work:w_visconti",
+   "type": "estudiada_en",
+   "from": "card:the_hermit",
+   "to": "work:w_visconti",
+   "directed": true,
+   "tradition": null,
+   "deck": null,
+   "evidence": [
+    {
+     "work": "work:w_visconti",
+     "locator": null
+    }
+   ],
+   "status": "revisada",
+   "origin": "curaduria",
+   "version": 1
+  },
+  {
+   "id": "base:estudiada_en:card:the_hermit->work:waite",
+   "type": "estudiada_en",
+   "from": "card:the_hermit",
+   "to": "work:waite",
+   "directed": true,
+   "tradition": null,
+   "deck": null,
+   "evidence": [
+    {
+     "work": "work:waite",
+     "locator": null
+    }
+   ],
+   "status": "revisada",
+   "origin": "curaduria",
+   "version": 1
+  },
+  {
+   "id": "base:estudiada_en:card:the_hierophant->work:gebelin",
+   "type": "estudiada_en",
+   "from": "card:the_hierophant",
+   "to": "work:gebelin",
+   "directed": true,
+   "tradition": null,
+   "deck": null,
+   "evidence": [
+    {
+     "work": "work:gebelin",
+     "locator": null
+    }
+   ],
+   "status": "revisada",
+   "origin": "curaduria",
+   "version": 1
+  },
+  {
+   "id": "base:estudiada_en:card:the_hierophant->work:waite",
+   "type": "estudiada_en",
+   "from": "card:the_hierophant",
+   "to": "work:waite",
+   "directed": true,
+   "tradition": null,
+   "deck": null,
+   "evidence": [
+    {
+     "work": "work:waite",
+     "locator": null
+    }
+   ],
+   "status": "revisada",
+   "origin": "curaduria",
+   "version": 1
+  },
+  {
+   "id": "base:estudiada_en:card:the_hierophant->work:wicked",
+   "type": "estudiada_en",
+   "from": "card:the_hierophant",
+   "to": "work:wicked",
+   "directed": true,
+   "tradition": null,
+   "deck": null,
+   "evidence": [
+    {
+     "work": "work:wicked",
+     "locator": null
+    }
+   ],
+   "status": "revisada",
+   "origin": "curaduria",
+   "version": 1
+  },
+  {
+   "id": "base:estudiada_en:card:the_high_priestess->work:gebelin",
+   "type": "estudiada_en",
+   "from": "card:the_high_priestess",
+   "to": "work:gebelin",
+   "directed": true,
+   "tradition": null,
+   "deck": null,
+   "evidence": [
+    {
+     "work": "work:gebelin",
+     "locator": null
+    }
+   ],
+   "status": "revisada",
+   "origin": "curaduria",
+   "version": 1
+  },
+  {
+   "id": "base:estudiada_en:card:the_high_priestess->work:scholem",
+   "type": "estudiada_en",
+   "from": "card:the_high_priestess",
+   "to": "work:scholem",
+   "directed": true,
+   "tradition": null,
+   "deck": null,
+   "evidence": [
+    {
+     "work": "work:scholem",
+     "locator": null
+    }
+   ],
+   "status": "revisada",
+   "origin": "curaduria",
+   "version": 1
+  },
+  {
+   "id": "base:estudiada_en:card:the_high_priestess->work:w_juana",
+   "type": "estudiada_en",
+   "from": "card:the_high_priestess",
+   "to": "work:w_juana",
+   "directed": true,
+   "tradition": null,
+   "deck": null,
+   "evidence": [
+    {
+     "work": "work:w_juana",
+     "locator": null
+    }
+   ],
+   "status": "revisada",
+   "origin": "curaduria",
+   "version": 1
+  },
+  {
+   "id": "base:estudiada_en:card:the_high_priestess->work:w_visconti",
+   "type": "estudiada_en",
+   "from": "card:the_high_priestess",
+   "to": "work:w_visconti",
+   "directed": true,
+   "tradition": null,
+   "deck": null,
+   "evidence": [
+    {
+     "work": "work:w_visconti",
+     "locator": null
+    }
+   ],
+   "status": "revisada",
+   "origin": "curaduria",
+   "version": 1
+  },
+  {
+   "id": "base:estudiada_en:card:the_high_priestess->work:waite",
+   "type": "estudiada_en",
+   "from": "card:the_high_priestess",
+   "to": "work:waite",
+   "directed": true,
+   "tradition": null,
+   "deck": null,
+   "evidence": [
+    {
+     "work": "work:waite",
+     "locator": null
+    }
+   ],
+   "status": "revisada",
+   "origin": "curaduria",
+   "version": 1
+  },
+  {
+   "id": "base:estudiada_en:card:the_lovers->work:seznec",
+   "type": "estudiada_en",
+   "from": "card:the_lovers",
+   "to": "work:seznec",
+   "directed": true,
+   "tradition": null,
+   "deck": null,
+   "evidence": [
+    {
+     "work": "work:seznec",
+     "locator": null
+    }
+   ],
+   "status": "revisada",
+   "origin": "curaduria",
+   "version": 1
+  },
+  {
+   "id": "base:estudiada_en:card:the_lovers->work:w_marsella",
+   "type": "estudiada_en",
+   "from": "card:the_lovers",
+   "to": "work:w_marsella",
+   "directed": true,
+   "tradition": null,
+   "deck": null,
+   "evidence": [
+    {
+     "work": "work:w_marsella",
+     "locator": null
+    }
+   ],
+   "status": "revisada",
+   "origin": "curaduria",
+   "version": 1
+  },
+  {
+   "id": "base:estudiada_en:card:the_lovers->work:waite",
+   "type": "estudiada_en",
+   "from": "card:the_lovers",
+   "to": "work:waite",
+   "directed": true,
+   "tradition": null,
+   "deck": null,
+   "evidence": [
+    {
+     "work": "work:waite",
+     "locator": null
+    }
+   ],
+   "status": "revisada",
+   "origin": "curaduria",
+   "version": 1
+  },
+  {
+   "id": "base:estudiada_en:card:the_magician->work:levi",
+   "type": "estudiada_en",
+   "from": "card:the_magician",
+   "to": "work:levi",
+   "directed": true,
+   "tradition": null,
+   "deck": null,
+   "evidence": [
+    {
+     "work": "work:levi",
+     "locator": null
+    }
+   ],
+   "status": "revisada",
+   "origin": "curaduria",
+   "version": 1
+  },
+  {
+   "id": "base:estudiada_en:card:the_magician->work:seznec",
+   "type": "estudiada_en",
+   "from": "card:the_magician",
+   "to": "work:seznec",
+   "directed": true,
+   "tradition": null,
+   "deck": null,
+   "evidence": [
+    {
+     "work": "work:seznec",
+     "locator": null
+    }
+   ],
+   "status": "revisada",
+   "origin": "curaduria",
+   "version": 1
+  },
+  {
+   "id": "base:estudiada_en:card:the_magician->work:w_hermetismo",
+   "type": "estudiada_en",
+   "from": "card:the_magician",
+   "to": "work:w_hermetismo",
+   "directed": true,
+   "tradition": null,
+   "deck": null,
+   "evidence": [
+    {
+     "work": "work:w_hermetismo",
+     "locator": null
+    }
+   ],
+   "status": "revisada",
+   "origin": "curaduria",
+   "version": 1
+  },
+  {
+   "id": "base:estudiada_en:card:the_magician->work:waite",
+   "type": "estudiada_en",
+   "from": "card:the_magician",
+   "to": "work:waite",
+   "directed": true,
+   "tradition": null,
+   "deck": null,
+   "evidence": [
+    {
+     "work": "work:waite",
+     "locator": null
+    }
+   ],
+   "status": "revisada",
+   "origin": "curaduria",
+   "version": 1
+  },
+  {
+   "id": "base:estudiada_en:card:the_moon->work:seznec",
+   "type": "estudiada_en",
+   "from": "card:the_moon",
+   "to": "work:seznec",
+   "directed": true,
+   "tradition": null,
+   "deck": null,
+   "evidence": [
+    {
+     "work": "work:seznec",
+     "locator": null
+    }
+   ],
+   "status": "revisada",
+   "origin": "curaduria",
+   "version": 1
+  },
+  {
+   "id": "base:estudiada_en:card:the_moon->work:w_hecate",
+   "type": "estudiada_en",
+   "from": "card:the_moon",
+   "to": "work:w_hecate",
+   "directed": true,
+   "tradition": null,
+   "deck": null,
+   "evidence": [
+    {
+     "work": "work:w_hecate",
+     "locator": null
+    }
+   ],
+   "status": "revisada",
+   "origin": "curaduria",
+   "version": 1
+  },
+  {
+   "id": "base:estudiada_en:card:the_moon->work:waite",
+   "type": "estudiada_en",
+   "from": "card:the_moon",
+   "to": "work:waite",
+   "directed": true,
+   "tradition": null,
+   "deck": null,
+   "evidence": [
+    {
+     "work": "work:waite",
+     "locator": null
+    }
+   ],
+   "status": "revisada",
+   "origin": "curaduria",
+   "version": 1
+  },
+  {
+   "id": "base:estudiada_en:card:the_star->work:crowley",
+   "type": "estudiada_en",
+   "from": "card:the_star",
+   "to": "work:crowley",
+   "directed": true,
+   "tradition": null,
+   "deck": null,
+   "evidence": [
+    {
+     "work": "work:crowley",
+     "locator": null
+    }
+   ],
+   "status": "revisada",
+   "origin": "curaduria",
+   "version": 1
+  },
+  {
+   "id": "base:estudiada_en:card:the_star->work:gebelin",
+   "type": "estudiada_en",
+   "from": "card:the_star",
+   "to": "work:gebelin",
+   "directed": true,
+   "tradition": null,
+   "deck": null,
+   "evidence": [
+    {
+     "work": "work:gebelin",
+     "locator": null
+    }
+   ],
+   "status": "revisada",
+   "origin": "curaduria",
+   "version": 1
+  },
+  {
+   "id": "base:estudiada_en:card:the_star->work:w_ishtar",
+   "type": "estudiada_en",
+   "from": "card:the_star",
+   "to": "work:w_ishtar",
+   "directed": true,
+   "tradition": null,
+   "deck": null,
+   "evidence": [
+    {
+     "work": "work:w_ishtar",
+     "locator": null
+    }
+   ],
+   "status": "revisada",
+   "origin": "curaduria",
+   "version": 1
+  },
+  {
+   "id": "base:estudiada_en:card:the_star->work:waite",
+   "type": "estudiada_en",
+   "from": "card:the_star",
+   "to": "work:waite",
+   "directed": true,
+   "tradition": null,
+   "deck": null,
+   "evidence": [
+    {
+     "work": "work:waite",
+     "locator": null
+    }
+   ],
+   "status": "revisada",
+   "origin": "curaduria",
+   "version": 1
+  },
+  {
+   "id": "base:estudiada_en:card:the_sun->work:seznec",
+   "type": "estudiada_en",
+   "from": "card:the_sun",
+   "to": "work:seznec",
+   "directed": true,
+   "tradition": null,
+   "deck": null,
+   "evidence": [
+    {
+     "work": "work:seznec",
+     "locator": null
+    }
+   ],
+   "status": "revisada",
+   "origin": "curaduria",
+   "version": 1
+  },
+  {
+   "id": "base:estudiada_en:card:the_sun->work:w_marsella",
+   "type": "estudiada_en",
+   "from": "card:the_sun",
+   "to": "work:w_marsella",
+   "directed": true,
+   "tradition": null,
+   "deck": null,
+   "evidence": [
+    {
+     "work": "work:w_marsella",
+     "locator": null
+    }
+   ],
+   "status": "revisada",
+   "origin": "curaduria",
+   "version": 1
+  },
+  {
+   "id": "base:estudiada_en:card:the_sun->work:waite",
+   "type": "estudiada_en",
+   "from": "card:the_sun",
+   "to": "work:waite",
+   "directed": true,
+   "tradition": null,
+   "deck": null,
+   "evidence": [
+    {
+     "work": "work:waite",
+     "locator": null
+    }
+   ],
+   "status": "revisada",
+   "origin": "curaduria",
+   "version": 1
+  },
+  {
+   "id": "base:estudiada_en:card:the_tower->work:gebelin",
+   "type": "estudiada_en",
+   "from": "card:the_tower",
+   "to": "work:gebelin",
+   "directed": true,
+   "tradition": null,
+   "deck": null,
+   "evidence": [
+    {
+     "work": "work:gebelin",
+     "locator": null
+    }
+   ],
+   "status": "revisada",
+   "origin": "curaduria",
+   "version": 1
+  },
+  {
+   "id": "base:estudiada_en:card:the_tower->work:w_babel",
+   "type": "estudiada_en",
+   "from": "card:the_tower",
+   "to": "work:w_babel",
+   "directed": true,
+   "tradition": null,
+   "deck": null,
+   "evidence": [
+    {
+     "work": "work:w_babel",
+     "locator": null
+    }
+   ],
+   "status": "revisada",
+   "origin": "curaduria",
+   "version": 1
+  },
+  {
+   "id": "base:estudiada_en:card:the_tower->work:waite",
+   "type": "estudiada_en",
+   "from": "card:the_tower",
+   "to": "work:waite",
+   "directed": true,
+   "tradition": null,
+   "deck": null,
+   "evidence": [
+    {
+     "work": "work:waite",
+     "locator": null
+    }
+   ],
+   "status": "revisada",
+   "origin": "curaduria",
+   "version": 1
+  },
+  {
+   "id": "base:estudiada_en:card:the_world->work:crowley",
+   "type": "estudiada_en",
+   "from": "card:the_world",
+   "to": "work:crowley",
+   "directed": true,
+   "tradition": null,
+   "deck": null,
+   "evidence": [
+    {
+     "work": "work:crowley",
+     "locator": null
+    }
+   ],
+   "status": "revisada",
+   "origin": "curaduria",
+   "version": 1
+  },
+  {
+   "id": "base:estudiada_en:card:the_world->work:w_tetramorfos",
+   "type": "estudiada_en",
+   "from": "card:the_world",
+   "to": "work:w_tetramorfos",
+   "directed": true,
+   "tradition": null,
+   "deck": null,
+   "evidence": [
+    {
+     "work": "work:w_tetramorfos",
+     "locator": null
+    }
+   ],
+   "status": "revisada",
+   "origin": "curaduria",
+   "version": 1
+  },
+  {
+   "id": "base:estudiada_en:card:the_world->work:yetzira",
+   "type": "estudiada_en",
+   "from": "card:the_world",
+   "to": "work:yetzira",
+   "directed": true,
+   "tradition": null,
+   "deck": null,
+   "evidence": [
+    {
+     "work": "work:yetzira",
+     "locator": null
+    }
+   ],
+   "status": "revisada",
+   "origin": "curaduria",
+   "version": 1
+  },
+  {
+   "id": "base:estudiada_en:card:wheel_of_fortune->work:boecio",
+   "type": "estudiada_en",
+   "from": "card:wheel_of_fortune",
+   "to": "work:boecio",
+   "directed": true,
+   "tradition": null,
+   "deck": null,
+   "evidence": [
+    {
+     "work": "work:boecio",
+     "locator": null
+    }
+   ],
+   "status": "revisada",
+   "origin": "curaduria",
+   "version": 1
+  },
+  {
+   "id": "base:estudiada_en:card:wheel_of_fortune->work:levi",
+   "type": "estudiada_en",
+   "from": "card:wheel_of_fortune",
+   "to": "work:levi",
+   "directed": true,
+   "tradition": null,
+   "deck": null,
+   "evidence": [
+    {
+     "work": "work:levi",
+     "locator": null
+    }
+   ],
+   "status": "revisada",
+   "origin": "curaduria",
+   "version": 1
+  },
+  {
+   "id": "base:estudiada_en:card:wheel_of_fortune->work:w_boecio",
+   "type": "estudiada_en",
+   "from": "card:wheel_of_fortune",
+   "to": "work:w_boecio",
+   "directed": true,
+   "tradition": null,
+   "deck": null,
+   "evidence": [
+    {
+     "work": "work:w_boecio",
+     "locator": null
+    }
+   ],
+   "status": "revisada",
+   "origin": "curaduria",
+   "version": 1
+  },
+  {
+   "id": "base:estudiada_en:card:wheel_of_fortune->work:w_fortuna",
+   "type": "estudiada_en",
+   "from": "card:wheel_of_fortune",
+   "to": "work:w_fortuna",
+   "directed": true,
+   "tradition": null,
+   "deck": null,
+   "evidence": [
+    {
+     "work": "work:w_fortuna",
+     "locator": null
+    }
+   ],
+   "status": "revisada",
+   "origin": "curaduria",
+   "version": 1
+  },
+  {
+   "id": "base:estudiada_en:card:wheel_of_fortune->work:w_rueda",
+   "type": "estudiada_en",
+   "from": "card:wheel_of_fortune",
+   "to": "work:w_rueda",
+   "directed": true,
+   "tradition": null,
+   "deck": null,
+   "evidence": [
+    {
+     "work": "work:w_rueda",
+     "locator": null
+    }
+   ],
+   "status": "revisada",
+   "origin": "curaduria",
+   "version": 1
+  },
+  {
+   "id": "base:palo:card:ace_of_cups->suit:cups",
+   "type": "palo",
+   "from": "card:ace_of_cups",
+   "to": "suit:cups",
+   "directed": true,
+   "tradition": null,
+   "deck": null,
+   "evidence": [
+    {
+     "work": "work:w_menores",
+     "locator": null
+    }
+   ],
+   "status": "revisada",
+   "origin": "fuente",
+   "version": 1
+  },
+  {
+   "id": "base:palo:card:ace_of_pentacles->suit:pentacles",
+   "type": "palo",
+   "from": "card:ace_of_pentacles",
+   "to": "suit:pentacles",
+   "directed": true,
+   "tradition": null,
+   "deck": null,
+   "evidence": [
+    {
+     "work": "work:w_menores",
+     "locator": null
+    }
+   ],
+   "status": "revisada",
+   "origin": "fuente",
+   "version": 1
+  },
+  {
+   "id": "base:palo:card:ace_of_swords->suit:swords",
+   "type": "palo",
+   "from": "card:ace_of_swords",
+   "to": "suit:swords",
+   "directed": true,
+   "tradition": null,
+   "deck": null,
+   "evidence": [
+    {
+     "work": "work:w_menores",
+     "locator": null
+    }
+   ],
+   "status": "revisada",
+   "origin": "fuente",
+   "version": 1
+  },
+  {
+   "id": "base:palo:card:ace_of_wands->suit:wands",
+   "type": "palo",
+   "from": "card:ace_of_wands",
+   "to": "suit:wands",
+   "directed": true,
+   "tradition": null,
+   "deck": null,
+   "evidence": [
+    {
+     "work": "work:w_menores",
+     "locator": null
+    }
+   ],
+   "status": "revisada",
+   "origin": "fuente",
+   "version": 1
+  },
+  {
+   "id": "base:palo:card:eight_of_cups->suit:cups",
+   "type": "palo",
+   "from": "card:eight_of_cups",
+   "to": "suit:cups",
+   "directed": true,
+   "tradition": null,
+   "deck": null,
+   "evidence": [
+    {
+     "work": "work:w_menores",
+     "locator": null
+    }
+   ],
+   "status": "revisada",
+   "origin": "fuente",
+   "version": 1
+  },
+  {
+   "id": "base:palo:card:eight_of_pentacles->suit:pentacles",
+   "type": "palo",
+   "from": "card:eight_of_pentacles",
+   "to": "suit:pentacles",
+   "directed": true,
+   "tradition": null,
+   "deck": null,
+   "evidence": [
+    {
+     "work": "work:w_menores",
+     "locator": null
+    }
+   ],
+   "status": "revisada",
+   "origin": "fuente",
+   "version": 1
+  },
+  {
+   "id": "base:palo:card:eight_of_swords->suit:swords",
+   "type": "palo",
+   "from": "card:eight_of_swords",
+   "to": "suit:swords",
+   "directed": true,
+   "tradition": null,
+   "deck": null,
+   "evidence": [
+    {
+     "work": "work:w_menores",
+     "locator": null
+    }
+   ],
+   "status": "revisada",
+   "origin": "fuente",
+   "version": 1
+  },
+  {
+   "id": "base:palo:card:eight_of_wands->suit:wands",
+   "type": "palo",
+   "from": "card:eight_of_wands",
+   "to": "suit:wands",
+   "directed": true,
+   "tradition": null,
+   "deck": null,
+   "evidence": [
+    {
+     "work": "work:w_menores",
+     "locator": null
+    }
+   ],
+   "status": "revisada",
+   "origin": "fuente",
+   "version": 1
+  },
+  {
+   "id": "base:palo:card:five_of_cups->suit:cups",
+   "type": "palo",
+   "from": "card:five_of_cups",
+   "to": "suit:cups",
+   "directed": true,
+   "tradition": null,
+   "deck": null,
+   "evidence": [
+    {
+     "work": "work:w_menores",
+     "locator": null
+    }
+   ],
+   "status": "revisada",
+   "origin": "fuente",
+   "version": 1
+  },
+  {
+   "id": "base:palo:card:five_of_pentacles->suit:pentacles",
+   "type": "palo",
+   "from": "card:five_of_pentacles",
+   "to": "suit:pentacles",
+   "directed": true,
+   "tradition": null,
+   "deck": null,
+   "evidence": [
+    {
+     "work": "work:w_menores",
+     "locator": null
+    }
+   ],
+   "status": "revisada",
+   "origin": "fuente",
+   "version": 1
+  },
+  {
+   "id": "base:palo:card:five_of_swords->suit:swords",
+   "type": "palo",
+   "from": "card:five_of_swords",
+   "to": "suit:swords",
+   "directed": true,
+   "tradition": null,
+   "deck": null,
+   "evidence": [
+    {
+     "work": "work:w_menores",
+     "locator": null
+    }
+   ],
+   "status": "revisada",
+   "origin": "fuente",
+   "version": 1
+  },
+  {
+   "id": "base:palo:card:five_of_wands->suit:wands",
+   "type": "palo",
+   "from": "card:five_of_wands",
+   "to": "suit:wands",
+   "directed": true,
+   "tradition": null,
+   "deck": null,
+   "evidence": [
+    {
+     "work": "work:w_menores",
+     "locator": null
+    }
+   ],
+   "status": "revisada",
+   "origin": "fuente",
+   "version": 1
+  },
+  {
+   "id": "base:palo:card:four_of_cups->suit:cups",
+   "type": "palo",
+   "from": "card:four_of_cups",
+   "to": "suit:cups",
+   "directed": true,
+   "tradition": null,
+   "deck": null,
+   "evidence": [
+    {
+     "work": "work:w_menores",
+     "locator": null
+    }
+   ],
+   "status": "revisada",
+   "origin": "fuente",
+   "version": 1
+  },
+  {
+   "id": "base:palo:card:four_of_pentacles->suit:pentacles",
+   "type": "palo",
+   "from": "card:four_of_pentacles",
+   "to": "suit:pentacles",
+   "directed": true,
+   "tradition": null,
+   "deck": null,
+   "evidence": [
+    {
+     "work": "work:w_menores",
+     "locator": null
+    }
+   ],
+   "status": "revisada",
+   "origin": "fuente",
+   "version": 1
+  },
+  {
+   "id": "base:palo:card:four_of_swords->suit:swords",
+   "type": "palo",
+   "from": "card:four_of_swords",
+   "to": "suit:swords",
+   "directed": true,
+   "tradition": null,
+   "deck": null,
+   "evidence": [
+    {
+     "work": "work:w_menores",
+     "locator": null
+    }
+   ],
+   "status": "revisada",
+   "origin": "fuente",
+   "version": 1
+  },
+  {
+   "id": "base:palo:card:four_of_wands->suit:wands",
+   "type": "palo",
+   "from": "card:four_of_wands",
+   "to": "suit:wands",
+   "directed": true,
+   "tradition": null,
+   "deck": null,
+   "evidence": [
+    {
+     "work": "work:w_menores",
+     "locator": null
+    }
+   ],
+   "status": "revisada",
+   "origin": "fuente",
+   "version": 1
+  },
+  {
+   "id": "base:palo:card:king_of_cups->suit:cups",
+   "type": "palo",
+   "from": "card:king_of_cups",
+   "to": "suit:cups",
+   "directed": true,
+   "tradition": null,
+   "deck": null,
+   "evidence": [
+    {
+     "work": "work:w_menores",
+     "locator": null
+    }
+   ],
+   "status": "revisada",
+   "origin": "fuente",
+   "version": 1
+  },
+  {
+   "id": "base:palo:card:king_of_pentacles->suit:pentacles",
+   "type": "palo",
+   "from": "card:king_of_pentacles",
+   "to": "suit:pentacles",
+   "directed": true,
+   "tradition": null,
+   "deck": null,
+   "evidence": [
+    {
+     "work": "work:w_menores",
+     "locator": null
+    }
+   ],
+   "status": "revisada",
+   "origin": "fuente",
+   "version": 1
+  },
+  {
+   "id": "base:palo:card:king_of_swords->suit:swords",
+   "type": "palo",
+   "from": "card:king_of_swords",
+   "to": "suit:swords",
+   "directed": true,
+   "tradition": null,
+   "deck": null,
+   "evidence": [
+    {
+     "work": "work:w_menores",
+     "locator": null
+    }
+   ],
+   "status": "revisada",
+   "origin": "fuente",
+   "version": 1
+  },
+  {
+   "id": "base:palo:card:king_of_wands->suit:wands",
+   "type": "palo",
+   "from": "card:king_of_wands",
+   "to": "suit:wands",
+   "directed": true,
+   "tradition": null,
+   "deck": null,
+   "evidence": [
+    {
+     "work": "work:w_menores",
+     "locator": null
+    }
+   ],
+   "status": "revisada",
+   "origin": "fuente",
+   "version": 1
+  },
+  {
+   "id": "base:palo:card:knight_of_cups->suit:cups",
+   "type": "palo",
+   "from": "card:knight_of_cups",
+   "to": "suit:cups",
+   "directed": true,
+   "tradition": null,
+   "deck": null,
+   "evidence": [
+    {
+     "work": "work:w_menores",
+     "locator": null
+    }
+   ],
+   "status": "revisada",
+   "origin": "fuente",
+   "version": 1
+  },
+  {
+   "id": "base:palo:card:knight_of_pentacles->suit:pentacles",
+   "type": "palo",
+   "from": "card:knight_of_pentacles",
+   "to": "suit:pentacles",
+   "directed": true,
+   "tradition": null,
+   "deck": null,
+   "evidence": [
+    {
+     "work": "work:w_menores",
+     "locator": null
+    }
+   ],
+   "status": "revisada",
+   "origin": "fuente",
+   "version": 1
+  },
+  {
+   "id": "base:palo:card:knight_of_swords->suit:swords",
+   "type": "palo",
+   "from": "card:knight_of_swords",
+   "to": "suit:swords",
+   "directed": true,
+   "tradition": null,
+   "deck": null,
+   "evidence": [
+    {
+     "work": "work:w_menores",
+     "locator": null
+    }
+   ],
+   "status": "revisada",
+   "origin": "fuente",
+   "version": 1
+  },
+  {
+   "id": "base:palo:card:knight_of_wands->suit:wands",
+   "type": "palo",
+   "from": "card:knight_of_wands",
+   "to": "suit:wands",
+   "directed": true,
+   "tradition": null,
+   "deck": null,
+   "evidence": [
+    {
+     "work": "work:w_menores",
+     "locator": null
+    }
+   ],
+   "status": "revisada",
+   "origin": "fuente",
+   "version": 1
+  },
+  {
+   "id": "base:palo:card:nine_of_cups->suit:cups",
+   "type": "palo",
+   "from": "card:nine_of_cups",
+   "to": "suit:cups",
+   "directed": true,
+   "tradition": null,
+   "deck": null,
+   "evidence": [
+    {
+     "work": "work:w_menores",
+     "locator": null
+    }
+   ],
+   "status": "revisada",
+   "origin": "fuente",
+   "version": 1
+  },
+  {
+   "id": "base:palo:card:nine_of_pentacles->suit:pentacles",
+   "type": "palo",
+   "from": "card:nine_of_pentacles",
+   "to": "suit:pentacles",
+   "directed": true,
+   "tradition": null,
+   "deck": null,
+   "evidence": [
+    {
+     "work": "work:w_menores",
+     "locator": null
+    }
+   ],
+   "status": "revisada",
+   "origin": "fuente",
+   "version": 1
+  },
+  {
+   "id": "base:palo:card:nine_of_swords->suit:swords",
+   "type": "palo",
+   "from": "card:nine_of_swords",
+   "to": "suit:swords",
+   "directed": true,
+   "tradition": null,
+   "deck": null,
+   "evidence": [
+    {
+     "work": "work:w_menores",
+     "locator": null
+    }
+   ],
+   "status": "revisada",
+   "origin": "fuente",
+   "version": 1
+  },
+  {
+   "id": "base:palo:card:nine_of_wands->suit:wands",
+   "type": "palo",
+   "from": "card:nine_of_wands",
+   "to": "suit:wands",
+   "directed": true,
+   "tradition": null,
+   "deck": null,
+   "evidence": [
+    {
+     "work": "work:w_menores",
+     "locator": null
+    }
+   ],
+   "status": "revisada",
+   "origin": "fuente",
+   "version": 1
+  },
+  {
+   "id": "base:palo:card:page_of_cups->suit:cups",
+   "type": "palo",
+   "from": "card:page_of_cups",
+   "to": "suit:cups",
+   "directed": true,
+   "tradition": null,
+   "deck": null,
+   "evidence": [
+    {
+     "work": "work:w_menores",
+     "locator": null
+    }
+   ],
+   "status": "revisada",
+   "origin": "fuente",
+   "version": 1
+  },
+  {
+   "id": "base:palo:card:page_of_pentacles->suit:pentacles",
+   "type": "palo",
+   "from": "card:page_of_pentacles",
+   "to": "suit:pentacles",
+   "directed": true,
+   "tradition": null,
+   "deck": null,
+   "evidence": [
+    {
+     "work": "work:w_menores",
+     "locator": null
+    }
+   ],
+   "status": "revisada",
+   "origin": "fuente",
+   "version": 1
+  },
+  {
+   "id": "base:palo:card:page_of_swords->suit:swords",
+   "type": "palo",
+   "from": "card:page_of_swords",
+   "to": "suit:swords",
+   "directed": true,
+   "tradition": null,
+   "deck": null,
+   "evidence": [
+    {
+     "work": "work:w_menores",
+     "locator": null
+    }
+   ],
+   "status": "revisada",
+   "origin": "fuente",
+   "version": 1
+  },
+  {
+   "id": "base:palo:card:page_of_wands->suit:wands",
+   "type": "palo",
+   "from": "card:page_of_wands",
+   "to": "suit:wands",
+   "directed": true,
+   "tradition": null,
+   "deck": null,
+   "evidence": [
+    {
+     "work": "work:w_menores",
+     "locator": null
+    }
+   ],
+   "status": "revisada",
+   "origin": "fuente",
+   "version": 1
+  },
+  {
+   "id": "base:palo:card:queen_of_cups->suit:cups",
+   "type": "palo",
+   "from": "card:queen_of_cups",
+   "to": "suit:cups",
+   "directed": true,
+   "tradition": null,
+   "deck": null,
+   "evidence": [
+    {
+     "work": "work:w_menores",
+     "locator": null
+    }
+   ],
+   "status": "revisada",
+   "origin": "fuente",
+   "version": 1
+  },
+  {
+   "id": "base:palo:card:queen_of_pentacles->suit:pentacles",
+   "type": "palo",
+   "from": "card:queen_of_pentacles",
+   "to": "suit:pentacles",
+   "directed": true,
+   "tradition": null,
+   "deck": null,
+   "evidence": [
+    {
+     "work": "work:w_menores",
+     "locator": null
+    }
+   ],
+   "status": "revisada",
+   "origin": "fuente",
+   "version": 1
+  },
+  {
+   "id": "base:palo:card:queen_of_swords->suit:swords",
+   "type": "palo",
+   "from": "card:queen_of_swords",
+   "to": "suit:swords",
+   "directed": true,
+   "tradition": null,
+   "deck": null,
+   "evidence": [
+    {
+     "work": "work:w_menores",
+     "locator": null
+    }
+   ],
+   "status": "revisada",
+   "origin": "fuente",
+   "version": 1
+  },
+  {
+   "id": "base:palo:card:queen_of_wands->suit:wands",
+   "type": "palo",
+   "from": "card:queen_of_wands",
+   "to": "suit:wands",
+   "directed": true,
+   "tradition": null,
+   "deck": null,
+   "evidence": [
+    {
+     "work": "work:w_menores",
+     "locator": null
+    }
+   ],
+   "status": "revisada",
+   "origin": "fuente",
+   "version": 1
+  },
+  {
+   "id": "base:palo:card:seven_of_cups->suit:cups",
+   "type": "palo",
+   "from": "card:seven_of_cups",
+   "to": "suit:cups",
+   "directed": true,
+   "tradition": null,
+   "deck": null,
+   "evidence": [
+    {
+     "work": "work:w_menores",
+     "locator": null
+    }
+   ],
+   "status": "revisada",
+   "origin": "fuente",
+   "version": 1
+  },
+  {
+   "id": "base:palo:card:seven_of_pentacles->suit:pentacles",
+   "type": "palo",
+   "from": "card:seven_of_pentacles",
+   "to": "suit:pentacles",
+   "directed": true,
+   "tradition": null,
+   "deck": null,
+   "evidence": [
+    {
+     "work": "work:w_menores",
+     "locator": null
+    }
+   ],
+   "status": "revisada",
+   "origin": "fuente",
+   "version": 1
+  },
+  {
+   "id": "base:palo:card:seven_of_swords->suit:swords",
+   "type": "palo",
+   "from": "card:seven_of_swords",
+   "to": "suit:swords",
+   "directed": true,
+   "tradition": null,
+   "deck": null,
+   "evidence": [
+    {
+     "work": "work:w_menores",
+     "locator": null
+    }
+   ],
+   "status": "revisada",
+   "origin": "fuente",
+   "version": 1
+  },
+  {
+   "id": "base:palo:card:seven_of_wands->suit:wands",
+   "type": "palo",
+   "from": "card:seven_of_wands",
+   "to": "suit:wands",
+   "directed": true,
+   "tradition": null,
+   "deck": null,
+   "evidence": [
+    {
+     "work": "work:w_menores",
+     "locator": null
+    }
+   ],
+   "status": "revisada",
+   "origin": "fuente",
+   "version": 1
+  },
+  {
+   "id": "base:palo:card:six_of_cups->suit:cups",
+   "type": "palo",
+   "from": "card:six_of_cups",
+   "to": "suit:cups",
+   "directed": true,
+   "tradition": null,
+   "deck": null,
+   "evidence": [
+    {
+     "work": "work:w_menores",
+     "locator": null
+    }
+   ],
+   "status": "revisada",
+   "origin": "fuente",
+   "version": 1
+  },
+  {
+   "id": "base:palo:card:six_of_pentacles->suit:pentacles",
+   "type": "palo",
+   "from": "card:six_of_pentacles",
+   "to": "suit:pentacles",
+   "directed": true,
+   "tradition": null,
+   "deck": null,
+   "evidence": [
+    {
+     "work": "work:w_menores",
+     "locator": null
+    }
+   ],
+   "status": "revisada",
+   "origin": "fuente",
+   "version": 1
+  },
+  {
+   "id": "base:palo:card:six_of_swords->suit:swords",
+   "type": "palo",
+   "from": "card:six_of_swords",
+   "to": "suit:swords",
+   "directed": true,
+   "tradition": null,
+   "deck": null,
+   "evidence": [
+    {
+     "work": "work:w_menores",
+     "locator": null
+    }
+   ],
+   "status": "revisada",
+   "origin": "fuente",
+   "version": 1
+  },
+  {
+   "id": "base:palo:card:six_of_wands->suit:wands",
+   "type": "palo",
+   "from": "card:six_of_wands",
+   "to": "suit:wands",
+   "directed": true,
+   "tradition": null,
+   "deck": null,
+   "evidence": [
+    {
+     "work": "work:w_menores",
+     "locator": null
+    }
+   ],
+   "status": "revisada",
+   "origin": "fuente",
+   "version": 1
+  },
+  {
+   "id": "base:palo:card:ten_of_cups->suit:cups",
+   "type": "palo",
+   "from": "card:ten_of_cups",
+   "to": "suit:cups",
+   "directed": true,
+   "tradition": null,
+   "deck": null,
+   "evidence": [
+    {
+     "work": "work:w_menores",
+     "locator": null
+    }
+   ],
+   "status": "revisada",
+   "origin": "fuente",
+   "version": 1
+  },
+  {
+   "id": "base:palo:card:ten_of_pentacles->suit:pentacles",
+   "type": "palo",
+   "from": "card:ten_of_pentacles",
+   "to": "suit:pentacles",
+   "directed": true,
+   "tradition": null,
+   "deck": null,
+   "evidence": [
+    {
+     "work": "work:w_menores",
+     "locator": null
+    }
+   ],
+   "status": "revisada",
+   "origin": "fuente",
+   "version": 1
+  },
+  {
+   "id": "base:palo:card:ten_of_swords->suit:swords",
+   "type": "palo",
+   "from": "card:ten_of_swords",
+   "to": "suit:swords",
+   "directed": true,
+   "tradition": null,
+   "deck": null,
+   "evidence": [
+    {
+     "work": "work:w_menores",
+     "locator": null
+    }
+   ],
+   "status": "revisada",
+   "origin": "fuente",
+   "version": 1
+  },
+  {
+   "id": "base:palo:card:ten_of_wands->suit:wands",
+   "type": "palo",
+   "from": "card:ten_of_wands",
+   "to": "suit:wands",
+   "directed": true,
+   "tradition": null,
+   "deck": null,
+   "evidence": [
+    {
+     "work": "work:w_menores",
+     "locator": null
+    }
+   ],
+   "status": "revisada",
+   "origin": "fuente",
+   "version": 1
+  },
+  {
+   "id": "base:palo:card:three_of_cups->suit:cups",
+   "type": "palo",
+   "from": "card:three_of_cups",
+   "to": "suit:cups",
+   "directed": true,
+   "tradition": null,
+   "deck": null,
+   "evidence": [
+    {
+     "work": "work:w_menores",
+     "locator": null
+    }
+   ],
+   "status": "revisada",
+   "origin": "fuente",
+   "version": 1
+  },
+  {
+   "id": "base:palo:card:three_of_pentacles->suit:pentacles",
+   "type": "palo",
+   "from": "card:three_of_pentacles",
+   "to": "suit:pentacles",
+   "directed": true,
+   "tradition": null,
+   "deck": null,
+   "evidence": [
+    {
+     "work": "work:w_menores",
+     "locator": null
+    }
+   ],
+   "status": "revisada",
+   "origin": "fuente",
+   "version": 1
+  },
+  {
+   "id": "base:palo:card:three_of_swords->suit:swords",
+   "type": "palo",
+   "from": "card:three_of_swords",
+   "to": "suit:swords",
+   "directed": true,
+   "tradition": null,
+   "deck": null,
+   "evidence": [
+    {
+     "work": "work:w_menores",
+     "locator": null
+    }
+   ],
+   "status": "revisada",
+   "origin": "fuente",
+   "version": 1
+  },
+  {
+   "id": "base:palo:card:three_of_wands->suit:wands",
+   "type": "palo",
+   "from": "card:three_of_wands",
+   "to": "suit:wands",
+   "directed": true,
+   "tradition": null,
+   "deck": null,
+   "evidence": [
+    {
+     "work": "work:w_menores",
+     "locator": null
+    }
+   ],
+   "status": "revisada",
+   "origin": "fuente",
+   "version": 1
+  },
+  {
+   "id": "base:palo:card:two_of_cups->suit:cups",
+   "type": "palo",
+   "from": "card:two_of_cups",
+   "to": "suit:cups",
+   "directed": true,
+   "tradition": null,
+   "deck": null,
+   "evidence": [
+    {
+     "work": "work:w_menores",
+     "locator": null
+    }
+   ],
+   "status": "revisada",
+   "origin": "fuente",
+   "version": 1
+  },
+  {
+   "id": "base:palo:card:two_of_pentacles->suit:pentacles",
+   "type": "palo",
+   "from": "card:two_of_pentacles",
+   "to": "suit:pentacles",
+   "directed": true,
+   "tradition": null,
+   "deck": null,
+   "evidence": [
+    {
+     "work": "work:w_menores",
+     "locator": null
+    }
+   ],
+   "status": "revisada",
+   "origin": "fuente",
+   "version": 1
+  },
+  {
+   "id": "base:palo:card:two_of_swords->suit:swords",
+   "type": "palo",
+   "from": "card:two_of_swords",
+   "to": "suit:swords",
+   "directed": true,
+   "tradition": null,
+   "deck": null,
+   "evidence": [
+    {
+     "work": "work:w_menores",
+     "locator": null
+    }
+   ],
+   "status": "revisada",
+   "origin": "fuente",
+   "version": 1
+  },
+  {
+   "id": "base:palo:card:two_of_wands->suit:wands",
+   "type": "palo",
+   "from": "card:two_of_wands",
+   "to": "suit:wands",
+   "directed": true,
+   "tradition": null,
+   "deck": null,
+   "evidence": [
+    {
+     "work": "work:w_menores",
+     "locator": null
+    }
+   ],
+   "status": "revisada",
+   "origin": "fuente",
+   "version": 1
+  },
+  {
+   "id": "base:sigue_sistema:deck:rider_waite_smith->tradition:golden_dawn",
+   "type": "sigue_sistema",
+   "from": "deck:rider_waite_smith",
+   "to": "tradition:golden_dawn",
+   "directed": true,
+   "tradition": null,
+   "deck": null,
+   "evidence": [
+    {
+     "work": "work:w_rws",
+     "locator": null
+    }
+   ],
+   "status": "revisada",
+   "origin": "fuente",
+   "version": 1
+  },
+  {
+   "id": "golden_dawn:astrologia:card:death->sign:escorpio",
+   "type": "astrologia",
+   "from": "card:death",
+   "to": "sign:escorpio",
+   "directed": true,
+   "tradition": "golden_dawn",
+   "deck": null,
+   "evidence": [
+    {
+     "work": "work:regardie",
+     "locator": "«Libro T»"
+    }
+   ],
+   "status": "revisada",
+   "origin": "fuente",
+   "version": 1
+  },
+  {
+   "id": "golden_dawn:astrologia:card:judgement->element:fuego",
+   "type": "astrologia",
+   "from": "card:judgement",
+   "to": "element:fuego",
+   "directed": true,
+   "tradition": "golden_dawn",
+   "deck": null,
+   "evidence": [
+    {
+     "work": "work:regardie",
+     "locator": "«Libro T»"
+    }
+   ],
+   "status": "revisada",
+   "origin": "fuente",
+   "version": 1
+  },
+  {
+   "id": "golden_dawn:astrologia:card:justice->sign:libra",
+   "type": "astrologia",
+   "from": "card:justice",
+   "to": "sign:libra",
+   "directed": true,
+   "tradition": "golden_dawn",
+   "deck": null,
+   "evidence": [
+    {
+     "work": "work:regardie",
+     "locator": "«Libro T»"
+    }
+   ],
+   "status": "revisada",
+   "origin": "fuente",
+   "version": 1
+  },
+  {
+   "id": "golden_dawn:astrologia:card:strength->sign:leo",
+   "type": "astrologia",
+   "from": "card:strength",
+   "to": "sign:leo",
+   "directed": true,
+   "tradition": "golden_dawn",
+   "deck": null,
+   "evidence": [
+    {
+     "work": "work:regardie",
+     "locator": "«Libro T»"
+    }
+   ],
+   "status": "revisada",
+   "origin": "fuente",
+   "version": 1
+  },
+  {
+   "id": "golden_dawn:astrologia:card:temperance->sign:sagitario",
+   "type": "astrologia",
+   "from": "card:temperance",
+   "to": "sign:sagitario",
+   "directed": true,
+   "tradition": "golden_dawn",
+   "deck": null,
+   "evidence": [
+    {
+     "work": "work:regardie",
+     "locator": "«Libro T»"
+    }
+   ],
+   "status": "revisada",
+   "origin": "fuente",
+   "version": 1
+  },
+  {
+   "id": "golden_dawn:astrologia:card:the_chariot->sign:cancer",
+   "type": "astrologia",
+   "from": "card:the_chariot",
+   "to": "sign:cancer",
+   "directed": true,
+   "tradition": "golden_dawn",
+   "deck": null,
+   "evidence": [
+    {
+     "work": "work:regardie",
+     "locator": "«Libro T»"
+    }
+   ],
+   "status": "revisada",
+   "origin": "fuente",
+   "version": 1
+  },
+  {
+   "id": "golden_dawn:astrologia:card:the_devil->sign:capricornio",
+   "type": "astrologia",
+   "from": "card:the_devil",
+   "to": "sign:capricornio",
+   "directed": true,
+   "tradition": "golden_dawn",
+   "deck": null,
+   "evidence": [
+    {
+     "work": "work:regardie",
+     "locator": "«Libro T»"
+    }
+   ],
+   "status": "revisada",
+   "origin": "fuente",
+   "version": 1
+  },
+  {
+   "id": "golden_dawn:astrologia:card:the_emperor->sign:aries",
+   "type": "astrologia",
+   "from": "card:the_emperor",
+   "to": "sign:aries",
+   "directed": true,
+   "tradition": "golden_dawn",
+   "deck": null,
+   "evidence": [
+    {
+     "work": "work:regardie",
+     "locator": "«Libro T»"
+    }
+   ],
+   "status": "revisada",
+   "origin": "fuente",
+   "version": 1
+  },
+  {
+   "id": "golden_dawn:astrologia:card:the_empress->planet:venus",
+   "type": "astrologia",
+   "from": "card:the_empress",
+   "to": "planet:venus",
+   "directed": true,
+   "tradition": "golden_dawn",
+   "deck": null,
+   "evidence": [
+    {
+     "work": "work:regardie",
+     "locator": "«Libro T»"
+    }
+   ],
+   "status": "revisada",
+   "origin": "fuente",
+   "version": 1
+  },
+  {
+   "id": "golden_dawn:astrologia:card:the_fool->element:aire",
+   "type": "astrologia",
+   "from": "card:the_fool",
+   "to": "element:aire",
+   "directed": true,
+   "tradition": "golden_dawn",
+   "deck": null,
+   "evidence": [
+    {
+     "work": "work:regardie",
+     "locator": "«Libro T»"
+    }
+   ],
+   "status": "revisada",
+   "origin": "fuente",
+   "version": 1
+  },
+  {
+   "id": "golden_dawn:astrologia:card:the_hanged_man->element:agua",
+   "type": "astrologia",
+   "from": "card:the_hanged_man",
+   "to": "element:agua",
+   "directed": true,
+   "tradition": "golden_dawn",
+   "deck": null,
+   "evidence": [
+    {
+     "work": "work:regardie",
+     "locator": "«Libro T»"
+    }
+   ],
+   "status": "revisada",
+   "origin": "fuente",
+   "version": 1
+  },
+  {
+   "id": "golden_dawn:astrologia:card:the_hermit->sign:virgo",
+   "type": "astrologia",
+   "from": "card:the_hermit",
+   "to": "sign:virgo",
+   "directed": true,
+   "tradition": "golden_dawn",
+   "deck": null,
+   "evidence": [
+    {
+     "work": "work:regardie",
+     "locator": "«Libro T»"
+    }
+   ],
+   "status": "revisada",
+   "origin": "fuente",
+   "version": 1
+  },
+  {
+   "id": "golden_dawn:astrologia:card:the_hierophant->sign:tauro",
+   "type": "astrologia",
+   "from": "card:the_hierophant",
+   "to": "sign:tauro",
+   "directed": true,
+   "tradition": "golden_dawn",
+   "deck": null,
+   "evidence": [
+    {
+     "work": "work:regardie",
+     "locator": "«Libro T»"
+    }
+   ],
+   "status": "revisada",
+   "origin": "fuente",
+   "version": 1
+  },
+  {
+   "id": "golden_dawn:astrologia:card:the_high_priestess->planet:luna",
+   "type": "astrologia",
+   "from": "card:the_high_priestess",
+   "to": "planet:luna",
+   "directed": true,
+   "tradition": "golden_dawn",
+   "deck": null,
+   "evidence": [
+    {
+     "work": "work:regardie",
+     "locator": "«Libro T»"
+    }
+   ],
+   "status": "revisada",
+   "origin": "fuente",
+   "version": 1
+  },
+  {
+   "id": "golden_dawn:astrologia:card:the_lovers->sign:geminis",
+   "type": "astrologia",
+   "from": "card:the_lovers",
+   "to": "sign:geminis",
+   "directed": true,
+   "tradition": "golden_dawn",
+   "deck": null,
+   "evidence": [
+    {
+     "work": "work:regardie",
+     "locator": "«Libro T»"
+    }
+   ],
+   "status": "revisada",
+   "origin": "fuente",
+   "version": 1
+  },
+  {
+   "id": "golden_dawn:astrologia:card:the_magician->planet:mercurio",
+   "type": "astrologia",
+   "from": "card:the_magician",
+   "to": "planet:mercurio",
+   "directed": true,
+   "tradition": "golden_dawn",
+   "deck": null,
+   "evidence": [
+    {
+     "work": "work:regardie",
+     "locator": "«Libro T»"
+    }
+   ],
+   "status": "revisada",
+   "origin": "fuente",
+   "version": 1
+  },
+  {
+   "id": "golden_dawn:astrologia:card:the_moon->sign:piscis",
+   "type": "astrologia",
+   "from": "card:the_moon",
+   "to": "sign:piscis",
+   "directed": true,
+   "tradition": "golden_dawn",
+   "deck": null,
+   "evidence": [
+    {
+     "work": "work:regardie",
+     "locator": "«Libro T»"
+    }
+   ],
+   "status": "revisada",
+   "origin": "fuente",
+   "version": 1
+  },
+  {
+   "id": "golden_dawn:astrologia:card:the_star->sign:acuario",
+   "type": "astrologia",
+   "from": "card:the_star",
+   "to": "sign:acuario",
+   "directed": true,
+   "tradition": "golden_dawn",
+   "deck": null,
+   "evidence": [
+    {
+     "work": "work:regardie",
+     "locator": "«Libro T»"
+    }
+   ],
+   "status": "revisada",
+   "origin": "fuente",
+   "version": 1
+  },
+  {
+   "id": "golden_dawn:astrologia:card:the_sun->planet:sol",
+   "type": "astrologia",
+   "from": "card:the_sun",
+   "to": "planet:sol",
+   "directed": true,
+   "tradition": "golden_dawn",
+   "deck": null,
+   "evidence": [
+    {
+     "work": "work:regardie",
+     "locator": "«Libro T»"
+    }
+   ],
+   "status": "revisada",
+   "origin": "fuente",
+   "version": 1
+  },
+  {
+   "id": "golden_dawn:astrologia:card:the_tower->planet:marte",
+   "type": "astrologia",
+   "from": "card:the_tower",
+   "to": "planet:marte",
+   "directed": true,
+   "tradition": "golden_dawn",
+   "deck": null,
+   "evidence": [
+    {
+     "work": "work:regardie",
+     "locator": "«Libro T»"
+    }
+   ],
+   "status": "revisada",
+   "origin": "fuente",
+   "version": 1
+  },
+  {
+   "id": "golden_dawn:astrologia:card:the_world->planet:saturno",
+   "type": "astrologia",
+   "from": "card:the_world",
+   "to": "planet:saturno",
+   "directed": true,
+   "tradition": "golden_dawn",
+   "deck": null,
+   "evidence": [
+    {
+     "work": "work:regardie",
+     "locator": "«Libro T»"
+    }
+   ],
+   "status": "revisada",
+   "origin": "fuente",
+   "version": 1
+  },
+  {
+   "id": "golden_dawn:astrologia:card:wheel_of_fortune->planet:jupiter",
+   "type": "astrologia",
+   "from": "card:wheel_of_fortune",
+   "to": "planet:jupiter",
+   "directed": true,
+   "tradition": "golden_dawn",
+   "deck": null,
+   "evidence": [
+    {
+     "work": "work:regardie",
+     "locator": "«Libro T»"
+    }
+   ],
+   "status": "revisada",
+   "origin": "fuente",
+   "version": 1
+  },
+  {
+   "id": "golden_dawn:decanato:card:eight_of_cups->decan:saturno_en_piscis",
+   "type": "decanato",
+   "from": "card:eight_of_cups",
+   "to": "decan:saturno_en_piscis",
+   "directed": true,
+   "tradition": "golden_dawn",
+   "deck": null,
+   "evidence": [
+    {
+     "work": "work:regardie",
+     "locator": "«Libro T»"
+    }
+   ],
+   "status": "revisada",
+   "origin": "fuente",
+   "version": 1
+  },
+  {
+   "id": "golden_dawn:decanato:card:eight_of_pentacles->decan:sol_en_virgo",
+   "type": "decanato",
+   "from": "card:eight_of_pentacles",
+   "to": "decan:sol_en_virgo",
+   "directed": true,
+   "tradition": "golden_dawn",
+   "deck": null,
+   "evidence": [
+    {
+     "work": "work:regardie",
+     "locator": "«Libro T»"
+    }
+   ],
+   "status": "revisada",
+   "origin": "fuente",
+   "version": 1
+  },
+  {
+   "id": "golden_dawn:decanato:card:eight_of_swords->decan:jupiter_en_geminis",
+   "type": "decanato",
+   "from": "card:eight_of_swords",
+   "to": "decan:jupiter_en_geminis",
+   "directed": true,
+   "tradition": "golden_dawn",
+   "deck": null,
+   "evidence": [
+    {
+     "work": "work:regardie",
+     "locator": "«Libro T»"
+    }
+   ],
+   "status": "revisada",
+   "origin": "fuente",
+   "version": 1
+  },
+  {
+   "id": "golden_dawn:decanato:card:eight_of_wands->decan:mercurio_en_sagitario",
+   "type": "decanato",
+   "from": "card:eight_of_wands",
+   "to": "decan:mercurio_en_sagitario",
+   "directed": true,
+   "tradition": "golden_dawn",
+   "deck": null,
+   "evidence": [
+    {
+     "work": "work:regardie",
+     "locator": "«Libro T»"
+    }
+   ],
+   "status": "revisada",
+   "origin": "fuente",
+   "version": 1
+  },
+  {
+   "id": "golden_dawn:decanato:card:five_of_cups->decan:marte_en_escorpio",
+   "type": "decanato",
+   "from": "card:five_of_cups",
+   "to": "decan:marte_en_escorpio",
+   "directed": true,
+   "tradition": "golden_dawn",
+   "deck": null,
+   "evidence": [
+    {
+     "work": "work:regardie",
+     "locator": "«Libro T»"
+    }
+   ],
+   "status": "revisada",
+   "origin": "fuente",
+   "version": 1
+  },
+  {
+   "id": "golden_dawn:decanato:card:five_of_pentacles->decan:mercurio_en_tauro",
+   "type": "decanato",
+   "from": "card:five_of_pentacles",
+   "to": "decan:mercurio_en_tauro",
+   "directed": true,
+   "tradition": "golden_dawn",
+   "deck": null,
+   "evidence": [
+    {
+     "work": "work:regardie",
+     "locator": "«Libro T»"
+    }
+   ],
+   "status": "revisada",
+   "origin": "fuente",
+   "version": 1
+  },
+  {
+   "id": "golden_dawn:decanato:card:five_of_swords->decan:venus_en_acuario",
+   "type": "decanato",
+   "from": "card:five_of_swords",
+   "to": "decan:venus_en_acuario",
+   "directed": true,
+   "tradition": "golden_dawn",
+   "deck": null,
+   "evidence": [
+    {
+     "work": "work:regardie",
+     "locator": "«Libro T»"
+    }
+   ],
+   "status": "revisada",
+   "origin": "fuente",
+   "version": 1
+  },
+  {
+   "id": "golden_dawn:decanato:card:five_of_wands->decan:saturno_en_leo",
+   "type": "decanato",
+   "from": "card:five_of_wands",
+   "to": "decan:saturno_en_leo",
+   "directed": true,
+   "tradition": "golden_dawn",
+   "deck": null,
+   "evidence": [
+    {
+     "work": "work:regardie",
+     "locator": "«Libro T»"
+    }
+   ],
+   "status": "revisada",
+   "origin": "fuente",
+   "version": 1
+  },
+  {
+   "id": "golden_dawn:decanato:card:four_of_cups->decan:luna_en_cancer",
+   "type": "decanato",
+   "from": "card:four_of_cups",
+   "to": "decan:luna_en_cancer",
+   "directed": true,
+   "tradition": "golden_dawn",
+   "deck": null,
+   "evidence": [
+    {
+     "work": "work:regardie",
+     "locator": "«Libro T»"
+    }
+   ],
+   "status": "revisada",
+   "origin": "fuente",
+   "version": 1
+  },
+  {
+   "id": "golden_dawn:decanato:card:four_of_pentacles->decan:sol_en_capricornio",
+   "type": "decanato",
+   "from": "card:four_of_pentacles",
+   "to": "decan:sol_en_capricornio",
+   "directed": true,
+   "tradition": "golden_dawn",
+   "deck": null,
+   "evidence": [
+    {
+     "work": "work:regardie",
+     "locator": "«Libro T»"
+    }
+   ],
+   "status": "revisada",
+   "origin": "fuente",
+   "version": 1
+  },
+  {
+   "id": "golden_dawn:decanato:card:four_of_swords->decan:jupiter_en_libra",
+   "type": "decanato",
+   "from": "card:four_of_swords",
+   "to": "decan:jupiter_en_libra",
+   "directed": true,
+   "tradition": "golden_dawn",
+   "deck": null,
+   "evidence": [
+    {
+     "work": "work:regardie",
+     "locator": "«Libro T»"
+    }
+   ],
+   "status": "revisada",
+   "origin": "fuente",
+   "version": 1
+  },
+  {
+   "id": "golden_dawn:decanato:card:four_of_wands->decan:venus_en_aries",
+   "type": "decanato",
+   "from": "card:four_of_wands",
+   "to": "decan:venus_en_aries",
+   "directed": true,
+   "tradition": "golden_dawn",
+   "deck": null,
+   "evidence": [
+    {
+     "work": "work:regardie",
+     "locator": "«Libro T»"
+    }
+   ],
+   "status": "revisada",
+   "origin": "fuente",
+   "version": 1
+  },
+  {
+   "id": "golden_dawn:decanato:card:nine_of_cups->decan:jupiter_en_piscis",
+   "type": "decanato",
+   "from": "card:nine_of_cups",
+   "to": "decan:jupiter_en_piscis",
+   "directed": true,
+   "tradition": "golden_dawn",
+   "deck": null,
+   "evidence": [
+    {
+     "work": "work:regardie",
+     "locator": "«Libro T»"
+    }
+   ],
+   "status": "revisada",
+   "origin": "fuente",
+   "version": 1
+  },
+  {
+   "id": "golden_dawn:decanato:card:nine_of_pentacles->decan:venus_en_virgo",
+   "type": "decanato",
+   "from": "card:nine_of_pentacles",
+   "to": "decan:venus_en_virgo",
+   "directed": true,
+   "tradition": "golden_dawn",
+   "deck": null,
+   "evidence": [
+    {
+     "work": "work:regardie",
+     "locator": "«Libro T»"
+    }
+   ],
+   "status": "revisada",
+   "origin": "fuente",
+   "version": 1
+  },
+  {
+   "id": "golden_dawn:decanato:card:nine_of_swords->decan:marte_en_geminis",
+   "type": "decanato",
+   "from": "card:nine_of_swords",
+   "to": "decan:marte_en_geminis",
+   "directed": true,
+   "tradition": "golden_dawn",
+   "deck": null,
+   "evidence": [
+    {
+     "work": "work:regardie",
+     "locator": "«Libro T»"
+    }
+   ],
+   "status": "revisada",
+   "origin": "fuente",
+   "version": 1
+  },
+  {
+   "id": "golden_dawn:decanato:card:nine_of_wands->decan:luna_en_sagitario",
+   "type": "decanato",
+   "from": "card:nine_of_wands",
+   "to": "decan:luna_en_sagitario",
+   "directed": true,
+   "tradition": "golden_dawn",
+   "deck": null,
+   "evidence": [
+    {
+     "work": "work:regardie",
+     "locator": "«Libro T»"
+    }
+   ],
+   "status": "revisada",
+   "origin": "fuente",
+   "version": 1
+  },
+  {
+   "id": "golden_dawn:decanato:card:seven_of_cups->decan:venus_en_escorpio",
+   "type": "decanato",
+   "from": "card:seven_of_cups",
+   "to": "decan:venus_en_escorpio",
+   "directed": true,
+   "tradition": "golden_dawn",
+   "deck": null,
+   "evidence": [
+    {
+     "work": "work:regardie",
+     "locator": "«Libro T»"
+    }
+   ],
+   "status": "revisada",
+   "origin": "fuente",
+   "version": 1
+  },
+  {
+   "id": "golden_dawn:decanato:card:seven_of_pentacles->decan:saturno_en_tauro",
+   "type": "decanato",
+   "from": "card:seven_of_pentacles",
+   "to": "decan:saturno_en_tauro",
+   "directed": true,
+   "tradition": "golden_dawn",
+   "deck": null,
+   "evidence": [
+    {
+     "work": "work:regardie",
+     "locator": "«Libro T»"
+    }
+   ],
+   "status": "revisada",
+   "origin": "fuente",
+   "version": 1
+  },
+  {
+   "id": "golden_dawn:decanato:card:seven_of_swords->decan:luna_en_acuario",
+   "type": "decanato",
+   "from": "card:seven_of_swords",
+   "to": "decan:luna_en_acuario",
+   "directed": true,
+   "tradition": "golden_dawn",
+   "deck": null,
+   "evidence": [
+    {
+     "work": "work:regardie",
+     "locator": "«Libro T»"
+    }
+   ],
+   "status": "revisada",
+   "origin": "fuente",
+   "version": 1
+  },
+  {
+   "id": "golden_dawn:decanato:card:seven_of_wands->decan:marte_en_leo",
+   "type": "decanato",
+   "from": "card:seven_of_wands",
+   "to": "decan:marte_en_leo",
+   "directed": true,
+   "tradition": "golden_dawn",
+   "deck": null,
+   "evidence": [
+    {
+     "work": "work:regardie",
+     "locator": "«Libro T»"
+    }
+   ],
+   "status": "revisada",
+   "origin": "fuente",
+   "version": 1
+  },
+  {
+   "id": "golden_dawn:decanato:card:six_of_cups->decan:sol_en_escorpio",
+   "type": "decanato",
+   "from": "card:six_of_cups",
+   "to": "decan:sol_en_escorpio",
+   "directed": true,
+   "tradition": "golden_dawn",
+   "deck": null,
+   "evidence": [
+    {
+     "work": "work:regardie",
+     "locator": "«Libro T»"
+    }
+   ],
+   "status": "revisada",
+   "origin": "fuente",
+   "version": 1
+  },
+  {
+   "id": "golden_dawn:decanato:card:six_of_pentacles->decan:luna_en_tauro",
+   "type": "decanato",
+   "from": "card:six_of_pentacles",
+   "to": "decan:luna_en_tauro",
+   "directed": true,
+   "tradition": "golden_dawn",
+   "deck": null,
+   "evidence": [
+    {
+     "work": "work:regardie",
+     "locator": "«Libro T»"
+    }
+   ],
+   "status": "revisada",
+   "origin": "fuente",
+   "version": 1
+  },
+  {
+   "id": "golden_dawn:decanato:card:six_of_swords->decan:mercurio_en_acuario",
+   "type": "decanato",
+   "from": "card:six_of_swords",
+   "to": "decan:mercurio_en_acuario",
+   "directed": true,
+   "tradition": "golden_dawn",
+   "deck": null,
+   "evidence": [
+    {
+     "work": "work:regardie",
+     "locator": "«Libro T»"
+    }
+   ],
+   "status": "revisada",
+   "origin": "fuente",
+   "version": 1
+  },
+  {
+   "id": "golden_dawn:decanato:card:six_of_wands->decan:jupiter_en_leo",
+   "type": "decanato",
+   "from": "card:six_of_wands",
+   "to": "decan:jupiter_en_leo",
+   "directed": true,
+   "tradition": "golden_dawn",
+   "deck": null,
+   "evidence": [
+    {
+     "work": "work:regardie",
+     "locator": "«Libro T»"
+    }
+   ],
+   "status": "revisada",
+   "origin": "fuente",
+   "version": 1
+  },
+  {
+   "id": "golden_dawn:decanato:card:ten_of_cups->decan:marte_en_piscis",
+   "type": "decanato",
+   "from": "card:ten_of_cups",
+   "to": "decan:marte_en_piscis",
+   "directed": true,
+   "tradition": "golden_dawn",
+   "deck": null,
+   "evidence": [
+    {
+     "work": "work:regardie",
+     "locator": "«Libro T»"
+    }
+   ],
+   "status": "revisada",
+   "origin": "fuente",
+   "version": 1
+  },
+  {
+   "id": "golden_dawn:decanato:card:ten_of_pentacles->decan:mercurio_en_virgo",
+   "type": "decanato",
+   "from": "card:ten_of_pentacles",
+   "to": "decan:mercurio_en_virgo",
+   "directed": true,
+   "tradition": "golden_dawn",
+   "deck": null,
+   "evidence": [
+    {
+     "work": "work:regardie",
+     "locator": "«Libro T»"
+    }
+   ],
+   "status": "revisada",
+   "origin": "fuente",
+   "version": 1
+  },
+  {
+   "id": "golden_dawn:decanato:card:ten_of_swords->decan:sol_en_geminis",
+   "type": "decanato",
+   "from": "card:ten_of_swords",
+   "to": "decan:sol_en_geminis",
+   "directed": true,
+   "tradition": "golden_dawn",
+   "deck": null,
+   "evidence": [
+    {
+     "work": "work:regardie",
+     "locator": "«Libro T»"
+    }
+   ],
+   "status": "revisada",
+   "origin": "fuente",
+   "version": 1
+  },
+  {
+   "id": "golden_dawn:decanato:card:ten_of_wands->decan:saturno_en_sagitario",
+   "type": "decanato",
+   "from": "card:ten_of_wands",
+   "to": "decan:saturno_en_sagitario",
+   "directed": true,
+   "tradition": "golden_dawn",
+   "deck": null,
+   "evidence": [
+    {
+     "work": "work:regardie",
+     "locator": "«Libro T»"
+    }
+   ],
+   "status": "revisada",
+   "origin": "fuente",
+   "version": 1
+  },
+  {
+   "id": "golden_dawn:decanato:card:three_of_cups->decan:mercurio_en_cancer",
+   "type": "decanato",
+   "from": "card:three_of_cups",
+   "to": "decan:mercurio_en_cancer",
+   "directed": true,
+   "tradition": "golden_dawn",
+   "deck": null,
+   "evidence": [
+    {
+     "work": "work:regardie",
+     "locator": "«Libro T»"
+    }
+   ],
+   "status": "revisada",
+   "origin": "fuente",
+   "version": 1
+  },
+  {
+   "id": "golden_dawn:decanato:card:three_of_pentacles->decan:marte_en_capricornio",
+   "type": "decanato",
+   "from": "card:three_of_pentacles",
+   "to": "decan:marte_en_capricornio",
+   "directed": true,
+   "tradition": "golden_dawn",
+   "deck": null,
+   "evidence": [
+    {
+     "work": "work:regardie",
+     "locator": "«Libro T»"
+    }
+   ],
+   "status": "revisada",
+   "origin": "fuente",
+   "version": 1
+  },
+  {
+   "id": "golden_dawn:decanato:card:three_of_swords->decan:saturno_en_libra",
+   "type": "decanato",
+   "from": "card:three_of_swords",
+   "to": "decan:saturno_en_libra",
+   "directed": true,
+   "tradition": "golden_dawn",
+   "deck": null,
+   "evidence": [
+    {
+     "work": "work:regardie",
+     "locator": "«Libro T»"
+    }
+   ],
+   "status": "revisada",
+   "origin": "fuente",
+   "version": 1
+  },
+  {
+   "id": "golden_dawn:decanato:card:three_of_wands->decan:sol_en_aries",
+   "type": "decanato",
+   "from": "card:three_of_wands",
+   "to": "decan:sol_en_aries",
+   "directed": true,
+   "tradition": "golden_dawn",
+   "deck": null,
+   "evidence": [
+    {
+     "work": "work:regardie",
+     "locator": "«Libro T»"
+    }
+   ],
+   "status": "revisada",
+   "origin": "fuente",
+   "version": 1
+  },
+  {
+   "id": "golden_dawn:decanato:card:two_of_cups->decan:venus_en_cancer",
+   "type": "decanato",
+   "from": "card:two_of_cups",
+   "to": "decan:venus_en_cancer",
+   "directed": true,
+   "tradition": "golden_dawn",
+   "deck": null,
+   "evidence": [
+    {
+     "work": "work:regardie",
+     "locator": "«Libro T»"
+    }
+   ],
+   "status": "revisada",
+   "origin": "fuente",
+   "version": 1
+  },
+  {
+   "id": "golden_dawn:decanato:card:two_of_pentacles->decan:jupiter_en_capricornio",
+   "type": "decanato",
+   "from": "card:two_of_pentacles",
+   "to": "decan:jupiter_en_capricornio",
+   "directed": true,
+   "tradition": "golden_dawn",
+   "deck": null,
+   "evidence": [
+    {
+     "work": "work:regardie",
+     "locator": "«Libro T»"
+    }
+   ],
+   "status": "revisada",
+   "origin": "fuente",
+   "version": 1
+  },
+  {
+   "id": "golden_dawn:decanato:card:two_of_swords->decan:luna_en_libra",
+   "type": "decanato",
+   "from": "card:two_of_swords",
+   "to": "decan:luna_en_libra",
+   "directed": true,
+   "tradition": "golden_dawn",
+   "deck": null,
+   "evidence": [
+    {
+     "work": "work:regardie",
+     "locator": "«Libro T»"
+    }
+   ],
+   "status": "revisada",
+   "origin": "fuente",
+   "version": 1
+  },
+  {
+   "id": "golden_dawn:decanato:card:two_of_wands->decan:marte_en_aries",
+   "type": "decanato",
+   "from": "card:two_of_wands",
+   "to": "decan:marte_en_aries",
+   "directed": true,
+   "tradition": "golden_dawn",
+   "deck": null,
+   "evidence": [
+    {
+     "work": "work:regardie",
+     "locator": "«Libro T»"
+    }
+   ],
+   "status": "revisada",
+   "origin": "fuente",
+   "version": 1
+  },
+  {
+   "id": "golden_dawn:elemento:suit:cups->element:agua",
+   "type": "elemento",
+   "from": "suit:cups",
+   "to": "element:agua",
+   "directed": true,
+   "tradition": "golden_dawn",
+   "deck": null,
+   "evidence": [
+    {
+     "work": "work:regardie",
+     "locator": "«Libro T»"
+    }
+   ],
+   "status": "revisada",
+   "origin": "fuente",
+   "version": 1
+  },
+  {
+   "id": "golden_dawn:elemento:suit:pentacles->element:tierra",
+   "type": "elemento",
+   "from": "suit:pentacles",
+   "to": "element:tierra",
+   "directed": true,
+   "tradition": "golden_dawn",
+   "deck": null,
+   "evidence": [
+    {
+     "work": "work:regardie",
+     "locator": "«Libro T»"
+    }
+   ],
+   "status": "revisada",
+   "origin": "fuente",
+   "version": 1
+  },
+  {
+   "id": "golden_dawn:elemento:suit:swords->element:aire",
+   "type": "elemento",
+   "from": "suit:swords",
+   "to": "element:aire",
+   "directed": true,
+   "tradition": "golden_dawn",
+   "deck": null,
+   "evidence": [
+    {
+     "work": "work:regardie",
+     "locator": "«Libro T»"
+    }
+   ],
+   "status": "revisada",
+   "origin": "fuente",
+   "version": 1
+  },
+  {
+   "id": "golden_dawn:elemento:suit:wands->element:fuego",
+   "type": "elemento",
+   "from": "suit:wands",
+   "to": "element:fuego",
+   "directed": true,
+   "tradition": "golden_dawn",
+   "deck": null,
+   "evidence": [
+    {
+     "work": "work:regardie",
+     "locator": "«Libro T»"
+    }
+   ],
+   "status": "revisada",
+   "origin": "fuente",
+   "version": 1
+  },
+  {
+   "id": "golden_dawn:letra_del_palo:suit:cups->letter:he",
+   "type": "letra_del_palo",
+   "from": "suit:cups",
+   "to": "letter:he",
+   "directed": true,
+   "tradition": "golden_dawn",
+   "deck": null,
+   "evidence": [
+    {
+     "work": "work:regardie",
+     "locator": "«Libro T»"
+    }
+   ],
+   "status": "revisada",
+   "origin": "fuente",
+   "version": 1
+  },
+  {
+   "id": "golden_dawn:letra_del_palo:suit:pentacles->letter:he",
+   "type": "letra_del_palo",
+   "from": "suit:pentacles",
+   "to": "letter:he",
+   "directed": true,
+   "tradition": "golden_dawn",
+   "deck": null,
+   "evidence": [
+    {
+     "work": "work:regardie",
+     "locator": "«Libro T»"
+    }
+   ],
+   "status": "revisada",
+   "origin": "fuente",
+   "version": 1,
+   "note": "La segunda He del nombre YHVH."
+  },
+  {
+   "id": "golden_dawn:letra_del_palo:suit:swords->letter:vav",
+   "type": "letra_del_palo",
+   "from": "suit:swords",
+   "to": "letter:vav",
+   "directed": true,
+   "tradition": "golden_dawn",
+   "deck": null,
+   "evidence": [
+    {
+     "work": "work:regardie",
+     "locator": "«Libro T»"
+    }
+   ],
+   "status": "revisada",
+   "origin": "fuente",
+   "version": 1
+  },
+  {
+   "id": "golden_dawn:letra_del_palo:suit:wands->letter:yod",
+   "type": "letra_del_palo",
+   "from": "suit:wands",
+   "to": "letter:yod",
+   "directed": true,
+   "tradition": "golden_dawn",
+   "deck": null,
+   "evidence": [
+    {
+     "work": "work:regardie",
+     "locator": "«Libro T»"
+    }
+   ],
+   "status": "revisada",
+   "origin": "fuente",
+   "version": 1
+  },
+  {
+   "id": "golden_dawn:letra_hebrea:card:death->letter:nun",
+   "type": "letra_hebrea",
+   "from": "card:death",
+   "to": "letter:nun",
+   "directed": true,
+   "tradition": "golden_dawn",
+   "deck": null,
+   "evidence": [
+    {
+     "work": "work:regardie",
+     "locator": "«Libro T»"
+    }
+   ],
+   "status": "revisada",
+   "origin": "fuente",
+   "version": 1
+  },
+  {
+   "id": "golden_dawn:letra_hebrea:card:judgement->letter:shin",
+   "type": "letra_hebrea",
+   "from": "card:judgement",
+   "to": "letter:shin",
+   "directed": true,
+   "tradition": "golden_dawn",
+   "deck": null,
+   "evidence": [
+    {
+     "work": "work:regardie",
+     "locator": "«Libro T»"
+    }
+   ],
+   "status": "revisada",
+   "origin": "fuente",
+   "version": 1
+  },
+  {
+   "id": "golden_dawn:letra_hebrea:card:justice->letter:lamed",
+   "type": "letra_hebrea",
+   "from": "card:justice",
+   "to": "letter:lamed",
+   "directed": true,
+   "tradition": "golden_dawn",
+   "deck": null,
+   "evidence": [
+    {
+     "work": "work:regardie",
+     "locator": "«Libro T»"
+    }
+   ],
+   "status": "revisada",
+   "origin": "fuente",
+   "version": 1
+  },
+  {
+   "id": "golden_dawn:letra_hebrea:card:strength->letter:tet",
+   "type": "letra_hebrea",
+   "from": "card:strength",
+   "to": "letter:tet",
+   "directed": true,
+   "tradition": "golden_dawn",
+   "deck": null,
+   "evidence": [
+    {
+     "work": "work:regardie",
+     "locator": "«Libro T»"
+    }
+   ],
+   "status": "revisada",
+   "origin": "fuente",
+   "version": 1
+  },
+  {
+   "id": "golden_dawn:letra_hebrea:card:temperance->letter:samej",
+   "type": "letra_hebrea",
+   "from": "card:temperance",
+   "to": "letter:samej",
+   "directed": true,
+   "tradition": "golden_dawn",
+   "deck": null,
+   "evidence": [
+    {
+     "work": "work:regardie",
+     "locator": "«Libro T»"
+    }
+   ],
+   "status": "revisada",
+   "origin": "fuente",
+   "version": 1
+  },
+  {
+   "id": "golden_dawn:letra_hebrea:card:the_chariot->letter:jet",
+   "type": "letra_hebrea",
+   "from": "card:the_chariot",
+   "to": "letter:jet",
+   "directed": true,
+   "tradition": "golden_dawn",
+   "deck": null,
+   "evidence": [
+    {
+     "work": "work:regardie",
+     "locator": "«Libro T»"
+    }
+   ],
+   "status": "revisada",
+   "origin": "fuente",
+   "version": 1
+  },
+  {
+   "id": "golden_dawn:letra_hebrea:card:the_devil->letter:ayin",
+   "type": "letra_hebrea",
+   "from": "card:the_devil",
+   "to": "letter:ayin",
+   "directed": true,
+   "tradition": "golden_dawn",
+   "deck": null,
+   "evidence": [
+    {
+     "work": "work:regardie",
+     "locator": "«Libro T»"
+    }
+   ],
+   "status": "revisada",
+   "origin": "fuente",
+   "version": 1
+  },
+  {
+   "id": "golden_dawn:letra_hebrea:card:the_emperor->letter:he",
+   "type": "letra_hebrea",
+   "from": "card:the_emperor",
+   "to": "letter:he",
+   "directed": true,
+   "tradition": "golden_dawn",
+   "deck": null,
+   "evidence": [
+    {
+     "work": "work:regardie",
+     "locator": "«Libro T»"
+    }
+   ],
+   "status": "revisada",
+   "origin": "fuente",
+   "version": 1
+  },
+  {
+   "id": "golden_dawn:letra_hebrea:card:the_empress->letter:dalet",
+   "type": "letra_hebrea",
+   "from": "card:the_empress",
+   "to": "letter:dalet",
+   "directed": true,
+   "tradition": "golden_dawn",
+   "deck": null,
+   "evidence": [
+    {
+     "work": "work:regardie",
+     "locator": "«Libro T»"
+    }
+   ],
+   "status": "revisada",
+   "origin": "fuente",
+   "version": 1
+  },
+  {
+   "id": "golden_dawn:letra_hebrea:card:the_fool->letter:alef",
+   "type": "letra_hebrea",
+   "from": "card:the_fool",
+   "to": "letter:alef",
+   "directed": true,
+   "tradition": "golden_dawn",
+   "deck": null,
+   "evidence": [
+    {
+     "work": "work:regardie",
+     "locator": "«Libro T»"
+    }
+   ],
+   "status": "revisada",
+   "origin": "fuente",
+   "version": 1
+  },
+  {
+   "id": "golden_dawn:letra_hebrea:card:the_hanged_man->letter:mem",
+   "type": "letra_hebrea",
+   "from": "card:the_hanged_man",
+   "to": "letter:mem",
+   "directed": true,
+   "tradition": "golden_dawn",
+   "deck": null,
+   "evidence": [
+    {
+     "work": "work:regardie",
+     "locator": "«Libro T»"
+    }
+   ],
+   "status": "revisada",
+   "origin": "fuente",
+   "version": 1
+  },
+  {
+   "id": "golden_dawn:letra_hebrea:card:the_hermit->letter:yod",
+   "type": "letra_hebrea",
+   "from": "card:the_hermit",
+   "to": "letter:yod",
+   "directed": true,
+   "tradition": "golden_dawn",
+   "deck": null,
+   "evidence": [
+    {
+     "work": "work:regardie",
+     "locator": "«Libro T»"
+    }
+   ],
+   "status": "revisada",
+   "origin": "fuente",
+   "version": 1
+  },
+  {
+   "id": "golden_dawn:letra_hebrea:card:the_hierophant->letter:vav",
+   "type": "letra_hebrea",
+   "from": "card:the_hierophant",
+   "to": "letter:vav",
+   "directed": true,
+   "tradition": "golden_dawn",
+   "deck": null,
+   "evidence": [
+    {
+     "work": "work:regardie",
+     "locator": "«Libro T»"
+    }
+   ],
+   "status": "revisada",
+   "origin": "fuente",
+   "version": 1
+  },
+  {
+   "id": "golden_dawn:letra_hebrea:card:the_high_priestess->letter:guimel",
+   "type": "letra_hebrea",
+   "from": "card:the_high_priestess",
+   "to": "letter:guimel",
+   "directed": true,
+   "tradition": "golden_dawn",
+   "deck": null,
+   "evidence": [
+    {
+     "work": "work:regardie",
+     "locator": "«Libro T»"
+    }
+   ],
+   "status": "revisada",
+   "origin": "fuente",
+   "version": 1
+  },
+  {
+   "id": "golden_dawn:letra_hebrea:card:the_lovers->letter:zayin",
+   "type": "letra_hebrea",
+   "from": "card:the_lovers",
+   "to": "letter:zayin",
+   "directed": true,
+   "tradition": "golden_dawn",
+   "deck": null,
+   "evidence": [
+    {
+     "work": "work:regardie",
+     "locator": "«Libro T»"
+    }
+   ],
+   "status": "revisada",
+   "origin": "fuente",
+   "version": 1
+  },
+  {
+   "id": "golden_dawn:letra_hebrea:card:the_magician->letter:bet",
+   "type": "letra_hebrea",
+   "from": "card:the_magician",
+   "to": "letter:bet",
+   "directed": true,
+   "tradition": "golden_dawn",
+   "deck": null,
+   "evidence": [
+    {
+     "work": "work:regardie",
+     "locator": "«Libro T»"
+    }
+   ],
+   "status": "revisada",
+   "origin": "fuente",
+   "version": 1
+  },
+  {
+   "id": "golden_dawn:letra_hebrea:card:the_moon->letter:qof",
+   "type": "letra_hebrea",
+   "from": "card:the_moon",
+   "to": "letter:qof",
+   "directed": true,
+   "tradition": "golden_dawn",
+   "deck": null,
+   "evidence": [
+    {
+     "work": "work:regardie",
+     "locator": "«Libro T»"
+    }
+   ],
+   "status": "revisada",
+   "origin": "fuente",
+   "version": 1
+  },
+  {
+   "id": "golden_dawn:letra_hebrea:card:the_star->letter:tsadi",
+   "type": "letra_hebrea",
+   "from": "card:the_star",
+   "to": "letter:tsadi",
+   "directed": true,
+   "tradition": "golden_dawn",
+   "deck": null,
+   "evidence": [
+    {
+     "work": "work:regardie",
+     "locator": "«Libro T»"
+    }
+   ],
+   "status": "revisada",
+   "origin": "fuente",
+   "version": 1
+  },
+  {
+   "id": "golden_dawn:letra_hebrea:card:the_sun->letter:resh",
+   "type": "letra_hebrea",
+   "from": "card:the_sun",
+   "to": "letter:resh",
+   "directed": true,
+   "tradition": "golden_dawn",
+   "deck": null,
+   "evidence": [
+    {
+     "work": "work:regardie",
+     "locator": "«Libro T»"
+    }
+   ],
+   "status": "revisada",
+   "origin": "fuente",
+   "version": 1
+  },
+  {
+   "id": "golden_dawn:letra_hebrea:card:the_tower->letter:pe",
+   "type": "letra_hebrea",
+   "from": "card:the_tower",
+   "to": "letter:pe",
+   "directed": true,
+   "tradition": "golden_dawn",
+   "deck": null,
+   "evidence": [
+    {
+     "work": "work:regardie",
+     "locator": "«Libro T»"
+    }
+   ],
+   "status": "revisada",
+   "origin": "fuente",
+   "version": 1
+  },
+  {
+   "id": "golden_dawn:letra_hebrea:card:the_world->letter:tav",
+   "type": "letra_hebrea",
+   "from": "card:the_world",
+   "to": "letter:tav",
+   "directed": true,
+   "tradition": "golden_dawn",
+   "deck": null,
+   "evidence": [
+    {
+     "work": "work:regardie",
+     "locator": "«Libro T»"
+    }
+   ],
+   "status": "revisada",
+   "origin": "fuente",
+   "version": 1
+  },
+  {
+   "id": "golden_dawn:letra_hebrea:card:wheel_of_fortune->letter:kaf",
+   "type": "letra_hebrea",
+   "from": "card:wheel_of_fortune",
+   "to": "letter:kaf",
+   "directed": true,
+   "tradition": "golden_dawn",
+   "deck": null,
+   "evidence": [
+    {
+     "work": "work:regardie",
+     "locator": "«Libro T»"
+    }
+   ],
+   "status": "revisada",
+   "origin": "fuente",
+   "version": 1
+  },
+  {
+   "id": "golden_dawn:planeta_del_decanato:decan:jupiter_en_capricornio->planet:jupiter",
+   "type": "planeta_del_decanato",
+   "from": "decan:jupiter_en_capricornio",
+   "to": "planet:jupiter",
+   "directed": true,
+   "tradition": "golden_dawn",
+   "deck": null,
+   "evidence": [
+    {
+     "work": "work:regardie",
+     "locator": "«Libro T»"
+    }
+   ],
+   "status": "revisada",
+   "origin": "fuente",
+   "version": 1
+  },
+  {
+   "id": "golden_dawn:planeta_del_decanato:decan:jupiter_en_geminis->planet:jupiter",
+   "type": "planeta_del_decanato",
+   "from": "decan:jupiter_en_geminis",
+   "to": "planet:jupiter",
+   "directed": true,
+   "tradition": "golden_dawn",
+   "deck": null,
+   "evidence": [
+    {
+     "work": "work:regardie",
+     "locator": "«Libro T»"
+    }
+   ],
+   "status": "revisada",
+   "origin": "fuente",
+   "version": 1
+  },
+  {
+   "id": "golden_dawn:planeta_del_decanato:decan:jupiter_en_leo->planet:jupiter",
+   "type": "planeta_del_decanato",
+   "from": "decan:jupiter_en_leo",
+   "to": "planet:jupiter",
+   "directed": true,
+   "tradition": "golden_dawn",
+   "deck": null,
+   "evidence": [
+    {
+     "work": "work:regardie",
+     "locator": "«Libro T»"
+    }
+   ],
+   "status": "revisada",
+   "origin": "fuente",
+   "version": 1
+  },
+  {
+   "id": "golden_dawn:planeta_del_decanato:decan:jupiter_en_libra->planet:jupiter",
+   "type": "planeta_del_decanato",
+   "from": "decan:jupiter_en_libra",
+   "to": "planet:jupiter",
+   "directed": true,
+   "tradition": "golden_dawn",
+   "deck": null,
+   "evidence": [
+    {
+     "work": "work:regardie",
+     "locator": "«Libro T»"
+    }
+   ],
+   "status": "revisada",
+   "origin": "fuente",
+   "version": 1
+  },
+  {
+   "id": "golden_dawn:planeta_del_decanato:decan:jupiter_en_piscis->planet:jupiter",
+   "type": "planeta_del_decanato",
+   "from": "decan:jupiter_en_piscis",
+   "to": "planet:jupiter",
+   "directed": true,
+   "tradition": "golden_dawn",
+   "deck": null,
+   "evidence": [
+    {
+     "work": "work:regardie",
+     "locator": "«Libro T»"
+    }
+   ],
+   "status": "revisada",
+   "origin": "fuente",
+   "version": 1
+  },
+  {
+   "id": "golden_dawn:planeta_del_decanato:decan:luna_en_acuario->planet:luna",
+   "type": "planeta_del_decanato",
+   "from": "decan:luna_en_acuario",
+   "to": "planet:luna",
+   "directed": true,
+   "tradition": "golden_dawn",
+   "deck": null,
+   "evidence": [
+    {
+     "work": "work:regardie",
+     "locator": "«Libro T»"
+    }
+   ],
+   "status": "revisada",
+   "origin": "fuente",
+   "version": 1
+  },
+  {
+   "id": "golden_dawn:planeta_del_decanato:decan:luna_en_cancer->planet:luna",
+   "type": "planeta_del_decanato",
+   "from": "decan:luna_en_cancer",
+   "to": "planet:luna",
+   "directed": true,
+   "tradition": "golden_dawn",
+   "deck": null,
+   "evidence": [
+    {
+     "work": "work:regardie",
+     "locator": "«Libro T»"
+    }
+   ],
+   "status": "revisada",
+   "origin": "fuente",
+   "version": 1
+  },
+  {
+   "id": "golden_dawn:planeta_del_decanato:decan:luna_en_libra->planet:luna",
+   "type": "planeta_del_decanato",
+   "from": "decan:luna_en_libra",
+   "to": "planet:luna",
+   "directed": true,
+   "tradition": "golden_dawn",
+   "deck": null,
+   "evidence": [
+    {
+     "work": "work:regardie",
+     "locator": "«Libro T»"
+    }
+   ],
+   "status": "revisada",
+   "origin": "fuente",
+   "version": 1
+  },
+  {
+   "id": "golden_dawn:planeta_del_decanato:decan:luna_en_sagitario->planet:luna",
+   "type": "planeta_del_decanato",
+   "from": "decan:luna_en_sagitario",
+   "to": "planet:luna",
+   "directed": true,
+   "tradition": "golden_dawn",
+   "deck": null,
+   "evidence": [
+    {
+     "work": "work:regardie",
+     "locator": "«Libro T»"
+    }
+   ],
+   "status": "revisada",
+   "origin": "fuente",
+   "version": 1
+  },
+  {
+   "id": "golden_dawn:planeta_del_decanato:decan:luna_en_tauro->planet:luna",
+   "type": "planeta_del_decanato",
+   "from": "decan:luna_en_tauro",
+   "to": "planet:luna",
+   "directed": true,
+   "tradition": "golden_dawn",
+   "deck": null,
+   "evidence": [
+    {
+     "work": "work:regardie",
+     "locator": "«Libro T»"
+    }
+   ],
+   "status": "revisada",
+   "origin": "fuente",
+   "version": 1
+  },
+  {
+   "id": "golden_dawn:planeta_del_decanato:decan:marte_en_aries->planet:marte",
+   "type": "planeta_del_decanato",
+   "from": "decan:marte_en_aries",
+   "to": "planet:marte",
+   "directed": true,
+   "tradition": "golden_dawn",
+   "deck": null,
+   "evidence": [
+    {
+     "work": "work:regardie",
+     "locator": "«Libro T»"
+    }
+   ],
+   "status": "revisada",
+   "origin": "fuente",
+   "version": 1
+  },
+  {
+   "id": "golden_dawn:planeta_del_decanato:decan:marte_en_capricornio->planet:marte",
+   "type": "planeta_del_decanato",
+   "from": "decan:marte_en_capricornio",
+   "to": "planet:marte",
+   "directed": true,
+   "tradition": "golden_dawn",
+   "deck": null,
+   "evidence": [
+    {
+     "work": "work:regardie",
+     "locator": "«Libro T»"
+    }
+   ],
+   "status": "revisada",
+   "origin": "fuente",
+   "version": 1
+  },
+  {
+   "id": "golden_dawn:planeta_del_decanato:decan:marte_en_escorpio->planet:marte",
+   "type": "planeta_del_decanato",
+   "from": "decan:marte_en_escorpio",
+   "to": "planet:marte",
+   "directed": true,
+   "tradition": "golden_dawn",
+   "deck": null,
+   "evidence": [
+    {
+     "work": "work:regardie",
+     "locator": "«Libro T»"
+    }
+   ],
+   "status": "revisada",
+   "origin": "fuente",
+   "version": 1
+  },
+  {
+   "id": "golden_dawn:planeta_del_decanato:decan:marte_en_geminis->planet:marte",
+   "type": "planeta_del_decanato",
+   "from": "decan:marte_en_geminis",
+   "to": "planet:marte",
+   "directed": true,
+   "tradition": "golden_dawn",
+   "deck": null,
+   "evidence": [
+    {
+     "work": "work:regardie",
+     "locator": "«Libro T»"
+    }
+   ],
+   "status": "revisada",
+   "origin": "fuente",
+   "version": 1
+  },
+  {
+   "id": "golden_dawn:planeta_del_decanato:decan:marte_en_leo->planet:marte",
+   "type": "planeta_del_decanato",
+   "from": "decan:marte_en_leo",
+   "to": "planet:marte",
+   "directed": true,
+   "tradition": "golden_dawn",
+   "deck": null,
+   "evidence": [
+    {
+     "work": "work:regardie",
+     "locator": "«Libro T»"
+    }
+   ],
+   "status": "revisada",
+   "origin": "fuente",
+   "version": 1
+  },
+  {
+   "id": "golden_dawn:planeta_del_decanato:decan:marte_en_piscis->planet:marte",
+   "type": "planeta_del_decanato",
+   "from": "decan:marte_en_piscis",
+   "to": "planet:marte",
+   "directed": true,
+   "tradition": "golden_dawn",
+   "deck": null,
+   "evidence": [
+    {
+     "work": "work:regardie",
+     "locator": "«Libro T»"
+    }
+   ],
+   "status": "revisada",
+   "origin": "fuente",
+   "version": 1
+  },
+  {
+   "id": "golden_dawn:planeta_del_decanato:decan:mercurio_en_acuario->planet:mercurio",
+   "type": "planeta_del_decanato",
+   "from": "decan:mercurio_en_acuario",
+   "to": "planet:mercurio",
+   "directed": true,
+   "tradition": "golden_dawn",
+   "deck": null,
+   "evidence": [
+    {
+     "work": "work:regardie",
+     "locator": "«Libro T»"
+    }
+   ],
+   "status": "revisada",
+   "origin": "fuente",
+   "version": 1
+  },
+  {
+   "id": "golden_dawn:planeta_del_decanato:decan:mercurio_en_cancer->planet:mercurio",
+   "type": "planeta_del_decanato",
+   "from": "decan:mercurio_en_cancer",
+   "to": "planet:mercurio",
+   "directed": true,
+   "tradition": "golden_dawn",
+   "deck": null,
+   "evidence": [
+    {
+     "work": "work:regardie",
+     "locator": "«Libro T»"
+    }
+   ],
+   "status": "revisada",
+   "origin": "fuente",
+   "version": 1
+  },
+  {
+   "id": "golden_dawn:planeta_del_decanato:decan:mercurio_en_sagitario->planet:mercurio",
+   "type": "planeta_del_decanato",
+   "from": "decan:mercurio_en_sagitario",
+   "to": "planet:mercurio",
+   "directed": true,
+   "tradition": "golden_dawn",
+   "deck": null,
+   "evidence": [
+    {
+     "work": "work:regardie",
+     "locator": "«Libro T»"
+    }
+   ],
+   "status": "revisada",
+   "origin": "fuente",
+   "version": 1
+  },
+  {
+   "id": "golden_dawn:planeta_del_decanato:decan:mercurio_en_tauro->planet:mercurio",
+   "type": "planeta_del_decanato",
+   "from": "decan:mercurio_en_tauro",
+   "to": "planet:mercurio",
+   "directed": true,
+   "tradition": "golden_dawn",
+   "deck": null,
+   "evidence": [
+    {
+     "work": "work:regardie",
+     "locator": "«Libro T»"
+    }
+   ],
+   "status": "revisada",
+   "origin": "fuente",
+   "version": 1
+  },
+  {
+   "id": "golden_dawn:planeta_del_decanato:decan:mercurio_en_virgo->planet:mercurio",
+   "type": "planeta_del_decanato",
+   "from": "decan:mercurio_en_virgo",
+   "to": "planet:mercurio",
+   "directed": true,
+   "tradition": "golden_dawn",
+   "deck": null,
+   "evidence": [
+    {
+     "work": "work:regardie",
+     "locator": "«Libro T»"
+    }
+   ],
+   "status": "revisada",
+   "origin": "fuente",
+   "version": 1
+  },
+  {
+   "id": "golden_dawn:planeta_del_decanato:decan:saturno_en_leo->planet:saturno",
+   "type": "planeta_del_decanato",
+   "from": "decan:saturno_en_leo",
+   "to": "planet:saturno",
+   "directed": true,
+   "tradition": "golden_dawn",
+   "deck": null,
+   "evidence": [
+    {
+     "work": "work:regardie",
+     "locator": "«Libro T»"
+    }
+   ],
+   "status": "revisada",
+   "origin": "fuente",
+   "version": 1
+  },
+  {
+   "id": "golden_dawn:planeta_del_decanato:decan:saturno_en_libra->planet:saturno",
+   "type": "planeta_del_decanato",
+   "from": "decan:saturno_en_libra",
+   "to": "planet:saturno",
+   "directed": true,
+   "tradition": "golden_dawn",
+   "deck": null,
+   "evidence": [
+    {
+     "work": "work:regardie",
+     "locator": "«Libro T»"
+    }
+   ],
+   "status": "revisada",
+   "origin": "fuente",
+   "version": 1
+  },
+  {
+   "id": "golden_dawn:planeta_del_decanato:decan:saturno_en_piscis->planet:saturno",
+   "type": "planeta_del_decanato",
+   "from": "decan:saturno_en_piscis",
+   "to": "planet:saturno",
+   "directed": true,
+   "tradition": "golden_dawn",
+   "deck": null,
+   "evidence": [
+    {
+     "work": "work:regardie",
+     "locator": "«Libro T»"
+    }
+   ],
+   "status": "revisada",
+   "origin": "fuente",
+   "version": 1
+  },
+  {
+   "id": "golden_dawn:planeta_del_decanato:decan:saturno_en_sagitario->planet:saturno",
+   "type": "planeta_del_decanato",
+   "from": "decan:saturno_en_sagitario",
+   "to": "planet:saturno",
+   "directed": true,
+   "tradition": "golden_dawn",
+   "deck": null,
+   "evidence": [
+    {
+     "work": "work:regardie",
+     "locator": "«Libro T»"
+    }
+   ],
+   "status": "revisada",
+   "origin": "fuente",
+   "version": 1
+  },
+  {
+   "id": "golden_dawn:planeta_del_decanato:decan:saturno_en_tauro->planet:saturno",
+   "type": "planeta_del_decanato",
+   "from": "decan:saturno_en_tauro",
+   "to": "planet:saturno",
+   "directed": true,
+   "tradition": "golden_dawn",
+   "deck": null,
+   "evidence": [
+    {
+     "work": "work:regardie",
+     "locator": "«Libro T»"
+    }
+   ],
+   "status": "revisada",
+   "origin": "fuente",
+   "version": 1
+  },
+  {
+   "id": "golden_dawn:planeta_del_decanato:decan:sol_en_aries->planet:sol",
+   "type": "planeta_del_decanato",
+   "from": "decan:sol_en_aries",
+   "to": "planet:sol",
+   "directed": true,
+   "tradition": "golden_dawn",
+   "deck": null,
+   "evidence": [
+    {
+     "work": "work:regardie",
+     "locator": "«Libro T»"
+    }
+   ],
+   "status": "revisada",
+   "origin": "fuente",
+   "version": 1
+  },
+  {
+   "id": "golden_dawn:planeta_del_decanato:decan:sol_en_capricornio->planet:sol",
+   "type": "planeta_del_decanato",
+   "from": "decan:sol_en_capricornio",
+   "to": "planet:sol",
+   "directed": true,
+   "tradition": "golden_dawn",
+   "deck": null,
+   "evidence": [
+    {
+     "work": "work:regardie",
+     "locator": "«Libro T»"
+    }
+   ],
+   "status": "revisada",
+   "origin": "fuente",
+   "version": 1
+  },
+  {
+   "id": "golden_dawn:planeta_del_decanato:decan:sol_en_escorpio->planet:sol",
+   "type": "planeta_del_decanato",
+   "from": "decan:sol_en_escorpio",
+   "to": "planet:sol",
+   "directed": true,
+   "tradition": "golden_dawn",
+   "deck": null,
+   "evidence": [
+    {
+     "work": "work:regardie",
+     "locator": "«Libro T»"
+    }
+   ],
+   "status": "revisada",
+   "origin": "fuente",
+   "version": 1
+  },
+  {
+   "id": "golden_dawn:planeta_del_decanato:decan:sol_en_geminis->planet:sol",
+   "type": "planeta_del_decanato",
+   "from": "decan:sol_en_geminis",
+   "to": "planet:sol",
+   "directed": true,
+   "tradition": "golden_dawn",
+   "deck": null,
+   "evidence": [
+    {
+     "work": "work:regardie",
+     "locator": "«Libro T»"
+    }
+   ],
+   "status": "revisada",
+   "origin": "fuente",
+   "version": 1
+  },
+  {
+   "id": "golden_dawn:planeta_del_decanato:decan:sol_en_virgo->planet:sol",
+   "type": "planeta_del_decanato",
+   "from": "decan:sol_en_virgo",
+   "to": "planet:sol",
+   "directed": true,
+   "tradition": "golden_dawn",
+   "deck": null,
+   "evidence": [
+    {
+     "work": "work:regardie",
+     "locator": "«Libro T»"
+    }
+   ],
+   "status": "revisada",
+   "origin": "fuente",
+   "version": 1
+  },
+  {
+   "id": "golden_dawn:planeta_del_decanato:decan:venus_en_acuario->planet:venus",
+   "type": "planeta_del_decanato",
+   "from": "decan:venus_en_acuario",
+   "to": "planet:venus",
+   "directed": true,
+   "tradition": "golden_dawn",
+   "deck": null,
+   "evidence": [
+    {
+     "work": "work:regardie",
+     "locator": "«Libro T»"
+    }
+   ],
+   "status": "revisada",
+   "origin": "fuente",
+   "version": 1
+  },
+  {
+   "id": "golden_dawn:planeta_del_decanato:decan:venus_en_aries->planet:venus",
+   "type": "planeta_del_decanato",
+   "from": "decan:venus_en_aries",
+   "to": "planet:venus",
+   "directed": true,
+   "tradition": "golden_dawn",
+   "deck": null,
+   "evidence": [
+    {
+     "work": "work:regardie",
+     "locator": "«Libro T»"
+    }
+   ],
+   "status": "revisada",
+   "origin": "fuente",
+   "version": 1
+  },
+  {
+   "id": "golden_dawn:planeta_del_decanato:decan:venus_en_cancer->planet:venus",
+   "type": "planeta_del_decanato",
+   "from": "decan:venus_en_cancer",
+   "to": "planet:venus",
+   "directed": true,
+   "tradition": "golden_dawn",
+   "deck": null,
+   "evidence": [
+    {
+     "work": "work:regardie",
+     "locator": "«Libro T»"
+    }
+   ],
+   "status": "revisada",
+   "origin": "fuente",
+   "version": 1
+  },
+  {
+   "id": "golden_dawn:planeta_del_decanato:decan:venus_en_escorpio->planet:venus",
+   "type": "planeta_del_decanato",
+   "from": "decan:venus_en_escorpio",
+   "to": "planet:venus",
+   "directed": true,
+   "tradition": "golden_dawn",
+   "deck": null,
+   "evidence": [
+    {
+     "work": "work:regardie",
+     "locator": "«Libro T»"
+    }
+   ],
+   "status": "revisada",
+   "origin": "fuente",
+   "version": 1
+  },
+  {
+   "id": "golden_dawn:planeta_del_decanato:decan:venus_en_virgo->planet:venus",
+   "type": "planeta_del_decanato",
+   "from": "decan:venus_en_virgo",
+   "to": "planet:venus",
+   "directed": true,
+   "tradition": "golden_dawn",
+   "deck": null,
+   "evidence": [
+    {
+     "work": "work:regardie",
+     "locator": "«Libro T»"
+    }
+   ],
+   "status": "revisada",
+   "origin": "fuente",
+   "version": 1
+  },
+  {
+   "id": "golden_dawn:sefira:card:ace_of_cups->sefira:keter",
+   "type": "sefira",
+   "from": "card:ace_of_cups",
+   "to": "sefira:keter",
+   "directed": true,
+   "tradition": "golden_dawn",
+   "deck": null,
+   "evidence": [
+    {
+     "work": "work:regardie",
+     "locator": "«Libro T»"
+    }
+   ],
+   "status": "revisada",
+   "origin": "fuente",
+   "version": 1
+  },
+  {
+   "id": "golden_dawn:sefira:card:ace_of_pentacles->sefira:keter",
+   "type": "sefira",
+   "from": "card:ace_of_pentacles",
+   "to": "sefira:keter",
+   "directed": true,
+   "tradition": "golden_dawn",
+   "deck": null,
+   "evidence": [
+    {
+     "work": "work:regardie",
+     "locator": "«Libro T»"
+    }
+   ],
+   "status": "revisada",
+   "origin": "fuente",
+   "version": 1
+  },
+  {
+   "id": "golden_dawn:sefira:card:ace_of_swords->sefira:keter",
+   "type": "sefira",
+   "from": "card:ace_of_swords",
+   "to": "sefira:keter",
+   "directed": true,
+   "tradition": "golden_dawn",
+   "deck": null,
+   "evidence": [
+    {
+     "work": "work:regardie",
+     "locator": "«Libro T»"
+    }
+   ],
+   "status": "revisada",
+   "origin": "fuente",
+   "version": 1
+  },
+  {
+   "id": "golden_dawn:sefira:card:ace_of_wands->sefira:keter",
+   "type": "sefira",
+   "from": "card:ace_of_wands",
+   "to": "sefira:keter",
+   "directed": true,
+   "tradition": "golden_dawn",
+   "deck": null,
+   "evidence": [
+    {
+     "work": "work:regardie",
+     "locator": "«Libro T»"
+    }
+   ],
+   "status": "revisada",
+   "origin": "fuente",
+   "version": 1
+  },
+  {
+   "id": "golden_dawn:sefira:card:eight_of_cups->sefira:hod",
+   "type": "sefira",
+   "from": "card:eight_of_cups",
+   "to": "sefira:hod",
+   "directed": true,
+   "tradition": "golden_dawn",
+   "deck": null,
+   "evidence": [
+    {
+     "work": "work:regardie",
+     "locator": "«Libro T»"
+    }
+   ],
+   "status": "revisada",
+   "origin": "fuente",
+   "version": 1
+  },
+  {
+   "id": "golden_dawn:sefira:card:eight_of_pentacles->sefira:hod",
+   "type": "sefira",
+   "from": "card:eight_of_pentacles",
+   "to": "sefira:hod",
+   "directed": true,
+   "tradition": "golden_dawn",
+   "deck": null,
+   "evidence": [
+    {
+     "work": "work:regardie",
+     "locator": "«Libro T»"
+    }
+   ],
+   "status": "revisada",
+   "origin": "fuente",
+   "version": 1
+  },
+  {
+   "id": "golden_dawn:sefira:card:eight_of_swords->sefira:hod",
+   "type": "sefira",
+   "from": "card:eight_of_swords",
+   "to": "sefira:hod",
+   "directed": true,
+   "tradition": "golden_dawn",
+   "deck": null,
+   "evidence": [
+    {
+     "work": "work:regardie",
+     "locator": "«Libro T»"
+    }
+   ],
+   "status": "revisada",
+   "origin": "fuente",
+   "version": 1
+  },
+  {
+   "id": "golden_dawn:sefira:card:eight_of_wands->sefira:hod",
+   "type": "sefira",
+   "from": "card:eight_of_wands",
+   "to": "sefira:hod",
+   "directed": true,
+   "tradition": "golden_dawn",
+   "deck": null,
+   "evidence": [
+    {
+     "work": "work:regardie",
+     "locator": "«Libro T»"
+    }
+   ],
+   "status": "revisada",
+   "origin": "fuente",
+   "version": 1
+  },
+  {
+   "id": "golden_dawn:sefira:card:five_of_cups->sefira:guevura",
+   "type": "sefira",
+   "from": "card:five_of_cups",
+   "to": "sefira:guevura",
+   "directed": true,
+   "tradition": "golden_dawn",
+   "deck": null,
+   "evidence": [
+    {
+     "work": "work:regardie",
+     "locator": "«Libro T»"
+    }
+   ],
+   "status": "revisada",
+   "origin": "fuente",
+   "version": 1
+  },
+  {
+   "id": "golden_dawn:sefira:card:five_of_pentacles->sefira:guevura",
+   "type": "sefira",
+   "from": "card:five_of_pentacles",
+   "to": "sefira:guevura",
+   "directed": true,
+   "tradition": "golden_dawn",
+   "deck": null,
+   "evidence": [
+    {
+     "work": "work:regardie",
+     "locator": "«Libro T»"
+    }
+   ],
+   "status": "revisada",
+   "origin": "fuente",
+   "version": 1
+  },
+  {
+   "id": "golden_dawn:sefira:card:five_of_swords->sefira:guevura",
+   "type": "sefira",
+   "from": "card:five_of_swords",
+   "to": "sefira:guevura",
+   "directed": true,
+   "tradition": "golden_dawn",
+   "deck": null,
+   "evidence": [
+    {
+     "work": "work:regardie",
+     "locator": "«Libro T»"
+    }
+   ],
+   "status": "revisada",
+   "origin": "fuente",
+   "version": 1
+  },
+  {
+   "id": "golden_dawn:sefira:card:five_of_wands->sefira:guevura",
+   "type": "sefira",
+   "from": "card:five_of_wands",
+   "to": "sefira:guevura",
+   "directed": true,
+   "tradition": "golden_dawn",
+   "deck": null,
+   "evidence": [
+    {
+     "work": "work:regardie",
+     "locator": "«Libro T»"
+    }
+   ],
+   "status": "revisada",
+   "origin": "fuente",
+   "version": 1
+  },
+  {
+   "id": "golden_dawn:sefira:card:four_of_cups->sefira:jesed",
+   "type": "sefira",
+   "from": "card:four_of_cups",
+   "to": "sefira:jesed",
+   "directed": true,
+   "tradition": "golden_dawn",
+   "deck": null,
+   "evidence": [
+    {
+     "work": "work:regardie",
+     "locator": "«Libro T»"
+    }
+   ],
+   "status": "revisada",
+   "origin": "fuente",
+   "version": 1
+  },
+  {
+   "id": "golden_dawn:sefira:card:four_of_pentacles->sefira:jesed",
+   "type": "sefira",
+   "from": "card:four_of_pentacles",
+   "to": "sefira:jesed",
+   "directed": true,
+   "tradition": "golden_dawn",
+   "deck": null,
+   "evidence": [
+    {
+     "work": "work:regardie",
+     "locator": "«Libro T»"
+    }
+   ],
+   "status": "revisada",
+   "origin": "fuente",
+   "version": 1
+  },
+  {
+   "id": "golden_dawn:sefira:card:four_of_swords->sefira:jesed",
+   "type": "sefira",
+   "from": "card:four_of_swords",
+   "to": "sefira:jesed",
+   "directed": true,
+   "tradition": "golden_dawn",
+   "deck": null,
+   "evidence": [
+    {
+     "work": "work:regardie",
+     "locator": "«Libro T»"
+    }
+   ],
+   "status": "revisada",
+   "origin": "fuente",
+   "version": 1
+  },
+  {
+   "id": "golden_dawn:sefira:card:four_of_wands->sefira:jesed",
+   "type": "sefira",
+   "from": "card:four_of_wands",
+   "to": "sefira:jesed",
+   "directed": true,
+   "tradition": "golden_dawn",
+   "deck": null,
+   "evidence": [
+    {
+     "work": "work:regardie",
+     "locator": "«Libro T»"
+    }
+   ],
+   "status": "revisada",
+   "origin": "fuente",
+   "version": 1
+  },
+  {
+   "id": "golden_dawn:sefira:card:nine_of_cups->sefira:yesod",
+   "type": "sefira",
+   "from": "card:nine_of_cups",
+   "to": "sefira:yesod",
+   "directed": true,
+   "tradition": "golden_dawn",
+   "deck": null,
+   "evidence": [
+    {
+     "work": "work:regardie",
+     "locator": "«Libro T»"
+    }
+   ],
+   "status": "revisada",
+   "origin": "fuente",
+   "version": 1
+  },
+  {
+   "id": "golden_dawn:sefira:card:nine_of_pentacles->sefira:yesod",
+   "type": "sefira",
+   "from": "card:nine_of_pentacles",
+   "to": "sefira:yesod",
+   "directed": true,
+   "tradition": "golden_dawn",
+   "deck": null,
+   "evidence": [
+    {
+     "work": "work:regardie",
+     "locator": "«Libro T»"
+    }
+   ],
+   "status": "revisada",
+   "origin": "fuente",
+   "version": 1
+  },
+  {
+   "id": "golden_dawn:sefira:card:nine_of_swords->sefira:yesod",
+   "type": "sefira",
+   "from": "card:nine_of_swords",
+   "to": "sefira:yesod",
+   "directed": true,
+   "tradition": "golden_dawn",
+   "deck": null,
+   "evidence": [
+    {
+     "work": "work:regardie",
+     "locator": "«Libro T»"
+    }
+   ],
+   "status": "revisada",
+   "origin": "fuente",
+   "version": 1
+  },
+  {
+   "id": "golden_dawn:sefira:card:nine_of_wands->sefira:yesod",
+   "type": "sefira",
+   "from": "card:nine_of_wands",
+   "to": "sefira:yesod",
+   "directed": true,
+   "tradition": "golden_dawn",
+   "deck": null,
+   "evidence": [
+    {
+     "work": "work:regardie",
+     "locator": "«Libro T»"
+    }
+   ],
+   "status": "revisada",
+   "origin": "fuente",
+   "version": 1
+  },
+  {
+   "id": "golden_dawn:sefira:card:seven_of_cups->sefira:netsaj",
+   "type": "sefira",
+   "from": "card:seven_of_cups",
+   "to": "sefira:netsaj",
+   "directed": true,
+   "tradition": "golden_dawn",
+   "deck": null,
+   "evidence": [
+    {
+     "work": "work:regardie",
+     "locator": "«Libro T»"
+    }
+   ],
+   "status": "revisada",
+   "origin": "fuente",
+   "version": 1
+  },
+  {
+   "id": "golden_dawn:sefira:card:seven_of_pentacles->sefira:netsaj",
+   "type": "sefira",
+   "from": "card:seven_of_pentacles",
+   "to": "sefira:netsaj",
+   "directed": true,
+   "tradition": "golden_dawn",
+   "deck": null,
+   "evidence": [
+    {
+     "work": "work:regardie",
+     "locator": "«Libro T»"
+    }
+   ],
+   "status": "revisada",
+   "origin": "fuente",
+   "version": 1
+  },
+  {
+   "id": "golden_dawn:sefira:card:seven_of_swords->sefira:netsaj",
+   "type": "sefira",
+   "from": "card:seven_of_swords",
+   "to": "sefira:netsaj",
+   "directed": true,
+   "tradition": "golden_dawn",
+   "deck": null,
+   "evidence": [
+    {
+     "work": "work:regardie",
+     "locator": "«Libro T»"
+    }
+   ],
+   "status": "revisada",
+   "origin": "fuente",
+   "version": 1
+  },
+  {
+   "id": "golden_dawn:sefira:card:seven_of_wands->sefira:netsaj",
+   "type": "sefira",
+   "from": "card:seven_of_wands",
+   "to": "sefira:netsaj",
+   "directed": true,
+   "tradition": "golden_dawn",
+   "deck": null,
+   "evidence": [
+    {
+     "work": "work:regardie",
+     "locator": "«Libro T»"
+    }
+   ],
+   "status": "revisada",
+   "origin": "fuente",
+   "version": 1
+  },
+  {
+   "id": "golden_dawn:sefira:card:six_of_cups->sefira:tiferet",
+   "type": "sefira",
+   "from": "card:six_of_cups",
+   "to": "sefira:tiferet",
+   "directed": true,
+   "tradition": "golden_dawn",
+   "deck": null,
+   "evidence": [
+    {
+     "work": "work:regardie",
+     "locator": "«Libro T»"
+    }
+   ],
+   "status": "revisada",
+   "origin": "fuente",
+   "version": 1
+  },
+  {
+   "id": "golden_dawn:sefira:card:six_of_pentacles->sefira:tiferet",
+   "type": "sefira",
+   "from": "card:six_of_pentacles",
+   "to": "sefira:tiferet",
+   "directed": true,
+   "tradition": "golden_dawn",
+   "deck": null,
+   "evidence": [
+    {
+     "work": "work:regardie",
+     "locator": "«Libro T»"
+    }
+   ],
+   "status": "revisada",
+   "origin": "fuente",
+   "version": 1
+  },
+  {
+   "id": "golden_dawn:sefira:card:six_of_swords->sefira:tiferet",
+   "type": "sefira",
+   "from": "card:six_of_swords",
+   "to": "sefira:tiferet",
+   "directed": true,
+   "tradition": "golden_dawn",
+   "deck": null,
+   "evidence": [
+    {
+     "work": "work:regardie",
+     "locator": "«Libro T»"
+    }
+   ],
+   "status": "revisada",
+   "origin": "fuente",
+   "version": 1
+  },
+  {
+   "id": "golden_dawn:sefira:card:six_of_wands->sefira:tiferet",
+   "type": "sefira",
+   "from": "card:six_of_wands",
+   "to": "sefira:tiferet",
+   "directed": true,
+   "tradition": "golden_dawn",
+   "deck": null,
+   "evidence": [
+    {
+     "work": "work:regardie",
+     "locator": "«Libro T»"
+    }
+   ],
+   "status": "revisada",
+   "origin": "fuente",
+   "version": 1
+  },
+  {
+   "id": "golden_dawn:sefira:card:ten_of_cups->sefira:maljut",
+   "type": "sefira",
+   "from": "card:ten_of_cups",
+   "to": "sefira:maljut",
+   "directed": true,
+   "tradition": "golden_dawn",
+   "deck": null,
+   "evidence": [
+    {
+     "work": "work:regardie",
+     "locator": "«Libro T»"
+    }
+   ],
+   "status": "revisada",
+   "origin": "fuente",
+   "version": 1
+  },
+  {
+   "id": "golden_dawn:sefira:card:ten_of_pentacles->sefira:maljut",
+   "type": "sefira",
+   "from": "card:ten_of_pentacles",
+   "to": "sefira:maljut",
+   "directed": true,
+   "tradition": "golden_dawn",
+   "deck": null,
+   "evidence": [
+    {
+     "work": "work:regardie",
+     "locator": "«Libro T»"
+    }
+   ],
+   "status": "revisada",
+   "origin": "fuente",
+   "version": 1
+  },
+  {
+   "id": "golden_dawn:sefira:card:ten_of_swords->sefira:maljut",
+   "type": "sefira",
+   "from": "card:ten_of_swords",
+   "to": "sefira:maljut",
+   "directed": true,
+   "tradition": "golden_dawn",
+   "deck": null,
+   "evidence": [
+    {
+     "work": "work:regardie",
+     "locator": "«Libro T»"
+    }
+   ],
+   "status": "revisada",
+   "origin": "fuente",
+   "version": 1
+  },
+  {
+   "id": "golden_dawn:sefira:card:ten_of_wands->sefira:maljut",
+   "type": "sefira",
+   "from": "card:ten_of_wands",
+   "to": "sefira:maljut",
+   "directed": true,
+   "tradition": "golden_dawn",
+   "deck": null,
+   "evidence": [
+    {
+     "work": "work:regardie",
+     "locator": "«Libro T»"
+    }
+   ],
+   "status": "revisada",
+   "origin": "fuente",
+   "version": 1
+  },
+  {
+   "id": "golden_dawn:sefira:card:three_of_cups->sefira:bina",
+   "type": "sefira",
+   "from": "card:three_of_cups",
+   "to": "sefira:bina",
+   "directed": true,
+   "tradition": "golden_dawn",
+   "deck": null,
+   "evidence": [
+    {
+     "work": "work:regardie",
+     "locator": "«Libro T»"
+    }
+   ],
+   "status": "revisada",
+   "origin": "fuente",
+   "version": 1
+  },
+  {
+   "id": "golden_dawn:sefira:card:three_of_pentacles->sefira:bina",
+   "type": "sefira",
+   "from": "card:three_of_pentacles",
+   "to": "sefira:bina",
+   "directed": true,
+   "tradition": "golden_dawn",
+   "deck": null,
+   "evidence": [
+    {
+     "work": "work:regardie",
+     "locator": "«Libro T»"
+    }
+   ],
+   "status": "revisada",
+   "origin": "fuente",
+   "version": 1
+  },
+  {
+   "id": "golden_dawn:sefira:card:three_of_swords->sefira:bina",
+   "type": "sefira",
+   "from": "card:three_of_swords",
+   "to": "sefira:bina",
+   "directed": true,
+   "tradition": "golden_dawn",
+   "deck": null,
+   "evidence": [
+    {
+     "work": "work:regardie",
+     "locator": "«Libro T»"
+    }
+   ],
+   "status": "revisada",
+   "origin": "fuente",
+   "version": 1
+  },
+  {
+   "id": "golden_dawn:sefira:card:three_of_wands->sefira:bina",
+   "type": "sefira",
+   "from": "card:three_of_wands",
+   "to": "sefira:bina",
+   "directed": true,
+   "tradition": "golden_dawn",
+   "deck": null,
+   "evidence": [
+    {
+     "work": "work:regardie",
+     "locator": "«Libro T»"
+    }
+   ],
+   "status": "revisada",
+   "origin": "fuente",
+   "version": 1
+  },
+  {
+   "id": "golden_dawn:sefira:card:two_of_cups->sefira:jojma",
+   "type": "sefira",
+   "from": "card:two_of_cups",
+   "to": "sefira:jojma",
+   "directed": true,
+   "tradition": "golden_dawn",
+   "deck": null,
+   "evidence": [
+    {
+     "work": "work:regardie",
+     "locator": "«Libro T»"
+    }
+   ],
+   "status": "revisada",
+   "origin": "fuente",
+   "version": 1
+  },
+  {
+   "id": "golden_dawn:sefira:card:two_of_pentacles->sefira:jojma",
+   "type": "sefira",
+   "from": "card:two_of_pentacles",
+   "to": "sefira:jojma",
+   "directed": true,
+   "tradition": "golden_dawn",
+   "deck": null,
+   "evidence": [
+    {
+     "work": "work:regardie",
+     "locator": "«Libro T»"
+    }
+   ],
+   "status": "revisada",
+   "origin": "fuente",
+   "version": 1
+  },
+  {
+   "id": "golden_dawn:sefira:card:two_of_swords->sefira:jojma",
+   "type": "sefira",
+   "from": "card:two_of_swords",
+   "to": "sefira:jojma",
+   "directed": true,
+   "tradition": "golden_dawn",
+   "deck": null,
+   "evidence": [
+    {
+     "work": "work:regardie",
+     "locator": "«Libro T»"
+    }
+   ],
+   "status": "revisada",
+   "origin": "fuente",
+   "version": 1
+  },
+  {
+   "id": "golden_dawn:sefira:card:two_of_wands->sefira:jojma",
+   "type": "sefira",
+   "from": "card:two_of_wands",
+   "to": "sefira:jojma",
+   "directed": true,
+   "tradition": "golden_dawn",
+   "deck": null,
+   "evidence": [
+    {
+     "work": "work:regardie",
+     "locator": "«Libro T»"
+    }
+   ],
+   "status": "revisada",
+   "origin": "fuente",
+   "version": 1
+  },
+  {
+   "id": "golden_dawn:sendero:card:death->path:p24",
+   "type": "sendero",
+   "from": "card:death",
+   "to": "path:p24",
+   "directed": true,
+   "tradition": "golden_dawn",
+   "deck": null,
+   "evidence": [
+    {
+     "work": "work:regardie",
+     "locator": "«Libro T»"
+    }
+   ],
+   "status": "revisada",
+   "origin": "fuente",
+   "version": 1
+  },
+  {
+   "id": "golden_dawn:sendero:card:judgement->path:p31",
+   "type": "sendero",
+   "from": "card:judgement",
+   "to": "path:p31",
+   "directed": true,
+   "tradition": "golden_dawn",
+   "deck": null,
+   "evidence": [
+    {
+     "work": "work:regardie",
+     "locator": "«Libro T»"
+    }
+   ],
+   "status": "revisada",
+   "origin": "fuente",
+   "version": 1
+  },
+  {
+   "id": "golden_dawn:sendero:card:justice->path:p22",
+   "type": "sendero",
+   "from": "card:justice",
+   "to": "path:p22",
+   "directed": true,
+   "tradition": "golden_dawn",
+   "deck": null,
+   "evidence": [
+    {
+     "work": "work:regardie",
+     "locator": "«Libro T»"
+    }
+   ],
+   "status": "revisada",
+   "origin": "fuente",
+   "version": 1
+  },
+  {
+   "id": "golden_dawn:sendero:card:strength->path:p19",
+   "type": "sendero",
+   "from": "card:strength",
+   "to": "path:p19",
+   "directed": true,
+   "tradition": "golden_dawn",
+   "deck": null,
+   "evidence": [
+    {
+     "work": "work:regardie",
+     "locator": "«Libro T»"
+    }
+   ],
+   "status": "revisada",
+   "origin": "fuente",
+   "version": 1
+  },
+  {
+   "id": "golden_dawn:sendero:card:temperance->path:p25",
+   "type": "sendero",
+   "from": "card:temperance",
+   "to": "path:p25",
+   "directed": true,
+   "tradition": "golden_dawn",
+   "deck": null,
+   "evidence": [
+    {
+     "work": "work:regardie",
+     "locator": "«Libro T»"
+    }
+   ],
+   "status": "revisada",
+   "origin": "fuente",
+   "version": 1
+  },
+  {
+   "id": "golden_dawn:sendero:card:the_chariot->path:p18",
+   "type": "sendero",
+   "from": "card:the_chariot",
+   "to": "path:p18",
+   "directed": true,
+   "tradition": "golden_dawn",
+   "deck": null,
+   "evidence": [
+    {
+     "work": "work:regardie",
+     "locator": "«Libro T»"
+    }
+   ],
+   "status": "revisada",
+   "origin": "fuente",
+   "version": 1
+  },
+  {
+   "id": "golden_dawn:sendero:card:the_devil->path:p26",
+   "type": "sendero",
+   "from": "card:the_devil",
+   "to": "path:p26",
+   "directed": true,
+   "tradition": "golden_dawn",
+   "deck": null,
+   "evidence": [
+    {
+     "work": "work:regardie",
+     "locator": "«Libro T»"
+    }
+   ],
+   "status": "revisada",
+   "origin": "fuente",
+   "version": 1
+  },
+  {
+   "id": "golden_dawn:sendero:card:the_emperor->path:p15",
+   "type": "sendero",
+   "from": "card:the_emperor",
+   "to": "path:p15",
+   "directed": true,
+   "tradition": "golden_dawn",
+   "deck": null,
+   "evidence": [
+    {
+     "work": "work:regardie",
+     "locator": "«Libro T»"
+    }
+   ],
+   "status": "revisada",
+   "origin": "fuente",
+   "version": 1
+  },
+  {
+   "id": "golden_dawn:sendero:card:the_empress->path:p14",
+   "type": "sendero",
+   "from": "card:the_empress",
+   "to": "path:p14",
+   "directed": true,
+   "tradition": "golden_dawn",
+   "deck": null,
+   "evidence": [
+    {
+     "work": "work:regardie",
+     "locator": "«Libro T»"
+    }
+   ],
+   "status": "revisada",
+   "origin": "fuente",
+   "version": 1
+  },
+  {
+   "id": "golden_dawn:sendero:card:the_fool->path:p11",
+   "type": "sendero",
+   "from": "card:the_fool",
+   "to": "path:p11",
+   "directed": true,
+   "tradition": "golden_dawn",
+   "deck": null,
+   "evidence": [
+    {
+     "work": "work:regardie",
+     "locator": "«Libro T»"
+    }
+   ],
+   "status": "revisada",
+   "origin": "fuente",
+   "version": 1
+  },
+  {
+   "id": "golden_dawn:sendero:card:the_hanged_man->path:p23",
+   "type": "sendero",
+   "from": "card:the_hanged_man",
+   "to": "path:p23",
+   "directed": true,
+   "tradition": "golden_dawn",
+   "deck": null,
+   "evidence": [
+    {
+     "work": "work:regardie",
+     "locator": "«Libro T»"
+    }
+   ],
+   "status": "revisada",
+   "origin": "fuente",
+   "version": 1
+  },
+  {
+   "id": "golden_dawn:sendero:card:the_hermit->path:p20",
+   "type": "sendero",
+   "from": "card:the_hermit",
+   "to": "path:p20",
+   "directed": true,
+   "tradition": "golden_dawn",
+   "deck": null,
+   "evidence": [
+    {
+     "work": "work:regardie",
+     "locator": "«Libro T»"
+    }
+   ],
+   "status": "revisada",
+   "origin": "fuente",
+   "version": 1
+  },
+  {
+   "id": "golden_dawn:sendero:card:the_hierophant->path:p16",
+   "type": "sendero",
+   "from": "card:the_hierophant",
+   "to": "path:p16",
+   "directed": true,
+   "tradition": "golden_dawn",
+   "deck": null,
+   "evidence": [
+    {
+     "work": "work:regardie",
+     "locator": "«Libro T»"
+    }
+   ],
+   "status": "revisada",
+   "origin": "fuente",
+   "version": 1
+  },
+  {
+   "id": "golden_dawn:sendero:card:the_high_priestess->path:p13",
+   "type": "sendero",
+   "from": "card:the_high_priestess",
+   "to": "path:p13",
+   "directed": true,
+   "tradition": "golden_dawn",
+   "deck": null,
+   "evidence": [
+    {
+     "work": "work:regardie",
+     "locator": "«Libro T»"
+    }
+   ],
+   "status": "revisada",
+   "origin": "fuente",
+   "version": 1
+  },
+  {
+   "id": "golden_dawn:sendero:card:the_lovers->path:p17",
+   "type": "sendero",
+   "from": "card:the_lovers",
+   "to": "path:p17",
+   "directed": true,
+   "tradition": "golden_dawn",
+   "deck": null,
+   "evidence": [
+    {
+     "work": "work:regardie",
+     "locator": "«Libro T»"
+    }
+   ],
+   "status": "revisada",
+   "origin": "fuente",
+   "version": 1
+  },
+  {
+   "id": "golden_dawn:sendero:card:the_magician->path:p12",
+   "type": "sendero",
+   "from": "card:the_magician",
+   "to": "path:p12",
+   "directed": true,
+   "tradition": "golden_dawn",
+   "deck": null,
+   "evidence": [
+    {
+     "work": "work:regardie",
+     "locator": "«Libro T»"
+    }
+   ],
+   "status": "revisada",
+   "origin": "fuente",
+   "version": 1
+  },
+  {
+   "id": "golden_dawn:sendero:card:the_moon->path:p29",
+   "type": "sendero",
+   "from": "card:the_moon",
+   "to": "path:p29",
+   "directed": true,
+   "tradition": "golden_dawn",
+   "deck": null,
+   "evidence": [
+    {
+     "work": "work:regardie",
+     "locator": "«Libro T»"
+    }
+   ],
+   "status": "revisada",
+   "origin": "fuente",
+   "version": 1
+  },
+  {
+   "id": "golden_dawn:sendero:card:the_star->path:p28",
+   "type": "sendero",
+   "from": "card:the_star",
+   "to": "path:p28",
+   "directed": true,
+   "tradition": "golden_dawn",
+   "deck": null,
+   "evidence": [
+    {
+     "work": "work:regardie",
+     "locator": "«Libro T»"
+    }
+   ],
+   "status": "revisada",
+   "origin": "fuente",
+   "version": 1
+  },
+  {
+   "id": "golden_dawn:sendero:card:the_sun->path:p30",
+   "type": "sendero",
+   "from": "card:the_sun",
+   "to": "path:p30",
+   "directed": true,
+   "tradition": "golden_dawn",
+   "deck": null,
+   "evidence": [
+    {
+     "work": "work:regardie",
+     "locator": "«Libro T»"
+    }
+   ],
+   "status": "revisada",
+   "origin": "fuente",
+   "version": 1
+  },
+  {
+   "id": "golden_dawn:sendero:card:the_tower->path:p27",
+   "type": "sendero",
+   "from": "card:the_tower",
+   "to": "path:p27",
+   "directed": true,
+   "tradition": "golden_dawn",
+   "deck": null,
+   "evidence": [
+    {
+     "work": "work:regardie",
+     "locator": "«Libro T»"
+    }
+   ],
+   "status": "revisada",
+   "origin": "fuente",
+   "version": 1
+  },
+  {
+   "id": "golden_dawn:sendero:card:the_world->path:p32",
+   "type": "sendero",
+   "from": "card:the_world",
+   "to": "path:p32",
+   "directed": true,
+   "tradition": "golden_dawn",
+   "deck": null,
+   "evidence": [
+    {
+     "work": "work:regardie",
+     "locator": "«Libro T»"
+    }
+   ],
+   "status": "revisada",
+   "origin": "fuente",
+   "version": 1
+  },
+  {
+   "id": "golden_dawn:sendero:card:wheel_of_fortune->path:p21",
+   "type": "sendero",
+   "from": "card:wheel_of_fortune",
+   "to": "path:p21",
+   "directed": true,
+   "tradition": "golden_dawn",
+   "deck": null,
+   "evidence": [
+    {
+     "work": "work:regardie",
+     "locator": "«Libro T»"
+    }
+   ],
+   "status": "revisada",
+   "origin": "fuente",
+   "version": 1
+  },
+  {
+   "id": "golden_dawn:signo_del_decanato:decan:jupiter_en_capricornio->sign:capricornio",
+   "type": "signo_del_decanato",
+   "from": "decan:jupiter_en_capricornio",
+   "to": "sign:capricornio",
+   "directed": true,
+   "tradition": "golden_dawn",
+   "deck": null,
+   "evidence": [
+    {
+     "work": "work:regardie",
+     "locator": "«Libro T»"
+    }
+   ],
+   "status": "revisada",
+   "origin": "fuente",
+   "version": 1
+  },
+  {
+   "id": "golden_dawn:signo_del_decanato:decan:jupiter_en_geminis->sign:geminis",
+   "type": "signo_del_decanato",
+   "from": "decan:jupiter_en_geminis",
+   "to": "sign:geminis",
+   "directed": true,
+   "tradition": "golden_dawn",
+   "deck": null,
+   "evidence": [
+    {
+     "work": "work:regardie",
+     "locator": "«Libro T»"
+    }
+   ],
+   "status": "revisada",
+   "origin": "fuente",
+   "version": 1
+  },
+  {
+   "id": "golden_dawn:signo_del_decanato:decan:jupiter_en_leo->sign:leo",
+   "type": "signo_del_decanato",
+   "from": "decan:jupiter_en_leo",
+   "to": "sign:leo",
+   "directed": true,
+   "tradition": "golden_dawn",
+   "deck": null,
+   "evidence": [
+    {
+     "work": "work:regardie",
+     "locator": "«Libro T»"
+    }
+   ],
+   "status": "revisada",
+   "origin": "fuente",
+   "version": 1
+  },
+  {
+   "id": "golden_dawn:signo_del_decanato:decan:jupiter_en_libra->sign:libra",
+   "type": "signo_del_decanato",
+   "from": "decan:jupiter_en_libra",
+   "to": "sign:libra",
+   "directed": true,
+   "tradition": "golden_dawn",
+   "deck": null,
+   "evidence": [
+    {
+     "work": "work:regardie",
+     "locator": "«Libro T»"
+    }
+   ],
+   "status": "revisada",
+   "origin": "fuente",
+   "version": 1
+  },
+  {
+   "id": "golden_dawn:signo_del_decanato:decan:jupiter_en_piscis->sign:piscis",
+   "type": "signo_del_decanato",
+   "from": "decan:jupiter_en_piscis",
+   "to": "sign:piscis",
+   "directed": true,
+   "tradition": "golden_dawn",
+   "deck": null,
+   "evidence": [
+    {
+     "work": "work:regardie",
+     "locator": "«Libro T»"
+    }
+   ],
+   "status": "revisada",
+   "origin": "fuente",
+   "version": 1
+  },
+  {
+   "id": "golden_dawn:signo_del_decanato:decan:luna_en_acuario->sign:acuario",
+   "type": "signo_del_decanato",
+   "from": "decan:luna_en_acuario",
+   "to": "sign:acuario",
+   "directed": true,
+   "tradition": "golden_dawn",
+   "deck": null,
+   "evidence": [
+    {
+     "work": "work:regardie",
+     "locator": "«Libro T»"
+    }
+   ],
+   "status": "revisada",
+   "origin": "fuente",
+   "version": 1
+  },
+  {
+   "id": "golden_dawn:signo_del_decanato:decan:luna_en_cancer->sign:cancer",
+   "type": "signo_del_decanato",
+   "from": "decan:luna_en_cancer",
+   "to": "sign:cancer",
+   "directed": true,
+   "tradition": "golden_dawn",
+   "deck": null,
+   "evidence": [
+    {
+     "work": "work:regardie",
+     "locator": "«Libro T»"
+    }
+   ],
+   "status": "revisada",
+   "origin": "fuente",
+   "version": 1
+  },
+  {
+   "id": "golden_dawn:signo_del_decanato:decan:luna_en_libra->sign:libra",
+   "type": "signo_del_decanato",
+   "from": "decan:luna_en_libra",
+   "to": "sign:libra",
+   "directed": true,
+   "tradition": "golden_dawn",
+   "deck": null,
+   "evidence": [
+    {
+     "work": "work:regardie",
+     "locator": "«Libro T»"
+    }
+   ],
+   "status": "revisada",
+   "origin": "fuente",
+   "version": 1
+  },
+  {
+   "id": "golden_dawn:signo_del_decanato:decan:luna_en_sagitario->sign:sagitario",
+   "type": "signo_del_decanato",
+   "from": "decan:luna_en_sagitario",
+   "to": "sign:sagitario",
+   "directed": true,
+   "tradition": "golden_dawn",
+   "deck": null,
+   "evidence": [
+    {
+     "work": "work:regardie",
+     "locator": "«Libro T»"
+    }
+   ],
+   "status": "revisada",
+   "origin": "fuente",
+   "version": 1
+  },
+  {
+   "id": "golden_dawn:signo_del_decanato:decan:luna_en_tauro->sign:tauro",
+   "type": "signo_del_decanato",
+   "from": "decan:luna_en_tauro",
+   "to": "sign:tauro",
+   "directed": true,
+   "tradition": "golden_dawn",
+   "deck": null,
+   "evidence": [
+    {
+     "work": "work:regardie",
+     "locator": "«Libro T»"
+    }
+   ],
+   "status": "revisada",
+   "origin": "fuente",
+   "version": 1
+  },
+  {
+   "id": "golden_dawn:signo_del_decanato:decan:marte_en_aries->sign:aries",
+   "type": "signo_del_decanato",
+   "from": "decan:marte_en_aries",
+   "to": "sign:aries",
+   "directed": true,
+   "tradition": "golden_dawn",
+   "deck": null,
+   "evidence": [
+    {
+     "work": "work:regardie",
+     "locator": "«Libro T»"
+    }
+   ],
+   "status": "revisada",
+   "origin": "fuente",
+   "version": 1
+  },
+  {
+   "id": "golden_dawn:signo_del_decanato:decan:marte_en_capricornio->sign:capricornio",
+   "type": "signo_del_decanato",
+   "from": "decan:marte_en_capricornio",
+   "to": "sign:capricornio",
+   "directed": true,
+   "tradition": "golden_dawn",
+   "deck": null,
+   "evidence": [
+    {
+     "work": "work:regardie",
+     "locator": "«Libro T»"
+    }
+   ],
+   "status": "revisada",
+   "origin": "fuente",
+   "version": 1
+  },
+  {
+   "id": "golden_dawn:signo_del_decanato:decan:marte_en_escorpio->sign:escorpio",
+   "type": "signo_del_decanato",
+   "from": "decan:marte_en_escorpio",
+   "to": "sign:escorpio",
+   "directed": true,
+   "tradition": "golden_dawn",
+   "deck": null,
+   "evidence": [
+    {
+     "work": "work:regardie",
+     "locator": "«Libro T»"
+    }
+   ],
+   "status": "revisada",
+   "origin": "fuente",
+   "version": 1
+  },
+  {
+   "id": "golden_dawn:signo_del_decanato:decan:marte_en_geminis->sign:geminis",
+   "type": "signo_del_decanato",
+   "from": "decan:marte_en_geminis",
+   "to": "sign:geminis",
+   "directed": true,
+   "tradition": "golden_dawn",
+   "deck": null,
+   "evidence": [
+    {
+     "work": "work:regardie",
+     "locator": "«Libro T»"
+    }
+   ],
+   "status": "revisada",
+   "origin": "fuente",
+   "version": 1
+  },
+  {
+   "id": "golden_dawn:signo_del_decanato:decan:marte_en_leo->sign:leo",
+   "type": "signo_del_decanato",
+   "from": "decan:marte_en_leo",
+   "to": "sign:leo",
+   "directed": true,
+   "tradition": "golden_dawn",
+   "deck": null,
+   "evidence": [
+    {
+     "work": "work:regardie",
+     "locator": "«Libro T»"
+    }
+   ],
+   "status": "revisada",
+   "origin": "fuente",
+   "version": 1
+  },
+  {
+   "id": "golden_dawn:signo_del_decanato:decan:marte_en_piscis->sign:piscis",
+   "type": "signo_del_decanato",
+   "from": "decan:marte_en_piscis",
+   "to": "sign:piscis",
+   "directed": true,
+   "tradition": "golden_dawn",
+   "deck": null,
+   "evidence": [
+    {
+     "work": "work:regardie",
+     "locator": "«Libro T»"
+    }
+   ],
+   "status": "revisada",
+   "origin": "fuente",
+   "version": 1
+  },
+  {
+   "id": "golden_dawn:signo_del_decanato:decan:mercurio_en_acuario->sign:acuario",
+   "type": "signo_del_decanato",
+   "from": "decan:mercurio_en_acuario",
+   "to": "sign:acuario",
+   "directed": true,
+   "tradition": "golden_dawn",
+   "deck": null,
+   "evidence": [
+    {
+     "work": "work:regardie",
+     "locator": "«Libro T»"
+    }
+   ],
+   "status": "revisada",
+   "origin": "fuente",
+   "version": 1
+  },
+  {
+   "id": "golden_dawn:signo_del_decanato:decan:mercurio_en_cancer->sign:cancer",
+   "type": "signo_del_decanato",
+   "from": "decan:mercurio_en_cancer",
+   "to": "sign:cancer",
+   "directed": true,
+   "tradition": "golden_dawn",
+   "deck": null,
+   "evidence": [
+    {
+     "work": "work:regardie",
+     "locator": "«Libro T»"
+    }
+   ],
+   "status": "revisada",
+   "origin": "fuente",
+   "version": 1
+  },
+  {
+   "id": "golden_dawn:signo_del_decanato:decan:mercurio_en_sagitario->sign:sagitario",
+   "type": "signo_del_decanato",
+   "from": "decan:mercurio_en_sagitario",
+   "to": "sign:sagitario",
+   "directed": true,
+   "tradition": "golden_dawn",
+   "deck": null,
+   "evidence": [
+    {
+     "work": "work:regardie",
+     "locator": "«Libro T»"
+    }
+   ],
+   "status": "revisada",
+   "origin": "fuente",
+   "version": 1
+  },
+  {
+   "id": "golden_dawn:signo_del_decanato:decan:mercurio_en_tauro->sign:tauro",
+   "type": "signo_del_decanato",
+   "from": "decan:mercurio_en_tauro",
+   "to": "sign:tauro",
+   "directed": true,
+   "tradition": "golden_dawn",
+   "deck": null,
+   "evidence": [
+    {
+     "work": "work:regardie",
+     "locator": "«Libro T»"
+    }
+   ],
+   "status": "revisada",
+   "origin": "fuente",
+   "version": 1
+  },
+  {
+   "id": "golden_dawn:signo_del_decanato:decan:mercurio_en_virgo->sign:virgo",
+   "type": "signo_del_decanato",
+   "from": "decan:mercurio_en_virgo",
+   "to": "sign:virgo",
+   "directed": true,
+   "tradition": "golden_dawn",
+   "deck": null,
+   "evidence": [
+    {
+     "work": "work:regardie",
+     "locator": "«Libro T»"
+    }
+   ],
+   "status": "revisada",
+   "origin": "fuente",
+   "version": 1
+  },
+  {
+   "id": "golden_dawn:signo_del_decanato:decan:saturno_en_leo->sign:leo",
+   "type": "signo_del_decanato",
+   "from": "decan:saturno_en_leo",
+   "to": "sign:leo",
+   "directed": true,
+   "tradition": "golden_dawn",
+   "deck": null,
+   "evidence": [
+    {
+     "work": "work:regardie",
+     "locator": "«Libro T»"
+    }
+   ],
+   "status": "revisada",
+   "origin": "fuente",
+   "version": 1
+  },
+  {
+   "id": "golden_dawn:signo_del_decanato:decan:saturno_en_libra->sign:libra",
+   "type": "signo_del_decanato",
+   "from": "decan:saturno_en_libra",
+   "to": "sign:libra",
+   "directed": true,
+   "tradition": "golden_dawn",
+   "deck": null,
+   "evidence": [
+    {
+     "work": "work:regardie",
+     "locator": "«Libro T»"
+    }
+   ],
+   "status": "revisada",
+   "origin": "fuente",
+   "version": 1
+  },
+  {
+   "id": "golden_dawn:signo_del_decanato:decan:saturno_en_piscis->sign:piscis",
+   "type": "signo_del_decanato",
+   "from": "decan:saturno_en_piscis",
+   "to": "sign:piscis",
+   "directed": true,
+   "tradition": "golden_dawn",
+   "deck": null,
+   "evidence": [
+    {
+     "work": "work:regardie",
+     "locator": "«Libro T»"
+    }
+   ],
+   "status": "revisada",
+   "origin": "fuente",
+   "version": 1
+  },
+  {
+   "id": "golden_dawn:signo_del_decanato:decan:saturno_en_sagitario->sign:sagitario",
+   "type": "signo_del_decanato",
+   "from": "decan:saturno_en_sagitario",
+   "to": "sign:sagitario",
+   "directed": true,
+   "tradition": "golden_dawn",
+   "deck": null,
+   "evidence": [
+    {
+     "work": "work:regardie",
+     "locator": "«Libro T»"
+    }
+   ],
+   "status": "revisada",
+   "origin": "fuente",
+   "version": 1
+  },
+  {
+   "id": "golden_dawn:signo_del_decanato:decan:saturno_en_tauro->sign:tauro",
+   "type": "signo_del_decanato",
+   "from": "decan:saturno_en_tauro",
+   "to": "sign:tauro",
+   "directed": true,
+   "tradition": "golden_dawn",
+   "deck": null,
+   "evidence": [
+    {
+     "work": "work:regardie",
+     "locator": "«Libro T»"
+    }
+   ],
+   "status": "revisada",
+   "origin": "fuente",
+   "version": 1
+  },
+  {
+   "id": "golden_dawn:signo_del_decanato:decan:sol_en_aries->sign:aries",
+   "type": "signo_del_decanato",
+   "from": "decan:sol_en_aries",
+   "to": "sign:aries",
+   "directed": true,
+   "tradition": "golden_dawn",
+   "deck": null,
+   "evidence": [
+    {
+     "work": "work:regardie",
+     "locator": "«Libro T»"
+    }
+   ],
+   "status": "revisada",
+   "origin": "fuente",
+   "version": 1
+  },
+  {
+   "id": "golden_dawn:signo_del_decanato:decan:sol_en_capricornio->sign:capricornio",
+   "type": "signo_del_decanato",
+   "from": "decan:sol_en_capricornio",
+   "to": "sign:capricornio",
+   "directed": true,
+   "tradition": "golden_dawn",
+   "deck": null,
+   "evidence": [
+    {
+     "work": "work:regardie",
+     "locator": "«Libro T»"
+    }
+   ],
+   "status": "revisada",
+   "origin": "fuente",
+   "version": 1
+  },
+  {
+   "id": "golden_dawn:signo_del_decanato:decan:sol_en_escorpio->sign:escorpio",
+   "type": "signo_del_decanato",
+   "from": "decan:sol_en_escorpio",
+   "to": "sign:escorpio",
+   "directed": true,
+   "tradition": "golden_dawn",
+   "deck": null,
+   "evidence": [
+    {
+     "work": "work:regardie",
+     "locator": "«Libro T»"
+    }
+   ],
+   "status": "revisada",
+   "origin": "fuente",
+   "version": 1
+  },
+  {
+   "id": "golden_dawn:signo_del_decanato:decan:sol_en_geminis->sign:geminis",
+   "type": "signo_del_decanato",
+   "from": "decan:sol_en_geminis",
+   "to": "sign:geminis",
+   "directed": true,
+   "tradition": "golden_dawn",
+   "deck": null,
+   "evidence": [
+    {
+     "work": "work:regardie",
+     "locator": "«Libro T»"
+    }
+   ],
+   "status": "revisada",
+   "origin": "fuente",
+   "version": 1
+  },
+  {
+   "id": "golden_dawn:signo_del_decanato:decan:sol_en_virgo->sign:virgo",
+   "type": "signo_del_decanato",
+   "from": "decan:sol_en_virgo",
+   "to": "sign:virgo",
+   "directed": true,
+   "tradition": "golden_dawn",
+   "deck": null,
+   "evidence": [
+    {
+     "work": "work:regardie",
+     "locator": "«Libro T»"
+    }
+   ],
+   "status": "revisada",
+   "origin": "fuente",
+   "version": 1
+  },
+  {
+   "id": "golden_dawn:signo_del_decanato:decan:venus_en_acuario->sign:acuario",
+   "type": "signo_del_decanato",
+   "from": "decan:venus_en_acuario",
+   "to": "sign:acuario",
+   "directed": true,
+   "tradition": "golden_dawn",
+   "deck": null,
+   "evidence": [
+    {
+     "work": "work:regardie",
+     "locator": "«Libro T»"
+    }
+   ],
+   "status": "revisada",
+   "origin": "fuente",
+   "version": 1
+  },
+  {
+   "id": "golden_dawn:signo_del_decanato:decan:venus_en_aries->sign:aries",
+   "type": "signo_del_decanato",
+   "from": "decan:venus_en_aries",
+   "to": "sign:aries",
+   "directed": true,
+   "tradition": "golden_dawn",
+   "deck": null,
+   "evidence": [
+    {
+     "work": "work:regardie",
+     "locator": "«Libro T»"
+    }
+   ],
+   "status": "revisada",
+   "origin": "fuente",
+   "version": 1
+  },
+  {
+   "id": "golden_dawn:signo_del_decanato:decan:venus_en_cancer->sign:cancer",
+   "type": "signo_del_decanato",
+   "from": "decan:venus_en_cancer",
+   "to": "sign:cancer",
+   "directed": true,
+   "tradition": "golden_dawn",
+   "deck": null,
+   "evidence": [
+    {
+     "work": "work:regardie",
+     "locator": "«Libro T»"
+    }
+   ],
+   "status": "revisada",
+   "origin": "fuente",
+   "version": 1
+  },
+  {
+   "id": "golden_dawn:signo_del_decanato:decan:venus_en_escorpio->sign:escorpio",
+   "type": "signo_del_decanato",
+   "from": "decan:venus_en_escorpio",
+   "to": "sign:escorpio",
+   "directed": true,
+   "tradition": "golden_dawn",
+   "deck": null,
+   "evidence": [
+    {
+     "work": "work:regardie",
+     "locator": "«Libro T»"
+    }
+   ],
+   "status": "revisada",
+   "origin": "fuente",
+   "version": 1
+  },
+  {
+   "id": "golden_dawn:signo_del_decanato:decan:venus_en_virgo->sign:virgo",
+   "type": "signo_del_decanato",
+   "from": "decan:venus_en_virgo",
+   "to": "sign:virgo",
+   "directed": true,
+   "tradition": "golden_dawn",
+   "deck": null,
+   "evidence": [
+    {
+     "work": "work:regardie",
+     "locator": "«Libro T»"
+    }
+   ],
+   "status": "revisada",
+   "origin": "fuente",
+   "version": 1
+  },
+  {
+   "id": "golden_dawn:une:path:p11->sefira:jojma",
+   "type": "une",
+   "from": "path:p11",
+   "to": "sefira:jojma",
+   "directed": true,
+   "tradition": "golden_dawn",
+   "deck": null,
+   "evidence": [
+    {
+     "work": "work:regardie",
+     "locator": "«Libro T»"
+    },
+    {
+     "work": "work:w_arbol",
+     "locator": null
+    }
+   ],
+   "status": "revisada",
+   "origin": "fuente",
+   "version": 1
+  },
+  {
+   "id": "golden_dawn:une:path:p11->sefira:keter",
+   "type": "une",
+   "from": "path:p11",
+   "to": "sefira:keter",
+   "directed": true,
+   "tradition": "golden_dawn",
+   "deck": null,
+   "evidence": [
+    {
+     "work": "work:regardie",
+     "locator": "«Libro T»"
+    },
+    {
+     "work": "work:w_arbol",
+     "locator": null
+    }
+   ],
+   "status": "revisada",
+   "origin": "fuente",
+   "version": 1
+  },
+  {
+   "id": "golden_dawn:une:path:p12->sefira:bina",
+   "type": "une",
+   "from": "path:p12",
+   "to": "sefira:bina",
+   "directed": true,
+   "tradition": "golden_dawn",
+   "deck": null,
+   "evidence": [
+    {
+     "work": "work:regardie",
+     "locator": "«Libro T»"
+    },
+    {
+     "work": "work:w_arbol",
+     "locator": null
+    }
+   ],
+   "status": "revisada",
+   "origin": "fuente",
+   "version": 1
+  },
+  {
+   "id": "golden_dawn:une:path:p12->sefira:keter",
+   "type": "une",
+   "from": "path:p12",
+   "to": "sefira:keter",
+   "directed": true,
+   "tradition": "golden_dawn",
+   "deck": null,
+   "evidence": [
+    {
+     "work": "work:regardie",
+     "locator": "«Libro T»"
+    },
+    {
+     "work": "work:w_arbol",
+     "locator": null
+    }
+   ],
+   "status": "revisada",
+   "origin": "fuente",
+   "version": 1
+  },
+  {
+   "id": "golden_dawn:une:path:p13->sefira:keter",
+   "type": "une",
+   "from": "path:p13",
+   "to": "sefira:keter",
+   "directed": true,
+   "tradition": "golden_dawn",
+   "deck": null,
+   "evidence": [
+    {
+     "work": "work:regardie",
+     "locator": "«Libro T»"
+    },
+    {
+     "work": "work:w_arbol",
+     "locator": null
+    }
+   ],
+   "status": "revisada",
+   "origin": "fuente",
+   "version": 1
+  },
+  {
+   "id": "golden_dawn:une:path:p13->sefira:tiferet",
+   "type": "une",
+   "from": "path:p13",
+   "to": "sefira:tiferet",
+   "directed": true,
+   "tradition": "golden_dawn",
+   "deck": null,
+   "evidence": [
+    {
+     "work": "work:regardie",
+     "locator": "«Libro T»"
+    },
+    {
+     "work": "work:w_arbol",
+     "locator": null
+    }
+   ],
+   "status": "revisada",
+   "origin": "fuente",
+   "version": 1
+  },
+  {
+   "id": "golden_dawn:une:path:p14->sefira:bina",
+   "type": "une",
+   "from": "path:p14",
+   "to": "sefira:bina",
+   "directed": true,
+   "tradition": "golden_dawn",
+   "deck": null,
+   "evidence": [
+    {
+     "work": "work:regardie",
+     "locator": "«Libro T»"
+    },
+    {
+     "work": "work:w_arbol",
+     "locator": null
+    }
+   ],
+   "status": "revisada",
+   "origin": "fuente",
+   "version": 1
+  },
+  {
+   "id": "golden_dawn:une:path:p14->sefira:jojma",
+   "type": "une",
+   "from": "path:p14",
+   "to": "sefira:jojma",
+   "directed": true,
+   "tradition": "golden_dawn",
+   "deck": null,
+   "evidence": [
+    {
+     "work": "work:regardie",
+     "locator": "«Libro T»"
+    },
+    {
+     "work": "work:w_arbol",
+     "locator": null
+    }
+   ],
+   "status": "revisada",
+   "origin": "fuente",
+   "version": 1
+  },
+  {
+   "id": "golden_dawn:une:path:p15->sefira:jojma",
+   "type": "une",
+   "from": "path:p15",
+   "to": "sefira:jojma",
+   "directed": true,
+   "tradition": "golden_dawn",
+   "deck": null,
+   "evidence": [
+    {
+     "work": "work:regardie",
+     "locator": "«Libro T»"
+    },
+    {
+     "work": "work:w_arbol",
+     "locator": null
+    }
+   ],
+   "status": "revisada",
+   "origin": "fuente",
+   "version": 1
+  },
+  {
+   "id": "golden_dawn:une:path:p15->sefira:tiferet",
+   "type": "une",
+   "from": "path:p15",
+   "to": "sefira:tiferet",
+   "directed": true,
+   "tradition": "golden_dawn",
+   "deck": null,
+   "evidence": [
+    {
+     "work": "work:regardie",
+     "locator": "«Libro T»"
+    },
+    {
+     "work": "work:w_arbol",
+     "locator": null
+    }
+   ],
+   "status": "revisada",
+   "origin": "fuente",
+   "version": 1
+  },
+  {
+   "id": "golden_dawn:une:path:p16->sefira:jesed",
+   "type": "une",
+   "from": "path:p16",
+   "to": "sefira:jesed",
+   "directed": true,
+   "tradition": "golden_dawn",
+   "deck": null,
+   "evidence": [
+    {
+     "work": "work:regardie",
+     "locator": "«Libro T»"
+    },
+    {
+     "work": "work:w_arbol",
+     "locator": null
+    }
+   ],
+   "status": "revisada",
+   "origin": "fuente",
+   "version": 1
+  },
+  {
+   "id": "golden_dawn:une:path:p16->sefira:jojma",
+   "type": "une",
+   "from": "path:p16",
+   "to": "sefira:jojma",
+   "directed": true,
+   "tradition": "golden_dawn",
+   "deck": null,
+   "evidence": [
+    {
+     "work": "work:regardie",
+     "locator": "«Libro T»"
+    },
+    {
+     "work": "work:w_arbol",
+     "locator": null
+    }
+   ],
+   "status": "revisada",
+   "origin": "fuente",
+   "version": 1
+  },
+  {
+   "id": "golden_dawn:une:path:p17->sefira:bina",
+   "type": "une",
+   "from": "path:p17",
+   "to": "sefira:bina",
+   "directed": true,
+   "tradition": "golden_dawn",
+   "deck": null,
+   "evidence": [
+    {
+     "work": "work:regardie",
+     "locator": "«Libro T»"
+    },
+    {
+     "work": "work:w_arbol",
+     "locator": null
+    }
+   ],
+   "status": "revisada",
+   "origin": "fuente",
+   "version": 1
+  },
+  {
+   "id": "golden_dawn:une:path:p17->sefira:tiferet",
+   "type": "une",
+   "from": "path:p17",
+   "to": "sefira:tiferet",
+   "directed": true,
+   "tradition": "golden_dawn",
+   "deck": null,
+   "evidence": [
+    {
+     "work": "work:regardie",
+     "locator": "«Libro T»"
+    },
+    {
+     "work": "work:w_arbol",
+     "locator": null
+    }
+   ],
+   "status": "revisada",
+   "origin": "fuente",
+   "version": 1
+  },
+  {
+   "id": "golden_dawn:une:path:p18->sefira:bina",
+   "type": "une",
+   "from": "path:p18",
+   "to": "sefira:bina",
+   "directed": true,
+   "tradition": "golden_dawn",
+   "deck": null,
+   "evidence": [
+    {
+     "work": "work:regardie",
+     "locator": "«Libro T»"
+    },
+    {
+     "work": "work:w_arbol",
+     "locator": null
+    }
+   ],
+   "status": "revisada",
+   "origin": "fuente",
+   "version": 1
+  },
+  {
+   "id": "golden_dawn:une:path:p18->sefira:guevura",
+   "type": "une",
+   "from": "path:p18",
+   "to": "sefira:guevura",
+   "directed": true,
+   "tradition": "golden_dawn",
+   "deck": null,
+   "evidence": [
+    {
+     "work": "work:regardie",
+     "locator": "«Libro T»"
+    },
+    {
+     "work": "work:w_arbol",
+     "locator": null
+    }
+   ],
+   "status": "revisada",
+   "origin": "fuente",
+   "version": 1
+  },
+  {
+   "id": "golden_dawn:une:path:p19->sefira:guevura",
+   "type": "une",
+   "from": "path:p19",
+   "to": "sefira:guevura",
+   "directed": true,
+   "tradition": "golden_dawn",
+   "deck": null,
+   "evidence": [
+    {
+     "work": "work:regardie",
+     "locator": "«Libro T»"
+    },
+    {
+     "work": "work:w_arbol",
+     "locator": null
+    }
+   ],
+   "status": "revisada",
+   "origin": "fuente",
+   "version": 1
+  },
+  {
+   "id": "golden_dawn:une:path:p19->sefira:jesed",
+   "type": "une",
+   "from": "path:p19",
+   "to": "sefira:jesed",
+   "directed": true,
+   "tradition": "golden_dawn",
+   "deck": null,
+   "evidence": [
+    {
+     "work": "work:regardie",
+     "locator": "«Libro T»"
+    },
+    {
+     "work": "work:w_arbol",
+     "locator": null
+    }
+   ],
+   "status": "revisada",
+   "origin": "fuente",
+   "version": 1
+  },
+  {
+   "id": "golden_dawn:une:path:p20->sefira:jesed",
+   "type": "une",
+   "from": "path:p20",
+   "to": "sefira:jesed",
+   "directed": true,
+   "tradition": "golden_dawn",
+   "deck": null,
+   "evidence": [
+    {
+     "work": "work:regardie",
+     "locator": "«Libro T»"
+    },
+    {
+     "work": "work:w_arbol",
+     "locator": null
+    }
+   ],
+   "status": "revisada",
+   "origin": "fuente",
+   "version": 1
+  },
+  {
+   "id": "golden_dawn:une:path:p20->sefira:tiferet",
+   "type": "une",
+   "from": "path:p20",
+   "to": "sefira:tiferet",
+   "directed": true,
+   "tradition": "golden_dawn",
+   "deck": null,
+   "evidence": [
+    {
+     "work": "work:regardie",
+     "locator": "«Libro T»"
+    },
+    {
+     "work": "work:w_arbol",
+     "locator": null
+    }
+   ],
+   "status": "revisada",
+   "origin": "fuente",
+   "version": 1
+  },
+  {
+   "id": "golden_dawn:une:path:p21->sefira:jesed",
+   "type": "une",
+   "from": "path:p21",
+   "to": "sefira:jesed",
+   "directed": true,
+   "tradition": "golden_dawn",
+   "deck": null,
+   "evidence": [
+    {
+     "work": "work:regardie",
+     "locator": "«Libro T»"
+    },
+    {
+     "work": "work:w_arbol",
+     "locator": null
+    }
+   ],
+   "status": "revisada",
+   "origin": "fuente",
+   "version": 1
+  },
+  {
+   "id": "golden_dawn:une:path:p21->sefira:netsaj",
+   "type": "une",
+   "from": "path:p21",
+   "to": "sefira:netsaj",
+   "directed": true,
+   "tradition": "golden_dawn",
+   "deck": null,
+   "evidence": [
+    {
+     "work": "work:regardie",
+     "locator": "«Libro T»"
+    },
+    {
+     "work": "work:w_arbol",
+     "locator": null
+    }
+   ],
+   "status": "revisada",
+   "origin": "fuente",
+   "version": 1
+  },
+  {
+   "id": "golden_dawn:une:path:p22->sefira:guevura",
+   "type": "une",
+   "from": "path:p22",
+   "to": "sefira:guevura",
+   "directed": true,
+   "tradition": "golden_dawn",
+   "deck": null,
+   "evidence": [
+    {
+     "work": "work:regardie",
+     "locator": "«Libro T»"
+    },
+    {
+     "work": "work:w_arbol",
+     "locator": null
+    }
+   ],
+   "status": "revisada",
+   "origin": "fuente",
+   "version": 1
+  },
+  {
+   "id": "golden_dawn:une:path:p22->sefira:tiferet",
+   "type": "une",
+   "from": "path:p22",
+   "to": "sefira:tiferet",
+   "directed": true,
+   "tradition": "golden_dawn",
+   "deck": null,
+   "evidence": [
+    {
+     "work": "work:regardie",
+     "locator": "«Libro T»"
+    },
+    {
+     "work": "work:w_arbol",
+     "locator": null
+    }
+   ],
+   "status": "revisada",
+   "origin": "fuente",
+   "version": 1
+  },
+  {
+   "id": "golden_dawn:une:path:p23->sefira:guevura",
+   "type": "une",
+   "from": "path:p23",
+   "to": "sefira:guevura",
+   "directed": true,
+   "tradition": "golden_dawn",
+   "deck": null,
+   "evidence": [
+    {
+     "work": "work:regardie",
+     "locator": "«Libro T»"
+    },
+    {
+     "work": "work:w_arbol",
+     "locator": null
+    }
+   ],
+   "status": "revisada",
+   "origin": "fuente",
+   "version": 1
+  },
+  {
+   "id": "golden_dawn:une:path:p23->sefira:hod",
+   "type": "une",
+   "from": "path:p23",
+   "to": "sefira:hod",
+   "directed": true,
+   "tradition": "golden_dawn",
+   "deck": null,
+   "evidence": [
+    {
+     "work": "work:regardie",
+     "locator": "«Libro T»"
+    },
+    {
+     "work": "work:w_arbol",
+     "locator": null
+    }
+   ],
+   "status": "revisada",
+   "origin": "fuente",
+   "version": 1
+  },
+  {
+   "id": "golden_dawn:une:path:p24->sefira:netsaj",
+   "type": "une",
+   "from": "path:p24",
+   "to": "sefira:netsaj",
+   "directed": true,
+   "tradition": "golden_dawn",
+   "deck": null,
+   "evidence": [
+    {
+     "work": "work:regardie",
+     "locator": "«Libro T»"
+    },
+    {
+     "work": "work:w_arbol",
+     "locator": null
+    }
+   ],
+   "status": "revisada",
+   "origin": "fuente",
+   "version": 1
+  },
+  {
+   "id": "golden_dawn:une:path:p24->sefira:tiferet",
+   "type": "une",
+   "from": "path:p24",
+   "to": "sefira:tiferet",
+   "directed": true,
+   "tradition": "golden_dawn",
+   "deck": null,
+   "evidence": [
+    {
+     "work": "work:regardie",
+     "locator": "«Libro T»"
+    },
+    {
+     "work": "work:w_arbol",
+     "locator": null
+    }
+   ],
+   "status": "revisada",
+   "origin": "fuente",
+   "version": 1
+  },
+  {
+   "id": "golden_dawn:une:path:p25->sefira:tiferet",
+   "type": "une",
+   "from": "path:p25",
+   "to": "sefira:tiferet",
+   "directed": true,
+   "tradition": "golden_dawn",
+   "deck": null,
+   "evidence": [
+    {
+     "work": "work:regardie",
+     "locator": "«Libro T»"
+    },
+    {
+     "work": "work:w_arbol",
+     "locator": null
+    }
+   ],
+   "status": "revisada",
+   "origin": "fuente",
+   "version": 1
+  },
+  {
+   "id": "golden_dawn:une:path:p25->sefira:yesod",
+   "type": "une",
+   "from": "path:p25",
+   "to": "sefira:yesod",
+   "directed": true,
+   "tradition": "golden_dawn",
+   "deck": null,
+   "evidence": [
+    {
+     "work": "work:regardie",
+     "locator": "«Libro T»"
+    },
+    {
+     "work": "work:w_arbol",
+     "locator": null
+    }
+   ],
+   "status": "revisada",
+   "origin": "fuente",
+   "version": 1
+  },
+  {
+   "id": "golden_dawn:une:path:p26->sefira:hod",
+   "type": "une",
+   "from": "path:p26",
+   "to": "sefira:hod",
+   "directed": true,
+   "tradition": "golden_dawn",
+   "deck": null,
+   "evidence": [
+    {
+     "work": "work:regardie",
+     "locator": "«Libro T»"
+    },
+    {
+     "work": "work:w_arbol",
+     "locator": null
+    }
+   ],
+   "status": "revisada",
+   "origin": "fuente",
+   "version": 1
+  },
+  {
+   "id": "golden_dawn:une:path:p26->sefira:tiferet",
+   "type": "une",
+   "from": "path:p26",
+   "to": "sefira:tiferet",
+   "directed": true,
+   "tradition": "golden_dawn",
+   "deck": null,
+   "evidence": [
+    {
+     "work": "work:regardie",
+     "locator": "«Libro T»"
+    },
+    {
+     "work": "work:w_arbol",
+     "locator": null
+    }
+   ],
+   "status": "revisada",
+   "origin": "fuente",
+   "version": 1
+  },
+  {
+   "id": "golden_dawn:une:path:p27->sefira:hod",
+   "type": "une",
+   "from": "path:p27",
+   "to": "sefira:hod",
+   "directed": true,
+   "tradition": "golden_dawn",
+   "deck": null,
+   "evidence": [
+    {
+     "work": "work:regardie",
+     "locator": "«Libro T»"
+    },
+    {
+     "work": "work:w_arbol",
+     "locator": null
+    }
+   ],
+   "status": "revisada",
+   "origin": "fuente",
+   "version": 1
+  },
+  {
+   "id": "golden_dawn:une:path:p27->sefira:netsaj",
+   "type": "une",
+   "from": "path:p27",
+   "to": "sefira:netsaj",
+   "directed": true,
+   "tradition": "golden_dawn",
+   "deck": null,
+   "evidence": [
+    {
+     "work": "work:regardie",
+     "locator": "«Libro T»"
+    },
+    {
+     "work": "work:w_arbol",
+     "locator": null
+    }
+   ],
+   "status": "revisada",
+   "origin": "fuente",
+   "version": 1
+  },
+  {
+   "id": "golden_dawn:une:path:p28->sefira:netsaj",
+   "type": "une",
+   "from": "path:p28",
+   "to": "sefira:netsaj",
+   "directed": true,
+   "tradition": "golden_dawn",
+   "deck": null,
+   "evidence": [
+    {
+     "work": "work:regardie",
+     "locator": "«Libro T»"
+    },
+    {
+     "work": "work:w_arbol",
+     "locator": null
+    }
+   ],
+   "status": "revisada",
+   "origin": "fuente",
+   "version": 1
+  },
+  {
+   "id": "golden_dawn:une:path:p28->sefira:yesod",
+   "type": "une",
+   "from": "path:p28",
+   "to": "sefira:yesod",
+   "directed": true,
+   "tradition": "golden_dawn",
+   "deck": null,
+   "evidence": [
+    {
+     "work": "work:regardie",
+     "locator": "«Libro T»"
+    },
+    {
+     "work": "work:w_arbol",
+     "locator": null
+    }
+   ],
+   "status": "revisada",
+   "origin": "fuente",
+   "version": 1
+  },
+  {
+   "id": "golden_dawn:une:path:p29->sefira:maljut",
+   "type": "une",
+   "from": "path:p29",
+   "to": "sefira:maljut",
+   "directed": true,
+   "tradition": "golden_dawn",
+   "deck": null,
+   "evidence": [
+    {
+     "work": "work:regardie",
+     "locator": "«Libro T»"
+    },
+    {
+     "work": "work:w_arbol",
+     "locator": null
+    }
+   ],
+   "status": "revisada",
+   "origin": "fuente",
+   "version": 1
+  },
+  {
+   "id": "golden_dawn:une:path:p29->sefira:netsaj",
+   "type": "une",
+   "from": "path:p29",
+   "to": "sefira:netsaj",
+   "directed": true,
+   "tradition": "golden_dawn",
+   "deck": null,
+   "evidence": [
+    {
+     "work": "work:regardie",
+     "locator": "«Libro T»"
+    },
+    {
+     "work": "work:w_arbol",
+     "locator": null
+    }
+   ],
+   "status": "revisada",
+   "origin": "fuente",
+   "version": 1
+  },
+  {
+   "id": "golden_dawn:une:path:p30->sefira:hod",
+   "type": "une",
+   "from": "path:p30",
+   "to": "sefira:hod",
+   "directed": true,
+   "tradition": "golden_dawn",
+   "deck": null,
+   "evidence": [
+    {
+     "work": "work:regardie",
+     "locator": "«Libro T»"
+    },
+    {
+     "work": "work:w_arbol",
+     "locator": null
+    }
+   ],
+   "status": "revisada",
+   "origin": "fuente",
+   "version": 1
+  },
+  {
+   "id": "golden_dawn:une:path:p30->sefira:yesod",
+   "type": "une",
+   "from": "path:p30",
+   "to": "sefira:yesod",
+   "directed": true,
+   "tradition": "golden_dawn",
+   "deck": null,
+   "evidence": [
+    {
+     "work": "work:regardie",
+     "locator": "«Libro T»"
+    },
+    {
+     "work": "work:w_arbol",
+     "locator": null
+    }
+   ],
+   "status": "revisada",
+   "origin": "fuente",
+   "version": 1
+  },
+  {
+   "id": "golden_dawn:une:path:p31->sefira:hod",
+   "type": "une",
+   "from": "path:p31",
+   "to": "sefira:hod",
+   "directed": true,
+   "tradition": "golden_dawn",
+   "deck": null,
+   "evidence": [
+    {
+     "work": "work:regardie",
+     "locator": "«Libro T»"
+    },
+    {
+     "work": "work:w_arbol",
+     "locator": null
+    }
+   ],
+   "status": "revisada",
+   "origin": "fuente",
+   "version": 1
+  },
+  {
+   "id": "golden_dawn:une:path:p31->sefira:maljut",
+   "type": "une",
+   "from": "path:p31",
+   "to": "sefira:maljut",
+   "directed": true,
+   "tradition": "golden_dawn",
+   "deck": null,
+   "evidence": [
+    {
+     "work": "work:regardie",
+     "locator": "«Libro T»"
+    },
+    {
+     "work": "work:w_arbol",
+     "locator": null
+    }
+   ],
+   "status": "revisada",
+   "origin": "fuente",
+   "version": 1
+  },
+  {
+   "id": "golden_dawn:une:path:p32->sefira:maljut",
+   "type": "une",
+   "from": "path:p32",
+   "to": "sefira:maljut",
+   "directed": true,
+   "tradition": "golden_dawn",
+   "deck": null,
+   "evidence": [
+    {
+     "work": "work:regardie",
+     "locator": "«Libro T»"
+    },
+    {
+     "work": "work:w_arbol",
+     "locator": null
+    }
+   ],
+   "status": "revisada",
+   "origin": "fuente",
+   "version": 1
+  },
+  {
+   "id": "golden_dawn:une:path:p32->sefira:yesod",
+   "type": "une",
+   "from": "path:p32",
+   "to": "sefira:yesod",
+   "directed": true,
+   "tradition": "golden_dawn",
+   "deck": null,
+   "evidence": [
+    {
+     "work": "work:regardie",
+     "locator": "«Libro T»"
+    },
+    {
+     "work": "work:w_arbol",
+     "locator": null
+    }
+   ],
+   "status": "revisada",
+   "origin": "fuente",
+   "version": 1
+  },
+  {
+   "id": "levi:letra_del_palo:suit:cups->letter:he",
+   "type": "letra_del_palo",
+   "from": "suit:cups",
+   "to": "letter:he",
+   "directed": true,
+   "tradition": "levi",
+   "deck": null,
+   "evidence": [
+    {
+     "work": "work:levi",
+     "locator": null
+    }
+   ],
+   "status": "revisada",
+   "origin": "fuente",
+   "version": 1
+  },
+  {
+   "id": "levi:letra_del_palo:suit:pentacles->letter:he",
+   "type": "letra_del_palo",
+   "from": "suit:pentacles",
+   "to": "letter:he",
+   "directed": true,
+   "tradition": "levi",
+   "deck": null,
+   "evidence": [
+    {
+     "work": "work:levi",
+     "locator": null
+    }
+   ],
+   "status": "revisada",
+   "origin": "fuente",
+   "version": 1,
+   "note": "La segunda He del nombre YHVH."
+  },
+  {
+   "id": "levi:letra_del_palo:suit:swords->letter:vav",
+   "type": "letra_del_palo",
+   "from": "suit:swords",
+   "to": "letter:vav",
+   "directed": true,
+   "tradition": "levi",
+   "deck": null,
+   "evidence": [
+    {
+     "work": "work:levi",
+     "locator": null
+    }
+   ],
+   "status": "revisada",
+   "origin": "fuente",
+   "version": 1
+  },
+  {
+   "id": "levi:letra_del_palo:suit:wands->letter:yod",
+   "type": "letra_del_palo",
+   "from": "suit:wands",
+   "to": "letter:yod",
+   "directed": true,
+   "tradition": "levi",
+   "deck": null,
+   "evidence": [
+    {
+     "work": "work:levi",
+     "locator": null
+    }
+   ],
+   "status": "revisada",
+   "origin": "fuente",
+   "version": 1
+  },
+  {
+   "id": "levi:letra_hebrea:card:death->letter:mem",
+   "type": "letra_hebrea",
+   "from": "card:death",
+   "to": "letter:mem",
+   "directed": true,
+   "tradition": "levi",
+   "deck": null,
+   "evidence": [
+    {
+     "work": "work:levi",
+     "locator": null
+    }
+   ],
+   "status": "revisada",
+   "origin": "fuente",
+   "version": 1
+  },
+  {
+   "id": "levi:letra_hebrea:card:judgement->letter:resh",
+   "type": "letra_hebrea",
+   "from": "card:judgement",
+   "to": "letter:resh",
+   "directed": true,
+   "tradition": "levi",
+   "deck": null,
+   "evidence": [
+    {
+     "work": "work:levi",
+     "locator": null
+    }
+   ],
+   "status": "revisada",
+   "origin": "fuente",
+   "version": 1
+  },
+  {
+   "id": "levi:letra_hebrea:card:justice->letter:jet",
+   "type": "letra_hebrea",
+   "from": "card:justice",
+   "to": "letter:jet",
+   "directed": true,
+   "tradition": "levi",
+   "deck": null,
+   "evidence": [
+    {
+     "work": "work:levi",
+     "locator": null
+    }
+   ],
+   "status": "revisada",
+   "origin": "fuente",
+   "version": 1
+  },
+  {
+   "id": "levi:letra_hebrea:card:strength->letter:kaf",
+   "type": "letra_hebrea",
+   "from": "card:strength",
+   "to": "letter:kaf",
+   "directed": true,
+   "tradition": "levi",
+   "deck": null,
+   "evidence": [
+    {
+     "work": "work:levi",
+     "locator": null
+    }
+   ],
+   "status": "revisada",
+   "origin": "fuente",
+   "version": 1
+  },
+  {
+   "id": "levi:letra_hebrea:card:temperance->letter:nun",
+   "type": "letra_hebrea",
+   "from": "card:temperance",
+   "to": "letter:nun",
+   "directed": true,
+   "tradition": "levi",
+   "deck": null,
+   "evidence": [
+    {
+     "work": "work:levi",
+     "locator": null
+    }
+   ],
+   "status": "revisada",
+   "origin": "fuente",
+   "version": 1
+  },
+  {
+   "id": "levi:letra_hebrea:card:the_chariot->letter:zayin",
+   "type": "letra_hebrea",
+   "from": "card:the_chariot",
+   "to": "letter:zayin",
+   "directed": true,
+   "tradition": "levi",
+   "deck": null,
+   "evidence": [
+    {
+     "work": "work:levi",
+     "locator": null
+    }
+   ],
+   "status": "revisada",
+   "origin": "fuente",
+   "version": 1
+  },
+  {
+   "id": "levi:letra_hebrea:card:the_devil->letter:samej",
+   "type": "letra_hebrea",
+   "from": "card:the_devil",
+   "to": "letter:samej",
+   "directed": true,
+   "tradition": "levi",
+   "deck": null,
+   "evidence": [
+    {
+     "work": "work:levi",
+     "locator": null
+    }
+   ],
+   "status": "revisada",
+   "origin": "fuente",
+   "version": 1
+  },
+  {
+   "id": "levi:letra_hebrea:card:the_emperor->letter:dalet",
+   "type": "letra_hebrea",
+   "from": "card:the_emperor",
+   "to": "letter:dalet",
+   "directed": true,
+   "tradition": "levi",
+   "deck": null,
+   "evidence": [
+    {
+     "work": "work:levi",
+     "locator": null
+    }
+   ],
+   "status": "revisada",
+   "origin": "fuente",
+   "version": 1
+  },
+  {
+   "id": "levi:letra_hebrea:card:the_empress->letter:guimel",
+   "type": "letra_hebrea",
+   "from": "card:the_empress",
+   "to": "letter:guimel",
+   "directed": true,
+   "tradition": "levi",
+   "deck": null,
+   "evidence": [
+    {
+     "work": "work:levi",
+     "locator": null
+    }
+   ],
+   "status": "revisada",
+   "origin": "fuente",
+   "version": 1
+  },
+  {
+   "id": "levi:letra_hebrea:card:the_fool->letter:shin",
+   "type": "letra_hebrea",
+   "from": "card:the_fool",
+   "to": "letter:shin",
+   "directed": true,
+   "tradition": "levi",
+   "deck": null,
+   "evidence": [
+    {
+     "work": "work:levi",
+     "locator": null
+    }
+   ],
+   "status": "revisada",
+   "origin": "fuente",
+   "version": 1,
+   "note": "Lévi pone al Loco entre el XX y el XXI."
+  },
+  {
+   "id": "levi:letra_hebrea:card:the_hanged_man->letter:lamed",
+   "type": "letra_hebrea",
+   "from": "card:the_hanged_man",
+   "to": "letter:lamed",
+   "directed": true,
+   "tradition": "levi",
+   "deck": null,
+   "evidence": [
+    {
+     "work": "work:levi",
+     "locator": null
+    }
+   ],
+   "status": "revisada",
+   "origin": "fuente",
+   "version": 1
+  },
+  {
+   "id": "levi:letra_hebrea:card:the_hermit->letter:tet",
+   "type": "letra_hebrea",
+   "from": "card:the_hermit",
+   "to": "letter:tet",
+   "directed": true,
+   "tradition": "levi",
+   "deck": null,
+   "evidence": [
+    {
+     "work": "work:levi",
+     "locator": null
+    }
+   ],
+   "status": "revisada",
+   "origin": "fuente",
+   "version": 1
+  },
+  {
+   "id": "levi:letra_hebrea:card:the_hierophant->letter:he",
+   "type": "letra_hebrea",
+   "from": "card:the_hierophant",
+   "to": "letter:he",
+   "directed": true,
+   "tradition": "levi",
+   "deck": null,
+   "evidence": [
+    {
+     "work": "work:levi",
+     "locator": null
+    }
+   ],
+   "status": "revisada",
+   "origin": "fuente",
+   "version": 1
+  },
+  {
+   "id": "levi:letra_hebrea:card:the_high_priestess->letter:bet",
+   "type": "letra_hebrea",
+   "from": "card:the_high_priestess",
+   "to": "letter:bet",
+   "directed": true,
+   "tradition": "levi",
+   "deck": null,
+   "evidence": [
+    {
+     "work": "work:levi",
+     "locator": null
+    }
+   ],
+   "status": "revisada",
+   "origin": "fuente",
+   "version": 1
+  },
+  {
+   "id": "levi:letra_hebrea:card:the_lovers->letter:vav",
+   "type": "letra_hebrea",
+   "from": "card:the_lovers",
+   "to": "letter:vav",
+   "directed": true,
+   "tradition": "levi",
+   "deck": null,
+   "evidence": [
+    {
+     "work": "work:levi",
+     "locator": null
+    }
+   ],
+   "status": "revisada",
+   "origin": "fuente",
+   "version": 1
+  },
+  {
+   "id": "levi:letra_hebrea:card:the_magician->letter:alef",
+   "type": "letra_hebrea",
+   "from": "card:the_magician",
+   "to": "letter:alef",
+   "directed": true,
+   "tradition": "levi",
+   "deck": null,
+   "evidence": [
+    {
+     "work": "work:levi",
+     "locator": null
+    }
+   ],
+   "status": "revisada",
+   "origin": "fuente",
+   "version": 1
+  },
+  {
+   "id": "levi:letra_hebrea:card:the_moon->letter:tsadi",
+   "type": "letra_hebrea",
+   "from": "card:the_moon",
+   "to": "letter:tsadi",
+   "directed": true,
+   "tradition": "levi",
+   "deck": null,
+   "evidence": [
+    {
+     "work": "work:levi",
+     "locator": null
+    }
+   ],
+   "status": "revisada",
+   "origin": "fuente",
+   "version": 1
+  },
+  {
+   "id": "levi:letra_hebrea:card:the_star->letter:pe",
+   "type": "letra_hebrea",
+   "from": "card:the_star",
+   "to": "letter:pe",
+   "directed": true,
+   "tradition": "levi",
+   "deck": null,
+   "evidence": [
+    {
+     "work": "work:levi",
+     "locator": null
+    }
+   ],
+   "status": "revisada",
+   "origin": "fuente",
+   "version": 1
+  },
+  {
+   "id": "levi:letra_hebrea:card:the_sun->letter:qof",
+   "type": "letra_hebrea",
+   "from": "card:the_sun",
+   "to": "letter:qof",
+   "directed": true,
+   "tradition": "levi",
+   "deck": null,
+   "evidence": [
+    {
+     "work": "work:levi",
+     "locator": null
+    }
+   ],
+   "status": "revisada",
+   "origin": "fuente",
+   "version": 1
+  },
+  {
+   "id": "levi:letra_hebrea:card:the_tower->letter:ayin",
+   "type": "letra_hebrea",
+   "from": "card:the_tower",
+   "to": "letter:ayin",
+   "directed": true,
+   "tradition": "levi",
+   "deck": null,
+   "evidence": [
+    {
+     "work": "work:levi",
+     "locator": null
+    }
+   ],
+   "status": "revisada",
+   "origin": "fuente",
+   "version": 1
+  },
+  {
+   "id": "levi:letra_hebrea:card:the_world->letter:tav",
+   "type": "letra_hebrea",
+   "from": "card:the_world",
+   "to": "letter:tav",
+   "directed": true,
+   "tradition": "levi",
+   "deck": null,
+   "evidence": [
+    {
+     "work": "work:levi",
+     "locator": null
+    }
+   ],
+   "status": "revisada",
+   "origin": "fuente",
+   "version": 1
+  },
+  {
+   "id": "levi:letra_hebrea:card:wheel_of_fortune->letter:yod",
+   "type": "letra_hebrea",
+   "from": "card:wheel_of_fortune",
+   "to": "letter:yod",
+   "directed": true,
+   "tradition": "levi",
+   "deck": null,
+   "evidence": [
+    {
+     "work": "work:levi",
+     "locator": null
+    }
+   ],
+   "status": "revisada",
+   "origin": "fuente",
+   "version": 1
+  }
+ ]
+}

@@ -1,5 +1,13 @@
 package com.tarotcultural.ui.narrative
 
+import androidx.compose.runtime.getValue
+import androidx.compose.runtime.mutableStateOf
+import androidx.compose.runtime.remember
+import androidx.compose.runtime.setValue
+import com.tarotcultural.domain.graph.KnowledgeGraph
+import com.tarotcultural.ui.graph.ConnectionsSection
+import com.tarotcultural.ui.graph.EvidenceSheet
+import com.tarotcultural.ui.graph.Viewed
 import androidx.compose.foundation.background
 import androidx.compose.foundation.border
 import androidx.compose.foundation.clickable
@@ -48,9 +56,12 @@ import com.tarotcultural.ui.theme.TopBar
 fun NarrativeScreen(
     viewModel: ReadingViewModel,
     onOpenCard: (String) -> Unit,
-    onBack: () -> Unit
+    onBack: () -> Unit,
+    graph: KnowledgeGraph? = null,
+    onExplore: (String) -> Unit = {}
 ) {
     val reading = viewModel.reading.collectAsStateWithLifecycle().value
+    var evidence by remember { mutableStateOf<Viewed?>(null) }
 
     Column(modifier = Modifier.fillMaxSize().safeDrawingPadding()) {
         TopBar(onBack = onBack)
@@ -152,6 +163,24 @@ fun NarrativeScreen(
                         .padding(14.dp),
                     textAlign = TextAlign.Center
                 )
+
+                if (graph != null) {
+                    Ornament()
+                    ConnectionsSection(
+                        graph = graph,
+                        cardIds = reading.cards.map { it.cardId },
+                        onShowEvidence = { evidence = it },
+                        onExplore = onExplore
+                    )
+                }
+            }
+        }
+    }
+    if (graph != null) {
+        evidence?.let { v ->
+            EvidenceSheet(graph, v, onDismiss = { evidence = null }) { id ->
+                evidence = null
+                onExplore(id)
             }
         }
     }

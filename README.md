@@ -9,14 +9,28 @@ contexto social) en lugar de significados adivinatorios. Si se escanean **dos o
 más cartas** en una misma captura, genera además una **narración breve** que
 conecta sus historias y tensiones culturales.
 
-**Versión 0.1.0 (primera funcional):** las **78 cartas** (22 mayores + 56
-menores) con ficha propia, identificadores canónicos agnósticos de mazo
-(`the_fool`, `queen_of_cups`, …) y alias multilingües (ES/EN/FR/IT). Se puede
-escanear con la cámara o **elegir una foto** de la galería; si el rótulo no se
-lee, la carta se elige a mano (palo → carta). APK instalable:
-`G:\Mi unidad\ArcanApp - app Android\ArcanApp-0.1.0.apk`.
+**Versión 0.3.0:** las **78 cartas** (22 mayores + 56 menores) con ficha
+propia, identificadores canónicos agnósticos de mazo (`the_fool`,
+`queen_of_cups`, …) y lectura de rótulos en siete lenguas (español, inglés,
+francés, italiano, alemán, portugués y catalán, más las grafías antiguas de
+Marsella). Se puede escanear con la cámara o **elegir una foto** de la galería;
+si el rótulo no se lee, la carta se elige a mano (palo → carta). La interfaz
+está en español. APK instalable en
+`G:\Mi unidad\ArcanApp - app Android\` (el de número más alto).
 
-Límites conocidos de la 0.1.0:
+Novedades desde la 0.1.0:
+
+- **La red** (0.3.0): grafo de conocimiento que relaciona cartas, ejes,
+  símbolos, correspondencias esotéricas y obras, cada relación con su fuente,
+  su tradición y su estado. Se consulta desde la ficha («Relaciones en la
+  red»), desde el explorador (icono de red en la cámara) y en la lectura de
+  varias cartas («Lo que la documentación une»). Diseño y cobertura:
+  [`docs/GRAFO.md`](docs/GRAFO.md).
+- **Según la academia** (0.2.0): notas narrativas para 27 cartas redactadas a
+  partir del material privado del curso; solo viajan dentro del APK.
+- Fichas con mitología, tradición esotérica y lecturas externas; animaciones.
+
+Límites conocidos:
 
 - El reconocimiento lee el **rótulo impreso**. En el mazo Waite-Smith funciona
   con mayores, ases y figuras («QUEEN of CUPS»), pero las cartas numeradas del
@@ -176,10 +190,12 @@ en una sola línea de OCR → matching por n-gramas en ambos motores.
 
 ## Próximos pasos
 
-1. Probar la 0.1.0 en un teléfono con el mazo físico; calibrar el umbral 0.65.
-2. Motor visual (embeddings + conteo de símbolos para los menores numerados);
+1. Probar en un teléfono con el mazo físico; calibrar el umbral 0.65.
+2. Revisión humana de las afirmaciones del grafo y de las 92 propuestas del
+   corpus (ver «Límites y riesgos» en `docs/GRAFO.md`).
+3. Motor visual (embeddings + conteo de símbolos para los menores numerados);
    plan en `docs/PLAN_RECONOCIMIENTO_78.md`.
-3. Detección de contorno (4-point transform) para multicarta robusto en mesas
+4. Detección de contorno (4-point transform) para multicarta robusto en mesas
    con fondo cargado — ver `magic_card_detector` como referencia.
-4. APK firmado para publicación (hoy es de depuración).
-5. Exportar lecturas/fichas (Markdown/PDF) para uso docente.
+5. APK firmado para publicación (hoy es de depuración).
+6. Exportar lecturas/fichas (Markdown/PDF) para uso docente.

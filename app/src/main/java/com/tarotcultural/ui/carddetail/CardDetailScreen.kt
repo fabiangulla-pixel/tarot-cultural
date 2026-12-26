@@ -39,6 +39,12 @@ import androidx.compose.ui.text.font.FontStyle
 import androidx.compose.ui.text.style.TextAlign
 import androidx.compose.ui.unit.dp
 import androidx.lifecycle.compose.collectAsStateWithLifecycle
+import com.tarotcultural.domain.graph.GraphFilter
+import com.tarotcultural.domain.graph.KnowledgeGraph
+import com.tarotcultural.ui.graph.EvidenceSheet
+import com.tarotcultural.ui.graph.FilterBar
+import com.tarotcultural.ui.graph.RelationsList
+import com.tarotcultural.ui.graph.Viewed
 import com.tarotcultural.domain.model.TarotCatalog
 import com.tarotcultural.ui.ReadingViewModel
 import com.tarotcultural.ui.theme.Arcan
@@ -60,9 +66,12 @@ import com.tarotcultural.ui.theme.reveal
 fun CardDetailScreen(
     cardId: String,
     viewModel: ReadingViewModel,
-    onBack: () -> Unit
+    onBack: () -> Unit,
+    graph: KnowledgeGraph? = null,
+    onExplore: (String) -> Unit = {}
 ) {
     LaunchedEffect(cardId) { viewModel.loadCardDetail(cardId) }
+    var evidence by remember { mutableStateOf<Viewed?>(null) }
     val knowledge = viewModel.cardDetail.collectAsStateWithLifecycle().value
     val catalog = TarotCatalog.byId(cardId)
 
@@ -155,9 +164,68 @@ fun CardDetailScreen(
                 if (knowledge.furtherReading.isNotEmpty()) {
                     ReadingSection(knowledge.furtherReading)
                 }
+                if (graph != null) {
+                    GraphSection(graph, "card:$cardId", onShowEvidence = { evidence = it }, onExplore = onExplore)
+                }
             }
             // sourceSegments no se muestra: es trazabilidad interna del equipo
             // editorial (de qué fragmento salió cada idea), no contenido para el usuario.
+        }
+    }
+    if (graph != null) {
+        evidence?.let { v ->
+            EvidenceSheet(graph, v, onDismiss = { evidence = null }) { id ->
+                evidence = null
+                onExplore(id)
+            }
+        }
+    }
+}
+
+/** «Relaciones en la red»: conceptos, símbolos, correspondencias y obras, con filtros. */
+@Composable
+private fun GraphSection(
+    graph: KnowledgeGraph,
+    nodeId: String,
+    onShowEvidence: (Viewed) -> Unit,
+    onExplore: (String) -> Unit
+) {
+    var expanded by remember { mutableStateOf(false) }
+    var filter by remember { mutableStateOf(GraphFilter.DEFAULT) }
+    val arrow by animateFloatAsState(if (expanded) 180f else 0f, ArcanMotion.enter(360), label = "flecha")
+    Column(modifier = Modifier.fillMaxWidth()) {
+        Box(Modifier.fillMaxWidth().height(1.dp).background(Arcan.Line))
+        Row(
+            modifier = Modifier.fillMaxWidth().clickable { expanded = !expanded }.padding(vertical = 16.dp),
+            verticalAlignment = Alignment.CenterVertically
+        ) {
+            Column(Modifier.weight(1f)) {
+                Text("Relaciones en la red", style = MaterialTheme.typography.titleLarge)
+                Text(
+                    "${graph.degree(nodeId)} con fuente · ${graph.degree(nodeId, GraphFilter.WITH_SEED)} con la semilla",
+                    style = MaterialTheme.typography.bodySmall,
+                    color = Arcan.Faint
+                )
+            }
+            Icon(
+                Icons.Outlined.ExpandMore,
+                contentDescription = if (expanded) "Plegar" else "Desplegar",
+                tint = Arcan.Gold,
+                modifier = Modifier.rotate(arrow)
+            )
+        }
+        AnimatedVisibility(visible = expanded, enter = ArcanMotion.expand, exit = ArcanMotion.collapse) {
+            Column(modifier = Modifier.padding(bottom = 18.dp)) {
+                FilterBar(graph, filter) { filter = it }
+                RelationsList(graph, nodeId, filter, onShowEvidence, onExplore)
+                Spacer(Modifier.height(10.dp))
+                Text(
+                    "Explorar la red de esta carta ›",
+                    style = MaterialTheme.typography.labelLarge,
+                    color = Arcan.Gold,
+                    modifier = Modifier.clickable { onExplore(nodeId) }.padding(vertical = 8.dp)
+                )
+            }
         }
     }
 }

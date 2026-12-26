@@ -47,6 +47,7 @@ import androidx.compose.foundation.layout.width
 import androidx.compose.foundation.shape.CircleShape
 import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.material.icons.Icons
+import androidx.compose.material.icons.outlined.Hub
 import androidx.compose.material.icons.automirrored.outlined.MenuBook
 import androidx.compose.material.icons.outlined.PhotoCamera
 import androidx.compose.material.icons.outlined.PhotoLibrary
@@ -102,7 +103,8 @@ import com.tarotcultural.ui.ReadingViewModel
 fun ScanScreen(
     viewModel: ReadingViewModel,
     onRecognized: () -> Unit,
-    onOpenCorpus: () -> Unit
+    onOpenCorpus: () -> Unit,
+    onOpenGraph: () -> Unit = {}
 ) {
     val context = LocalContext.current
     val lifecycleOwner = LocalLifecycleOwner.current
@@ -223,6 +225,9 @@ fun ScanScreen(
             Column(modifier = Modifier.weight(1f)) {
                 Text("ArcanApp", style = MaterialTheme.typography.headlineMedium, color = Arcan.Parchment)
                 Eyebrow("Historia de las cartas", color = Arcan.Gold)
+            }
+            IconButton(onClick = onOpenGraph) {
+                Icon(Icons.Outlined.Hub, contentDescription = "La red de relaciones", tint = Arcan.Parchment)
             }
             IconButton(onClick = onOpenCorpus) {
                 Icon(Icons.AutoMirrored.Outlined.MenuBook, contentDescription = "Corpus de clases", tint = Arcan.Parchment)
