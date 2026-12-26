@@ -12,6 +12,15 @@ Formato basado en [Keep a Changelog](https://keepachangelog.com/es-ES/1.1.0/).
   por palo y emblemas propios (número romano o símbolo del palo + rango).
 
 ### Añadido
+- Fichas enriquecidas (las 78): secciones «Mitología», «Tradición esotérica»
+  (letras hebreas de Lévi y de la Golden Dawn, senderos del Árbol de la Vida,
+  séfiras y decanatos del «Libro T», contadas como historia, no como
+  adivinación) y «Para saber más» con fuentes primarias, estudios y enlaces
+  verificados (`python -m fuentes.verificar_enlaces`). Contenido generado desde
+  tablas en `corpus_pipeline/fuentes/capa_esoterica.py`.
+- Sección «Según la academia» (vacía hasta cargar el material del curso).
+- Base de datos v2 con migración: una versión nueva repone la semilla y vuelve
+  a fusionar el corpus importado, sin perder nada.
 - CI local en `scripts/check.py` (ruff, tests Python, tests y lint de Android);
   `check.bat` lo envuelve y encuentra solo un JDK 17.
 - CI remota en GitHub Actions (`.github/workflows/ci.yml`).

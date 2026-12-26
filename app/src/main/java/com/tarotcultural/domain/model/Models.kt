@@ -46,7 +46,15 @@ data class MajorArcanaKnowledge(
     val longDescription: String = "",
     val academicSummary: String = "",
     val narrativeHooks: List<String> = emptyList(),
-    val sourceSegments: List<String> = emptyList()
+    val sourceSegments: List<String> = emptyList(),
+    /** Ecos mitológicos (dioses, héroes, relatos) que se han leído en la carta. */
+    val mythologicalContexts: List<String> = emptyList(),
+    /** Historia de las lecturas esotéricas: cábala, astrología, Golden Dawn. */
+    val esotericContexts: List<String> = emptyList(),
+    /** Lecturas externas: «cita» o «cita <https://...>» (la UI abre el enlace). */
+    val furtherReading: List<String> = emptyList(),
+    /** Lo que aportaron las clases del curso, redactado como prosa de ficha. */
+    val classNotes: List<String> = emptyList()
 )
 
 /** Resultado del motor de reconocimiento para una carta detectada. */

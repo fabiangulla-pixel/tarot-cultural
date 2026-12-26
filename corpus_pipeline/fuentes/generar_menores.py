@@ -5,7 +5,9 @@ Combina dos capas editables:
   redactado en español a partir de las descripciones de la imagen de Waite
   (*The Pictorial Key to the Tarot*, 1910-1911, dominio público);
 - ``capa_palos.py``: lo común a cada palo y a cada tipo de carta (origen
-  histórico, tradición pictórica, Marsella).
+  histórico, tradición pictórica, Marsella);
+- ``capa_esoterica.py``: mitología, correspondencias de la Golden Dawn y lecturas
+  externas.
 
 El resultado sigue exactamente el esquema de ``MajorArcanaKnowledge`` (el mismo
 de seed_knowledge.json). Uso, desde corpus_pipeline:
@@ -21,6 +23,7 @@ from pathlib import Path
 
 from arcanos import IDS_MENORES
 
+from .capa_esoterica import capa_menor
 from .capa_palos import HISTORIA_TIPO, LITERATURA_COMUN, PALOS, PINTURA_RWS, RANGOS, tipo_de
 from .menores_es import MENORES
 
@@ -31,6 +34,7 @@ CAMPOS = [
     "cardId", "canonicalName", "alternativeNames", "symbolicKeywords", "visualMotifs",
     "literaryContexts", "pictorialContexts", "historicalContexts", "socialContexts",
     "longDescription", "academicSummary", "narrativeHooks", "sourceSegments",
+    "mythologicalContexts", "esotericContexts", "furtherReading",
 ]  # fmt: skip
 
 
@@ -73,6 +77,7 @@ def ficha(card_id: str) -> dict:
         "academicSummary": datos["resumen"],
         "narrativeHooks": list(datos["ganchos"]),
         "sourceSegments": ["waite_1911:pictorial_key", f"capa_palo:{palo}", f"capa_tipo:{tipo}"],
+        **capa_menor(card_id),
     }
     assert list(resultado) == CAMPOS
     return resultado

@@ -4,6 +4,7 @@ import android.content.Context
 import com.tarotcultural.data.local.TarotDatabase
 import com.tarotcultural.data.parser.TranscriptSegmenter
 import com.tarotcultural.data.recognition.OcrTarotRecognitionEngine
+import com.tarotcultural.data.repository.KnowledgeMerger
 import com.tarotcultural.data.repository.RoomCardKnowledgeRepository
 import com.tarotcultural.data.repository.RoomCorpusRepository
 import com.tarotcultural.data.repository.SeedKnowledgeLoader
@@ -22,10 +23,12 @@ class AppContainer(context: Context) {
     private val db = TarotDatabase.get(appContext)
     private val segmenter = TranscriptSegmenter()
 
-    val knowledgeRepository = RoomCardKnowledgeRepository(db) {
+    private val merger = KnowledgeMerger(db, segmenter)
+
+    val knowledgeRepository = RoomCardKnowledgeRepository(db, merger) {
         SeedKnowledgeLoader.load(appContext)
     }
-    val corpusRepository = RoomCorpusRepository(db, segmenter, knowledgeRepository)
+    val corpusRepository = RoomCorpusRepository(db, segmenter, knowledgeRepository, merger)
 
     val recognitionEngine = OcrTarotRecognitionEngine()
     val narrativeEngine = RuleBasedNarrativeEngine()

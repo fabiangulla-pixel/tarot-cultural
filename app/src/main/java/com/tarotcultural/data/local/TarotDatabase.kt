@@ -1,6 +1,7 @@
 package com.tarotcultural.data.local
 
 import android.content.Context
+import androidx.room.ColumnInfo
 import androidx.room.Dao
 import androidx.room.Database
 import androidx.room.Entity
@@ -12,6 +13,8 @@ import androidx.room.Room
 import androidx.room.RoomDatabase
 import androidx.room.TypeConverter
 import androidx.room.TypeConverters
+import androidx.room.migration.Migration
+import androidx.sqlite.db.SupportSQLiteDatabase
 import kotlinx.coroutines.flow.Flow
 import kotlinx.serialization.encodeToString
 import kotlinx.serialization.json.Json
@@ -42,8 +45,49 @@ data class KnowledgeEntity(
     val longDescription: String,
     val academicSummary: String,
     val narrativeHooks: List<String>,
-    val sourceSegments: List<String>
+    val sourceSegments: List<String>,
+    @ColumnInfo(defaultValue = "[]") val mythologicalContexts: List<String>,
+    @ColumnInfo(defaultValue = "[]") val esotericContexts: List<String>,
+    @ColumnInfo(defaultValue = "[]") val furtherReading: List<String>,
+    @ColumnInfo(defaultValue = "[]") val classNotes: List<String>
 )
+
+/** Pares clave-valor internos (p. ej. la huella de la semilla ya sembrada). */
+@Entity(tableName = "app_meta")
+data class MetaEntity(
+    @PrimaryKey val key: String,
+    val value: String
+)
+
+@Dao
+interface MetaDao {
+    @Query("SELECT value FROM app_meta WHERE `key` = :key")
+    suspend fun get(key: String): String?
+
+    @Insert(onConflict = OnConflictStrategy.REPLACE)
+    suspend fun put(entity: MetaEntity)
+}
+
+/**
+ * v1 → v2: columnas de mitología, esoterismo, lecturas y notas de clase, y la
+ * tabla de metadatos. Los valores por defecto deben coincidir con los
+ * `@ColumnInfo(defaultValue)` para que Room valide el esquema migrado.
+ */
+val MIGRATION_1_2 = object : Migration(1, 2) {
+    override fun migrate(db: SupportSQLiteDatabase) {
+        for (column in listOf(
+            "mythologicalContexts", "esotericContexts", "furtherReading", "classNotes"
+        )) {
+            db.execSQL(
+                "ALTER TABLE card_knowledge ADD COLUMN $column TEXT NOT NULL DEFAULT '[]'"
+            )
+        }
+        db.execSQL(
+            "CREATE TABLE IF NOT EXISTS app_meta " +
+                "(`key` TEXT NOT NULL, `value` TEXT NOT NULL, PRIMARY KEY(`key`))"
+        )
+    }
+}
 
 @Entity(tableName = "transcript_segments")
 data class SegmentEntity(
@@ -88,14 +132,15 @@ interface SegmentDao {
 }
 
 @Database(
-    entities = [KnowledgeEntity::class, SegmentEntity::class],
-    version = 1,
+    entities = [KnowledgeEntity::class, SegmentEntity::class, MetaEntity::class],
+    version = 2,
     exportSchema = false
 )
 @TypeConverters(StringListConverter::class)
 abstract class TarotDatabase : RoomDatabase() {
     abstract fun knowledgeDao(): KnowledgeDao
     abstract fun segmentDao(): SegmentDao
+    abstract fun metaDao(): MetaDao
 
     companion object {
         @Volatile
@@ -107,7 +152,7 @@ abstract class TarotDatabase : RoomDatabase() {
                     context.applicationContext,
                     TarotDatabase::class.java,
                     "tarot_cultural.db"
-                ).build().also { instance = it }
+                ).addMigrations(MIGRATION_1_2).build().also { instance = it }
             }
     }
 }

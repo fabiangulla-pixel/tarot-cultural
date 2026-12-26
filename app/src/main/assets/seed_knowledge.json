@@ -2,9 +2,24 @@
   {
     "cardId": "the_fool",
     "canonicalName": "El Loco",
-    "alternativeNames": ["The Fool", "Le Mat", "Il Matto"],
-    "symbolicKeywords": ["umbral", "camino", "margen", "juego", "errancia"],
-    "visualMotifs": ["caminante con hatillo", "perro que muerde o acompaña", "vestimenta de juglar", "borde del precipicio"],
+    "alternativeNames": [
+      "The Fool",
+      "Le Mat",
+      "Il Matto"
+    ],
+    "symbolicKeywords": [
+      "umbral",
+      "camino",
+      "margen",
+      "juego",
+      "errancia"
+    ],
+    "visualMotifs": [
+      "caminante con hatillo",
+      "perro que muerde o acompaña",
+      "vestimenta de juglar",
+      "borde del precipicio"
+    ],
     "literaryContexts": [
       "La 'Nave de los necios' de Sebastian Brant (1494) y el 'Elogio de la locura' de Erasmo (1511) hacen del loco la figura que dice la verdad desde fuera del orden social.",
       "En 'El castillo de los destinos cruzados', Italo Calvino usa los tarots Visconti y de Marsella como máquina combinatoria de relatos: el Loco funciona allí como comodín narrativo puro."
@@ -26,14 +41,49 @@
       "La verdad del loco se dice desde el margen, no desde el trono",
       "Todo umbral pide un cuerpo dispuesto a cruzarlo sin garantías"
     ],
-    "sourceSegments": ["semilla:redaccion_curada"]
+    "sourceSegments": [
+      "semilla:redaccion_curada"
+    ],
+    "mythologicalContexts": [
+      "El loco de corte y la Fiesta de los Locos medieval, en la que por un día se invertían las jerarquías, son el trasfondo más cercano de la figura.",
+      "Erasmo dio voz a la Locura (Moria) en su Elogio de la locura (1511): una diosa que se jacta de mover el mundo. El naipe comparte esa ambigüedad entre la necedad y una sabiduría que no cabe en las reglas."
+    ],
+    "esotericContexts": [
+      "Éliphas Lévi (1856) unió los 22 triunfos a las 22 letras del alfabeto hebreo, que el Séfer Yetzirá presenta como los materiales de la creación. Como el Loco no lleva número, Lévi lo colocó entre el XX y el XXI, con la letra Shin; Papus y Oswald Wirth siguieron ese orden.",
+      "La Golden Dawn (Londres, 1888) rehízo esa correspondencia empezando por el Loco. A el Loco le asignó la letra Álef, el elemento aire y el sendero 11 del Árbol de la Vida, que une Kéter (la corona) con Jojmá (la sabiduría). Es el sistema que siguieron Waite y Smith en 1909.",
+      "Para Court de Gébelin (1781) era «la Locura», sin número porque no tiene lugar fijo. Esa falta de número es la que obligó a cada sistema esotérico a decidir dónde ponerlo: al final (Lévi) o al principio (Golden Dawn)."
+    ],
+    "furtherReading": [
+      "Antoine Court de Gébelin, Monde primitif, t. VIII (1781): el ensayo que inventó el origen egipcio del tarot. Facsímil <https://archive.org/details/mondeprimitifana08cour>",
+      "Éliphas Lévi, Dogme et rituel de la haute magie (1854-1856), t. II, ed. de 1861. Facsímil <https://archive.org/details/dogmeetrituelde01lvgoog>",
+      "Ronald Decker, Thierry Depaulis y Michael Dummett, A Wicked Pack of Cards: The Origins of the Occult Tarot (1996)",
+      "Michael Dummett, The Game of Tarot (Londres: Duckworth, 1980): el estudio que estableció el origen del tarot como juego de naipes",
+      "Wikipedia: Arcanos mayores <https://es.wikipedia.org/wiki/Arcanos_mayores>",
+      "Wikipedia: Alfabeto hebreo <https://es.wikipedia.org/wiki/Alfabeto_hebreo>",
+      "Wikipedia: Árbol de la vida (Cábala) <https://es.wikipedia.org/wiki/Arbol_de_la_vida_(Cabala)>"
+    ]
   },
   {
     "cardId": "the_magician",
     "canonicalName": "El Mago",
-    "alternativeNames": ["The Magician", "Le Bateleur", "Il Bagatto"],
-    "symbolicKeywords": ["artificio", "juego", "oficio", "destreza", "umbral"],
-    "visualMotifs": ["mesa con instrumentos de juego", "vara alzada", "sombrero de ala ancha", "cubiletes y dados"],
+    "alternativeNames": [
+      "The Magician",
+      "Le Bateleur",
+      "Il Bagatto"
+    ],
+    "symbolicKeywords": [
+      "artificio",
+      "juego",
+      "oficio",
+      "destreza",
+      "umbral"
+    ],
+    "visualMotifs": [
+      "mesa con instrumentos de juego",
+      "vara alzada",
+      "sombrero de ala ancha",
+      "cubiletes y dados"
+    ],
     "literaryContexts": [
       "La figura del prestidigitador de feria recorre la literatura picaresca: vive de la destreza de la mano y de la credulidad ajena, en la frontera entre oficio y engaño."
     ],
@@ -52,14 +102,49 @@
       "Sobre la mesa del artificio empieza todo juego de transformaciones",
       "La mano más rápida que la mirada funda su propio teatro del mundo"
     ],
-    "sourceSegments": ["semilla:redaccion_curada"]
+    "sourceSegments": [
+      "semilla:redaccion_curada"
+    ],
+    "mythologicalContexts": [
+      "En los mazos antiguos es un prestidigitador de feria (bagatto, bateleur) con cubiletes sobre la mesa. La lectura ocultista lo convirtió en mago y lo puso bajo el signo de Hermes-Mercurio, dios de los caminos, del comercio y de los tramposos.",
+      "Hermes Trismegisto, el sabio legendario al que se atribuyeron los textos herméticos, es la figura que los ocultistas del siglo XIX quisieron ver detrás del naipe."
+    ],
+    "esotericContexts": [
+      "Éliphas Lévi (1856) unió los 22 triunfos a las 22 letras del alfabeto hebreo, que el Séfer Yetzirá presenta como los materiales de la creación. En su sistema, que siguieron Papus y Oswald Wirth, el Mago lleva la letra Álef.",
+      "La Golden Dawn (Londres, 1888) rehízo esa correspondencia empezando por el Loco. A el Mago le asignó la letra Bet, el planeta Mercurio y el sendero 12 del Árbol de la Vida, que une Kéter (la corona) con Biná (el entendimiento). Es el sistema que siguieron Waite y Smith en 1909.",
+      "Waite y Smith le dieron los cuatro emblemas de los palos sobre la mesa (copa, espada, oro y vara) y el gesto de una mano hacia el cielo y otra hacia la tierra, que la tradición hermética resume en «lo que está arriba es como lo que está abajo»."
+    ],
+    "furtherReading": [
+      "A. E. Waite, The Pictorial Key to the Tarot (1910). Texto completo en inglés <https://www.gutenberg.org/ebooks/43548>",
+      "Éliphas Lévi, Dogme et rituel de la haute magie (1854-1856), t. II, ed. de 1861. Facsímil <https://archive.org/details/dogmeetrituelde01lvgoog>",
+      "Jean Seznec, Los dioses de la Antigüedad en la Edad Media y el Renacimiento (Madrid: Taurus)",
+      "Michael Dummett, The Game of Tarot (Londres: Duckworth, 1980): el estudio que estableció el origen del tarot como juego de naipes",
+      "Wikipedia: Arcanos mayores <https://es.wikipedia.org/wiki/Arcanos_mayores>",
+      "Wikipedia: Hermetismo <https://es.wikipedia.org/wiki/Hermetismo>",
+      "Wikipedia: Alfabeto hebreo <https://es.wikipedia.org/wiki/Alfabeto_hebreo>",
+      "Wikipedia: Árbol de la vida (Cábala) <https://es.wikipedia.org/wiki/Arbol_de_la_vida_(Cabala)>"
+    ]
   },
   {
     "cardId": "the_high_priestess",
     "canonicalName": "La Sacerdotisa",
-    "alternativeNames": ["The High Priestess", "La Papesse", "La Papisa"],
-    "symbolicKeywords": ["saber oculto", "velo", "libro", "margen", "revelación"],
-    "visualMotifs": ["mujer entronizada con libro abierto", "tiara papal", "velo entre columnas"],
+    "alternativeNames": [
+      "The High Priestess",
+      "La Papesse",
+      "La Papisa"
+    ],
+    "symbolicKeywords": [
+      "saber oculto",
+      "velo",
+      "libro",
+      "margen",
+      "revelación"
+    ],
+    "visualMotifs": [
+      "mujer entronizada con libro abierto",
+      "tiara papal",
+      "velo entre columnas"
+    ],
     "literaryContexts": [
       "La leyenda medieval de la papisa Juana —la mujer que habría ocupado el trono de Pedro disfrazada de hombre— alimentó crónicas, sátiras y, siglos después, novelas y dramas sobre el saber femenino prohibido."
     ],
@@ -78,14 +163,48 @@
       "Hay saberes que solo sobreviven detrás de un velo",
       "El libro abierto en manos prohibidas guarda la memoria de una herejía"
     ],
-    "sourceSegments": ["semilla:redaccion_curada"]
+    "sourceSegments": [
+      "semilla:redaccion_curada"
+    ],
+    "mythologicalContexts": [
+      "La Papisa de Marsella remite a la leyenda de la papisa Juana, una mujer que habría llegado al papado disfrazada; la recogió Martín de Opava en el siglo XIII. Gertrude Moakley propuso en 1966 otra fuente: Manfreda Visconti, elegida «papisa» por la secta de los guillermitas y quemada hacia 1300.",
+      "Waite la vistió como Isis velada, la diosa de la que Plutarco cuenta que nadie había levantado su velo, y la sentó entre las dos columnas del templo de Salomón, Boaz y Jaquín (1 Reyes 7, 21)."
+    ],
+    "esotericContexts": [
+      "Éliphas Lévi (1856) unió los 22 triunfos a las 22 letras del alfabeto hebreo, que el Séfer Yetzirá presenta como los materiales de la creación. En su sistema, que siguieron Papus y Oswald Wirth, la Sacerdotisa lleva la letra Bet.",
+      "La Golden Dawn (Londres, 1888) rehízo esa correspondencia empezando por el Loco. A la Sacerdotisa le asignó la letra Guímel, la Luna y el sendero 13 del Árbol de la Vida, que une Kéter (la corona) con Tiféret (la belleza). Es el sistema que siguieron Waite y Smith en 1909.",
+      "Court de Gébelin la rebautizó «la Gran Sacerdotisa»; de ahí viene el High Priestess de Waite. Waite la relacionó además con la Shejiná, la presencia divina de la Cábala."
+    ],
+    "furtherReading": [
+      "A. E. Waite, The Pictorial Key to the Tarot (1910). Texto completo en inglés <https://www.gutenberg.org/ebooks/43548>",
+      "Antoine Court de Gébelin, Monde primitif, t. VIII (1781): el ensayo que inventó el origen egipcio del tarot. Facsímil <https://archive.org/details/mondeprimitifana08cour>",
+      "Gershom Scholem, Las grandes tendencias de la mística judía (Madrid: Siruela)",
+      "Michael Dummett, The Game of Tarot (Londres: Duckworth, 1980): el estudio que estableció el origen del tarot como juego de naipes",
+      "Wikipedia: Papisa Juana <https://es.wikipedia.org/wiki/Papisa_Juana>",
+      "Wikipedia: Tarot Visconti-Sforza <https://es.wikipedia.org/wiki/Tarot_Visconti-Sforza>",
+      "Wikipedia: Alfabeto hebreo <https://es.wikipedia.org/wiki/Alfabeto_hebreo>",
+      "Wikipedia: Árbol de la vida (Cábala) <https://es.wikipedia.org/wiki/Arbol_de_la_vida_(Cabala)>"
+    ]
   },
   {
     "cardId": "the_empress",
     "canonicalName": "La Emperatriz",
-    "alternativeNames": ["The Empress", "L'Impératrice"],
-    "symbolicKeywords": ["soberanía", "fecundidad", "abundancia", "orden"],
-    "visualMotifs": ["mujer coronada en trono", "escudo con águila", "cetro con orbe", "campo fértil"],
+    "alternativeNames": [
+      "The Empress",
+      "L'Impératrice"
+    ],
+    "symbolicKeywords": [
+      "soberanía",
+      "fecundidad",
+      "abundancia",
+      "orden"
+    ],
+    "visualMotifs": [
+      "mujer coronada en trono",
+      "escudo con águila",
+      "cetro con orbe",
+      "campo fértil"
+    ],
     "literaryContexts": [
       "La soberana fecunda enlaza con la tradición de la Natura genetrix medieval: la naturaleza como señora legisladora y madre, del 'De planctu Naturae' de Alain de Lille en adelante."
     ],
@@ -104,14 +223,47 @@
       "La soberanía que da fruto gobierna sin espada",
       "Todo campo fértil es también una forma de poder"
     ],
-    "sourceSegments": ["semilla:redaccion_curada"]
+    "sourceSegments": [
+      "semilla:redaccion_curada"
+    ],
+    "mythologicalContexts": [
+      "Las figuras imperiales del tarot copian el ceremonial del Sacro Imperio: el águila del escudo es el ave de Júpiter que Roma heredó a los emperadores.",
+      "Waite le dio un escudo con el signo de Venus y la sentó en un campo de trigo: suma a la emperatriz los atributos de Venus y de Ceres, diosa de la cosecha."
+    ],
+    "esotericContexts": [
+      "Éliphas Lévi (1856) unió los 22 triunfos a las 22 letras del alfabeto hebreo, que el Séfer Yetzirá presenta como los materiales de la creación. En su sistema, que siguieron Papus y Oswald Wirth, la Emperatriz lleva la letra Guímel.",
+      "La Golden Dawn (Londres, 1888) rehízo esa correspondencia empezando por el Loco. A la Emperatriz le asignó la letra Dálet, el planeta Venus y el sendero 14 del Árbol de la Vida, que une Jojmá (la sabiduría) con Biná (el entendimiento). Es el sistema que siguieron Waite y Smith en 1909.",
+      "En el sendero que une la sabiduría y el entendimiento, la Golden Dawn la leyó como la unión de los principios masculino y femenino, de la que nace todo lo demás."
+    ],
+    "furtherReading": [
+      "A. E. Waite, The Pictorial Key to the Tarot (1910). Texto completo en inglés <https://www.gutenberg.org/ebooks/43548>",
+      "Jean Seznec, Los dioses de la Antigüedad en la Edad Media y el Renacimiento (Madrid: Taurus)",
+      "Helen Farley, A Cultural History of Tarot (Londres: I. B. Tauris, 2009)",
+      "Michael Dummett, The Game of Tarot (Londres: Duckworth, 1980): el estudio que estableció el origen del tarot como juego de naipes",
+      "Wikipedia: Arcanos mayores <https://es.wikipedia.org/wiki/Arcanos_mayores>",
+      "Wikipedia: Alfabeto hebreo <https://es.wikipedia.org/wiki/Alfabeto_hebreo>",
+      "Wikipedia: Árbol de la vida (Cábala) <https://es.wikipedia.org/wiki/Arbol_de_la_vida_(Cabala)>"
+    ]
   },
   {
     "cardId": "the_emperor",
     "canonicalName": "El Emperador",
-    "alternativeNames": ["The Emperor", "L'Empereur"],
-    "symbolicKeywords": ["orden", "ley", "poder", "arquitectura"],
-    "visualMotifs": ["hombre entronizado de perfil", "águila imperial", "cetro", "piernas cruzadas en escuadra"],
+    "alternativeNames": [
+      "The Emperor",
+      "L'Empereur"
+    ],
+    "symbolicKeywords": [
+      "orden",
+      "ley",
+      "poder",
+      "arquitectura"
+    ],
+    "visualMotifs": [
+      "hombre entronizado de perfil",
+      "águila imperial",
+      "cetro",
+      "piernas cruzadas en escuadra"
+    ],
     "literaryContexts": [
       "El emperador como garante del orden terreno atraviesa la literatura política medieval, de la 'Monarquía' de Dante a los espejos de príncipes."
     ],
@@ -130,14 +282,48 @@
       "Todo orden se sienta en un trono que alguien construyó",
       "La ley sostiene el mundo mientras otro lo atraviesa"
     ],
-    "sourceSegments": ["semilla:redaccion_curada"]
+    "sourceSegments": [
+      "semilla:redaccion_curada"
+    ],
+    "mythologicalContexts": [
+      "El Emperador del tarot es el del Sacro Imperio Romano Germánico, cuyo poder se presentaba como continuación del de Roma; el águila del escudo es el ave de Júpiter.",
+      "Waite y Smith pusieron cabezas de carnero en su trono para señalar el signo de Aries: el carnero es también el del vellocino de oro que buscaron los argonautas."
+    ],
+    "esotericContexts": [
+      "Éliphas Lévi (1856) unió los 22 triunfos a las 22 letras del alfabeto hebreo, que el Séfer Yetzirá presenta como los materiales de la creación. En su sistema, que siguieron Papus y Oswald Wirth, el Emperador lleva la letra Dálet.",
+      "La Golden Dawn (Londres, 1888) rehízo esa correspondencia empezando por el Loco. A el Emperador le asignó la letra He, el signo de Aries y el sendero 15 del Árbol de la Vida, que une Jojmá (la sabiduría) con Tiféret (la belleza). Es el sistema que siguieron Waite y Smith en 1909.",
+      "Crowley, en el Libro de Thoth (1944), intercambió las letras del Emperador y de la Estrella: dio Tsadi al Emperador y He a la Estrella, apoyándose en un versículo de su Libro de la Ley."
+    ],
+    "furtherReading": [
+      "A. E. Waite, The Pictorial Key to the Tarot (1910). Texto completo en inglés <https://www.gutenberg.org/ebooks/43548>",
+      "Aleister Crowley, The Book of Thoth (1944)",
+      "Michael Dummett, The Game of Tarot (Londres: Duckworth, 1980): el estudio que estableció el origen del tarot como juego de naipes",
+      "Wikipedia: Arcanos mayores <https://es.wikipedia.org/wiki/Arcanos_mayores>",
+      "Wikipedia: Tarot Thoth <https://es.wikipedia.org/wiki/Tarot_Thoth>",
+      "Wikipedia: Alfabeto hebreo <https://es.wikipedia.org/wiki/Alfabeto_hebreo>",
+      "Wikipedia: Árbol de la vida (Cábala) <https://es.wikipedia.org/wiki/Arbol_de_la_vida_(Cabala)>"
+    ]
   },
   {
     "cardId": "the_hierophant",
     "canonicalName": "El Papa",
-    "alternativeNames": ["The Hierophant", "Le Pape", "El Sumo Sacerdote"],
-    "symbolicKeywords": ["tradición", "ley", "mediación", "transmisión"],
-    "visualMotifs": ["figura pontificia bendiciendo", "tiara de tres coronas", "llaves", "dos acólitos arrodillados"],
+    "alternativeNames": [
+      "The Hierophant",
+      "Le Pape",
+      "El Sumo Sacerdote"
+    ],
+    "symbolicKeywords": [
+      "tradición",
+      "ley",
+      "mediación",
+      "transmisión"
+    ],
+    "visualMotifs": [
+      "figura pontificia bendiciendo",
+      "tiara de tres coronas",
+      "llaves",
+      "dos acólitos arrodillados"
+    ],
     "literaryContexts": [
       "La figura del pontífice como mediador y como blanco de sátira atraviesa de Dante (que puso papas en el infierno) a la literatura anticlerical moderna."
     ],
@@ -156,14 +342,48 @@
       "La tradición es una cadena de manos que se pasan una llave",
       "Quien bendice también delimita lo que puede decirse"
     ],
-    "sourceSegments": ["semilla:redaccion_curada"]
+    "sourceSegments": [
+      "semilla:redaccion_curada"
+    ],
+    "mythologicalContexts": [
+      "Court de Gébelin lo llamó «el Hierofante», el sacerdote que en los misterios de Eleusis mostraba los objetos sagrados a los iniciados; Waite adoptó el nombre (The Hierophant).",
+      "Las dos llaves cruzadas a sus pies son las que Cristo entrega a Pedro (Mateo 16, 19), emblema del papado."
+    ],
+    "esotericContexts": [
+      "Éliphas Lévi (1856) unió los 22 triunfos a las 22 letras del alfabeto hebreo, que el Séfer Yetzirá presenta como los materiales de la creación. En su sistema, que siguieron Papus y Oswald Wirth, el Papa lleva la letra He.",
+      "La Golden Dawn (Londres, 1888) rehízo esa correspondencia empezando por el Loco. A el Papa le asignó la letra Vav, el signo de Tauro y el sendero 16 del Árbol de la Vida, que une Jojmá (la sabiduría) con Jésed (la misericordia). Es el sistema que siguieron Waite y Smith en 1909.",
+      "Para los ocultistas del siglo XIX dejó de ser el papa de Roma y pasó a ser el maestro de una tradición secreta: el que transmite lo que no está escrito."
+    ],
+    "furtherReading": [
+      "Antoine Court de Gébelin, Monde primitif, t. VIII (1781): el ensayo que inventó el origen egipcio del tarot. Facsímil <https://archive.org/details/mondeprimitifana08cour>",
+      "A. E. Waite, The Pictorial Key to the Tarot (1910). Texto completo en inglés <https://www.gutenberg.org/ebooks/43548>",
+      "Ronald Decker, Thierry Depaulis y Michael Dummett, A Wicked Pack of Cards: The Origins of the Occult Tarot (1996)",
+      "Michael Dummett, The Game of Tarot (Londres: Duckworth, 1980): el estudio que estableció el origen del tarot como juego de naipes",
+      "Wikipedia: Arcanos mayores <https://es.wikipedia.org/wiki/Arcanos_mayores>",
+      "Wikipedia: Alfabeto hebreo <https://es.wikipedia.org/wiki/Alfabeto_hebreo>",
+      "Wikipedia: Árbol de la vida (Cábala) <https://es.wikipedia.org/wiki/Arbol_de_la_vida_(Cabala)>"
+    ]
   },
   {
     "cardId": "the_lovers",
     "canonicalName": "Los Enamorados",
-    "alternativeNames": ["The Lovers", "L'Amoureux", "Los Amantes"],
-    "symbolicKeywords": ["deseo", "elección", "encrucijada", "unión"],
-    "visualMotifs": ["joven entre dos mujeres", "cupido que apunta", "pareja bajo un ángel", "jardín"],
+    "alternativeNames": [
+      "The Lovers",
+      "L'Amoureux",
+      "Los Amantes"
+    ],
+    "symbolicKeywords": [
+      "deseo",
+      "elección",
+      "encrucijada",
+      "unión"
+    ],
+    "visualMotifs": [
+      "joven entre dos mujeres",
+      "cupido que apunta",
+      "pareja bajo un ángel",
+      "jardín"
+    ],
     "literaryContexts": [
       "La carta de Marsella pinta la 'elección de Hércules' entre la Virtud y el Placer, tópico moral que la literatura humanista repitió de Jenofonte a los emblemas del Barroco."
     ],
@@ -182,14 +402,46 @@
       "El deseo no une sin antes obligar a elegir",
       "En toda encrucijada hay una flecha ya en el aire"
     ],
-    "sourceSegments": ["semilla:redaccion_curada"]
+    "sourceSegments": [
+      "semilla:redaccion_curada"
+    ],
+    "mythologicalContexts": [
+      "En Marsella, sobre la escena, un Cupido apunta su flecha: el Eros de los griegos, que elige por los amantes.",
+      "La figura del joven entre dos mujeres recuerda a Hércules en la encrucijada, que según Pródico debió elegir entre la Virtud y el Vicio; el tema fue frecuente en la pintura del Renacimiento."
+    ],
+    "esotericContexts": [
+      "Éliphas Lévi (1856) unió los 22 triunfos a las 22 letras del alfabeto hebreo, que el Séfer Yetzirá presenta como los materiales de la creación. En su sistema, que siguieron Papus y Oswald Wirth, los Enamorados lleva la letra Vav.",
+      "La Golden Dawn (Londres, 1888) rehízo esa correspondencia empezando por el Loco. A los Enamorados le asignó la letra Zayin, el signo de Géminis y el sendero 17 del Árbol de la Vida, que une Biná (el entendimiento) con Tiféret (la belleza). Es el sistema que siguieron Waite y Smith en 1909.",
+      "Waite cambió la escena por Adán y Eva desnudos bajo un ángel, con el árbol de la vida tras él y el de la ciencia, con la serpiente, tras ella. Así convirtió un naipe de cortejo en una lectura del Génesis."
+    ],
+    "furtherReading": [
+      "A. E. Waite, The Pictorial Key to the Tarot (1910). Texto completo en inglés <https://www.gutenberg.org/ebooks/43548>",
+      "Jean Seznec, Los dioses de la Antigüedad en la Edad Media y el Renacimiento (Madrid: Taurus)",
+      "Michael Dummett, The Game of Tarot (Londres: Duckworth, 1980): el estudio que estableció el origen del tarot como juego de naipes",
+      "Wikipedia: Arcanos mayores <https://es.wikipedia.org/wiki/Arcanos_mayores>",
+      "Wikipedia: Tarot de Marsella <https://es.wikipedia.org/wiki/Tarot_de_Marsella>",
+      "Wikipedia: Alfabeto hebreo <https://es.wikipedia.org/wiki/Alfabeto_hebreo>",
+      "Wikipedia: Árbol de la vida (Cábala) <https://es.wikipedia.org/wiki/Arbol_de_la_vida_(Cabala)>"
+    ]
   },
   {
     "cardId": "the_chariot",
     "canonicalName": "El Carro",
-    "alternativeNames": ["The Chariot", "Le Chariot"],
-    "symbolicKeywords": ["triunfo", "voluntad", "tránsito", "poder"],
-    "visualMotifs": ["auriga coronado bajo dosel", "dos caballos o esfinges en direcciones opuestas", "carro triunfal"],
+    "alternativeNames": [
+      "The Chariot",
+      "Le Chariot"
+    ],
+    "symbolicKeywords": [
+      "triunfo",
+      "voluntad",
+      "tránsito",
+      "poder"
+    ],
+    "visualMotifs": [
+      "auriga coronado bajo dosel",
+      "dos caballos o esfinges en direcciones opuestas",
+      "carro triunfal"
+    ],
     "literaryContexts": [
       "Los 'Trionfi' de Petrarca —desfiles alegóricos del Amor, la Castidad, la Muerte, la Fama, el Tiempo y la Eternidad— dieron nombre y gramática visual al propio juego del tarot: cada triunfo vence al anterior como los carros de un desfile."
     ],
@@ -208,14 +460,47 @@
       "El triunfo es un desfile que dura lo que dura la calle",
       "Conducir es sostener juntas dos fuerzas que tiran en direcciones opuestas"
     ],
-    "sourceSegments": ["semilla:redaccion_curada"]
+    "sourceSegments": [
+      "semilla:redaccion_curada"
+    ],
+    "mythologicalContexts": [
+      "El carro es el del triunfo romano, el desfile del general victorioso, que los Triunfos de Petrarca convirtieron en procesión alegórica: carros del Amor, la Castidad, la Muerte, la Fama, el Tiempo y la Eternidad.",
+      "A menudo se lo compara con el carro alado del Fedro de Platón, cuyo auriga debe dominar dos caballos de naturaleza opuesta."
+    ],
+    "esotericContexts": [
+      "Éliphas Lévi (1856) unió los 22 triunfos a las 22 letras del alfabeto hebreo, que el Séfer Yetzirá presenta como los materiales de la creación. En su sistema, que siguieron Papus y Oswald Wirth, el Carro lleva la letra Zayin.",
+      "La Golden Dawn (Londres, 1888) rehízo esa correspondencia empezando por el Loco. A el Carro le asignó la letra Jet, el signo de Cáncer y el sendero 18 del Árbol de la Vida, que une Biná (el entendimiento) con Guevurá (el rigor). Es el sistema que siguieron Waite y Smith en 1909.",
+      "Lévi sustituyó los caballos por dos esfinges, una blanca y otra negra; Waite y Smith copiaron esa solución, que se volvió la imagen moderna de la carta."
+    ],
+    "furtherReading": [
+      "Éliphas Lévi, Dogme et rituel de la haute magie (1854-1856), t. II, ed. de 1861. Facsímil <https://archive.org/details/dogmeetrituelde01lvgoog>",
+      "A. E. Waite, The Pictorial Key to the Tarot (1910). Texto completo en inglés <https://www.gutenberg.org/ebooks/43548>",
+      "Helen Farley, A Cultural History of Tarot (Londres: I. B. Tauris, 2009)",
+      "Michael Dummett, The Game of Tarot (Londres: Duckworth, 1980): el estudio que estableció el origen del tarot como juego de naipes",
+      "Wikipedia: Arcanos mayores <https://es.wikipedia.org/wiki/Arcanos_mayores>",
+      "Wikipedia: Alfabeto hebreo <https://es.wikipedia.org/wiki/Alfabeto_hebreo>",
+      "Wikipedia: Árbol de la vida (Cábala) <https://es.wikipedia.org/wiki/Arbol_de_la_vida_(Cabala)>"
+    ]
   },
   {
     "cardId": "justice",
     "canonicalName": "La Justicia",
-    "alternativeNames": ["Justice", "La Justice"],
-    "symbolicKeywords": ["ley", "medida", "juicio", "orden", "balanza"],
-    "visualMotifs": ["figura sedente con balanza y espada", "mirada frontal", "corona"],
+    "alternativeNames": [
+      "Justice",
+      "La Justice"
+    ],
+    "symbolicKeywords": [
+      "ley",
+      "medida",
+      "juicio",
+      "orden",
+      "balanza"
+    ],
+    "visualMotifs": [
+      "figura sedente con balanza y espada",
+      "mirada frontal",
+      "corona"
+    ],
     "literaryContexts": [
       "La Justicia con balanza y espada es la más estable de las alegorías occidentales: preside tratados jurídicos, emblemas y fachadas de tribunales desde la Antigüedad."
     ],
@@ -234,14 +519,48 @@
       "La balanza mide lo que la espada está dispuesta a cortar",
       "Hay una mirada frontal a la que nadie escapa"
     ],
-    "sourceSegments": ["semilla:redaccion_curada"]
+    "sourceSegments": [
+      "semilla:redaccion_curada"
+    ],
+    "mythologicalContexts": [
+      "Es una de las cuatro virtudes cardinales. Su balanza y su espada vienen de la iconografía de la justicia antigua y medieval.",
+      "Ovidio cuenta que Astrea, la virgen de la justicia, fue la última inmortal en abandonar la tierra cuando terminó la edad de oro; los poetas la identificaron con la constelación de Virgo."
+    ],
+    "esotericContexts": [
+      "Éliphas Lévi (1856) unió los 22 triunfos a las 22 letras del alfabeto hebreo, que el Séfer Yetzirá presenta como los materiales de la creación. En su sistema, que siguieron Papus y Oswald Wirth, la Justicia lleva la letra Jet.",
+      "La Golden Dawn (Londres, 1888) rehízo esa correspondencia empezando por el Loco. A la Justicia le asignó la letra Lámed, el signo de Libra y el sendero 22 del Árbol de la Vida, que une Guevurá (el rigor) con Tiféret (la belleza). Es el sistema que siguieron Waite y Smith en 1909.",
+      "La Golden Dawn intercambió la Justicia (VIII en Marsella) y la Fuerza (XI) para que sus signos, Libra y Leo, siguieran el orden del zodíaco. Waite adoptó el cambio, y por eso los mazos modernos numeran la Justicia con el XI."
+    ],
+    "furtherReading": [
+      "Cesare Ripa, Iconologia (ed. 1611): el gran repertorio de alegorías del Barroco. Facsímil <https://archive.org/details/bub_gb_04fGx0rKtX4C>",
+      "S. L. MacGregor Mathers, The Tarot (1888), folleto de uno de los fundadores de la Golden Dawn <https://sacred-texts.com/tarot/mathers/index.htm>",
+      "Michael Dummett, The Game of Tarot (Londres: Duckworth, 1980): el estudio que estableció el origen del tarot como juego de naipes",
+      "Wikipedia: Virtudes cardinales <https://es.wikipedia.org/wiki/Virtudes_cardinales>",
+      "Wikipedia: Astrea <https://es.wikipedia.org/wiki/Astrea>",
+      "Wikipedia: Alfabeto hebreo <https://es.wikipedia.org/wiki/Alfabeto_hebreo>",
+      "Wikipedia: Árbol de la vida (Cábala) <https://es.wikipedia.org/wiki/Arbol_de_la_vida_(Cabala)>"
+    ]
   },
   {
     "cardId": "the_hermit",
     "canonicalName": "El Ermitaño",
-    "alternativeNames": ["The Hermit", "L'Hermite", "El Eremita"],
-    "symbolicKeywords": ["tiempo", "retiro", "saber oculto", "peregrinación", "vejez"],
-    "visualMotifs": ["anciano encapuchado con linterna", "bastón de peregrino", "reloj de arena en los mazos antiguos"],
+    "alternativeNames": [
+      "The Hermit",
+      "L'Hermite",
+      "El Eremita"
+    ],
+    "symbolicKeywords": [
+      "tiempo",
+      "retiro",
+      "saber oculto",
+      "peregrinación",
+      "vejez"
+    ],
+    "visualMotifs": [
+      "anciano encapuchado con linterna",
+      "bastón de peregrino",
+      "reloj de arena en los mazos antiguos"
+    ],
     "literaryContexts": [
       "Detrás del anciano de la lámpara está Diógenes buscando un hombre a plena luz, y toda la literatura eremítica del desierto: el retiro como forma superior de conocimiento."
     ],
@@ -260,14 +579,47 @@
       "El tiempo camina disfrazado de buscador",
       "Una lámpara pequeña basta si la noche es suficientemente honda"
     ],
-    "sourceSegments": ["semilla:redaccion_curada"]
+    "sourceSegments": [
+      "semilla:redaccion_curada"
+    ],
+    "mythologicalContexts": [
+      "En los mazos milaneses del siglo XV es un anciano con reloj de arena: el Tiempo, que se asimilaba a Saturno-Cronos. El farol que lleva en Marsella acabó por imponerse.",
+      "Con el farol, la figura evoca a Diógenes el cínico, que según Diógenes Laercio buscaba de día y con una lámpara a un hombre verdadero."
+    ],
+    "esotericContexts": [
+      "Éliphas Lévi (1856) unió los 22 triunfos a las 22 letras del alfabeto hebreo, que el Séfer Yetzirá presenta como los materiales de la creación. En su sistema, que siguieron Papus y Oswald Wirth, el Ermitaño lleva la letra Tet.",
+      "La Golden Dawn (Londres, 1888) rehízo esa correspondencia empezando por el Loco. A el Ermitaño le asignó la letra Yod, el signo de Virgo y el sendero 20 del Árbol de la Vida, que une Jésed (la misericordia) con Tiféret (la belleza). Es el sistema que siguieron Waite y Smith en 1909.",
+      "Waite hizo del farol una estrella de seis puntas encerrada, la luz del que ha llegado a la cima y la sostiene para los que vienen detrás."
+    ],
+    "furtherReading": [
+      "A. E. Waite, The Pictorial Key to the Tarot (1910). Texto completo en inglés <https://www.gutenberg.org/ebooks/43548>",
+      "Jean Seznec, Los dioses de la Antigüedad en la Edad Media y el Renacimiento (Madrid: Taurus)",
+      "Michael Dummett, The Game of Tarot (Londres: Duckworth, 1980): el estudio que estableció el origen del tarot como juego de naipes",
+      "Wikipedia: Tarot Visconti-Sforza <https://es.wikipedia.org/wiki/Tarot_Visconti-Sforza>",
+      "Wikipedia: Arcanos mayores <https://es.wikipedia.org/wiki/Arcanos_mayores>",
+      "Wikipedia: Alfabeto hebreo <https://es.wikipedia.org/wiki/Alfabeto_hebreo>",
+      "Wikipedia: Árbol de la vida (Cábala) <https://es.wikipedia.org/wiki/Arbol_de_la_vida_(Cabala)>"
+    ]
   },
   {
     "cardId": "wheel_of_fortune",
     "canonicalName": "La Rueda de la Fortuna",
-    "alternativeNames": ["Wheel of Fortune", "La Roue de Fortune"],
-    "symbolicKeywords": ["ciclo", "fortuna", "caída", "ascenso", "tiempo"],
-    "visualMotifs": ["rueda con criaturas que suben y caen", "figura coronada en la cúspide", "manivela"],
+    "alternativeNames": [
+      "Wheel of Fortune",
+      "La Roue de Fortune"
+    ],
+    "symbolicKeywords": [
+      "ciclo",
+      "fortuna",
+      "caída",
+      "ascenso",
+      "tiempo"
+    ],
+    "visualMotifs": [
+      "rueda con criaturas que suben y caen",
+      "figura coronada en la cúspide",
+      "manivela"
+    ],
     "literaryContexts": [
       "La rota Fortunae viene de la 'Consolación de la filosofía' de Boecio (s. VI) y culmina en el códice de los Carmina Burana, cuya miniatura inicial —regnabo, regno, regnavi, sum sine regno— es casi el dibujo de la carta."
     ],
@@ -286,14 +638,49 @@
       "Todo el que reina está ya girando",
       "La rueda no castiga: solo sigue girando"
     ],
-    "sourceSegments": ["semilla:redaccion_curada"]
+    "sourceSegments": [
+      "semilla:redaccion_curada"
+    ],
+    "mythologicalContexts": [
+      "La rueda es la de la diosa Fortuna. Boecio, en La consolación de la filosofía (c. 524), la hace hablar: ella gira su rueda y nadie debe quejarse de bajar.",
+      "Las figuras que suben y caen llevaban a menudo los lemas regnabo, regno, regnavi, sum sine regno («reinaré, reino, he reinado, estoy sin reino»), frecuentes en manuscritos y en las catedrales medievales."
+    ],
+    "esotericContexts": [
+      "Éliphas Lévi (1856) unió los 22 triunfos a las 22 letras del alfabeto hebreo, que el Séfer Yetzirá presenta como los materiales de la creación. En su sistema, que siguieron Papus y Oswald Wirth, la Rueda de la Fortuna lleva la letra Yod.",
+      "La Golden Dawn (Londres, 1888) rehízo esa correspondencia empezando por el Loco. A la Rueda de la Fortuna le asignó la letra Kaf, el planeta Júpiter y el sendero 21 del Árbol de la Vida, que une Jésed (la misericordia) con Nétsaj (la victoria). Es el sistema que siguieron Waite y Smith en 1909.",
+      "Waite y Smith pusieron en la rueda las letras TARO (que leídas en círculo dan ROTA, «rueda») y las del nombre divino en hebreo, con una esfinge, Anubis y una serpiente: una síntesis de Lévi. En las esquinas, las cuatro criaturas del tetramorfos."
+    ],
+    "furtherReading": [
+      "Boecio, La consolación de la filosofía (c. 524), libro II: la rueda de Fortuna. Trad. inglesa <https://www.gutenberg.org/ebooks/14328>",
+      "Éliphas Lévi, Dogme et rituel de la haute magie (1854-1856), t. II, ed. de 1861. Facsímil <https://archive.org/details/dogmeetrituelde01lvgoog>",
+      "Michael Dummett, The Game of Tarot (Londres: Duckworth, 1980): el estudio que estableció el origen del tarot como juego de naipes",
+      "Wikipedia: Rueda de la Fortuna <https://es.wikipedia.org/wiki/Rueda_de_la_Fortuna>",
+      "Wikipedia: Fortuna (diosa) <https://es.wikipedia.org/wiki/Fortuna_(diosa)>",
+      "Wikipedia: La consolación de la filosofía <https://es.wikipedia.org/wiki/Consolacion_de_la_filosofia>",
+      "Wikipedia: Alfabeto hebreo <https://es.wikipedia.org/wiki/Alfabeto_hebreo>",
+      "Wikipedia: Árbol de la vida (Cábala) <https://es.wikipedia.org/wiki/Arbol_de_la_vida_(Cabala)>"
+    ]
   },
   {
     "cardId": "strength",
     "canonicalName": "La Fuerza",
-    "alternativeNames": ["Strength", "La Force", "La Fortaleza"],
-    "symbolicKeywords": ["voluntad", "medida", "dominio", "deseo", "fiera"],
-    "visualMotifs": ["mujer que abre o cierra las fauces de un león", "sombrero en lemniscata", "gesto sereno"],
+    "alternativeNames": [
+      "Strength",
+      "La Force",
+      "La Fortaleza"
+    ],
+    "symbolicKeywords": [
+      "voluntad",
+      "medida",
+      "dominio",
+      "deseo",
+      "fiera"
+    ],
+    "visualMotifs": [
+      "mujer que abre o cierra las fauces de un león",
+      "sombrero en lemniscata",
+      "gesto sereno"
+    ],
     "literaryContexts": [
       "La doma del león reúne a Sansón, Hércules y David: la literatura moral medieval convirtió esas hazañas en emblema de la fortitudo interior, más admirable que la exterior."
     ],
@@ -312,14 +699,49 @@
       "Hay una fuerza que no necesita armadura",
       "La fiera domada sigue siendo fiera: esa es la proeza"
     ],
-    "sourceSegments": ["semilla:redaccion_curada"]
+    "sourceSegments": [
+      "semilla:redaccion_curada"
+    ],
+    "mythologicalContexts": [
+      "Es la Fortaleza, virtud cardinal. En el tarot Visconti-Sforza aparece como un hombre que golpea a un león con un garrote: Hércules y el león de Nemea, el primero de sus trabajos.",
+      "La versión de Marsella, una mujer que abre o cierra las fauces del león, traslada la fuerza del músculo a la templanza del ánimo."
+    ],
+    "esotericContexts": [
+      "Éliphas Lévi (1856) unió los 22 triunfos a las 22 letras del alfabeto hebreo, que el Séfer Yetzirá presenta como los materiales de la creación. En su sistema, que siguieron Papus y Oswald Wirth, la Fuerza lleva la letra Kaf.",
+      "La Golden Dawn (Londres, 1888) rehízo esa correspondencia empezando por el Loco. A la Fuerza le asignó la letra Tet, el signo de Leo y el sendero 19 del Árbol de la Vida, que une Jésed (la misericordia) con Guevurá (el rigor). Es el sistema que siguieron Waite y Smith en 1909.",
+      "La lemniscata (∞) sobre su cabeza, como la del Mago en el mazo de Waite y Smith, señala para los ocultistas la vida inagotable. Crowley la rebautizó «Lujuria» (Lust)."
+    ],
+    "furtherReading": [
+      "Cesare Ripa, Iconologia (ed. 1611): el gran repertorio de alegorías del Barroco. Facsímil <https://archive.org/details/bub_gb_04fGx0rKtX4C>",
+      "Aleister Crowley, The Book of Thoth (1944)",
+      "Michael Dummett, The Game of Tarot (Londres: Duckworth, 1980): el estudio que estableció el origen del tarot como juego de naipes",
+      "Wikipedia: Virtudes cardinales <https://es.wikipedia.org/wiki/Virtudes_cardinales>",
+      "Wikipedia: Tarot Visconti-Sforza <https://es.wikipedia.org/wiki/Tarot_Visconti-Sforza>",
+      "Wikipedia: Alfabeto hebreo <https://es.wikipedia.org/wiki/Alfabeto_hebreo>",
+      "Wikipedia: Árbol de la vida (Cábala) <https://es.wikipedia.org/wiki/Arbol_de_la_vida_(Cabala)>"
+    ]
   },
   {
     "cardId": "the_hanged_man",
     "canonicalName": "El Colgado",
-    "alternativeNames": ["The Hanged Man", "Le Pendu", "El Ahorcado"],
-    "symbolicKeywords": ["suspensión", "sacrificio", "inversión", "margen", "traición"],
-    "visualMotifs": ["figura suspendida por un pie", "pierna cruzada en cuatro", "rostro sereno invertido", "monedas que caen"],
+    "alternativeNames": [
+      "The Hanged Man",
+      "Le Pendu",
+      "El Ahorcado"
+    ],
+    "symbolicKeywords": [
+      "suspensión",
+      "sacrificio",
+      "inversión",
+      "margen",
+      "traición"
+    ],
+    "visualMotifs": [
+      "figura suspendida por un pie",
+      "pierna cruzada en cuatro",
+      "rostro sereno invertido",
+      "monedas que caen"
+    ],
     "literaryContexts": [
       "En 'La tierra baldía' de T. S. Eliot, Madame Sosostris no encuentra al Colgado en su baraja ('I do not find / The Hanged Man'): la ausencia de la carta del sacrificio diagnostica un mundo sin redención."
     ],
@@ -338,14 +760,47 @@
       "Colgado de un pie, el mundo se ve por primera vez",
       "Hay condenas que el tiempo convierte en consagraciones"
     ],
-    "sourceSegments": ["semilla:redaccion_curada"]
+    "sourceSegments": [
+      "semilla:redaccion_curada"
+    ],
+    "mythologicalContexts": [
+      "La imagen copia la pittura infamante de las ciudades italianas: a los traidores y a los deudores fugitivos se los pintaba colgados de un pie en muros públicos. Por eso se lo llamó también «el Traidor».",
+      "La comparación con Odín, que según la Edda estuvo colgado nueve noches del árbol del mundo para conquistar las runas, es una lectura del siglo XX: no tiene relación histórica con el naipe."
+    ],
+    "esotericContexts": [
+      "Éliphas Lévi (1856) unió los 22 triunfos a las 22 letras del alfabeto hebreo, que el Séfer Yetzirá presenta como los materiales de la creación. En su sistema, que siguieron Papus y Oswald Wirth, el Colgado lleva la letra Lámed.",
+      "La Golden Dawn (Londres, 1888) rehízo esa correspondencia empezando por el Loco. A el Colgado le asignó la letra Mem, el elemento agua y el sendero 23 del Árbol de la Vida, que une Guevurá (el rigor) con Hod (el esplendor). Es el sistema que siguieron Waite y Smith en 1909.",
+      "Court de Gébelin creyó que el impresor lo había puesto al revés y que debía verse de pie: «la Prudencia». Los ocultistas posteriores prefirieron la figura suspendida y la leyeron como sacrificio voluntario."
+    ],
+    "furtherReading": [
+      "Antoine Court de Gébelin, Monde primitif, t. VIII (1781): el ensayo que inventó el origen egipcio del tarot. Facsímil <https://archive.org/details/mondeprimitifana08cour>",
+      "Michael Dummett, The Game of Tarot (Londres: Duckworth, 1980): el estudio que estableció el origen del tarot como juego de naipes",
+      "Helen Farley, A Cultural History of Tarot (Londres: I. B. Tauris, 2009)",
+      "Wikipedia: Arcanos mayores <https://es.wikipedia.org/wiki/Arcanos_mayores>",
+      "Wikipedia: Alfabeto hebreo <https://es.wikipedia.org/wiki/Alfabeto_hebreo>",
+      "Wikipedia: Árbol de la vida (Cábala) <https://es.wikipedia.org/wiki/Arbol_de_la_vida_(Cabala)>"
+    ]
   },
   {
     "cardId": "death",
     "canonicalName": "La Muerte",
-    "alternativeNames": ["Death", "La Mort", "El Arcano Sin Nombre"],
-    "symbolicKeywords": ["muerte", "transformación", "ciclo", "siega", "igualdad"],
-    "visualMotifs": ["esqueleto con guadaña", "cabezas y manos brotando del campo", "caballo blanco en Waite"],
+    "alternativeNames": [
+      "Death",
+      "La Mort",
+      "El Arcano Sin Nombre"
+    ],
+    "symbolicKeywords": [
+      "muerte",
+      "transformación",
+      "ciclo",
+      "siega",
+      "igualdad"
+    ],
+    "visualMotifs": [
+      "esqueleto con guadaña",
+      "cabezas y manos brotando del campo",
+      "caballo blanco en Waite"
+    ],
     "literaryContexts": [
       "La danza macabra —ese cortejo donde la Muerte saca a bailar a papa, emperador y campesino por igual— es el gran texto visual y poético detrás de la carta."
     ],
@@ -364,14 +819,47 @@
       "La guadaña iguala lo que la corona separó",
       "En el campo segado ya asoman manos nuevas"
     ],
-    "sourceSegments": ["semilla:redaccion_curada"]
+    "sourceSegments": [
+      "semilla:redaccion_curada"
+    ],
+    "mythologicalContexts": [
+      "El esqueleto con guadaña sale de la iconografía de la peste: los Triunfos de Petrarca (el de la Muerte) y la danza de la muerte, en la que la Muerte se lleva por igual al papa y al campesino.",
+      "La guadaña es también atributo de Saturno-Cronos, el dios del tiempo que todo lo siega."
+    ],
+    "esotericContexts": [
+      "Éliphas Lévi (1856) unió los 22 triunfos a las 22 letras del alfabeto hebreo, que el Séfer Yetzirá presenta como los materiales de la creación. En su sistema, que siguieron Papus y Oswald Wirth, la Muerte lleva la letra Mem.",
+      "La Golden Dawn (Londres, 1888) rehízo esa correspondencia empezando por el Loco. A la Muerte le asignó la letra Nun, el signo de Escorpio y el sendero 24 del Árbol de la Vida, que une Tiféret (la belleza) con Nétsaj (la victoria). Es el sistema que siguieron Waite y Smith en 1909.",
+      "Waite la montó en un caballo blanco, como el jinete del Apocalipsis (6, 8), con un estandarte de rosa mística, y puso un sol naciente entre dos torres al fondo, la lectura de la muerte como tránsito."
+    ],
+    "furtherReading": [
+      "A. E. Waite, The Pictorial Key to the Tarot (1910). Texto completo en inglés <https://www.gutenberg.org/ebooks/43548>",
+      "Jean Seznec, Los dioses de la Antigüedad en la Edad Media y el Renacimiento (Madrid: Taurus)",
+      "Michael Dummett, The Game of Tarot (Londres: Duckworth, 1980): el estudio que estableció el origen del tarot como juego de naipes",
+      "Wikipedia: Danza de la muerte <https://es.wikipedia.org/wiki/Danza_de_la_muerte>",
+      "Wikipedia: Arcanos mayores <https://es.wikipedia.org/wiki/Arcanos_mayores>",
+      "Wikipedia: Alfabeto hebreo <https://es.wikipedia.org/wiki/Alfabeto_hebreo>",
+      "Wikipedia: Árbol de la vida (Cábala) <https://es.wikipedia.org/wiki/Arbol_de_la_vida_(Cabala)>"
+    ]
   },
   {
     "cardId": "temperance",
     "canonicalName": "La Templanza",
-    "alternativeNames": ["Temperance", "Tempérance"],
-    "symbolicKeywords": ["medida", "mezcla", "tránsito", "equilibrio", "alquimia"],
-    "visualMotifs": ["figura alada vertiendo agua entre dos vasijas", "un pie en el agua y otro en tierra", "iris en flor"],
+    "alternativeNames": [
+      "Temperance",
+      "Tempérance"
+    ],
+    "symbolicKeywords": [
+      "medida",
+      "mezcla",
+      "tránsito",
+      "equilibrio",
+      "alquimia"
+    ],
+    "visualMotifs": [
+      "figura alada vertiendo agua entre dos vasijas",
+      "un pie en el agua y otro en tierra",
+      "iris en flor"
+    ],
     "literaryContexts": [
       "Templar era mezclar: el agua en el vino, los humores del cuerpo, las cuerdas del instrumento. La literatura médica y musical antigua vive de esa palabra."
     ],
@@ -390,14 +878,47 @@
       "Mezclar sin derramar: ese es el arte de seguir vivo",
       "Entre dos orillas siempre hay alguien vertiendo agua"
     ],
-    "sourceSegments": ["semilla:redaccion_curada"]
+    "sourceSegments": [
+      "semilla:redaccion_curada"
+    ],
+    "mythologicalContexts": [
+      "Es la Templanza, virtud cardinal: una figura que trasvasa líquido de un vaso a otro, el gesto antiguo de rebajar el vino con agua. Ripa la describe con dos jarras en su Iconologia."
+    ],
+    "esotericContexts": [
+      "Éliphas Lévi (1856) unió los 22 triunfos a las 22 letras del alfabeto hebreo, que el Séfer Yetzirá presenta como los materiales de la creación. En su sistema, que siguieron Papus y Oswald Wirth, la Templanza lleva la letra Nun.",
+      "La Golden Dawn (Londres, 1888) rehízo esa correspondencia empezando por el Loco. A la Templanza le asignó la letra Sámej, el signo de Sagitario y el sendero 25 del Árbol de la Vida, que une Tiféret (la belleza) con Yesod (el fundamento). Es el sistema que siguieron Waite y Smith en 1909.",
+      "La tradición ocultista leyó la mezcla como operación alquímica, la unión de contrarios. Waite le dio alas de ángel, un pie en el agua y otro en la tierra; Crowley la llamó «Arte» (Art)."
+    ],
+    "furtherReading": [
+      "Cesare Ripa, Iconologia (ed. 1611): el gran repertorio de alegorías del Barroco. Facsímil <https://archive.org/details/bub_gb_04fGx0rKtX4C>",
+      "A. E. Waite, The Pictorial Key to the Tarot (1910). Texto completo en inglés <https://www.gutenberg.org/ebooks/43548>",
+      "Aleister Crowley, The Book of Thoth (1944)",
+      "Michael Dummett, The Game of Tarot (Londres: Duckworth, 1980): el estudio que estableció el origen del tarot como juego de naipes",
+      "Wikipedia: Virtudes cardinales <https://es.wikipedia.org/wiki/Virtudes_cardinales>",
+      "Wikipedia: Alfabeto hebreo <https://es.wikipedia.org/wiki/Alfabeto_hebreo>",
+      "Wikipedia: Árbol de la vida (Cábala) <https://es.wikipedia.org/wiki/Arbol_de_la_vida_(Cabala)>"
+    ]
   },
   {
     "cardId": "the_devil",
     "canonicalName": "El Diablo",
-    "alternativeNames": ["The Devil", "Le Diable"],
-    "symbolicKeywords": ["sombra", "atadura", "deseo", "poder", "servidumbre"],
-    "visualMotifs": ["demonio sobre pedestal", "pareja encadenada", "antorcha", "alas de murciélago"],
+    "alternativeNames": [
+      "The Devil",
+      "Le Diable"
+    ],
+    "symbolicKeywords": [
+      "sombra",
+      "atadura",
+      "deseo",
+      "poder",
+      "servidumbre"
+    ],
+    "visualMotifs": [
+      "demonio sobre pedestal",
+      "pareja encadenada",
+      "antorcha",
+      "alas de murciélago"
+    ],
     "literaryContexts": [
       "Del diablo de los misterios medievales al Satán rebelde de Milton y al Mefistófeles de Goethe: la literatura fue rehabilitando lo que la carta congela en su forma más arcaica, el amo de los encadenados."
     ],
@@ -416,14 +937,47 @@
       "Las cadenas más firmes son las que podrían quitarse",
       "Todo ídolo necesita público encadenado a sus pies"
     ],
-    "sourceSegments": ["semilla:redaccion_curada"]
+    "sourceSegments": [
+      "semilla:redaccion_curada"
+    ],
+    "mythologicalContexts": [
+      "El diablo del tarot sale del arte medieval: cuernos, alas de murciélago y dos diablillos atados. La comparación con Pan y los sátiros, dioses cornudos de la naturaleza, viene del Renacimiento."
+    ],
+    "esotericContexts": [
+      "Éliphas Lévi (1856) unió los 22 triunfos a las 22 letras del alfabeto hebreo, que el Séfer Yetzirá presenta como los materiales de la creación. En su sistema, que siguieron Papus y Oswald Wirth, el Diablo lleva la letra Sámej.",
+      "La Golden Dawn (Londres, 1888) rehízo esa correspondencia empezando por el Loco. A el Diablo le asignó la letra Ayin, el signo de Capricornio y el sendero 26 del Árbol de la Vida, que une Tiféret (la belleza) con Hod (el esplendor). Es el sistema que siguieron Waite y Smith en 1909.",
+      "Court de Gébelin lo identificó con Tifón, el adversario de Osiris. Waite y Smith tomaron casi literalmente el Baphomet que Lévi dibujó en 1856, con el pentagrama invertido en la frente, la antorcha y la pareja encadenada."
+    ],
+    "furtherReading": [
+      "Éliphas Lévi, Dogme et rituel de la haute magie (1854-1856), t. II, ed. de 1861. Facsímil <https://archive.org/details/dogmeetrituelde01lvgoog>",
+      "Antoine Court de Gébelin, Monde primitif, t. VIII (1781): el ensayo que inventó el origen egipcio del tarot. Facsímil <https://archive.org/details/mondeprimitifana08cour>",
+      "A. E. Waite, The Pictorial Key to the Tarot (1910). Texto completo en inglés <https://www.gutenberg.org/ebooks/43548>",
+      "Michael Dummett, The Game of Tarot (Londres: Duckworth, 1980): el estudio que estableció el origen del tarot como juego de naipes",
+      "Wikipedia: Baphomet <https://es.wikipedia.org/wiki/Baphomet>",
+      "Wikipedia: Alfabeto hebreo <https://es.wikipedia.org/wiki/Alfabeto_hebreo>",
+      "Wikipedia: Árbol de la vida (Cábala) <https://es.wikipedia.org/wiki/Arbol_de_la_vida_(Cabala)>"
+    ]
   },
   {
     "cardId": "the_tower",
     "canonicalName": "La Torre",
-    "alternativeNames": ["The Tower", "La Maison Dieu", "La Casa de Dios"],
-    "symbolicKeywords": ["caída", "fractura", "rayo", "ruina", "orgullo"],
-    "visualMotifs": ["torre almenada golpeada por fuego celeste", "corona desprendida", "dos figuras cayendo"],
+    "alternativeNames": [
+      "The Tower",
+      "La Maison Dieu",
+      "La Casa de Dios"
+    ],
+    "symbolicKeywords": [
+      "caída",
+      "fractura",
+      "rayo",
+      "ruina",
+      "orgullo"
+    ],
+    "visualMotifs": [
+      "torre almenada golpeada por fuego celeste",
+      "corona desprendida",
+      "dos figuras cayendo"
+    ],
     "literaryContexts": [
       "Babel es su texto matriz: la torre que el cielo interrumpe por exceso de proyecto. Toda la literatura de la hybris —de los profetas a la ciencia ficción de catástrofes— resuena en la carta."
     ],
@@ -431,7 +985,7 @@
       "Las Babel de Bruegel (1563) son el gran despliegue pictórico del mismo motivo: arquitectura soberbia con la ruina ya inscrita en su espiral."
     ],
     "historicalContexts": [
-      "El nombre marsellés, La Maison Dieu, complica la lectura: 'casa de Dios' llamaban también a hospitales y hospicios; el rayo que la abre puede ser castigo o revelación que descoteja lo cerrado."
+      "El nombre marsellés, La Maison Dieu, complica la lectura: 'casa de Dios' llamaban también a hospitales y hospicios; el rayo que la abre puede ser castigo o revelación que destapa lo cerrado."
     ],
     "socialContexts": [
       "Las torres eran el orgullo de los linajes urbanos italianos: derribarlas era el gesto clásico de la victoria de una facción sobre otra."
@@ -442,14 +996,47 @@
       "El rayo no pregunta cuánto costó la torre",
       "Toda arquitectura simbólica guarda su grieta"
     ],
-    "sourceSegments": ["semilla:redaccion_curada"]
+    "sourceSegments": [
+      "semilla:redaccion_curada"
+    ],
+    "mythologicalContexts": [
+      "La torre fulminada evoca la de Babel (Génesis 11), castigo del orgullo, y el rayo de Zeus-Júpiter.",
+      "El nombre de Marsella, La Maison Dieu («la casa de Dios»), es ambiguo: se ha leído como hospital, como iglesia y como la torre misma."
+    ],
+    "esotericContexts": [
+      "Éliphas Lévi (1856) unió los 22 triunfos a las 22 letras del alfabeto hebreo, que el Séfer Yetzirá presenta como los materiales de la creación. En su sistema, que siguieron Papus y Oswald Wirth, la Torre lleva la letra Ayin.",
+      "La Golden Dawn (Londres, 1888) rehízo esa correspondencia empezando por el Loco. A la Torre le asignó la letra Pe, el planeta Marte y el sendero 27 del Árbol de la Vida, que une Nétsaj (la victoria) con Hod (el esplendor). Es el sistema que siguieron Waite y Smith en 1909.",
+      "Court de Gébelin la llamó «el Castillo de Pluto» (Plutus, el dios de la riqueza), derribado por la soberbia. En el mazo de Waite y Smith caen 22 llamas en forma de yod, que la tradición ocultista lee como las 22 letras hebreas."
+    ],
+    "furtherReading": [
+      "Antoine Court de Gébelin, Monde primitif, t. VIII (1781): el ensayo que inventó el origen egipcio del tarot. Facsímil <https://archive.org/details/mondeprimitifana08cour>",
+      "A. E. Waite, The Pictorial Key to the Tarot (1910). Texto completo en inglés <https://www.gutenberg.org/ebooks/43548>",
+      "Michael Dummett, The Game of Tarot (Londres: Duckworth, 1980): el estudio que estableció el origen del tarot como juego de naipes",
+      "Wikipedia: Torre de Babel <https://es.wikipedia.org/wiki/Torre_de_Babel>",
+      "Wikipedia: Alfabeto hebreo <https://es.wikipedia.org/wiki/Alfabeto_hebreo>",
+      "Wikipedia: Árbol de la vida (Cábala) <https://es.wikipedia.org/wiki/Arbol_de_la_vida_(Cabala)>"
+    ]
   },
   {
     "cardId": "the_star",
     "canonicalName": "La Estrella",
-    "alternativeNames": ["The Star", "L'Étoile"],
-    "symbolicKeywords": ["esperanza", "renovación", "agua", "desnudez", "promesa"],
-    "visualMotifs": ["mujer desnuda arrodillada junto al agua", "dos cántaros vertidos", "estrella de ocho puntas", "ave en el árbol"],
+    "alternativeNames": [
+      "The Star",
+      "L'Étoile"
+    ],
+    "symbolicKeywords": [
+      "esperanza",
+      "renovación",
+      "agua",
+      "desnudez",
+      "promesa"
+    ],
+    "visualMotifs": [
+      "mujer desnuda arrodillada junto al agua",
+      "dos cántaros vertidos",
+      "estrella de ocho puntas",
+      "ave en el árbol"
+    ],
     "literaryContexts": [
       "André Breton tituló 'Arcane 17' (1944) su libro de guerra y renacimiento: escrito frente al desastre europeo, toma esta carta como cifra de la esperanza que renace y de lo femenino como principio reparador."
     ],
@@ -468,14 +1055,47 @@
       "Después de la caída, alguien vuelve a verter agua",
       "La promesa de sentido regresa en clave de renovación"
     ],
-    "sourceSegments": ["semilla:redaccion_curada"]
+    "sourceSegments": [
+      "semilla:redaccion_curada"
+    ],
+    "mythologicalContexts": [
+      "La mujer desnuda que vierte agua es para muchos una figura de Acuario, el aguador. La estrella de ocho puntas es la de Venus, el lucero del alba, y reproduce el emblema de Ishtar en Mesopotamia."
+    ],
+    "esotericContexts": [
+      "Éliphas Lévi (1856) unió los 22 triunfos a las 22 letras del alfabeto hebreo, que el Séfer Yetzirá presenta como los materiales de la creación. En su sistema, que siguieron Papus y Oswald Wirth, la Estrella lleva la letra Pe.",
+      "La Golden Dawn (Londres, 1888) rehízo esa correspondencia empezando por el Loco. A la Estrella le asignó la letra Tsadi, el signo de Acuario y el sendero 28 del Árbol de la Vida, que une Nétsaj (la victoria) con Yesod (el fundamento). Es el sistema que siguieron Waite y Smith en 1909.",
+      "Court de Gébelin vio en ella a Sirio, la estrella que anunciaba la crecida del Nilo, prueba para él del origen egipcio del tarot. Crowley le dio la letra He y su letra Tsadi la pasó al Emperador."
+    ],
+    "furtherReading": [
+      "Antoine Court de Gébelin, Monde primitif, t. VIII (1781): el ensayo que inventó el origen egipcio del tarot. Facsímil <https://archive.org/details/mondeprimitifana08cour>",
+      "A. E. Waite, The Pictorial Key to the Tarot (1910). Texto completo en inglés <https://www.gutenberg.org/ebooks/43548>",
+      "Aleister Crowley, The Book of Thoth (1944)",
+      "Michael Dummett, The Game of Tarot (Londres: Duckworth, 1980): el estudio que estableció el origen del tarot como juego de naipes",
+      "Wikipedia: Ishtar <https://es.wikipedia.org/wiki/Ishtar>",
+      "Wikipedia: Alfabeto hebreo <https://es.wikipedia.org/wiki/Alfabeto_hebreo>",
+      "Wikipedia: Árbol de la vida (Cábala) <https://es.wikipedia.org/wiki/Arbol_de_la_vida_(Cabala)>"
+    ]
   },
   {
     "cardId": "the_moon",
     "canonicalName": "La Luna",
-    "alternativeNames": ["The Moon", "La Lune"],
-    "symbolicKeywords": ["noche", "incertidumbre", "sombra", "umbral", "sueño"],
-    "visualMotifs": ["luna con rostro que gotea rocío", "camino entre dos torres", "dos perros o lobos aullando", "cangrejo en el agua"],
+    "alternativeNames": [
+      "The Moon",
+      "La Lune"
+    ],
+    "symbolicKeywords": [
+      "noche",
+      "incertidumbre",
+      "sombra",
+      "umbral",
+      "sueño"
+    ],
+    "visualMotifs": [
+      "luna con rostro que gotea rocío",
+      "camino entre dos torres",
+      "dos perros o lobos aullando",
+      "cangrejo en el agua"
+    ],
     "literaryContexts": [
       "La luna gobierna el vocabulario de la locura (lunático) y del sueño; la literatura romántica y simbolista hizo de sus paisajes nocturnos el territorio de lo que la razón no administra."
     ],
@@ -494,14 +1114,46 @@
       "Hay una noche que se atraviesa sin mapa, entre dos torres",
       "Lo que aúlla no siempre amenaza: a veces solo acompaña"
     ],
-    "sourceSegments": ["semilla:redaccion_curada"]
+    "sourceSegments": [
+      "semilla:redaccion_curada"
+    ],
+    "mythologicalContexts": [
+      "La luna con dos perros que le ladran remite a Hécate y Ártemis, diosas lunares a las que acompañaban perros; el cangrejo que sale del agua es el de Cáncer, la casa astrológica de la Luna."
+    ],
+    "esotericContexts": [
+      "Éliphas Lévi (1856) unió los 22 triunfos a las 22 letras del alfabeto hebreo, que el Séfer Yetzirá presenta como los materiales de la creación. En su sistema, que siguieron Papus y Oswald Wirth, la Luna lleva la letra Tsadi.",
+      "La Golden Dawn (Londres, 1888) rehízo esa correspondencia empezando por el Loco. A la Luna le asignó la letra Qof, el signo de Piscis y el sendero 29 del Árbol de la Vida, que une Nétsaj (la victoria) con Maljut (el reino). Es el sistema que siguieron Waite y Smith en 1909.",
+      "Waite y Smith pusieron un perro y un lobo, el animal domesticado y el salvaje, y un camino entre dos torres que se pierde en el horizonte."
+    ],
+    "furtherReading": [
+      "A. E. Waite, The Pictorial Key to the Tarot (1910). Texto completo en inglés <https://www.gutenberg.org/ebooks/43548>",
+      "Jean Seznec, Los dioses de la Antigüedad en la Edad Media y el Renacimiento (Madrid: Taurus)",
+      "Michael Dummett, The Game of Tarot (Londres: Duckworth, 1980): el estudio que estableció el origen del tarot como juego de naipes",
+      "Wikipedia: Hécate <https://es.wikipedia.org/wiki/Hecate>",
+      "Wikipedia: Arcanos mayores <https://es.wikipedia.org/wiki/Arcanos_mayores>",
+      "Wikipedia: Alfabeto hebreo <https://es.wikipedia.org/wiki/Alfabeto_hebreo>",
+      "Wikipedia: Árbol de la vida (Cábala) <https://es.wikipedia.org/wiki/Arbol_de_la_vida_(Cabala)>"
+    ]
   },
   {
     "cardId": "the_sun",
     "canonicalName": "El Sol",
-    "alternativeNames": ["The Sun", "Le Soleil"],
-    "symbolicKeywords": ["luz", "plenitud", "unión", "infancia", "claridad"],
-    "visualMotifs": ["sol frontal radiante con rostro", "dos niños o gemelos ante un muro", "gotas de luz"],
+    "alternativeNames": [
+      "The Sun",
+      "Le Soleil"
+    ],
+    "symbolicKeywords": [
+      "luz",
+      "plenitud",
+      "unión",
+      "infancia",
+      "claridad"
+    ],
+    "visualMotifs": [
+      "sol frontal radiante con rostro",
+      "dos niños o gemelos ante un muro",
+      "gotas de luz"
+    ],
     "literaryContexts": [
       "El sol como fuente de verdad y medida atraviesa de Platón al 'Cántico de las criaturas' de Francisco de Asís ('hermano sol'); los gemelos evocan las parejas solares del mito, de Cástor y Pólux en adelante."
     ],
@@ -520,14 +1172,48 @@
       "La luz vuelve y las cosas recuperan su nombre",
       "La plenitud tiene a veces la estatura de dos niños jugando"
     ],
-    "sourceSegments": ["semilla:redaccion_curada"]
+    "sourceSegments": [
+      "semilla:redaccion_curada"
+    ],
+    "mythologicalContexts": [
+      "El sol con rostro es Apolo-Helios. Los dos niños de Marsella bajo el sol se compararon con los gemelos Cástor y Pólux, los Dioscuros."
+    ],
+    "esotericContexts": [
+      "Éliphas Lévi (1856) unió los 22 triunfos a las 22 letras del alfabeto hebreo, que el Séfer Yetzirá presenta como los materiales de la creación. En su sistema, que siguieron Papus y Oswald Wirth, el Sol lleva la letra Qof.",
+      "La Golden Dawn (Londres, 1888) rehízo esa correspondencia empezando por el Loco. A el Sol le asignó la letra Resh, el Sol y el sendero 30 del Árbol de la Vida, que une Hod (el esplendor) con Yesod (el fundamento). Es el sistema que siguieron Waite y Smith en 1909.",
+      "Waite redujo los dos niños a uno solo, desnudo sobre un caballo blanco, con girasoles detrás de un muro: el niño como imagen de la vida renovada."
+    ],
+    "furtherReading": [
+      "A. E. Waite, The Pictorial Key to the Tarot (1910). Texto completo en inglés <https://www.gutenberg.org/ebooks/43548>",
+      "Jean Seznec, Los dioses de la Antigüedad en la Edad Media y el Renacimiento (Madrid: Taurus)",
+      "Michael Dummett, The Game of Tarot (Londres: Duckworth, 1980): el estudio que estableció el origen del tarot como juego de naipes",
+      "Wikipedia: Arcanos mayores <https://es.wikipedia.org/wiki/Arcanos_mayores>",
+      "Wikipedia: Tarot de Marsella <https://es.wikipedia.org/wiki/Tarot_de_Marsella>",
+      "Wikipedia: Alfabeto hebreo <https://es.wikipedia.org/wiki/Alfabeto_hebreo>",
+      "Wikipedia: Árbol de la vida (Cábala) <https://es.wikipedia.org/wiki/Arbol_de_la_vida_(Cabala)>"
+    ]
   },
   {
     "cardId": "judgement",
     "canonicalName": "El Juicio",
-    "alternativeNames": ["Judgement", "Le Jugement", "El Ángel"],
-    "symbolicKeywords": ["despertar", "llamada", "juicio", "resurrección", "revelación"],
-    "visualMotifs": ["ángel entre nubes con trompeta", "sepulcros abiertos", "figuras que se alzan", "estandarte con cruz"],
+    "alternativeNames": [
+      "Judgement",
+      "Le Jugement",
+      "El Ángel"
+    ],
+    "symbolicKeywords": [
+      "despertar",
+      "llamada",
+      "juicio",
+      "resurrección",
+      "revelación"
+    ],
+    "visualMotifs": [
+      "ángel entre nubes con trompeta",
+      "sepulcros abiertos",
+      "figuras que se alzan",
+      "estandarte con cruz"
+    ],
     "literaryContexts": [
       "El 'Dies irae' y toda la himnodia del juicio final laten en la carta; la literatura moderna laicizó la trompeta como metáfora de todo despertar histórico o personal."
     ],
@@ -546,14 +1232,46 @@
       "Cuando la trompeta suena, lo enterrado responde",
       "Hay llamadas que levantan hasta lo que se creía concluido"
     ],
-    "sourceSegments": ["semilla:redaccion_curada"]
+    "sourceSegments": [
+      "semilla:redaccion_curada"
+    ],
+    "mythologicalContexts": [
+      "Es el Juicio Final cristiano: un ángel toca la trompeta y los muertos salen de sus tumbas (1 Tesalonicenses 4, 16; Apocalipsis 20)."
+    ],
+    "esotericContexts": [
+      "Éliphas Lévi (1856) unió los 22 triunfos a las 22 letras del alfabeto hebreo, que el Séfer Yetzirá presenta como los materiales de la creación. En su sistema, que siguieron Papus y Oswald Wirth, el Juicio lleva la letra Resh.",
+      "La Golden Dawn (Londres, 1888) rehízo esa correspondencia empezando por el Loco. A el Juicio le asignó la letra Shin, el elemento fuego y el sendero 31 del Árbol de la Vida, que une Hod (el esplendor) con Maljut (el reino). Es el sistema que siguieron Waite y Smith en 1909.",
+      "Crowley la sustituyó por «el Eón», el comienzo de una nueva era presidida por Horus. Es el cambio más radical que hizo sobre el tarot heredado."
+    ],
+    "furtherReading": [
+      "Aleister Crowley, The Book of Thoth (1944)",
+      "Michael Dummett, The Game of Tarot (Londres: Duckworth, 1980): el estudio que estableció el origen del tarot como juego de naipes",
+      "Wikipedia: Arcanos mayores <https://es.wikipedia.org/wiki/Arcanos_mayores>",
+      "Wikipedia: Tetramorfos <https://es.wikipedia.org/wiki/Tetramorfos>",
+      "Wikipedia: Tarot Thoth <https://es.wikipedia.org/wiki/Tarot_Thoth>",
+      "Wikipedia: Alfabeto hebreo <https://es.wikipedia.org/wiki/Alfabeto_hebreo>",
+      "Wikipedia: Árbol de la vida (Cábala) <https://es.wikipedia.org/wiki/Arbol_de_la_vida_(Cabala)>"
+    ]
   },
   {
     "cardId": "the_world",
     "canonicalName": "El Mundo",
-    "alternativeNames": ["The World", "Le Monde"],
-    "symbolicKeywords": ["totalidad", "culminación", "danza", "ciclo", "unión"],
-    "visualMotifs": ["figura danzante en mandorla vegetal", "tetramorfos en las esquinas", "velo al vuelo"],
+    "alternativeNames": [
+      "The World",
+      "Le Monde"
+    ],
+    "symbolicKeywords": [
+      "totalidad",
+      "culminación",
+      "danza",
+      "ciclo",
+      "unión"
+    ],
+    "visualMotifs": [
+      "figura danzante en mandorla vegetal",
+      "tetramorfos en las esquinas",
+      "velo al vuelo"
+    ],
     "literaryContexts": [
       "La figura que danza dentro del óvalo del cosmos hereda el anima mundi de la tradición platónica y medieval: el alma que anima y enlaza la totalidad de lo creado."
     ],
@@ -572,6 +1290,26 @@
       "En el centro del óvalo del mundo, alguien baila",
       "La culminación verdadera no juzga: danza"
     ],
-    "sourceSegments": ["semilla:redaccion_curada"]
+    "sourceSegments": [
+      "semilla:redaccion_curada"
+    ],
+    "mythologicalContexts": [
+      "La figura dentro de una corona, con los cuatro vivientes en las esquinas, copia la iconografía de Cristo en majestad rodeado por el tetramorfos (Ezequiel 1; Apocalipsis 4): ángel, león, toro y águila.",
+      "La tradición ocultista la leyó como el alma del mundo (anima mundi) del Timeo de Platón, que anima el universo entero."
+    ],
+    "esotericContexts": [
+      "Éliphas Lévi (1856) unió los 22 triunfos a las 22 letras del alfabeto hebreo, que el Séfer Yetzirá presenta como los materiales de la creación. En su sistema, que siguieron Papus y Oswald Wirth, el Mundo lleva la letra Tav.",
+      "La Golden Dawn (Londres, 1888) rehízo esa correspondencia empezando por el Loco. A el Mundo le asignó la letra Tav, el planeta Saturno y el sendero 32 del Árbol de la Vida, que une Yesod (el fundamento) con Maljut (el reino). Es el sistema que siguieron Waite y Smith en 1909.",
+      "Al cerrar el alfabeto con Tav, la última letra hebrea, el Mundo queda en los dos sistemas como culminación. Crowley lo llamó «el Universo»."
+    ],
+    "furtherReading": [
+      "Séfer Yetzirá, trad. inglesa de W. W. Westcott (1887): el libro de las 22 letras que la tradición ocultista unió a los triunfos <https://sacred-texts.com/jud/yetzirah.htm>",
+      "Aleister Crowley, The Book of Thoth (1944)",
+      "Michael Dummett, The Game of Tarot (Londres: Duckworth, 1980): el estudio que estableció el origen del tarot como juego de naipes",
+      "Wikipedia: Tetramorfos <https://es.wikipedia.org/wiki/Tetramorfos>",
+      "Wikipedia: Arcanos mayores <https://es.wikipedia.org/wiki/Arcanos_mayores>",
+      "Wikipedia: Alfabeto hebreo <https://es.wikipedia.org/wiki/Alfabeto_hebreo>",
+      "Wikipedia: Árbol de la vida (Cábala) <https://es.wikipedia.org/wiki/Arbol_de_la_vida_(Cabala)>"
+    ]
   }
 ]

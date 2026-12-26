@@ -2,6 +2,7 @@ package com.tarotcultural.data.repository
 
 import android.content.Context
 import com.tarotcultural.data.local.KnowledgeEntity
+import com.tarotcultural.data.local.MetaEntity
 import com.tarotcultural.data.local.SegmentEntity
 import com.tarotcultural.data.local.TarotDatabase
 import com.tarotcultural.data.parser.TranscriptSegmenter
@@ -35,13 +36,15 @@ object SeedKnowledgeLoader {
 private fun KnowledgeEntity.toDomain() = MajorArcanaKnowledge(
     cardId, canonicalName, alternativeNames, symbolicKeywords, visualMotifs,
     literaryContexts, pictorialContexts, historicalContexts, socialContexts,
-    longDescription, academicSummary, narrativeHooks, sourceSegments
+    longDescription, academicSummary, narrativeHooks, sourceSegments,
+    mythologicalContexts, esotericContexts, furtherReading, classNotes
 )
 
 private fun MajorArcanaKnowledge.toEntity() = KnowledgeEntity(
     cardId, canonicalName, alternativeNames, symbolicKeywords, visualMotifs,
     literaryContexts, pictorialContexts, historicalContexts, socialContexts,
-    longDescription, academicSummary, narrativeHooks, sourceSegments
+    longDescription, academicSummary, narrativeHooks, sourceSegments,
+    mythologicalContexts, esotericContexts, furtherReading, classNotes
 )
 
 private fun SegmentEntity.toDomain() = TranscriptSegment(
@@ -53,71 +56,16 @@ private fun TranscriptSegment.toEntity() = SegmentEntity(
 )
 
 /**
- * Repositorio de fichas: Room como fuente de verdad; en el primer arranque
- * siembra la base con `assets/seed_knowledge.json`.
+ * Fusiona segmentos del corpus en las fichas de las cartas asignadas,
+ * clasificando cada uno en la sección (literaria/pictórica/histórica/social)
+ * que le corresponde. Cada aporte queda trazado en `sourceSegments`, así que
+ * fusionar dos veces el mismo segmento no duplica nada.
  */
-class RoomCardKnowledgeRepository(
+class KnowledgeMerger(
     private val db: TarotDatabase,
-    private val seedProvider: () -> List<MajorArcanaKnowledge>
-) : CardKnowledgeRepository {
-
-    @Volatile private var seeded = false
-
-    /**
-     * Siembra las fichas de la semilla que falten en la base. No pisa las que
-     * ya existen (pueden estar enriquecidas con el corpus); así una versión
-     * nueva que trae más cartas (p. ej. los menores) las agrega sin borrar nada.
-     */
-    suspend fun seedIfEmpty() {
-        if (seeded) return
-        val seed = seedProvider()
-        val existing = db.knowledgeDao().byIds(seed.map { it.cardId }).map { it.cardId }.toSet()
-        val missing = seed.filter { it.cardId !in existing }
-        if (missing.isNotEmpty()) db.knowledgeDao().upsertAll(missing.map { it.toEntity() })
-        seeded = true
-    }
-
-    override suspend fun knowledgeFor(cardId: String): MajorArcanaKnowledge? {
-        seedIfEmpty()
-        return db.knowledgeDao().byId(cardId)?.toDomain()
-    }
-
-    override suspend fun knowledgeFor(cardIds: List<String>): List<MajorArcanaKnowledge> {
-        seedIfEmpty()
-        val byId = db.knowledgeDao().byIds(cardIds).associateBy { it.cardId }
-        // Conserva el orden pedido (el orden de detección importa en la lectura).
-        return cardIds.mapNotNull { byId[it]?.toDomain() }
-    }
-
-    override fun observeAll(): Flow<List<MajorArcanaKnowledge>> =
-        db.knowledgeDao().observeAll().map { list -> list.map { it.toDomain() } }
-}
-
-/**
- * Repositorio del corpus: segmenta la transcripción, persiste los segmentos
- * y FUSIONA su contenido en las fichas de las cartas asignadas, clasificando
- * cada segmento en la sección (literaria/pictórica/histórica/social) que le
- * corresponde. Cada aporte queda trazado en `sourceSegments`.
- */
-class RoomCorpusRepository(
-    private val db: TarotDatabase,
-    private val segmenter: TranscriptSegmenter,
-    private val knowledgeRepository: RoomCardKnowledgeRepository
-) : CorpusRepository {
-
-    override suspend fun ingestTranscript(
-        sourceName: String,
-        rawContent: String
-    ): List<TranscriptSegment> {
-        knowledgeRepository.seedIfEmpty()
-        val segments = segmenter.segment(sourceName, rawContent)
-        if (segments.isEmpty()) return emptyList()
-        db.segmentDao().upsertAll(segments.map { it.toEntity() })
-        mergeIntoKnowledge(segments)
-        return segments
-    }
-
-    private suspend fun mergeIntoKnowledge(segments: List<TranscriptSegment>) {
+    private val segmenter: TranscriptSegmenter
+) {
+    suspend fun merge(segments: List<TranscriptSegment>) {
         val byCard = mutableMapOf<String, MutableList<TranscriptSegment>>()
         for (segment in segments) {
             for (cardId in segment.assignedCards) {
@@ -151,6 +99,86 @@ class RoomCorpusRepository(
         if (updated.isNotEmpty()) db.knowledgeDao().upsertAll(updated)
     }
 
+    /** Vuelve a fusionar todo el corpus guardado (tras reponer la semilla). */
+    suspend fun remergeAll() = merge(db.segmentDao().all().map { it.toDomain() })
+}
+
+/**
+ * Repositorio de fichas: Room como fuente de verdad, sembrada desde assets.
+ */
+class RoomCardKnowledgeRepository(
+    private val db: TarotDatabase,
+    private val merger: KnowledgeMerger? = null,
+    private val seedProvider: () -> List<MajorArcanaKnowledge>
+) : CardKnowledgeRepository {
+
+    @Volatile private var seeded = false
+
+    /**
+     * Mantiene las fichas al día con la semilla de la versión instalada.
+     *
+     * La base guarda una huella de la semilla. Si coincide, solo agrega las
+     * fichas que falten. Si cambió (una versión nueva trae fichas más ricas),
+     * repone la semilla entera y vuelve a fusionar el corpus importado, de modo
+     * que el usuario recibe el contenido nuevo sin perder lo que importó.
+     */
+    suspend fun seedIfEmpty() {
+        if (seeded) return
+        val seed = seedProvider()
+        val fingerprint = seedFingerprint(seed)
+        if (db.metaDao().get(SEED_KEY) == fingerprint) {
+            val existing = db.knowledgeDao().byIds(seed.map { it.cardId }).map { it.cardId }.toSet()
+            val missing = seed.filter { it.cardId !in existing }
+            if (missing.isNotEmpty()) db.knowledgeDao().upsertAll(missing.map { it.toEntity() })
+        } else {
+            db.knowledgeDao().upsertAll(seed.map { it.toEntity() })
+            merger?.remergeAll()
+            db.metaDao().put(MetaEntity(SEED_KEY, fingerprint))
+        }
+        seeded = true
+    }
+
+    override suspend fun knowledgeFor(cardId: String): MajorArcanaKnowledge? {
+        seedIfEmpty()
+        return db.knowledgeDao().byId(cardId)?.toDomain()
+    }
+
+    override suspend fun knowledgeFor(cardIds: List<String>): List<MajorArcanaKnowledge> {
+        seedIfEmpty()
+        val byId = db.knowledgeDao().byIds(cardIds).associateBy { it.cardId }
+        // Conserva el orden pedido (el orden de detección importa en la lectura).
+        return cardIds.mapNotNull { byId[it]?.toDomain() }
+    }
+
+    override fun observeAll(): Flow<List<MajorArcanaKnowledge>> =
+        db.knowledgeDao().observeAll().map { list -> list.map { it.toDomain() } }
+}
+
+/**
+ * Repositorio del corpus: segmenta la transcripción, persiste los segmentos
+ * y FUSIONA su contenido en las fichas de las cartas asignadas, clasificando
+ * cada segmento en la sección (literaria/pictórica/histórica/social) que le
+ * corresponde. Cada aporte queda trazado en `sourceSegments`.
+ */
+class RoomCorpusRepository(
+    private val db: TarotDatabase,
+    private val segmenter: TranscriptSegmenter,
+    private val knowledgeRepository: RoomCardKnowledgeRepository,
+    private val merger: KnowledgeMerger
+) : CorpusRepository {
+
+    override suspend fun ingestTranscript(
+        sourceName: String,
+        rawContent: String
+    ): List<TranscriptSegment> {
+        knowledgeRepository.seedIfEmpty()
+        val segments = segmenter.segment(sourceName, rawContent)
+        if (segments.isEmpty()) return emptyList()
+        db.segmentDao().upsertAll(segments.map { it.toEntity() })
+        merger.merge(segments)
+        return segments
+    }
+
     override suspend fun segmentsFor(cardId: String): List<TranscriptSegment> =
         db.segmentDao().all()
             .map { it.toDomain() }
@@ -166,3 +194,13 @@ class RoomCorpusRepository(
             )
         }
 }
+
+private const val SEED_KEY = "seed_fingerprint"
+
+/**
+ * Huella estable de la semilla: cambia si cambia cualquier campo de cualquier
+ * ficha. (El hashCode de String y de las listas está definido por contrato,
+ * igual en todos los dispositivos.)
+ */
+internal fun seedFingerprint(seed: List<MajorArcanaKnowledge>): String =
+    "${seed.size}:${seed.hashCode()}"

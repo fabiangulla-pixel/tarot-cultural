@@ -34,6 +34,7 @@ import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.draw.rotate
+import androidx.compose.ui.platform.LocalUriHandler
 import androidx.compose.ui.text.font.FontStyle
 import androidx.compose.ui.text.style.TextAlign
 import androidx.compose.ui.unit.dp
@@ -126,8 +127,20 @@ fun CardDetailScreen(
             Section("Tradición pictórica", knowledge.pictorialContexts)
             Section("Ecos literarios y filosóficos", knowledge.literaryContexts)
             Section("Contexto social", knowledge.socialContexts)
+            if (knowledge.mythologicalContexts.isNotEmpty()) {
+                Section("Mitología", knowledge.mythologicalContexts)
+            }
+            if (knowledge.esotericContexts.isNotEmpty()) {
+                Section("Tradición esotérica", knowledge.esotericContexts)
+            }
+            if (knowledge.classNotes.isNotEmpty()) {
+                Section("Según la academia", knowledge.classNotes)
+            }
             if (knowledge.academicSummary.isNotBlank()) {
                 Section("En síntesis", listOf(knowledge.academicSummary), bullets = false)
+            }
+            if (knowledge.furtherReading.isNotEmpty()) {
+                ReadingSection(knowledge.furtherReading)
             }
             // sourceSegments no se muestra: es trazabilidad interna del equipo
             // editorial (de qué fragmento salió cada idea), no contenido para el usuario.
@@ -196,3 +209,64 @@ private fun Section(
     }
 }
 
+
+/** «cita <https://…>» → (cita, url); sin enlace → (cita, null). */
+internal fun splitReference(reference: String): Pair<String, String?> {
+    val match = Regex("""^(.*?)\s*<(https://[^>\s]+)>$""").find(reference.trim())
+        ?: return reference.trim() to null
+    return match.groupValues[1] to match.groupValues[2]
+}
+
+/** Dominio legible para la etiqueta del enlace («es.wikipedia.org»). */
+internal fun hostOf(url: String): String =
+    url.substringAfter("://").substringBefore("/").removePrefix("www.")
+
+@Composable
+private fun ReadingSection(references: List<String>) {
+    var expanded by remember { mutableStateOf(false) }
+    val arrow by animateFloatAsState(if (expanded) 180f else 0f, label = "flecha")
+    val uriHandler = LocalUriHandler.current
+    Column(modifier = Modifier.fillMaxWidth()) {
+        Box(Modifier.fillMaxWidth().height(1.dp).background(Arcan.Line))
+        Row(
+            modifier = Modifier.fillMaxWidth().clickable { expanded = !expanded }
+                .padding(vertical = 16.dp),
+            verticalAlignment = Alignment.CenterVertically
+        ) {
+            Text(
+                "Para saber más",
+                style = MaterialTheme.typography.titleLarge,
+                modifier = Modifier.weight(1f)
+            )
+            Icon(
+                Icons.Outlined.ExpandMore,
+                contentDescription = if (expanded) "Plegar" else "Desplegar",
+                tint = Arcan.Gold,
+                modifier = Modifier.rotate(arrow)
+            )
+        }
+        AnimatedVisibility(visible = expanded) {
+            Column(modifier = Modifier.padding(bottom = 18.dp)) {
+                references.forEach { reference ->
+                    val (citation, url) = splitReference(reference)
+                    val rowModifier = if (url != null) {
+                        Modifier.clickable { runCatching { uriHandler.openUri(url) } }
+                    } else {
+                        Modifier
+                    }
+                    Column(modifier = rowModifier.fillMaxWidth().padding(bottom = 14.dp)) {
+                        Text(citation, style = MaterialTheme.typography.bodyMedium)
+                        if (url != null) {
+                            Spacer(Modifier.height(2.dp))
+                            Text(
+                                "${hostOf(url)}  ↗",
+                                style = MaterialTheme.typography.labelLarge,
+                                color = Arcan.Gold
+                            )
+                        }
+                    }
+                }
+            }
+        }
+    }
+}
