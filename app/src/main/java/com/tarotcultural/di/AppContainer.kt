@@ -16,6 +16,7 @@ import com.tarotcultural.domain.usecase.IngestTranscriptUseCase
 import com.tarotcultural.domain.usecase.RecognizeCardsUseCase
 import com.tarotcultural.data.iconography.IconographyLoader
 import com.tarotcultural.data.jung.JungLoader
+import com.tarotcultural.data.literatura.LiteraturaLoader
 
 /**
  * Inyección de dependencias manual (el proyecto es pequeño; Hilt sería
@@ -49,4 +50,7 @@ class AppContainer(context: Context) {
 
     /** Lectura junguiana y posjunguiana: un JSON pequeño con texto propio. */
     val jung by lazy { JungLoader.load(appContext) }
+
+    /** Las cartas en la literatura, la filosofía y la cultura popular: escena y papel. */
+    val literatura by lazy { LiteraturaLoader.load(appContext) }
 }

@@ -1,0 +1,666 @@
+{
+ "schemaVersion": 1,
+ "works": {
+  "boecio_consolacion": {
+   "title": "La consolación de la filosofía",
+   "author": "Boecio",
+   "year": "c. 524",
+   "kind": "Diálogo en prosa y verso",
+   "scope": "filosofia",
+   "source": "Boecio, De consolatione philosophiae, libro II",
+   "scene": "Preso en Pavía y condenado a muerte por el rey Teodorico, el senador Boecio se lamenta de su desgracia. Se le aparece la Filosofía, una mujer majestuosa, que lo cura con argumentos. En el libro II hace hablar a la propia Fortuna, que se defiende: su naturaleza es hacer girar una rueda, subir lo que está abajo y bajar lo que está arriba; quien aceptó subir no tiene derecho a quejarse cuando baja."
+  },
+  "dante_infierno": {
+   "title": "Divina Comedia, Infierno, canto VII",
+   "author": "Dante Alighieri",
+   "year": "c. 1308-1321",
+   "kind": "Poema",
+   "scope": "literatura",
+   "source": "Dante, Inferno VII, vv. 61-96",
+   "scene": "En el cuarto círculo, avaros y pródigos empujan grandes pesos y chocan entre sí, condenados por su relación con la riqueza. Dante pregunta a Virgilio quién es esa Fortuna que tiene los bienes del mundo «entre sus garras». Virgilio responde que es una inteligencia celeste, puesta por Dios para mudar las riquezas de un pueblo a otro según un juicio que los hombres no alcanzan a ver; la maldicen quienes deberían alabarla, pero ella, feliz, no los oye y sigue girando su esfera."
+  },
+  "petrarca_triunfos": {
+   "title": "Triunfos (Triumphi)",
+   "author": "Francesco Petrarca",
+   "year": "1351-1374",
+   "kind": "Poema alegórico",
+   "scope": "literatura",
+   "source": "Petrarca, Triumphi; sobre el vínculo con los naipes, M. Dummett, The Game of Tarot (1980)",
+   "scene": "En un sueño, el poeta asiste a un desfile de carros triunfales, como los de la Roma antigua. Primero triunfa el Amor, que arrastra a los hombres cautivos; luego la Castidad (Laura) vence al Amor; la Muerte vence a la Castidad y se lleva a Laura; la Fama vence a la Muerte; el Tiempo vence a la Fama, y al final la Eternidad vence al Tiempo. Cada figura derrota a la anterior."
+  },
+  "eliot_tierra_baldia": {
+   "title": "La tierra baldía (The Waste Land)",
+   "author": "T. S. Eliot",
+   "year": "1922",
+   "kind": "Poema",
+   "scope": "literatura",
+   "source": "Eliot, The Waste Land, vv. 43-59, y sus notas al v. 46 (Project Gutenberg)",
+   "scene": "En la primera parte, «El entierro de los muertos», aparece Madame Sosostris, «famosa clarividente», resfriada, que echa un «perverso mazo de cartas». Saca al marinero fenicio ahogado, a Belladonna («la Dama de las Rocas»), al hombre de los tres bastones, la Rueda, el mercader tuerto y una carta en blanco que él lleva a la espalda y ella no puede ver. No encuentra al Colgado, y advierte: «Teme la muerte por agua». En sus notas, Eliot confiesa que no conoce bien la composición del mazo y que se ha apartado de él a su conveniencia."
+  },
+  "calvino_astolfo": {
+   "title": "El castillo de los destinos cruzados: «Historia de Astolfo en la Luna»",
+   "author": "Italo Calvino",
+   "year": "1969 (con La taberna de los destinos cruzados, 1973)",
+   "kind": "Novela",
+   "scope": "literatura",
+   "source": "Calvino, Il castello dei destini incrociati; lectura carta por carta del proyecto MACODI, Universidad de Bolonia",
+   "scene": "Unos viajeros que atravesaron un bosque llegan a un castillo y descubren que han perdido el habla. Para contar sus historias usan un mazo de tarot Visconti: cada uno pone cartas en la mesa y el narrador las interpreta, hasta que las historias se cruzan en un cuadrado de naipes. En esta historia, tomada del Orlando furioso de Ariosto, el caballero Astolfo debe recuperar el juicio de Orlando, enloquecido de amor, para que Carlomagno pueda liberar París del asedio. Un sabio lo manda a la Luna en el hipogrifo: allí se guardan, en redomas, todo lo que se pierde en la Tierra y las historias no vividas; pero la Luna resulta ser un desierto."
+  },
+  "calvino_novia": {
+   "title": "El castillo de los destinos cruzados: «Historia de la novia condenada»",
+   "author": "Italo Calvino",
+   "year": "1969",
+   "kind": "Novela",
+   "scope": "literatura",
+   "source": "Calvino, Il castello dei destini incrociati; lectura carta por carta del proyecto MACODI, Universidad de Bolonia",
+   "scene": "Un soldado perdido en el bosque sigue una luz y encuentra a una joven con una vela. Ella le pide prestadas su armadura y sus armas para defenderse de un hombre al que está prometida, y le ofrece a cambio riquezas o su amor. Él elige el amor; ella resulta ser un cadáver, y el Diablo aparece para llevársela bajo tierra."
+  },
+  "calvino_ladron": {
+   "title": "El castillo de los destinos cruzados: «Historia de un ladrón de sepulcros»",
+   "author": "Italo Calvino",
+   "year": "1969",
+   "kind": "Novela",
+   "scope": "literatura",
+   "source": "Calvino, Il castello dei destini incrociati; lectura carta por carta del proyecto MACODI, Universidad de Bolonia",
+   "scene": "Un joven ladrón abre la tumba de un papa, trepa a un árbol para ver el cementerio y llega a una ciudad suspendida en el cielo, donde le ofrecen elegir entre riqueza, fuerza o sabiduría. Elige la riqueza, y un arcángel lo arroja de vuelta al bosque."
+  },
+  "williams_greater_trumps": {
+   "title": "The Greater Trumps",
+   "author": "Charles Williams",
+   "year": "1932",
+   "kind": "Novela",
+   "scope": "literatura",
+   "source": "Williams, The Greater Trumps, caps. I, V-VIII (Project Gutenberg Australia)",
+   "scene": "Lothair Coningsby hereda una colección de naipes destinada al Museo Británico. Henry Lee, novio de su hija Nancy y nieto de Aaron Lee, de familia gitana, descubre que entre ellos está el tarot original, emparejado con unas figuras doradas que, en una habitación oculta tras cortinas, bailan sin cesar: «la danza eterna», la medida de todo lo que se mueve. Para quedarse con el mazo, los Lee planean levantar los vientos el día de Navidad; una ventisca cae sobre la casa, y Nancy, arrojada contra un muro, ve unas enormes «manos» que barren la nieve. Sybil, la tía de Nancy, sale a la tormenta a buscar a su hermano, segura de que puede «adorar el misterio del amor»."
+  },
+  "meyrink_golem": {
+   "title": "El Golem (Der Golem)",
+   "author": "Gustav Meyrink",
+   "year": "1915",
+   "kind": "Novela",
+   "scope": "literatura",
+   "source": "Meyrink, Der Golem, cap. «Spuk» (Projekt Gutenberg); J. Schatz, «Der Pagat als Trickster…», Brünner Beiträge zur Germanistik und Nordistik (2025)",
+   "scene": "En el gueto de Praga, el grabador Athanasius Pernath baja por una trampilla con forma de estrella a una habitación helada y sin puertas. Allí encuentra un tarot de 78 cartas, frío «como el hielo», y entre ellas el Pagad: un hombre de barba gris y puntiaguda con un brazo alzado, que representa la letra hebrea Álef. Pernath reconoce en él su propia cara. La carta crece hasta volverse su doble; los dos se sientan frente a frente a la luz de la luna hasta el amanecer, cuando el doble vuelve a encogerse en la carta. Pernath se la guarda en el bolsillo; al salir, la gente lo confunde con el Golem. En el borrador impreso, el capítulo se titulaba «Der Pagat»."
+  },
+  "breton_arcano17": {
+   "title": "Arcano 17 (Arcane 17)",
+   "author": "André Breton",
+   "year": "1944 (publicado en 1945)",
+   "kind": "Ensayo poético",
+   "scope": "literatura",
+   "source": "Breton, Arcane 17; estudios de la revista Mélusine (H. Béhar)",
+   "scene": "Entre agosto y octubre de 1944, Breton viaja con Élisa Claro a la península de Gaspésie, en Quebec, frente al peñón de Percé, mientras la guerra termina en Europa. Élisa acaba de perder a su hija. El libro mezcla diario de viaje, ensayo político y poema en prosa: medita sobre el amor, la libertad y la rebelión, y busca una imagen de esperanza para un mundo destruido."
+  },
+  "king_pistolero": {
+   "title": "La Torre Oscura I: El pistolero",
+   "author": "Stephen King",
+   "year": "1982",
+   "kind": "Novela",
+   "scope": "literatura",
+   "source": "King, The Gunslinger, cap. «The Gunslinger and the Dark Man»; E. Auger, «Tarot and T. S. Eliot in Stephen King's Dark Tower novels», Mythlore",
+   "scene": "Al final del libro, Roland, el último pistolero, alcanza por fin al hombre de negro al que persigue a través del desierto. Pasan la noche frente a una hoguera, y el hombre de negro le echa unas cartas: unas del tarot tradicional y otras inventadas por él, el Marinero, el Prisionero, la Dama de las Sombras. Roland pregunta qué significan y no obtiene respuesta. La tirada anuncia a los compañeros que Roland «atraerá» a su mundo en el libro siguiente."
+  },
+  "jojo_stardust": {
+   "title": "JoJo's Bizarre Adventure: Stardust Crusaders",
+   "author": "Hirohiko Araki",
+   "year": "1989-1992 (manga); 2014-2015 (anime)",
+   "kind": "Manga y anime",
+   "scope": "popular",
+   "source": "Araki, JoJo no Kimyō na Bōken, parte 3",
+   "scene": "Jotaro Kujo, su abuelo Joseph y sus compañeros viajan de Japón a Egipto para derrotar al vampiro DIO. Cada personaje tiene un «Stand», la manifestación visible de su espíritu con poderes propios. Avdol, adivino egipcio, bautiza el de Jotaro sacando una carta al azar: la Estrella, y de ahí Star Platinum. Los asesinos que DIO envía contra ellos llevan Stands con nombre de arcanos mayores, y cada uno se presenta con su carta, dibujada por Araki: la tirada completa de las 22 mayores recorre todo el viaje."
+  },
+  "persona_atlus": {
+   "title": "Persona (saga de videojuegos)",
+   "author": "Atlus",
+   "year": "1996 en adelante (Persona 3, 2006; Persona 4, 2008; Persona 5, 2016)",
+   "kind": "Videojuego",
+   "scope": "popular",
+   "source": "Atlus, Shin Megami Tensei: Persona",
+   "scene": "Los personajes invocan «personas», encarnaciones de su psique tomadas de mitologías de todo el mundo, una idea que la saga toma explícitamente de Jung. Desde Persona 3, el jugador forja vínculos con otros personajes (Social Links, luego Confidentes), y cada vínculo corresponde a un arcano mayor; profundizarlo permite crear personas más poderosas de ese arcano."
+  },
+  "bond_vive_y_deja_morir": {
+   "title": "Vive y deja morir (Live and Let Die)",
+   "author": "Guy Hamilton (dir.), con Roger Moore",
+   "year": "1973",
+   "kind": "Película",
+   "scope": "popular",
+   "source": "Live and Let Die (EON Productions, 1973); el mazo es el Tarot of the Witches de Fergus Hall",
+   "scene": "Solitaire, vidente al servicio del villano Kananga, conserva su don de leer el tarot mientras siga siendo virgen. James Bond le pide que saque una carta de un mazo que él mismo preparó: todas las cartas son los Enamorados. Ella cree que el destino habla, se entrega a Bond y pierde su don."
+  },
+  "varda_cleo": {
+   "title": "Cleo de 5 a 7 (Cléo de 5 à 7)",
+   "author": "Agnès Varda",
+   "year": "1962",
+   "kind": "Película",
+   "scope": "popular",
+   "source": "Varda, Cléo de 5 à 7 (1962), secuencia inicial",
+   "scene": "La película abre en color, vista desde arriba: una cartomántica echa el tarot a Cleo, una cantante que espera el resultado de una biopsia. Después la película pasa al blanco y negro y sigue, casi en tiempo real, su tarde por París hasta conocer el diagnóstico."
+  },
+  "saint_phalle_jardin": {
+   "title": "El Jardín del Tarot (Il Giardino dei Tarocchi)",
+   "author": "Niki de Saint Phalle",
+   "year": "1979-1998",
+   "kind": "Parque de esculturas",
+   "scope": "popular",
+   "source": "Fondazione Il Giardino dei Tarocchi, Capalbio (Toscana)",
+   "scene": "En una colina de Capalbio, en la Toscana, la artista franco-estadounidense levantó durante casi veinte años esculturas monumentales de los 22 arcanos mayores, cubiertas de espejos, cerámica y vidrio de colores, inspirada en el Parque Güell de Gaudí. El jardín se abrió al público en 1998."
+  },
+  "led_zeppelin_iv": {
+   "title": "Led Zeppelin IV",
+   "author": "Led Zeppelin (pintura interior de Barrington Colby)",
+   "year": "1971",
+   "kind": "Álbum de rock",
+   "scope": "popular",
+   "source": "Led Zeppelin IV, carpeta desplegable; The Song Remains the Same (1976)",
+   "scene": "La carpeta desplegable del disco lleva por dentro una pintura de Barrington Colby: un anciano con un farol que mira desde lo alto de un risco a un joven que sube. En la película de conciertos The Song Remains the Same (1976), Jimmy Page interpreta su propia escena de fantasía: escala de noche una montaña hasta encontrar al ermitaño, que resulta tener su cara, primero envejecida y luego cada vez más joven."
+  },
+  "balatro": {
+   "title": "Balatro",
+   "author": "LocalThunk",
+   "year": "2024",
+   "kind": "Videojuego",
+   "scope": "popular",
+   "source": "Balatro (Playstack, 2024)",
+   "scene": "Un juego de cartas inspirado en el póquer, en el que el jugador modifica su baraja con comodines y cartas especiales. Las cartas de tarot son objetos de un solo uso que transforman la baraja, y cada una toma su efecto del sentido tradicional del arcano."
+  },
+  "corazon_atravesado": {
+   "title": "El corazón atravesado",
+   "author": "Pamela Colman Smith y la tradición popular",
+   "year": "c. 1490 / 1909",
+   "kind": "Motivo iconográfico",
+   "scope": "popular",
+   "source": "Tarot Sola-Busca (c. 1490), cuyas fotografías llegaron al Museo Británico en 1907; S. R. Kaplan, The Encyclopedia of Tarot",
+   "scene": "El Tres de Espadas de Rider-Waite, un corazón rojo atravesado por tres espadas bajo la lluvia, es una de las imágenes del tarot más reproducidas fuera del tarot. Su composición viene del Tres de Espadas del mazo Sola-Busca, de finales del siglo XV, que Pamela Colman Smith pudo conocer por las fotografías que entraron al Museo Británico poco antes de que dibujara el mazo."
+  }
+ },
+ "cards": {
+  "the_fool": [
+   {
+    "work": "calvino_astolfo",
+    "role": "Orlando, el loco por amor: el héroe más fuerte convertido en el que vaga sin juicio."
+   },
+   {
+    "work": "williams_greater_trumps",
+    "role": "Es el centro del libro. Henry dice que nadie puede calcular al Loco y que de todas las figuras hay tradiciones, menos de él: es la única que nadie de la familia ha visto moverse. En una visión, Nancy lo ve inmóvil en el centro de la danza. Según Nancy y Henry, solo Sybil lo ha visto completar los compases: el Loco es el que está en todas partes a la vez."
+   },
+   {
+    "work": "jojo_stardust",
+    "role": "The Fool, el Stand de Iggy, un perro callejero que se une al grupo a regañadientes."
+   },
+   {
+    "work": "persona_atlus",
+    "role": "El protagonista lleva el arcano del Loco: el número cero, el que no tiene una sola identidad y por eso puede albergar personas de todos los arcanos."
+   }
+  ],
+  "the_magician": [
+   {
+    "work": "calvino_astolfo",
+    "role": "El poeta, es decir, el propio Ariosto."
+   },
+   {
+    "work": "williams_greater_trumps",
+    "role": "El Juglar abre la danza. En la visión de Nancy corre al encuentro del Loco inmóvil y ambos se abrazan."
+   },
+   {
+    "work": "meyrink_golem",
+    "role": "Pagad o Pagat era el nombre del Mago en el tarot de juego centroeuropeo. Meyrink lo convierte en el doble del protagonista, una figura de umbral que, según la crítica, anuncia el final de su camino de iniciación: el Mago como espejo de uno mismo."
+   },
+   {
+    "work": "jojo_stardust",
+    "role": "Magician's Red, el Stand de fuego de Avdol, el adivino que nombra a los demás Stands con el tarot."
+   }
+  ],
+  "the_high_priestess": [
+   {
+    "work": "jojo_stardust",
+    "role": "High Priestess, el Stand de Midler, que puede tomar la forma de cualquier objeto mineral."
+   }
+  ],
+  "the_empress": [
+   {
+    "work": "jojo_stardust",
+    "role": "Empress, el Stand de Nena, que crece como un tumor parásito en el cuerpo de su víctima."
+   },
+   {
+    "work": "saint_phalle_jardin",
+    "role": "La Emperatriz es una enorme esfinge habitable: Niki de Saint Phalle vivió años dentro de ella mientras construía el jardín, con la cocina en un pecho y el dormitorio en el otro."
+   }
+  ],
+  "the_emperor": [
+   {
+    "work": "calvino_astolfo",
+    "role": "Carlomagno."
+   },
+   {
+    "work": "jojo_stardust",
+    "role": "Emperor, el Stand de Hol Horse: una pistola cuyas balas obedecen a su dueño."
+   }
+  ],
+  "the_hierophant": [
+   {
+    "work": "calvino_novia",
+    "role": "Un papa, guardián de la puerta del cielo."
+   },
+   {
+    "work": "calvino_ladron",
+    "role": "La tumba del papa."
+   },
+   {
+    "work": "jojo_stardust",
+    "role": "Hierophant Green, el Stand de Kakyoin."
+   }
+  ],
+  "the_lovers": [
+   {
+    "work": "petrarca_triunfos",
+    "role": "El primer triunfo es el de Cupido sobre su carro. El Amor de los primeros triunfos de cartas, con Cupido alado sobre la pareja, pertenece al mismo repertorio cortesano."
+   },
+   {
+    "work": "calvino_astolfo",
+    "role": "Eros, el dios pagano del amor, causa de la locura."
+   },
+   {
+    "work": "williams_greater_trumps",
+    "role": "Nancy y Henry miran la carta de los enamorados, que bailan uno al lado del otro por un largo camino: el espejo de su propio noviazgo."
+   },
+   {
+    "work": "jojo_stardust",
+    "role": "Lovers, el Stand diminuto de Steely Dan, que se mete en el cerebro de Joseph."
+   },
+   {
+    "work": "bond_vive_y_deja_morir",
+    "role": "La carta convertida en truco: el espía falsea el azar para fabricar un destino. La película popularizó el mazo de Fergus Hall, que se vendió después como «el tarot de James Bond»."
+   }
+  ],
+  "the_chariot": [
+   {
+    "work": "petrarca_triunfos",
+    "role": "El carro triunfal es la forma misma del poema. El Carro de los tarots muestra a un vencedor sobre su carro; la idea de una serie de figuras que se vencen unas a otras es la lógica de los triunfos como juego de naipes. Los historiadores discuten si las cartas derivan del poema: el parentesco seguro es de nombre y de forma, no de ilustración."
+   },
+   {
+    "work": "calvino_astolfo",
+    "role": "El vuelo en el hipogrifo."
+   },
+   {
+    "work": "jojo_stardust",
+    "role": "Silver Chariot, el Stand espadachín de Polnareff."
+   }
+  ],
+  "justice": [
+   {
+    "work": "jojo_stardust",
+    "role": "Justice, el Stand de niebla de Enya, la anciana que despertó los poderes de DIO."
+   }
+  ],
+  "the_hermit": [
+   {
+    "work": "calvino_astolfo",
+    "role": "El vidente del reloj de arena que aconseja a Astolfo."
+   },
+   {
+    "work": "jojo_stardust",
+    "role": "Hermit Purple, el Stand de Joseph Joestar: enredaderas que sirven para ver a distancia, como el farol del ermitaño."
+   },
+   {
+    "work": "led_zeppelin_iv",
+    "role": "La pintura toma directamente el Ermitaño de Rider-Waite: la figura encapuchada con el farol en alto sobre una cumbre. Para Page, guitarrista y coleccionista de obras de Aleister Crowley, la carta era la imagen de quien busca la verdad y alumbra el camino a los que vienen detrás."
+   },
+   {
+    "work": "balatro",
+    "role": "El Ermitaño duplica el dinero acumulado: el que se retira y guarda."
+   }
+  ],
+  "wheel_of_fortune": [
+   {
+    "work": "boecio_consolacion",
+    "role": "Es la fuente principal de la imagen. La rueda que gira por su propia ley, con quien sube, quien reina, quien cae y quien yace, pasó a los manuscritos medievales y de ahí a los triunfos: en la Rueda del mazo Visconti-Sforza las cuatro figuras llevan las leyendas «Regnabo, regno, regnavi, sum sine regno» (reinaré, reino, reiné, estoy sin reino)."
+   },
+   {
+    "work": "dante_infierno",
+    "role": "Dante corrige a Boecio por el lado cristiano: la Fortuna ya no es capricho, sino ministra de la providencia. La carta conserva las dos lecturas a la vez, azar ciego o destino ordenado, y por eso los comentaristas posteriores pudieron leerla en ambos sentidos."
+   },
+   {
+    "work": "eliot_tierra_baldia",
+    "role": "La Rueda aparece en la tirada sin comentario, entre los personajes del poema; el ciclo de muerte y regreso que la rueda representa es la estructura de toda la obra."
+   },
+   {
+    "work": "williams_greater_trumps",
+    "role": "Al disponer las cartas sobre el borde dorado de la mesa, Henry esconde el Loco debajo de la Rueda de la Fortuna."
+   },
+   {
+    "work": "jojo_stardust",
+    "role": "Wheel of Fortune, el Stand-automóvil de ZZ, que persigue al grupo por la carretera."
+   },
+   {
+    "work": "balatro",
+    "role": "La Rueda da una probabilidad de mejorar un comodín: puro azar."
+   }
+  ],
+  "strength": [
+   {
+    "work": "jojo_stardust",
+    "role": "Strength, el Stand de un orangután que convierte un barco entero en su cuerpo."
+   }
+  ],
+  "the_hanged_man": [
+   {
+    "work": "eliot_tierra_baldia",
+    "role": "Es la carta ausente: Sosostris no la encuentra. Eliot explica que el Colgado le sirve por dos razones: lo asocia con el «dios colgado» de Frazer (La rama dorada), el dios que muere para que la tierra reviva, y con la figura encapuchada que aparece en la quinta parte del poema. La ausencia del sacrificio es el problema del poema: una tierra estéril que no renace."
+   },
+   {
+    "work": "king_pistolero",
+    "role": "Es Roland: el hombre de negro la lee como señal de fortaleza, no de castigo."
+   },
+   {
+    "work": "jojo_stardust",
+    "role": "Hanged Man, el Stand de J. Geil, que solo existe dentro de los reflejos."
+   },
+   {
+    "work": "balatro",
+    "role": "El Colgado destruye cartas de la baraja: el sacrificio que deja más liviano."
+   }
+  ],
+  "death": [
+   {
+    "work": "petrarca_triunfos",
+    "role": "El Triunfo de la Muerte, con la Muerte que arrebata a Laura, dio una de las imágenes más pintadas del Renacimiento: el carro de la Muerte que pasa sobre papas, reyes y amantes. La carta XIII hereda esa igualdad ante la muerte."
+   },
+   {
+    "work": "calvino_novia",
+    "role": "La doncella revelada: una calavera y un cadáver."
+   },
+   {
+    "work": "calvino_ladron",
+    "role": "El cementerio."
+   },
+   {
+    "work": "king_pistolero",
+    "role": "Sale la Muerte, «pero no para ti», le dice a Roland: la profecía se cumple de un modo inesperado más adelante en la saga."
+   },
+   {
+    "work": "jojo_stardust",
+    "role": "Death Thirteen, el Stand de un bebé que ataca en los sueños."
+   },
+   {
+    "work": "varda_cleo",
+    "role": "Sale la Muerte. La cartomántica dice que no significa necesariamente morir, sino una transformación, pero Cleo sale aterrada. El resto del filme es justamente esa transformación: de la mujer que se mira en los espejos a la que mira a los demás."
+   },
+   {
+    "work": "balatro",
+    "role": "La Muerte convierte una carta en otra: transformación, no fin."
+   }
+  ],
+  "temperance": [
+   {
+    "work": "jojo_stardust",
+    "role": "Yellow Temperance, el Stand de Rubber Soul, una masa que copia formas."
+   }
+  ],
+  "the_devil": [
+   {
+    "work": "calvino_novia",
+    "role": "«Belcebú en persona»."
+   },
+   {
+    "work": "jojo_stardust",
+    "role": "Ebony Devil, el Stand de Devo, que anima un muñeco por el rencor de su dueño."
+   }
+  ],
+  "the_tower": [
+   {
+    "work": "calvino_astolfo",
+    "role": "Los cuerpos que caen de las murallas."
+   },
+   {
+    "work": "calvino_ladron",
+    "role": "Los tejados que tocan el cielo."
+   },
+   {
+    "work": "king_pistolero",
+    "role": "El hombre de negro pone la Torre en el centro de la tirada, encima del Colgado: es la Torre Oscura que da nombre a la saga, el centro de todo. King toma de Eliot el tono de la escena: el Marinero ahogado viene de Madame Sosostris."
+   },
+   {
+    "work": "jojo_stardust",
+    "role": "Tower of Gray, el Stand-insecto de Gray Fly, que ataca en un avión."
+   }
+  ],
+  "the_star": [
+   {
+    "work": "calvino_novia",
+    "role": "La doncella de la vela."
+   },
+   {
+    "work": "breton_arcano17",
+    "role": "El título es el número de la Estrella en el tarot. Breton une la carta, símbolo de esperanza, a la figura medieval del hada Melusina, mujer y serpiente, para pensar la renovación del mundo desde lo femenino. La Estrella deja de ser un augurio y se vuelve una figura de pensamiento."
+   },
+   {
+    "work": "jojo_stardust",
+    "role": "Star Platinum, el Stand de Jotaro, protagonista: la carta que Avdol saca al azar para nombrarlo."
+   }
+  ],
+  "the_moon": [
+   {
+    "work": "calvino_astolfo",
+    "role": "La Luna, destino del viaje: el lugar donde termina lo que se pierde."
+   },
+   {
+    "work": "jojo_stardust",
+    "role": "Dark Blue Moon, el Stand acuático de un impostor que se hace pasar por capitán de barco."
+   }
+  ],
+  "the_sun": [
+   {
+    "work": "jojo_stardust",
+    "role": "The Sun, un Stand que es un pequeño sol artificial sobre el desierto."
+   }
+  ],
+  "judgement": [
+   {
+    "work": "calvino_astolfo",
+    "role": "La orden de subir al cielo."
+   },
+   {
+    "work": "calvino_ladron",
+    "role": "El Juicio Final."
+   },
+   {
+    "work": "jojo_stardust",
+    "role": "Judgement, el Stand de Cameo, que concede deseos falsos con figuras de barro."
+   }
+  ],
+  "the_world": [
+   {
+    "work": "calvino_astolfo",
+    "role": "París sitiada."
+   },
+   {
+    "work": "calvino_ladron",
+    "role": "La ciudad del Todo y las Partes."
+   },
+   {
+    "work": "jojo_stardust",
+    "role": "The World, el Stand de DIO, el enemigo final: capaz de detener el tiempo. El último arcano para el último combate."
+   }
+  ],
+  "ace_of_wands": [
+   {
+    "work": "calvino_ladron",
+    "role": "El tronco del árbol."
+   }
+  ],
+  "two_of_wands": [
+   {
+    "work": "calvino_novia",
+    "role": "La encrucijada."
+   },
+   {
+    "work": "calvino_ladron",
+    "role": "La palanca para levantar la lápida."
+   }
+  ],
+  "three_of_wands": [
+   {
+    "work": "eliot_tierra_baldia",
+    "role": "«El hombre de los tres bastones», que Eliot llama «miembro auténtico del mazo», lo asocia «de manera bastante arbitraria» con el Rey Pescador, el rey herido de la leyenda del Grial cuya tierra se seca con él."
+   }
+  ],
+  "five_of_wands": [
+   {
+    "work": "calvino_novia",
+    "role": "El camino a través del bosque."
+   }
+  ],
+  "six_of_wands": [
+   {
+    "work": "calvino_novia",
+    "role": "El claro del bosque."
+   }
+  ],
+  "nine_of_wands": [
+   {
+    "work": "calvino_ladron",
+    "role": "La caída entre las ramas rotas."
+   }
+  ],
+  "knight_of_wands": [
+   {
+    "work": "calvino_astolfo",
+    "role": "Es Astolfo, el narrador de la historia."
+   }
+  ],
+  "eight_of_cups": [
+   {
+    "work": "calvino_ladron",
+    "role": "La sabiduría."
+   }
+  ],
+  "nine_of_cups": [
+   {
+    "work": "calvino_astolfo",
+    "role": "El banquete en la corte."
+   }
+  ],
+  "ten_of_cups": [
+   {
+    "work": "calvino_astolfo",
+    "role": "El depósito de redomas donde se guarda lo perdido."
+   },
+   {
+    "work": "calvino_ladron",
+    "role": "El cementerio visto desde arriba."
+   }
+  ],
+  "ace_of_swords": [
+   {
+    "work": "calvino_astolfo",
+    "role": "Durindana, la espada de Orlando, que quedó colgada cuando él enloqueció."
+   }
+  ],
+  "three_of_swords": [
+   {
+    "work": "corazon_atravesado",
+    "role": "El motivo es más antiguo que la carta: la Virgen de los Dolores lleva el corazón traspasado por siete espadas, y el corazón atravesado por un puñal es un diseño clásico del tatuaje tradicional. La carta reunió esas tradiciones en el emblema universal del desamor."
+   }
+  ],
+  "four_of_swords": [
+   {
+    "work": "calvino_novia",
+    "role": "La armadura perdida."
+   }
+  ],
+  "six_of_swords": [
+   {
+    "work": "calvino_ladron",
+    "role": "La fuerza."
+   }
+  ],
+  "seven_of_swords": [
+   {
+    "work": "calvino_novia",
+    "role": "La armadura."
+   }
+  ],
+  "nine_of_swords": [
+   {
+    "work": "calvino_astolfo",
+    "role": "La esperanza."
+   }
+  ],
+  "ten_of_swords": [
+   {
+    "work": "calvino_novia",
+    "role": "La barrera de los arcángeles."
+   }
+  ],
+  "page_of_swords": [
+   {
+    "work": "calvino_novia",
+    "role": "El soldado, protagonista."
+   }
+  ],
+  "knight_of_swords": [
+   {
+    "work": "calvino_ladron",
+    "role": "El arcángel."
+   }
+  ],
+  "queen_of_swords": [
+   {
+    "work": "calvino_novia",
+    "role": "La doncella, otra vez."
+   }
+  ],
+  "ace_of_pentacles": [
+   {
+    "work": "calvino_astolfo",
+    "role": "La Luna vista como un desierto."
+   }
+  ],
+  "two_of_pentacles": [
+   {
+    "work": "calvino_novia",
+    "role": "El dinero."
+   }
+  ],
+  "four_of_pentacles": [
+   {
+    "work": "calvino_novia",
+    "role": "El paraíso."
+   }
+  ],
+  "seven_of_pentacles": [
+   {
+    "work": "calvino_novia",
+    "role": "El fuego fatuo que lo atrae."
+   }
+  ],
+  "eight_of_pentacles": [
+   {
+    "work": "calvino_novia",
+    "role": "El tesoro escondido."
+   },
+   {
+    "work": "calvino_ladron",
+    "role": "Las riquezas de los pontífices."
+   }
+  ],
+  "nine_of_pentacles": [
+   {
+    "work": "calvino_ladron",
+    "role": "La riqueza que se le ofrece."
+   }
+  ],
+  "ten_of_pentacles": [
+   {
+    "work": "calvino_ladron",
+    "role": "La riqueza elegida."
+   }
+  ],
+  "page_of_pentacles": [
+   {
+    "work": "calvino_ladron",
+    "role": "El ladrón."
+   }
+  ]
+ }
+}

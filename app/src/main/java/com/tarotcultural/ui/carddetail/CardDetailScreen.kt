@@ -53,6 +53,8 @@ import com.tarotcultural.domain.graph.KnowledgeGraph
 import com.tarotcultural.domain.iconography.Iconography
 import com.tarotcultural.ui.jung.JungContent
 import com.tarotcultural.ui.jung.LocalJung
+import com.tarotcultural.ui.literatura.AppearancesContent
+import com.tarotcultural.ui.literatura.LocalLiteratura
 import com.tarotcultural.ui.jung.hasContent
 import com.tarotcultural.ui.iconography.TimelineItem
 import com.tarotcultural.ui.iconography.CenturiesBand
@@ -189,10 +191,13 @@ fun CardDetailScreen(
             // Capítulos: un índice que abre y lleva a cada sección, en vez de
             // una pared de títulos plegados que obliga a adivinar dónde está qué.
             val jung = LocalJung.current
+            val letters = LocalLiteratura.current?.letters(cardId).orEmpty()
+            val popular = LocalLiteratura.current?.popular(cardId).orEmpty()
             val chapters = buildList {
                 add("Historia cultural" to knowledge.historicalContexts)
                 add("Tradición pictórica" to knowledge.pictorialContexts)
-                add("Ecos literarios y filosóficos" to knowledge.literaryContexts)
+                add(LETRAS to knowledge.literaryContexts)
+                if (popular.isNotEmpty()) add(POP to emptyList())
                 add("Contexto social" to knowledge.socialContexts)
                 if (knowledge.mythologicalContexts.isNotEmpty()) add("Mitología" to knowledge.mythologicalContexts)
                 if (knowledge.esotericContexts.isNotEmpty()) add("Tradición esotérica" to knowledge.esotericContexts)
@@ -231,10 +236,17 @@ fun CardDetailScreen(
                         onToggle = { open[title] = open[title] != true },
                         bullets = title != "Según la academia" && title != "En síntesis",
                         modifier = Modifier.bringIntoViewRequester(requesters.getValue(title)),
-                        content = if (title == JUNG && jung != null) {
-                            { JungContent(jung, cardId, onOpenJung) }
-                        } else {
-                            null
+                        content = when {
+                            title == JUNG && jung != null -> {
+                                { JungContent(jung, cardId, onOpenJung) }
+                            }
+                            title == LETRAS && letters.isNotEmpty() -> {
+                                { AppearancesContent(letters, items) }
+                            }
+                            title == POP -> {
+                                { AppearancesContent(popular) }
+                            }
+                            else -> null
                         }
                     )
                 }
@@ -399,6 +411,8 @@ private fun Section(
 
 
 private const val JUNG = "Lectura junguiana"
+private const val LETRAS = "Ecos literarios y filosóficos"
+private const val POP = "Cultura popular"
 
 /** «cita <https://…>» → (cita, url); sin enlace → (cita, null). */
 internal fun splitReference(reference: String): Pair<String, String?> {

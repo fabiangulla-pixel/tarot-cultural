@@ -14,6 +14,8 @@ import com.tarotcultural.domain.iconography.Iconography
 import com.tarotcultural.ui.iconography.LocalIconography
 import com.tarotcultural.ui.jung.LocalJung
 import com.tarotcultural.domain.jung.JungLayer
+import com.tarotcultural.domain.literatura.LiteraturaLayer
+import com.tarotcultural.ui.literatura.LocalLiteratura
 import androidx.compose.runtime.CompositionLocalProvider
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.withContext
@@ -100,8 +102,11 @@ fun TarotNavHost(container: AppContainer) {
     val jung by produceState<JungLayer?>(null) {
         value = withContext(Dispatchers.Default) { container.jung }
     }
+    val literatura by produceState<LiteraturaLayer?>(null) {
+        value = withContext(Dispatchers.Default) { container.literatura }
+    }
 
-    CompositionLocalProvider(LocalIconography provides iconography, LocalJung provides jung) {
+    CompositionLocalProvider(LocalIconography provides iconography, LocalJung provides jung, LocalLiteratura provides literatura) {
     NavHost(
         navController = navController,
         startDestination = Routes.HOME,
