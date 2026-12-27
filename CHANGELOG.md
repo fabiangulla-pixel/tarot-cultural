@@ -4,6 +4,21 @@ Formato basado en [Keep a Changelog](https://keepachangelog.com/es-ES/1.1.0/).
 
 ## [Sin publicar]
 
+### Añadido
+- Motor visual, fase 0: `corpus_pipeline/vision/` (`embeber.py`, `evaluar.py`,
+  `exportar_onnx.py`) tomados de `docs/TRASPASO_MOTOR_VISUAL.md`. Datos, pesos y
+  vectores viven fuera del repositorio, en `C:\dev\arcanapp_vision`.
+
+### Corregido
+- Un número romano solo («VIII», «X») ya no identifica una carta sin aviso:
+  puntúa 0,5, bajo el umbral de revisión, porque la numeración cambia según el
+  mazo. Se quitó el alias «XIII» de la Muerte por la misma razón (en el Grand
+  Etteilla la Muerte es la 17).
+
+### Cambiado
+- `.gitignore` excluye `*.pt`, `*.pth`, `*.onnx`, `*.npz`, `*.sqlite` e imágenes
+  bajo `corpus_pipeline/vision/`.
+
 ## [0.3.0] - 2026-12-26
 
 ### Añadido

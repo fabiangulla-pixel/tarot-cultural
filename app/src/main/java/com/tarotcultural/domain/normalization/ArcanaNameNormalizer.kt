@@ -44,6 +44,9 @@ object ArcanaNameNormalizer {
         for ((alias, cardId) in ocrIndex) putIfAbsent(alias.replace(" ", ""), cardId)
     }
 
+    /** Puntaje de un número romano sin nombre: por debajo del umbral de revisión. */
+    const val NUMERAL_ONLY_SCORE = 0.5f
+
     private val romanNumerals = mapOf(
         "0" to 0, "I" to 1, "II" to 2, "III" to 3, "IIII" to 4, "IV" to 4,
         "V" to 5, "VI" to 6, "VII" to 7, "VIII" to 8, "IX" to 9, "VIIII" to 9,
@@ -85,8 +88,11 @@ object ArcanaNameNormalizer {
         // Sin espacios solo si queda una palabra larga: «la» + «lune» sí, «de» no.
         val compact = folded.replace(" ", "")
         if (compact.length >= 6) compactIndex[compact]?.let { return Match(it, 0.95f) }
+        // Un número solo nunca basta: la numeración cambia según el mazo
+        // (VIII y XI se cruzan entre Marsella y Waite; el X es la Rueda en
+        // Marsella y el Carro en la Minchiate). Siempre queda «a revisar».
         romanNumerals[raw.trim().uppercase()]?.let { number ->
-            CanonicalArcana.byNumber(number)?.let { return Match(it.cardId, 0.7f) }
+            CanonicalArcana.byNumber(number)?.let { return Match(it.cardId, NUMERAL_ONLY_SCORE) }
         }
 
         var best: Match? = null

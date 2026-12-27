@@ -1,6 +1,7 @@
 package com.tarotcultural.domain.normalization
 
 import com.tarotcultural.domain.model.CanonicalArcana
+import com.tarotcultural.domain.model.RecognizedTarotCard
 import org.junit.Assert.assertEquals
 import org.junit.Assert.assertNotNull
 import org.junit.Assert.assertNull
@@ -50,6 +51,26 @@ class ArcanaNameNormalizerTest {
         val match = ArcanaNameNormalizer.normalizeFuzzy("XIII")
         assertNotNull(match)
         assertEquals("death", match!!.cardId)
+    }
+
+    @Test
+    fun `un numero romano solo siempre queda a revisar`() {
+        // VIII es la Justicia en Marsella y la Fuerza en Waite: el número no decide.
+        for (numeral in listOf("0", "I", "VIII", "X", "XI", "XIII", "XXI", "XXII")) {
+            val match = ArcanaNameNormalizer.normalizeFuzzy(numeral)
+            assertNotNull(numeral, match)
+            assertTrue(
+                "$numeral pasó sin aviso con ${match!!.score}",
+                match.score < RecognizedTarotCard.LOW_CONFIDENCE_THRESHOLD
+            )
+        }
+    }
+
+    @Test
+    fun `el nombre sigue ganando al numero`() {
+        val match = ArcanaNameNormalizer.normalizeFuzzy("LA JUSTICE")
+        assertEquals("justice", match!!.cardId)
+        assertTrue(match.score >= RecognizedTarotCard.LOW_CONFIDENCE_THRESHOLD)
     }
 
     @Test

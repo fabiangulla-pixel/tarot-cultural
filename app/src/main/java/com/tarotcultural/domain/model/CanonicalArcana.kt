@@ -139,7 +139,7 @@ object CanonicalArcana {
             cardId = "death",
             canonicalName = "La Muerte",
             number = 13,
-            aliases = listOf("Death", "La Mort", "La Morte", "El Arcano Sin Nombre", "L'Arcane sans nom", "XIII"),
+            aliases = listOf("Death", "La Mort", "La Morte", "El Arcano Sin Nombre", "L'Arcane sans nom"),
             coreSymbols = listOf("esqueleto", "guadaña", "cabezas y manos en el suelo", "caballo blanco"),
             iconographicMarkers = listOf("esqueleto segando", "campo con restos que rebrotan"),
             culturalThemes = listOf("muerte", "transformacion", "ciclo", "caida")
