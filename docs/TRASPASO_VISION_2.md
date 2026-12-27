@@ -219,11 +219,11 @@ como ejemplar una figura que no es del palo.
 | `corpus_pipeline/simbolos/*` | tesauro, fichas de mayores, índice y medición simbólica |
 | `C:\dev\arcanapp_vision\afinado\` | modelo afinado, conteos y puntajes (fuera del repo) |
 
-## 7. La app hoy (0.7.0)
+## 7. La app hoy (0.7.1)
 
 Reconoce las cartas por el **rótulo impreso** (OCR, 7 lenguas) y muestra la ficha
 histórico-cultural, la narrativa, el grafo «La red», la línea de tiempo
 iconográfica de 13 mazos, la lectura junguiana, las notas de clase (privadas, no
-van al repositorio) y desde 0.7.0 las obras literarias y de cultura popular con su
+van al repositorio) y desde 0.7.0-0.7.1 las obras literarias y de cultura popular (30) con su
 escena. El motor visual entra cuando cumpla la sección 2; el punto de integración
 está descrito en `docs/TRASPASO_MOTOR_VISUAL.md` §3.
