@@ -275,3 +275,191 @@ ambito: popular
 fuente: Tarot Sola-Busca (c. 1490), cuyas fotografías llegaron al Museo Británico en 1907; S. R. Kaplan, The Encyclopedia of Tarot
 escena: El Tres de Espadas de Rider-Waite, un corazón rojo atravesado por tres espadas bajo la lluvia, es una de las imágenes del tarot más reproducidas fuera del tarot. Su composición viene del Tres de Espadas del mazo Sola-Busca, de finales del siglo XV, que Pamela Colman Smith pudo conocer por las fotografías que entraron al Museo Británico poco antes de que dibujara el mazo.
 carta three_of_swords: El motivo es más antiguo que la carta: la Virgen de los Dolores lleva el corazón traspasado por siete espadas, y el corazón atravesado por un puñal es un diseño clásico del tatuaje tradicional. La carta reunió esas tradiciones en el emblema universal del desamor.
+
+## isaac
+titulo: The Binding of Isaac
+autor: Edmund McMillen y Florian Himsl (Rebirth: Nicalis)
+año: 2011 (Rebirth, 2014)
+tipo: Videojuego
+ambito: popular
+fuente: The Binding of Isaac: Rebirth, wiki oficial de la comunidad (bindingofisaacrebirth.wiki.gg, «Cards and Runes»)
+escena: Isaac, un niño, huye al sótano de su casa cuando su madre, convencida de que obedece una voz divina, quiere sacrificarlo, como Abraham. El juego es un recorrido por habitaciones generadas al azar en el que se recogen objetos de un solo uso; entre ellos están las 22 cartas mayores. Cada carta trae una frase al recogerla y un efecto que traduce, con humor negro, el sentido tradicional del arcano.
+carta the_fool: «Donde empieza el viaje»: devuelve a Isaac a la habitación inicial del piso. El Loco como punto de partida.
+carta the_magician: «Que nunca falles tu objetivo»: las lágrimas de Isaac persiguen a los enemigos durante la habitación. El Mago como habilidad y puntería.
+carta the_high_priestess: «Madre te está mirando»: el pie de la madre de Isaac cae del cielo sobre el enemigo más fuerte. La Sacerdotisa convertida en la madre que vigila.
+carta the_empress: «Que tu rabia te dé poder»: más daño y velocidad durante la habitación.
+carta the_emperor: «¡Desafíame!»: lleva directamente a la sala del jefe. El Emperador como la autoridad a la que hay que enfrentarse.
+carta the_hierophant: «Dos oraciones por los perdidos»: deja dos corazones de alma. El Papa como el que cuida las almas.
+carta the_lovers: «Que prosperes y tengas buena salud»: deja dos corazones rojos enteros.
+carta the_chariot: «Que nada se interponga en tu camino»: unos segundos de invulnerabilidad, arrollando a los enemigos. El Carro como avance imparable.
+carta justice: «Que tu futuro se equilibre»: deja un corazón, una llave, una bomba y una moneda, uno de cada cosa. La Justicia como reparto equitativo.
+carta the_hermit: «Que veas lo que la vida ofrece»: lleva a la tienda.
+carta wheel_of_fortune: «Gira la rueda del destino»: hace aparecer una máquina tragamonedas o una de adivinación. La Rueda como puro azar.
+carta strength: «Que tu poder te dé rabia»: aumenta todas las capacidades de Isaac durante la habitación.
+carta the_hanged_man: «Que encuentres la iluminación»: Isaac vuela durante la habitación. El Colgado como el que se suelta del suelo.
+carta death: «Arrasa con todo lo que se te oponga»: daña a todos los enemigos de la habitación.
+carta temperance: «Que seas puro de corazón»: hace aparecer una máquina de donar sangre. La Templanza, que vierte líquido de un vaso a otro, vuelta transfusión.
+carta the_devil: «Deléitate en el poder de las tinieblas»: más daño durante la habitación, el mismo efecto del Libro de Belial.
+carta the_tower: «La destrucción trae la creación»: seis bombas caen al azar por la habitación.
+carta the_star: «Que encuentres lo que deseas»: lleva a la sala del tesoro. La Estrella como el deseo cumplido.
+carta the_moon: «Que encuentres todo lo que has perdido»: lleva a la sala secreta. La Luna como lo oculto.
+carta the_sun: «Que la luz te cure y te ilumine»: cura por completo, daña a los enemigos y revela el mapa del piso.
+carta judgement: «Juzga para no ser juzgado»: hace aparecer un mendigo.
+carta the_world: «Abre los ojos y mira»: revela el piso entero.
+
+## persona_5
+titulo: Persona 5
+autor: Atlus (dir. Katsura Hashino)
+año: 2016 (Persona 5 Royal, 2019)
+tipo: Videojuego
+ambito: popular
+fuente: Persona 5; lista de confidentes y arcanos según la guía de Samurai Gamers y el artículo «The World (tarot card)» de Wikipedia
+escena: Un estudiante expulsado a Tokio por un delito que no cometió forma, con otros jóvenes, los «Ladrones Fantasma», que entran en la mente de adultos corruptos para cambiarles el corazón. De día lleva una vida escolar y forja vínculos, los «confidentes»; cada uno corresponde a un arcano mayor, y profundizar la relación da poderes de ese arcano. El reparto es una lectura del tarot: cada personaje es su carta.
+carta the_fool: El protagonista lleva el arcano del Loco, y su confidente es Igor, el dueño de la Habitación Terciopelo.
+carta the_magician: Morgana, el compañero con forma de gato que guía al grupo.
+carta the_high_priestess: Makoto Niijima, la presidenta del consejo estudiantil: la Sacerdotisa como estudio y discreción.
+carta the_empress: Haru Okumura, heredera de una gran empresa de comida rápida.
+carta the_emperor: Yusuke Kitagawa, estudiante de pintura.
+carta the_hierophant: Sojiro Sakura, el dueño del café LeBlanc que acoge al protagonista: el Papa como el que enseña y protege.
+carta the_lovers: Ann Takamaki, compañera de clase y una de las primeras ladronas.
+carta the_chariot: Ryuji Sakamoto, el compañero impetuoso, antiguo atleta.
+carta justice: Goro Akechi, el joven detective que persigue a los Ladrones Fantasma.
+carta the_hermit: Futaba Sakura, la hacker encerrada en su cuarto: el Ermitaño literal.
+carta wheel_of_fortune: Chihaya Mifune, una adivina de Shinjuku.
+carta strength: Caroline y Justine, las gemelas carceleras de la Habitación Terciopelo.
+carta the_hanged_man: Munehisa Iwai, dueño de una tienda de airsoft que esconde un pasado en la mafia.
+carta death: Tae Takemi, la médica de la clínica del barrio.
+carta temperance: Sadayo Kawakami, la profesora del protagonista.
+carta the_devil: Ichiko Ohya, una periodista.
+carta the_tower: Shinya Oda, un niño campeón de videojuegos.
+carta the_star: Hifumi Togo, jugadora de shogi.
+carta the_moon: Yuuki Mishima, el compañero que lleva el foro de los Ladrones Fantasma.
+carta the_sun: Toranosuke Yoshida, un político caído en desgracia que da discursos en la calle.
+carta judgement: Sae Niijima, la fiscal que interroga al protagonista.
+carta the_world: Al final del viaje, el protagonista recibe la carta del Mundo: el recorrido del Loco completado.
+
+## tarot_2024
+titulo: Tarot
+autor: Spenser Cohen y Anna Halberg (dir.)
+año: 2024
+tipo: Película
+ambito: popular
+fuente: Wikipedia, «Tarot (2024 American film)»; basada en la novela Horrorscope (1992) de Nicholas Adams
+escena: Un grupo de amigos universitarios alquila una casa en las montañas Catskill para un cumpleaños. En el sótano encuentran un mazo antiguo y Haley les echa las cartas a todos. El mazo perteneció a una astróloga que en 1798 predijo la desgracia de un noble; el noble mató a su hija en venganza, y ella maldijo el mazo para que matara a quien lo usara. Cada carta leída cobra forma de monstruo y mata a su consultante según la lectura.
+carta the_high_priestess: Elise muere en el ático, golpeada con la escalera por una versión monstruosa de la Sacerdotisa.
+carta the_hermit: El Ermitaño persigue a Lucas hasta las vías de una estación, donde lo arrolla un tren.
+carta the_hanged_man: Madeline huye cuando el coche se avería sobre un puente y el Colgado la ahorca.
+carta the_magician: El Mago hipnotiza a Paige, la encierra en una caja y la sierra por la mitad: el viejo número de ilusionismo vuelto real.
+carta the_fool: El Loco ataca a Paxton en un ascensor; sobrevive.
+carta the_devil: El Diablo arrastra a Grant mientras Haley lee el horóscopo de la astróloga; Grant sobrevive.
+carta death: Para romper la maldición, Haley le echa las cartas a la propia astróloga y le da la Muerte.
+
+## dali_tarot
+titulo: Tarot de Dalí
+autor: Salvador Dalí
+año: 1984
+tipo: Mazo de artista
+ambito: popular
+fuente: Smithsonian Magazine; Taschen, Dalí. Tarot (2019), con texto de Johannes Fiebig
+escena: Según la versión más repetida, en 1973 el productor Albert R. Broccoli encargó a Dalí un tarot para Vive y deja morir; el precio fue demasiado alto y la película usó el de Fergus Hall. Dalí siguió trabajando y publicó en 1984 un mazo completo de 78 cartas, collage de pinturas célebres y de su propia obra. Gala, su esposa, echaba las cartas.
+carta the_magician: Dalí se pintó a sí mismo como el Mago: el artista como prestidigitador.
+carta the_empress: La Emperatriz es Gala: su rostro sobre la diosa de La Grecia sobre las ruinas de Missolonghi de Delacroix (1826).
+carta ten_of_swords: El Diez de Espadas es el asesinato de Julio César: la traición por la espalda.
+
+## brauner_surrealista
+titulo: El surrealista (Le Surréaliste)
+autor: Victor Brauner
+año: 1947
+tipo: Pintura
+ambito: popular
+fuente: Wikipedia, «The Magician (tarot card)», sección «In art»
+escena: El pintor rumano Victor Brauner, del círculo surrealista de París, se retrata a sí mismo como un mago de cuento: sombrero, traje medieval, una mesa con cuchillo, copa y monedas, y un brazo en alto. El retrato es una declaración de lo que el surrealismo quería ser: un arte de magos, no de artesanos.
+carta the_magician: El modelo es el Bateleur del tarot de Marsella: el sombrero, el traje, la posición de los brazos y la mesa con sus objetos vienen de la carta. Brauner se pinta como el Mago.
+
+## mad_men
+titulo: Mad Men, temporada 2, episodio 12: «The Mountain King»
+autor: Matthew Weiner (creador)
+año: 2008
+tipo: Serie de televisión
+ambito: popular
+fuente: Wikipedia, «The World (tarot card)», sección «In popular culture»
+escena: La serie sigue a una agencia de publicidad de Nueva York en los años sesenta. Su protagonista, Don Draper, vive con una identidad robada. En la segunda temporada abandona un viaje de trabajo a Los Ángeles y visita a Anna, la única persona que conoce su verdadero nombre. Ella le echa el tarot.
+carta the_world: Sale el Mundo. Anna le dice que la figura es «el alma del mundo» y que lo único que le impide ser feliz es creer que está solo. La carta del final del viaje, para un hombre que no ha empezado el suyo.
+
+## hackett_acolyte
+titulo: Voyage of the Acolyte
+autor: Steve Hackett
+año: 1975
+tipo: Álbum de rock progresivo
+ambito: popular
+fuente: Wikipedia, «Voyage of the Acolyte»
+escena: Primer disco en solitario del guitarrista de Genesis, grabado en 1975. Es un álbum conceptual suelto: Hackett eligió las cartas del tarot que más le decían y les dio nombre y letra a las canciones. Su título de trabajo era «Premonitions» (Premoniciones).
+carta ace_of_wands: «Ace of Wands», la canción que abre el disco.
+carta the_high_priestess: «Hands of the Priestess», en dos partes.
+carta the_tower: «A Tower Struck Down» (Una torre derribada), compuesta con su hermano John.
+carta the_hermit: «The Hermit».
+carta the_lovers: «The Lovers».
+carta the_hierophant: «Shadow of the Hierophant», escrita con Mike Rutherford, de once minutos, que cierra el disco.
+
+## dark_moor_tarot
+titulo: Tarot
+autor: Dark Moor
+año: 2007
+tipo: Álbum de metal
+ambito: popular
+fuente: Wikipedia, «Tarot (Dark Moor album)»
+escena: La banda española de power metal dedicó un disco entero a los arcanos mayores: cada canción lleva el nombre de una carta. «The Moon», de once minutos, cita la Quinta sinfonía y la sonata Claro de luna de Beethoven.
+carta the_magician: «The Magician», el preludio.
+carta the_chariot: «The Chariot».
+carta the_star: «The Star».
+carta wheel_of_fortune: «Wheel of Fortune».
+carta the_emperor: «The Emperor».
+carta the_devil: «Devil in the Tower», que junta dos cartas en una canción.
+carta the_tower: «Devil in the Tower».
+carta death: «Death».
+carta the_lovers: «Lovers».
+carta the_hanged_man: «The Hanged Man».
+carta the_moon: «The Moon», la más larga, con citas de Beethoven.
+carta the_fool: «The Fool», canción extra.
+
+## manson_holy_wood
+titulo: Holy Wood (In the Shadow of the Valley of Death)
+autor: Marilyn Manson
+año: 2000
+tipo: Álbum de rock
+ambito: popular
+fuente: Wikipedia, «Holy Wood (In the Shadow of the Valley of Death)», sección «Release and artwork»
+escena: Para la gráfica del disco se encargaron catorce arcanos mayores rediseñados a partir del Rider-Waite, con los miembros de la banda en escenas surrealistas. Tres van por fuera de la funda y el resto por dentro.
+carta the_hanged_man: La portada es una versión recortada del Colgado: Manson crucificado, con la mandíbula arrancada.
+carta the_fool: Una de las tres cartas de la funda exterior.
+carta the_emperor: Funda exterior.
+carta justice: Funda exterior.
+carta the_magician: Funda interior.
+carta the_high_priestess: Funda interior.
+carta the_hierophant: Funda interior.
+carta the_hermit: Funda interior.
+carta death: Funda interior.
+carta the_devil: Funda interior.
+carta the_tower: Funda interior.
+carta the_star: Funda interior.
+carta the_world: Funda interior.
+
+## tenacious_d
+titulo: Tenacious D
+autor: Tenacious D (Jack Black y Kyle Gass)
+año: 2001
+tipo: Álbum de rock
+ambito: popular
+fuente: Wikipedia, «Tenacious D (album)», sección «Album cover controversy»
+escena: El primer disco del dúo cómico de rock formado por el actor Jack Black y el guitarrista Kyle Gass. En la portada, Black y Gass posan desnudos a los pies del Diablo; por su carácter satánico, el disco se retiró brevemente de algunas tiendas.
+carta the_devil: La pose copia la del Diablo de algunos tarots, con la pareja encadenada a sus pies: la carta del Rider-Waite convertida en chiste de rock.
+
+## house_of_the_dead_4
+titulo: The House of the Dead 4
+autor: Sega
+año: 2005
+tipo: Videojuego
+ambito: popular
+fuente: Wikipedia, «The World (tarot card)», sección «In popular culture»
+escena: Un juego de disparos de salón recreativo contra hordas de criaturas. Los agentes James Taylor y Kate Green se abren paso por una ciudad en ruinas hasta el jefe final, creado por Caleb Goldman, el villano del segundo juego.
+carta the_world: El jefe final se llama en clave «The World». El Mundo, la última carta, para el último enemigo.

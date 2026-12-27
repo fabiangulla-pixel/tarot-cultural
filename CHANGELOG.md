@@ -2,6 +2,18 @@
 
 Formato basado en [Keep a Changelog](https://keepachangelog.com/es-ES/1.1.0/).
 
+## [0.7.1] - 2026-12-28
+
+### Cambiado
+- **Cultura popular completa**: ya no depende de JoJo. Cada arcano mayor
+  tiene al menos tres obras de al menos dos artes distintas (una prueba lo
+  exige). Nuevas: *The Binding of Isaac* (las 22 cartas, con su frase y su
+  efecto), *Persona 5* (los confidentes de cada arcano), la película *Tarot*
+  (2024), el tarot de Dalí, *El surrealista* de Victor Brauner, *Mad Men* (la
+  carta del Mundo), Steve Hackett (*Voyage of the Acolyte*), Dark Moor
+  (*Tarot*), Marilyn Manson (*Holy Wood*), Tenacious D y *The House of the
+  Dead 4*. 30 obras en total, todas con fuente.
+
 ## [0.7.0] - 2026-12-28
 
 ### Añadido

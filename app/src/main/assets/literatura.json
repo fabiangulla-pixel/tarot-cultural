@@ -171,6 +171,105 @@
    "scope": "popular",
    "source": "Tarot Sola-Busca (c. 1490), cuyas fotografías llegaron al Museo Británico en 1907; S. R. Kaplan, The Encyclopedia of Tarot",
    "scene": "El Tres de Espadas de Rider-Waite, un corazón rojo atravesado por tres espadas bajo la lluvia, es una de las imágenes del tarot más reproducidas fuera del tarot. Su composición viene del Tres de Espadas del mazo Sola-Busca, de finales del siglo XV, que Pamela Colman Smith pudo conocer por las fotografías que entraron al Museo Británico poco antes de que dibujara el mazo."
+  },
+  "isaac": {
+   "title": "The Binding of Isaac",
+   "author": "Edmund McMillen y Florian Himsl (Rebirth: Nicalis)",
+   "year": "2011 (Rebirth, 2014)",
+   "kind": "Videojuego",
+   "scope": "popular",
+   "source": "The Binding of Isaac: Rebirth, wiki oficial de la comunidad (bindingofisaacrebirth.wiki.gg, «Cards and Runes»)",
+   "scene": "Isaac, un niño, huye al sótano de su casa cuando su madre, convencida de que obedece una voz divina, quiere sacrificarlo, como Abraham. El juego es un recorrido por habitaciones generadas al azar en el que se recogen objetos de un solo uso; entre ellos están las 22 cartas mayores. Cada carta trae una frase al recogerla y un efecto que traduce, con humor negro, el sentido tradicional del arcano."
+  },
+  "persona_5": {
+   "title": "Persona 5",
+   "author": "Atlus (dir. Katsura Hashino)",
+   "year": "2016 (Persona 5 Royal, 2019)",
+   "kind": "Videojuego",
+   "scope": "popular",
+   "source": "Persona 5; lista de confidentes y arcanos según la guía de Samurai Gamers y el artículo «The World (tarot card)» de Wikipedia",
+   "scene": "Un estudiante expulsado a Tokio por un delito que no cometió forma, con otros jóvenes, los «Ladrones Fantasma», que entran en la mente de adultos corruptos para cambiarles el corazón. De día lleva una vida escolar y forja vínculos, los «confidentes»; cada uno corresponde a un arcano mayor, y profundizar la relación da poderes de ese arcano. El reparto es una lectura del tarot: cada personaje es su carta."
+  },
+  "tarot_2024": {
+   "title": "Tarot",
+   "author": "Spenser Cohen y Anna Halberg (dir.)",
+   "year": "2024",
+   "kind": "Película",
+   "scope": "popular",
+   "source": "Wikipedia, «Tarot (2024 American film)»; basada en la novela Horrorscope (1992) de Nicholas Adams",
+   "scene": "Un grupo de amigos universitarios alquila una casa en las montañas Catskill para un cumpleaños. En el sótano encuentran un mazo antiguo y Haley les echa las cartas a todos. El mazo perteneció a una astróloga que en 1798 predijo la desgracia de un noble; el noble mató a su hija en venganza, y ella maldijo el mazo para que matara a quien lo usara. Cada carta leída cobra forma de monstruo y mata a su consultante según la lectura."
+  },
+  "dali_tarot": {
+   "title": "Tarot de Dalí",
+   "author": "Salvador Dalí",
+   "year": "1984",
+   "kind": "Mazo de artista",
+   "scope": "popular",
+   "source": "Smithsonian Magazine; Taschen, Dalí. Tarot (2019), con texto de Johannes Fiebig",
+   "scene": "Según la versión más repetida, en 1973 el productor Albert R. Broccoli encargó a Dalí un tarot para Vive y deja morir; el precio fue demasiado alto y la película usó el de Fergus Hall. Dalí siguió trabajando y publicó en 1984 un mazo completo de 78 cartas, collage de pinturas célebres y de su propia obra. Gala, su esposa, echaba las cartas."
+  },
+  "brauner_surrealista": {
+   "title": "El surrealista (Le Surréaliste)",
+   "author": "Victor Brauner",
+   "year": "1947",
+   "kind": "Pintura",
+   "scope": "popular",
+   "source": "Wikipedia, «The Magician (tarot card)», sección «In art»",
+   "scene": "El pintor rumano Victor Brauner, del círculo surrealista de París, se retrata a sí mismo como un mago de cuento: sombrero, traje medieval, una mesa con cuchillo, copa y monedas, y un brazo en alto. El retrato es una declaración de lo que el surrealismo quería ser: un arte de magos, no de artesanos."
+  },
+  "mad_men": {
+   "title": "Mad Men, temporada 2, episodio 12: «The Mountain King»",
+   "author": "Matthew Weiner (creador)",
+   "year": "2008",
+   "kind": "Serie de televisión",
+   "scope": "popular",
+   "source": "Wikipedia, «The World (tarot card)», sección «In popular culture»",
+   "scene": "La serie sigue a una agencia de publicidad de Nueva York en los años sesenta. Su protagonista, Don Draper, vive con una identidad robada. En la segunda temporada abandona un viaje de trabajo a Los Ángeles y visita a Anna, la única persona que conoce su verdadero nombre. Ella le echa el tarot."
+  },
+  "hackett_acolyte": {
+   "title": "Voyage of the Acolyte",
+   "author": "Steve Hackett",
+   "year": "1975",
+   "kind": "Álbum de rock progresivo",
+   "scope": "popular",
+   "source": "Wikipedia, «Voyage of the Acolyte»",
+   "scene": "Primer disco en solitario del guitarrista de Genesis, grabado en 1975. Es un álbum conceptual suelto: Hackett eligió las cartas del tarot que más le decían y les dio nombre y letra a las canciones. Su título de trabajo era «Premonitions» (Premoniciones)."
+  },
+  "dark_moor_tarot": {
+   "title": "Tarot",
+   "author": "Dark Moor",
+   "year": "2007",
+   "kind": "Álbum de metal",
+   "scope": "popular",
+   "source": "Wikipedia, «Tarot (Dark Moor album)»",
+   "scene": "La banda española de power metal dedicó un disco entero a los arcanos mayores: cada canción lleva el nombre de una carta. «The Moon», de once minutos, cita la Quinta sinfonía y la sonata Claro de luna de Beethoven."
+  },
+  "manson_holy_wood": {
+   "title": "Holy Wood (In the Shadow of the Valley of Death)",
+   "author": "Marilyn Manson",
+   "year": "2000",
+   "kind": "Álbum de rock",
+   "scope": "popular",
+   "source": "Wikipedia, «Holy Wood (In the Shadow of the Valley of Death)», sección «Release and artwork»",
+   "scene": "Para la gráfica del disco se encargaron catorce arcanos mayores rediseñados a partir del Rider-Waite, con los miembros de la banda en escenas surrealistas. Tres van por fuera de la funda y el resto por dentro."
+  },
+  "tenacious_d": {
+   "title": "Tenacious D",
+   "author": "Tenacious D (Jack Black y Kyle Gass)",
+   "year": "2001",
+   "kind": "Álbum de rock",
+   "scope": "popular",
+   "source": "Wikipedia, «Tenacious D (album)», sección «Album cover controversy»",
+   "scene": "El primer disco del dúo cómico de rock formado por el actor Jack Black y el guitarrista Kyle Gass. En la portada, Black y Gass posan desnudos a los pies del Diablo; por su carácter satánico, el disco se retiró brevemente de algunas tiendas."
+  },
+  "house_of_the_dead_4": {
+   "title": "The House of the Dead 4",
+   "author": "Sega",
+   "year": "2005",
+   "kind": "Videojuego",
+   "scope": "popular",
+   "source": "Wikipedia, «The World (tarot card)», sección «In popular culture»",
+   "scene": "Un juego de disparos de salón recreativo contra hordas de criaturas. Los agentes James Taylor y Kate Green se abren paso por una ciudad en ruinas hasta el jefe final, creado por Caleb Goldman, el villano del segundo juego."
   }
  },
  "cards": {
@@ -190,6 +289,26 @@
    {
     "work": "persona_atlus",
     "role": "El protagonista lleva el arcano del Loco: el número cero, el que no tiene una sola identidad y por eso puede albergar personas de todos los arcanos."
+   },
+   {
+    "work": "isaac",
+    "role": "«Donde empieza el viaje»: devuelve a Isaac a la habitación inicial del piso. El Loco como punto de partida."
+   },
+   {
+    "work": "persona_5",
+    "role": "El protagonista lleva el arcano del Loco, y su confidente es Igor, el dueño de la Habitación Terciopelo."
+   },
+   {
+    "work": "tarot_2024",
+    "role": "El Loco ataca a Paxton en un ascensor; sobrevive."
+   },
+   {
+    "work": "dark_moor_tarot",
+    "role": "«The Fool», canción extra."
+   },
+   {
+    "work": "manson_holy_wood",
+    "role": "Una de las tres cartas de la funda exterior."
    }
   ],
   "the_magician": [
@@ -208,12 +327,60 @@
    {
     "work": "jojo_stardust",
     "role": "Magician's Red, el Stand de fuego de Avdol, el adivino que nombra a los demás Stands con el tarot."
+   },
+   {
+    "work": "isaac",
+    "role": "«Que nunca falles tu objetivo»: las lágrimas de Isaac persiguen a los enemigos durante la habitación. El Mago como habilidad y puntería."
+   },
+   {
+    "work": "persona_5",
+    "role": "Morgana, el compañero con forma de gato que guía al grupo."
+   },
+   {
+    "work": "tarot_2024",
+    "role": "El Mago hipnotiza a Paige, la encierra en una caja y la sierra por la mitad: el viejo número de ilusionismo vuelto real."
+   },
+   {
+    "work": "dali_tarot",
+    "role": "Dalí se pintó a sí mismo como el Mago: el artista como prestidigitador."
+   },
+   {
+    "work": "brauner_surrealista",
+    "role": "El modelo es el Bateleur del tarot de Marsella: el sombrero, el traje, la posición de los brazos y la mesa con sus objetos vienen de la carta. Brauner se pinta como el Mago."
+   },
+   {
+    "work": "dark_moor_tarot",
+    "role": "«The Magician», el preludio."
+   },
+   {
+    "work": "manson_holy_wood",
+    "role": "Funda interior."
    }
   ],
   "the_high_priestess": [
    {
     "work": "jojo_stardust",
     "role": "High Priestess, el Stand de Midler, que puede tomar la forma de cualquier objeto mineral."
+   },
+   {
+    "work": "isaac",
+    "role": "«Madre te está mirando»: el pie de la madre de Isaac cae del cielo sobre el enemigo más fuerte. La Sacerdotisa convertida en la madre que vigila."
+   },
+   {
+    "work": "persona_5",
+    "role": "Makoto Niijima, la presidenta del consejo estudiantil: la Sacerdotisa como estudio y discreción."
+   },
+   {
+    "work": "tarot_2024",
+    "role": "Elise muere en el ático, golpeada con la escalera por una versión monstruosa de la Sacerdotisa."
+   },
+   {
+    "work": "hackett_acolyte",
+    "role": "«Hands of the Priestess», en dos partes."
+   },
+   {
+    "work": "manson_holy_wood",
+    "role": "Funda interior."
    }
   ],
   "the_empress": [
@@ -224,6 +391,18 @@
    {
     "work": "saint_phalle_jardin",
     "role": "La Emperatriz es una enorme esfinge habitable: Niki de Saint Phalle vivió años dentro de ella mientras construía el jardín, con la cocina en un pecho y el dormitorio en el otro."
+   },
+   {
+    "work": "isaac",
+    "role": "«Que tu rabia te dé poder»: más daño y velocidad durante la habitación."
+   },
+   {
+    "work": "persona_5",
+    "role": "Haru Okumura, heredera de una gran empresa de comida rápida."
+   },
+   {
+    "work": "dali_tarot",
+    "role": "La Emperatriz es Gala: su rostro sobre la diosa de La Grecia sobre las ruinas de Missolonghi de Delacroix (1826)."
    }
   ],
   "the_emperor": [
@@ -234,6 +413,22 @@
    {
     "work": "jojo_stardust",
     "role": "Emperor, el Stand de Hol Horse: una pistola cuyas balas obedecen a su dueño."
+   },
+   {
+    "work": "isaac",
+    "role": "«¡Desafíame!»: lleva directamente a la sala del jefe. El Emperador como la autoridad a la que hay que enfrentarse."
+   },
+   {
+    "work": "persona_5",
+    "role": "Yusuke Kitagawa, estudiante de pintura."
+   },
+   {
+    "work": "dark_moor_tarot",
+    "role": "«The Emperor»."
+   },
+   {
+    "work": "manson_holy_wood",
+    "role": "Funda exterior."
    }
   ],
   "the_hierophant": [
@@ -248,6 +443,22 @@
    {
     "work": "jojo_stardust",
     "role": "Hierophant Green, el Stand de Kakyoin."
+   },
+   {
+    "work": "isaac",
+    "role": "«Dos oraciones por los perdidos»: deja dos corazones de alma. El Papa como el que cuida las almas."
+   },
+   {
+    "work": "persona_5",
+    "role": "Sojiro Sakura, el dueño del café LeBlanc que acoge al protagonista: el Papa como el que enseña y protege."
+   },
+   {
+    "work": "hackett_acolyte",
+    "role": "«Shadow of the Hierophant», escrita con Mike Rutherford, de once minutos, que cierra el disco."
+   },
+   {
+    "work": "manson_holy_wood",
+    "role": "Funda interior."
    }
   ],
   "the_lovers": [
@@ -270,6 +481,22 @@
    {
     "work": "bond_vive_y_deja_morir",
     "role": "La carta convertida en truco: el espía falsea el azar para fabricar un destino. La película popularizó el mazo de Fergus Hall, que se vendió después como «el tarot de James Bond»."
+   },
+   {
+    "work": "isaac",
+    "role": "«Que prosperes y tengas buena salud»: deja dos corazones rojos enteros."
+   },
+   {
+    "work": "persona_5",
+    "role": "Ann Takamaki, compañera de clase y una de las primeras ladronas."
+   },
+   {
+    "work": "hackett_acolyte",
+    "role": "«The Lovers»."
+   },
+   {
+    "work": "dark_moor_tarot",
+    "role": "«Lovers»."
    }
   ],
   "the_chariot": [
@@ -284,12 +511,36 @@
    {
     "work": "jojo_stardust",
     "role": "Silver Chariot, el Stand espadachín de Polnareff."
+   },
+   {
+    "work": "isaac",
+    "role": "«Que nada se interponga en tu camino»: unos segundos de invulnerabilidad, arrollando a los enemigos. El Carro como avance imparable."
+   },
+   {
+    "work": "persona_5",
+    "role": "Ryuji Sakamoto, el compañero impetuoso, antiguo atleta."
+   },
+   {
+    "work": "dark_moor_tarot",
+    "role": "«The Chariot»."
    }
   ],
   "justice": [
    {
     "work": "jojo_stardust",
     "role": "Justice, el Stand de niebla de Enya, la anciana que despertó los poderes de DIO."
+   },
+   {
+    "work": "isaac",
+    "role": "«Que tu futuro se equilibre»: deja un corazón, una llave, una bomba y una moneda, uno de cada cosa. La Justicia como reparto equitativo."
+   },
+   {
+    "work": "persona_5",
+    "role": "Goro Akechi, el joven detective que persigue a los Ladrones Fantasma."
+   },
+   {
+    "work": "manson_holy_wood",
+    "role": "Funda exterior."
    }
   ],
   "the_hermit": [
@@ -308,6 +559,26 @@
    {
     "work": "balatro",
     "role": "El Ermitaño duplica el dinero acumulado: el que se retira y guarda."
+   },
+   {
+    "work": "isaac",
+    "role": "«Que veas lo que la vida ofrece»: lleva a la tienda."
+   },
+   {
+    "work": "persona_5",
+    "role": "Futaba Sakura, la hacker encerrada en su cuarto: el Ermitaño literal."
+   },
+   {
+    "work": "tarot_2024",
+    "role": "El Ermitaño persigue a Lucas hasta las vías de una estación, donde lo arrolla un tren."
+   },
+   {
+    "work": "hackett_acolyte",
+    "role": "«The Hermit»."
+   },
+   {
+    "work": "manson_holy_wood",
+    "role": "Funda interior."
    }
   ],
   "wheel_of_fortune": [
@@ -334,12 +605,32 @@
    {
     "work": "balatro",
     "role": "La Rueda da una probabilidad de mejorar un comodín: puro azar."
+   },
+   {
+    "work": "isaac",
+    "role": "«Gira la rueda del destino»: hace aparecer una máquina tragamonedas o una de adivinación. La Rueda como puro azar."
+   },
+   {
+    "work": "persona_5",
+    "role": "Chihaya Mifune, una adivina de Shinjuku."
+   },
+   {
+    "work": "dark_moor_tarot",
+    "role": "«Wheel of Fortune»."
    }
   ],
   "strength": [
    {
     "work": "jojo_stardust",
     "role": "Strength, el Stand de un orangután que convierte un barco entero en su cuerpo."
+   },
+   {
+    "work": "isaac",
+    "role": "«Que tu poder te dé rabia»: aumenta todas las capacidades de Isaac durante la habitación."
+   },
+   {
+    "work": "persona_5",
+    "role": "Caroline y Justine, las gemelas carceleras de la Habitación Terciopelo."
    }
   ],
   "the_hanged_man": [
@@ -358,6 +649,26 @@
    {
     "work": "balatro",
     "role": "El Colgado destruye cartas de la baraja: el sacrificio que deja más liviano."
+   },
+   {
+    "work": "isaac",
+    "role": "«Que encuentres la iluminación»: Isaac vuela durante la habitación. El Colgado como el que se suelta del suelo."
+   },
+   {
+    "work": "persona_5",
+    "role": "Munehisa Iwai, dueño de una tienda de airsoft que esconde un pasado en la mafia."
+   },
+   {
+    "work": "tarot_2024",
+    "role": "Madeline huye cuando el coche se avería sobre un puente y el Colgado la ahorca."
+   },
+   {
+    "work": "dark_moor_tarot",
+    "role": "«The Hanged Man»."
+   },
+   {
+    "work": "manson_holy_wood",
+    "role": "La portada es una versión recortada del Colgado: Manson crucificado, con la mandíbula arrancada."
    }
   ],
   "death": [
@@ -388,12 +699,40 @@
    {
     "work": "balatro",
     "role": "La Muerte convierte una carta en otra: transformación, no fin."
+   },
+   {
+    "work": "isaac",
+    "role": "«Arrasa con todo lo que se te oponga»: daña a todos los enemigos de la habitación."
+   },
+   {
+    "work": "persona_5",
+    "role": "Tae Takemi, la médica de la clínica del barrio."
+   },
+   {
+    "work": "tarot_2024",
+    "role": "Para romper la maldición, Haley le echa las cartas a la propia astróloga y le da la Muerte."
+   },
+   {
+    "work": "dark_moor_tarot",
+    "role": "«Death»."
+   },
+   {
+    "work": "manson_holy_wood",
+    "role": "Funda interior."
    }
   ],
   "temperance": [
    {
     "work": "jojo_stardust",
     "role": "Yellow Temperance, el Stand de Rubber Soul, una masa que copia formas."
+   },
+   {
+    "work": "isaac",
+    "role": "«Que seas puro de corazón»: hace aparecer una máquina de donar sangre. La Templanza, que vierte líquido de un vaso a otro, vuelta transfusión."
+   },
+   {
+    "work": "persona_5",
+    "role": "Sadayo Kawakami, la profesora del protagonista."
    }
   ],
   "the_devil": [
@@ -404,6 +743,30 @@
    {
     "work": "jojo_stardust",
     "role": "Ebony Devil, el Stand de Devo, que anima un muñeco por el rencor de su dueño."
+   },
+   {
+    "work": "isaac",
+    "role": "«Deléitate en el poder de las tinieblas»: más daño durante la habitación, el mismo efecto del Libro de Belial."
+   },
+   {
+    "work": "persona_5",
+    "role": "Ichiko Ohya, una periodista."
+   },
+   {
+    "work": "tarot_2024",
+    "role": "El Diablo arrastra a Grant mientras Haley lee el horóscopo de la astróloga; Grant sobrevive."
+   },
+   {
+    "work": "dark_moor_tarot",
+    "role": "«Devil in the Tower», que junta dos cartas en una canción."
+   },
+   {
+    "work": "manson_holy_wood",
+    "role": "Funda interior."
+   },
+   {
+    "work": "tenacious_d",
+    "role": "La pose copia la del Diablo de algunos tarots, con la pareja encadenada a sus pies: la carta del Rider-Waite convertida en chiste de rock."
    }
   ],
   "the_tower": [
@@ -422,6 +785,26 @@
    {
     "work": "jojo_stardust",
     "role": "Tower of Gray, el Stand-insecto de Gray Fly, que ataca en un avión."
+   },
+   {
+    "work": "isaac",
+    "role": "«La destrucción trae la creación»: seis bombas caen al azar por la habitación."
+   },
+   {
+    "work": "persona_5",
+    "role": "Shinya Oda, un niño campeón de videojuegos."
+   },
+   {
+    "work": "hackett_acolyte",
+    "role": "«A Tower Struck Down» (Una torre derribada), compuesta con su hermano John."
+   },
+   {
+    "work": "dark_moor_tarot",
+    "role": "«Devil in the Tower»."
+   },
+   {
+    "work": "manson_holy_wood",
+    "role": "Funda interior."
    }
   ],
   "the_star": [
@@ -436,6 +819,22 @@
    {
     "work": "jojo_stardust",
     "role": "Star Platinum, el Stand de Jotaro, protagonista: la carta que Avdol saca al azar para nombrarlo."
+   },
+   {
+    "work": "isaac",
+    "role": "«Que encuentres lo que deseas»: lleva a la sala del tesoro. La Estrella como el deseo cumplido."
+   },
+   {
+    "work": "persona_5",
+    "role": "Hifumi Togo, jugadora de shogi."
+   },
+   {
+    "work": "dark_moor_tarot",
+    "role": "«The Star»."
+   },
+   {
+    "work": "manson_holy_wood",
+    "role": "Funda interior."
    }
   ],
   "the_moon": [
@@ -446,12 +845,32 @@
    {
     "work": "jojo_stardust",
     "role": "Dark Blue Moon, el Stand acuático de un impostor que se hace pasar por capitán de barco."
+   },
+   {
+    "work": "isaac",
+    "role": "«Que encuentres todo lo que has perdido»: lleva a la sala secreta. La Luna como lo oculto."
+   },
+   {
+    "work": "persona_5",
+    "role": "Yuuki Mishima, el compañero que lleva el foro de los Ladrones Fantasma."
+   },
+   {
+    "work": "dark_moor_tarot",
+    "role": "«The Moon», la más larga, con citas de Beethoven."
    }
   ],
   "the_sun": [
    {
     "work": "jojo_stardust",
     "role": "The Sun, un Stand que es un pequeño sol artificial sobre el desierto."
+   },
+   {
+    "work": "isaac",
+    "role": "«Que la luz te cure y te ilumine»: cura por completo, daña a los enemigos y revela el mapa del piso."
+   },
+   {
+    "work": "persona_5",
+    "role": "Toranosuke Yoshida, un político caído en desgracia que da discursos en la calle."
    }
   ],
   "judgement": [
@@ -466,6 +885,14 @@
    {
     "work": "jojo_stardust",
     "role": "Judgement, el Stand de Cameo, que concede deseos falsos con figuras de barro."
+   },
+   {
+    "work": "isaac",
+    "role": "«Juzga para no ser juzgado»: hace aparecer un mendigo."
+   },
+   {
+    "work": "persona_5",
+    "role": "Sae Niijima, la fiscal que interroga al protagonista."
    }
   ],
   "the_world": [
@@ -480,12 +907,36 @@
    {
     "work": "jojo_stardust",
     "role": "The World, el Stand de DIO, el enemigo final: capaz de detener el tiempo. El último arcano para el último combate."
+   },
+   {
+    "work": "isaac",
+    "role": "«Abre los ojos y mira»: revela el piso entero."
+   },
+   {
+    "work": "persona_5",
+    "role": "Al final del viaje, el protagonista recibe la carta del Mundo: el recorrido del Loco completado."
+   },
+   {
+    "work": "mad_men",
+    "role": "Sale el Mundo. Anna le dice que la figura es «el alma del mundo» y que lo único que le impide ser feliz es creer que está solo. La carta del final del viaje, para un hombre que no ha empezado el suyo."
+   },
+   {
+    "work": "manson_holy_wood",
+    "role": "Funda interior."
+   },
+   {
+    "work": "house_of_the_dead_4",
+    "role": "El jefe final se llama en clave «The World». El Mundo, la última carta, para el último enemigo."
    }
   ],
   "ace_of_wands": [
    {
     "work": "calvino_ladron",
     "role": "El tronco del árbol."
+   },
+   {
+    "work": "hackett_acolyte",
+    "role": "«Ace of Wands», la canción que abre el disco."
    }
   ],
   "two_of_wands": [
@@ -590,6 +1041,10 @@
    {
     "work": "calvino_novia",
     "role": "La barrera de los arcángeles."
+   },
+   {
+    "work": "dali_tarot",
+    "role": "El Diez de Espadas es el asesinato de Julio César: la traición por la espalda."
    }
   ],
   "page_of_swords": [

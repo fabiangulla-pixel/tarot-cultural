@@ -44,6 +44,17 @@ class CapaLiteraturaTest(unittest.TestCase):
         }
         self.assertEqual(set(construir.MAYORES), con_jojo)
 
+    def test_cultura_popular_variada_en_cada_mayor(self):
+        # Pedido del usuario: no solo JoJo; varias artes (cine, series, juegos, música…).
+        for cid in construir.MAYORES:
+            pop = [
+                self.datos["works"][a["work"]]
+                for a in self.datos["cards"][cid]
+                if self.datos["works"][a["work"]]["scope"] == "popular"
+            ]
+            self.assertGreaterEqual(len(pop), 3, cid)
+            self.assertGreaterEqual(len({w["kind"] for w in pop}), 2, cid)
+
     def test_cada_mayor_tiene_alguna_obra_que_no_es_jojo(self):
         for cid in construir.MAYORES:
             otras = [a for a in self.datos["cards"][cid] if a["work"] != "jojo_stardust"]
