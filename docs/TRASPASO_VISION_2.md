@@ -3,6 +3,9 @@
 Para quien continúe el reconocimiento de cartas (persona o agente). Sigue a
 `docs/TRASPASO_MOTOR_VISUAL.md`, que explica el origen, la base de cartas y las
 reglas; aquí está lo que se hizo después, con cifras reproducibles, y lo que falta.
+El proceso completo, con errores, callejones sin salida y debilidades del método,
+está en `docs/BITACORA_VISION.md`; los logs, en Drive («ArcanApp - app Android/
+Logs vision (para Codex)/»).
 
 **Estado en una línea:** el modelo afinado reconoce los arcanos **mayores** de
 mazos nunca vistos por encima del criterio (86,7 % / 95,6 %); en las **78 cartas**,
