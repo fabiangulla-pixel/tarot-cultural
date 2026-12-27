@@ -70,11 +70,22 @@ corpus_pipeline/    pipeline Python LOCAL: video/audio → Whisper → segmentos
 
 ### Diseño visual
 
-Tema propio en `ui/theme/` (`Theme.kt`: colores y tipografía; `Ornaments.kt`:
-filetes, emblemas de carta, símbolos de los palos dibujados a trazo). Los
-emblemas no reproducen ningún mazo: son un número romano o el símbolo del palo
-dentro de un marco. Fuente de títulos: Cormorant Garamond, SIL Open Font License
-(`docs/licencias/OFL-CormorantGaramond.txt`).
+Dirección «gabinete de estampas»: papel y tinta, con los colores del estarcido
+marsellés (bermellón, azul, ocre) como acento; el escáner queda en «cuarto
+oscuro». Tema en `ui/theme/` (`Theme.kt`: tokens `Arcan.*` y tipografía;
+`Ornaments.kt`: filetes, emblemas, símbolos de los palos). Los colores de texto
+cumplen WCAG AA (bermellón A9301F: 5,8:1 sobre el papel).
+
+La ficha abre con la carta real de un mazo histórico (`ui/iconography/PlateHero.kt`)
+y una regla «El paso de los siglos» para cambiar de época; resultados y lectura
+usan esa misma estampa (`CardPlate.kt`). Sin imagen empaquetada —por derechos o
+porque falta— queda el emblema propio, que no reproduce ningún mazo. Para el
+Rider-Waite (dibujos posiblemente protegidos en Colombia hasta 2032) hay en su
+lugar láminas esquemáticas propias de los 22 mayores: qué elementos trae cada
+escena y dónde, sin copiar el dibujo (`SchematicPlate.kt`, `esquemas_rws.json`).
+
+Fuentes, todas con SIL Open Font License (`docs/licencias/`): Cormorant Garamond
+(títulos), Source Serif 4 (texto) e IBM Plex Mono (cartelas y etiquetas).
 
 ### Decisiones técnicas clave
 

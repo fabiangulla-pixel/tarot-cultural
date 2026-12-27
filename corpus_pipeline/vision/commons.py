@@ -50,7 +50,7 @@ def miembros(categoria, tipo="file"):
         cont = d["continue"]
 
 
-def info(titulos, ancho=720):
+def info(titulos, ancho=500):
     """URL de miniatura, licencia y autor de cada archivo."""
     res = {}
     for i in range(0, len(titulos), 40):
@@ -79,10 +79,13 @@ def descargar(url, destino):
     destino = Path(destino)
     if destino.exists() and destino.stat().st_size > 0:
         return
-    for intento in range(5):
+    for intento in range(10):
+        # Más rápido que esto, upload.wikimedia.org bloquea la IP por 10 minutos.
+        time.sleep(4)
         r = SESION.get(url, timeout=120)
-        if r.status_code == 429:
-            time.sleep(5 * (intento + 1))
+        if r.status_code in (429, 503):
+            espera = r.headers.get("Retry-After", "")
+            time.sleep(int(espera) if espera.isdigit() else 20 * (intento + 1))
             continue
         r.raise_for_status()
         destino.parent.mkdir(parents=True, exist_ok=True)

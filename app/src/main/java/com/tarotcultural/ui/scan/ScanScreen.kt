@@ -1,24 +1,16 @@
 package com.tarotcultural.ui.scan
 
-import androidx.compose.animation.AnimatedVisibility
-import androidx.compose.animation.core.RepeatMode
-import androidx.compose.animation.core.animateFloat
-import androidx.compose.animation.core.infiniteRepeatable
-import androidx.compose.animation.core.rememberInfiniteTransition
-import androidx.compose.animation.core.tween
-import androidx.compose.animation.fadeIn
-import androidx.compose.animation.fadeOut
 import android.Manifest
-import android.content.pm.PackageManager
 import android.content.Context
+import android.content.pm.PackageManager
 import android.graphics.Bitmap
 import android.graphics.BitmapFactory
 import android.graphics.ImageDecoder
+import android.graphics.Matrix
 import android.net.Uri
 import android.os.Build
-import androidx.activity.result.PickVisualMediaRequest
-import android.graphics.Matrix
 import androidx.activity.compose.rememberLauncherForActivityResult
+import androidx.activity.result.PickVisualMediaRequest
 import androidx.activity.result.contract.ActivityResultContracts
 import androidx.camera.core.CameraSelector
 import androidx.camera.core.ImageCapture
@@ -27,6 +19,14 @@ import androidx.camera.core.ImageProxy
 import androidx.camera.core.Preview
 import androidx.camera.lifecycle.ProcessCameraProvider
 import androidx.camera.view.PreviewView
+import androidx.compose.animation.AnimatedVisibility
+import androidx.compose.animation.core.RepeatMode
+import androidx.compose.animation.core.animateFloat
+import androidx.compose.animation.core.infiniteRepeatable
+import androidx.compose.animation.core.rememberInfiniteTransition
+import androidx.compose.animation.core.tween
+import androidx.compose.animation.fadeIn
+import androidx.compose.animation.fadeOut
 import androidx.compose.foundation.Canvas
 import androidx.compose.foundation.background
 import androidx.compose.foundation.border
@@ -47,8 +47,8 @@ import androidx.compose.foundation.layout.width
 import androidx.compose.foundation.shape.CircleShape
 import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.material.icons.Icons
-import androidx.compose.material.icons.outlined.Hub
 import androidx.compose.material.icons.automirrored.outlined.MenuBook
+import androidx.compose.material.icons.outlined.Hub
 import androidx.compose.material.icons.outlined.PhotoCamera
 import androidx.compose.material.icons.outlined.PhotoLibrary
 import androidx.compose.material3.Button
@@ -58,6 +58,7 @@ import androidx.compose.material3.IconButton
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
+import androidx.compose.runtime.DisposableEffect
 import androidx.compose.runtime.LaunchedEffect
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableStateOf
@@ -79,6 +80,7 @@ import androidx.compose.ui.graphics.drawscope.Stroke
 import androidx.compose.ui.graphics.drawscope.clipPath
 import androidx.compose.ui.graphics.vector.ImageVector
 import androidx.compose.ui.platform.LocalContext
+import androidx.compose.ui.platform.LocalView
 import androidx.compose.ui.semantics.Role
 import androidx.compose.ui.semantics.contentDescription
 import androidx.compose.ui.semantics.semantics
@@ -86,14 +88,15 @@ import androidx.compose.ui.text.style.TextAlign
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.viewinterop.AndroidView
 import androidx.core.content.ContextCompat
+import androidx.core.view.WindowCompat
 import androidx.lifecycle.compose.LocalLifecycleOwner
 import androidx.lifecycle.compose.collectAsStateWithLifecycle
+import com.tarotcultural.ui.ReadingViewModel
 import com.tarotcultural.ui.theme.Arcan
 import com.tarotcultural.ui.theme.ArcanMotion
-import com.tarotcultural.ui.theme.rememberReducedMotion
 import com.tarotcultural.ui.theme.Eyebrow
 import com.tarotcultural.ui.theme.drawCornerMarks
-import com.tarotcultural.ui.ReadingViewModel
+import com.tarotcultural.ui.theme.rememberReducedMotion
 
 /**
  * Pantalla de escaneo: preview CameraX + captura. Al capturar, el bitmap va
@@ -108,6 +111,7 @@ fun ScanScreen(
 ) {
     val context = LocalContext.current
     val lifecycleOwner = LocalLifecycleOwner.current
+    DarkroomSystemBars()
 
     var hasPermission by remember {
         mutableStateOf(
@@ -223,14 +227,14 @@ fun ScanScreen(
             verticalAlignment = Alignment.CenterVertically
         ) {
             Column(modifier = Modifier.weight(1f)) {
-                Text("ArcanApp", style = MaterialTheme.typography.headlineMedium, color = Arcan.Parchment)
-                Eyebrow("Historia de las cartas", color = Arcan.Gold)
+                Text("ArcanApp", style = MaterialTheme.typography.headlineMedium, color = Arcan.OnDark)
+                Eyebrow("Historia de las cartas", color = Arcan.Ochre)
             }
             IconButton(onClick = onOpenGraph) {
-                Icon(Icons.Outlined.Hub, contentDescription = "La red de relaciones", tint = Arcan.Parchment)
+                Icon(Icons.Outlined.Hub, contentDescription = "La red de relaciones", tint = Arcan.OnDark)
             }
             IconButton(onClick = onOpenCorpus) {
-                Icon(Icons.AutoMirrored.Outlined.MenuBook, contentDescription = "Corpus de clases", tint = Arcan.Parchment)
+                Icon(Icons.AutoMirrored.Outlined.MenuBook, contentDescription = "Notas de clase", tint = Arcan.OnDark)
             }
         }
 
@@ -246,18 +250,18 @@ fun ScanScreen(
                 Text(
                     error,
                     style = MaterialTheme.typography.bodyMedium,
-                    color = Arcan.Parchment,
+                    color = Arcan.OnDark,
                     textAlign = TextAlign.Center,
                     modifier = Modifier.padding(horizontal = 24.dp, vertical = 12.dp)
-                        .background(Arcan.InkHigh.copy(alpha = 0.92f), RoundedCornerShape(12.dp))
-                        .border(1.dp, Arcan.Alert.copy(alpha = 0.6f), RoundedCornerShape(12.dp))
+                        .background(Arcan.DarkroomRaised.copy(alpha = 0.92f), RoundedCornerShape(12.dp))
+                        .border(1.dp, Arcan.AlertOnDark.copy(alpha = 0.6f), RoundedCornerShape(12.dp))
                         .padding(horizontal = 16.dp, vertical = 10.dp)
                 )
             } else if (hasPermission) {
                 Text(
                     "Encuadra la carta con su nombre visible",
                     style = MaterialTheme.typography.bodyMedium,
-                    color = Arcan.Parchment.copy(alpha = 0.85f),
+                    color = Arcan.OnDark.copy(alpha = 0.85f),
                     modifier = Modifier.padding(bottom = 18.dp)
                 )
             }
@@ -283,13 +287,13 @@ fun ScanScreen(
             exit = fadeOut(ArcanMotion.exit(200))
         ) {
             Column(
-                modifier = Modifier.fillMaxSize().background(Arcan.Ink.copy(alpha = 0.75f)),
+                modifier = Modifier.fillMaxSize().background(Arcan.Darkroom.copy(alpha = 0.75f)),
                 verticalArrangement = Arrangement.Center,
                 horizontalAlignment = Alignment.CenterHorizontally
             ) {
-                CircularProgressIndicator(color = Arcan.Gold, strokeWidth = 2.dp)
+                CircularProgressIndicator(color = Arcan.Ochre, strokeWidth = 2.dp)
                 Spacer(Modifier.height(16.dp))
-                Text("Leyendo la carta…", style = MaterialTheme.typography.titleMedium, color = Arcan.Parchment)
+                Text("Leyendo la carta…", style = MaterialTheme.typography.titleMedium, color = Arcan.OnDark)
             }
         }
     }
@@ -319,9 +323,9 @@ private fun CardFrameOverlay(modifier: Modifier) {
         clipPath(hole, clipOp = ClipOp.Difference) {
             drawRect(Color.Black.copy(alpha = 0.45f))
         }
-        drawRoundRect(Arcan.Gold.copy(alpha = 0.35f), topLeft, frame, radius, style = Stroke(1.dp.toPx()))
+        drawRoundRect(Arcan.Ochre.copy(alpha = 0.35f), topLeft, frame, radius, style = Stroke(1.dp.toPx()))
         drawCornerMarks(
-            topLeft, frame, Arcan.GoldBright.copy(alpha = glow),
+            topLeft, frame, Arcan.Ochre.copy(alpha = glow),
             length = (22f + 6f * glow).dp.toPx(), width = 3.dp.toPx()
         )
     }
@@ -331,9 +335,9 @@ private fun CardFrameOverlay(modifier: Modifier) {
 private fun ShutterButton(enabled: Boolean, onClick: () -> Unit) {
     Box(
         modifier = Modifier.size(78.dp)
-            .border(2.dp, if (enabled) Arcan.GoldBright else Arcan.GoldDim, CircleShape)
+            .border(2.dp, if (enabled) Arcan.Ochre else Arcan.OchreDim, CircleShape)
             .padding(6.dp)
-            .background(if (enabled) Arcan.Parchment else Arcan.Faint, CircleShape)
+            .background(if (enabled) Arcan.OnDark else Arcan.OnDarkFaint, CircleShape)
             .clickable(enabled = enabled, role = Role.Button, onClickLabel = "Capturar", onClick = onClick)
             .semantics { contentDescription = "Capturar" }
     )
@@ -347,13 +351,13 @@ private fun RoundAction(icon: ImageVector, label: String, enabled: Boolean, onCl
     ) {
         Box(
             modifier = Modifier.size(48.dp).background(Color.White.copy(alpha = 0.12f), CircleShape)
-                .border(1.dp, Arcan.Parchment.copy(alpha = 0.3f), CircleShape),
+                .border(1.dp, Arcan.OnDark.copy(alpha = 0.3f), CircleShape),
             contentAlignment = Alignment.Center
         ) {
-            Icon(icon, contentDescription = null, tint = Arcan.Parchment)
+            Icon(icon, contentDescription = null, tint = Arcan.OnDark)
         }
         Spacer(Modifier.height(6.dp))
-        Text(label, style = MaterialTheme.typography.labelSmall, color = Arcan.Parchment)
+        Text(label, style = MaterialTheme.typography.labelSmall, color = Arcan.OnDark)
     }
 }
 
@@ -363,19 +367,19 @@ private fun PermissionRequest(modifier: Modifier, onRequest: () -> Unit) {
         modifier = modifier.padding(32.dp),
         horizontalAlignment = Alignment.CenterHorizontally
     ) {
-        Icon(Icons.Outlined.PhotoCamera, contentDescription = null, tint = Arcan.Gold, modifier = Modifier.size(40.dp))
+        Icon(Icons.Outlined.PhotoCamera, contentDescription = null, tint = Arcan.Ochre, modifier = Modifier.size(40.dp))
         Spacer(Modifier.height(16.dp))
         Text(
             "Para reconocer una carta, ArcanApp necesita la cámara.",
             style = MaterialTheme.typography.titleLarge,
-            color = Arcan.Parchment,
+            color = Arcan.OnDark,
             textAlign = TextAlign.Center
         )
         Spacer(Modifier.height(8.dp))
         Text(
             "También puedes elegir una foto de la galería.",
             style = MaterialTheme.typography.bodyMedium,
-            color = Arcan.Muted,
+            color = Arcan.OnDarkMuted,
             textAlign = TextAlign.Center
         )
         Spacer(Modifier.height(20.dp))
@@ -405,4 +409,25 @@ private fun ImageProxy.toUprightBitmap(): Bitmap {
     if (rotation == 0) return bitmap
     val matrix = Matrix().apply { postRotate(rotation.toFloat()) }
     return Bitmap.createBitmap(bitmap, 0, 0, bitmap.width, bitmap.height, matrix, true)
+}
+
+/**
+ * La app es de papel claro (íconos de sistema oscuros); el escáner es un cuarto
+ * oscuro. Mientras está en pantalla, los íconos de las barras se vuelven claros.
+ */
+@Composable
+private fun DarkroomSystemBars() {
+    val view = LocalView.current
+    if (view.isInEditMode) return
+    DisposableEffect(view) {
+        val window = (view.context as? android.app.Activity)?.window
+        val controller = window?.let { WindowCompat.getInsetsController(it, view) }
+        val antes = controller?.isAppearanceLightStatusBars
+        controller?.isAppearanceLightStatusBars = false
+        controller?.isAppearanceLightNavigationBars = false
+        onDispose {
+            controller?.isAppearanceLightStatusBars = antes ?: true
+            controller?.isAppearanceLightNavigationBars = antes ?: true
+        }
+    }
 }

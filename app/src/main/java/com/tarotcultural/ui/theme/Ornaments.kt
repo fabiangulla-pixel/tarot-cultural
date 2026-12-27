@@ -46,7 +46,7 @@ import kotlin.math.sin
 
 /** Filete con rombo central: separa bloques como en un libro impreso. */
 @Composable
-fun Ornament(modifier: Modifier = Modifier, color: Color = Arcan.GoldDim) {
+fun Ornament(modifier: Modifier = Modifier, color: Color = Arcan.RuleStrong) {
     Row(
         modifier = modifier.fillMaxWidth().padding(vertical = 14.dp),
         verticalAlignment = Alignment.CenterVertically,
@@ -66,7 +66,7 @@ fun Ornament(modifier: Modifier = Modifier, color: Color = Arcan.GoldDim) {
 
 /** Rótulo en versalitas espaciadas, dorado: «ARCANO MAYOR · XVI». */
 @Composable
-fun Eyebrow(text: String, modifier: Modifier = Modifier, color: Color = Arcan.Gold) {
+fun Eyebrow(text: String, modifier: Modifier = Modifier, color: Color = Arcan.Vermilion) {
     Text(text.uppercase(), style = MaterialTheme.typography.labelMedium, color = color, modifier = modifier)
 }
 
@@ -78,10 +78,10 @@ fun TopBar(onBack: () -> Unit, title: String? = null) {
         verticalAlignment = Alignment.CenterVertically
     ) {
         IconButton(onClick = onBack) {
-            Icon(Icons.AutoMirrored.Filled.ArrowBack, contentDescription = "Volver", tint = Arcan.Gold)
+            Icon(Icons.AutoMirrored.Filled.ArrowBack, contentDescription = "Volver", tint = Arcan.Vermilion)
         }
         if (title != null) {
-            Eyebrow(title, color = Arcan.Muted)
+            Eyebrow(title, color = Arcan.InkSoft)
         }
     }
 }
@@ -96,7 +96,7 @@ fun romanNumeral(n: Int): String {
 }
 
 /**
- * Miniatura de carta: marco dorado con el número romano (mayores) o el
+ * Miniatura de carta: marco a tinta con el número romano (mayores) o el
  * símbolo del palo (menores). No reproduce ningún mazo: es un emblema propio.
  */
 @Composable
@@ -107,17 +107,27 @@ fun CardEmblem(cardId: String, modifier: Modifier = Modifier, width: Dp = 44.dp,
         modifier = modifier
             .width(width)
             .aspectRatio(0.58f)
-            .background(if (selected) Arcan.InkHigh else Arcan.InkRaised, shape)
-            .border(BorderStroke(1.dp, if (selected) Arcan.GoldBright else Arcan.GoldDim), shape)
+            .background(if (selected) Arcan.PaperHigh else Arcan.Card, shape)
+            .border(BorderStroke(1.dp, if (selected) Arcan.Ink else Arcan.RuleStrong), shape)
             .padding(width * 0.09f)
-            .border(BorderStroke(0.5.dp, Arcan.GoldDim.copy(alpha = 0.6f)), RoundedCornerShape(width * 0.06f)),
+            .border(BorderStroke(0.5.dp, Arcan.RuleStrong.copy(alpha = 0.6f)), RoundedCornerShape(width * 0.06f)),
         contentAlignment = Alignment.Center
     ) {
         if (major != null) {
+            val numeral = romanNumeral(major.number)
+            // Los numerales largos (XVIII, XXI) se encogen para no tocar el marco.
+            val factor = when (numeral.length) {
+                in 0..2 -> 0.34f
+                3 -> 0.30f
+                4 -> 0.25f
+                else -> 0.21f
+            }
             Text(
-                romanNumeral(major.number),
-                style = emblemStyle((width.value * 0.34f).sp),
-                color = Arcan.GoldBright
+                numeral,
+                style = emblemStyle((width.value * factor).sp),
+                maxLines = 1,
+                softWrap = false,
+                color = Arcan.Ink
             )
         } else {
             MinorArcana.suitOf(cardId)?.let { suit ->
@@ -126,7 +136,7 @@ fun CardEmblem(cardId: String, modifier: Modifier = Modifier, width: Dp = 44.dp,
                     Text(
                         minorRankLabel(cardId),
                         style = emblemStyle((width.value * 0.2f).sp),
-                        color = Arcan.GoldBright,
+                        color = Arcan.Ink,
                         maxLines = 1
                     )
                 }
@@ -164,7 +174,7 @@ fun minorRankLabel(cardId: String): String = when (cardId.substringBefore("_of_"
 
 /** Símbolos de los cuatro palos dibujados a trazo, en oro. */
 @Composable
-fun SuitGlyph(suit: MinorArcana.Suit, modifier: Modifier = Modifier, color: Color = Arcan.GoldBright) {
+fun SuitGlyph(suit: MinorArcana.Suit, modifier: Modifier = Modifier, color: Color = Arcan.Ink) {
     Canvas(modifier.aspectRatio(1f)) {
         val stroke = Stroke(width = size.minDimension * 0.07f, cap = StrokeCap.Round, join = StrokeJoin.Round)
         when (suit) {

@@ -14,6 +14,7 @@ import com.tarotcultural.domain.usecase.BuildReadingUseCase
 import com.tarotcultural.domain.usecase.GetCardKnowledgeUseCase
 import com.tarotcultural.domain.usecase.IngestTranscriptUseCase
 import com.tarotcultural.domain.usecase.RecognizeCardsUseCase
+import com.tarotcultural.data.iconography.IconographyLoader
 
 /**
  * Inyección de dependencias manual (el proyecto es pequeño; Hilt sería
@@ -41,4 +42,7 @@ class AppContainer(context: Context) {
 
     /** Grafo de conocimiento: se arma una vez, fuera del hilo principal (ver GraphViewModel). */
     val knowledgeGraph by lazy { GraphLoader.load(appContext) }
+
+    /** Línea de tiempo iconográfica: índice pequeño; las miniaturas se leen al mostrarse. */
+    val iconography by lazy { IconographyLoader.load(appContext) }
 }

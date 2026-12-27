@@ -1,7 +1,10 @@
 package com.tarotcultural.ui.graph
 
 import androidx.activity.compose.BackHandler
+import androidx.compose.animation.AnimatedVisibility
 import androidx.compose.foundation.Canvas
+import androidx.compose.foundation.ExperimentalFoundationApi
+import androidx.compose.foundation.background
 import androidx.compose.foundation.clickable
 import androidx.compose.foundation.gestures.detectTapGestures
 import androidx.compose.foundation.layout.Arrangement
@@ -16,7 +19,9 @@ import androidx.compose.foundation.layout.height
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.safeDrawingPadding
 import androidx.compose.foundation.lazy.LazyColumn
+import androidx.compose.foundation.lazy.LazyRow
 import androidx.compose.foundation.lazy.items
+import androidx.compose.foundation.lazy.itemsIndexed
 import androidx.compose.foundation.rememberScrollState
 import androidx.compose.foundation.verticalScroll
 import androidx.compose.material3.MaterialTheme
@@ -39,6 +44,7 @@ import androidx.compose.ui.semantics.contentDescription
 import androidx.compose.ui.semantics.semantics
 import androidx.compose.ui.text.TextStyle
 import androidx.compose.ui.text.drawText
+import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.text.rememberTextMeasurer
 import androidx.compose.ui.text.style.TextOverflow
 import androidx.compose.ui.unit.dp
@@ -47,7 +53,10 @@ import com.tarotcultural.domain.graph.GraphFilter
 import com.tarotcultural.domain.graph.KnowledgeGraph
 import com.tarotcultural.domain.graph.NodeType
 import com.tarotcultural.ui.theme.Arcan
+import com.tarotcultural.ui.theme.ArcanMotion
+import com.tarotcultural.ui.theme.Cormorant
 import com.tarotcultural.ui.theme.Ornament
+import com.tarotcultural.ui.theme.SourceSerif
 import com.tarotcultural.ui.theme.TopBar
 import com.tarotcultural.ui.theme.reveal
 import kotlin.math.cos
@@ -93,7 +102,7 @@ fun ExplorerScreen(
     Column(Modifier.fillMaxSize().safeDrawingPadding()) {
         TopBar(onBack = goBack, title = "La red")
         if (graph == null) {
-            Text("Cargando la red…", color = Arcan.Muted, modifier = Modifier.padding(24.dp))
+            Text("Cargando la red…", color = Arcan.InkSoft, modifier = Modifier.padding(24.dp))
             return@Column
         }
         if (current == null) {
@@ -116,7 +125,7 @@ fun ExplorerScreen(
     }
 }
 
-@OptIn(ExperimentalLayoutApi::class)
+@OptIn(ExperimentalLayoutApi::class, ExperimentalFoundationApi::class)
 @Composable
 private fun NodeList(
     graph: KnowledgeGraph,
@@ -127,6 +136,7 @@ private fun NodeList(
     var query by rememberSaveable { mutableStateOf("") }
     var group by rememberSaveable { mutableStateOf(0) }
     val results = graph.search(query, TYPE_GROUPS[group].second)
+    var moreFilters by rememberSaveable { mutableStateOf(false) }
     LazyColumn(Modifier.fillMaxSize().padding(horizontal = 24.dp)) {
         item {
             Text("La red", style = MaterialTheme.typography.displaySmall)
@@ -134,28 +144,54 @@ private fun NodeList(
             Text(
                 "Cartas, ejes, símbolos, correspondencias y obras, unidos por relaciones con su fuente.",
                 style = MaterialTheme.typography.bodyMedium,
-                color = Arcan.Muted
+                color = Arcan.InkSoft
             )
             Spacer(Modifier.height(16.dp))
-            OutlinedTextField(
-                value = query,
-                onValueChange = { query = it },
-                label = { Text("Buscar") },
-                singleLine = true,
-                modifier = Modifier.fillMaxWidth(),
-                colors = OutlinedTextFieldDefaults.colors(
-                    focusedBorderColor = Arcan.Gold, unfocusedBorderColor = Arcan.Line,
-                    focusedLabelColor = Arcan.Gold, cursorColor = Arcan.Gold
+        }
+        // La búsqueda y los tipos se quedan arriba al bajar por la lista.
+        stickyHeader {
+            Column(Modifier.fillMaxWidth().background(Arcan.Paper).padding(bottom = 8.dp)) {
+                OutlinedTextField(
+                    value = query,
+                    onValueChange = { query = it },
+                    label = { Text("Buscar") },
+                    singleLine = true,
+                    modifier = Modifier.fillMaxWidth(),
+                    colors = OutlinedTextFieldDefaults.colors(
+                        focusedBorderColor = Arcan.Vermilion, unfocusedBorderColor = Arcan.RuleStrong,
+                        focusedLabelColor = Arcan.Vermilion, cursorColor = Arcan.Vermilion
+                    )
                 )
-            )
-            Spacer(Modifier.height(12.dp))
-            FlowRow(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
-                TYPE_GROUPS.forEachIndexed { i, (label, _) -> ToggleChip(label, group == i) { group = i } }
+                Spacer(Modifier.height(8.dp))
+                LazyRow(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
+                    itemsIndexed(TYPE_GROUPS) { i, (label, _) -> ToggleChip(label, group == i) { group = i } }
+                }
             }
-            FilterBar(graph, filter, onFilter)
-            Spacer(Modifier.height(8.dp))
-            Text("${results.size} resultados. $DEGREE_NOTE", style = MaterialTheme.typography.bodySmall, color = Arcan.Faint)
-            Spacer(Modifier.height(8.dp))
+        }
+        item {
+            val filtered = filter != GraphFilter.DEFAULT
+            Row(verticalAlignment = Alignment.CenterVertically) {
+                Text(
+                    if (results.size == 1) "1 resultado" else "${results.size} resultados",
+                    style = MaterialTheme.typography.bodySmall,
+                    color = Arcan.InkMuted,
+                    modifier = Modifier.weight(1f)
+                )
+                Text(
+                    (if (moreFilters) "Ocultar filtros" else if (filtered) "Filtros activos ›" else "Más filtros ›"),
+                    style = MaterialTheme.typography.labelLarge,
+                    color = Arcan.Vermilion,
+                    modifier = Modifier.clickable { moreFilters = !moreFilters }.padding(vertical = 10.dp)
+                )
+            }
+            AnimatedVisibility(moreFilters, enter = ArcanMotion.expand, exit = ArcanMotion.collapse) {
+                Column {
+                    FilterBar(graph, filter, onFilter)
+                    Spacer(Modifier.height(6.dp))
+                    Text(DEGREE_NOTE, style = MaterialTheme.typography.bodySmall, color = Arcan.InkMuted)
+                    Spacer(Modifier.height(8.dp))
+                }
+            }
         }
         items(results, key = { it.id }) { node ->
             val degree = graph.degree(node.id, filter)
@@ -170,7 +206,7 @@ private fun NodeList(
                 Text(
                     if (degree == 1) "1 relación" else "$degree relaciones",
                     style = MaterialTheme.typography.bodySmall,
-                    color = if (degree == 0) Arcan.Faint else Arcan.Muted
+                    color = if (degree == 0) Arcan.InkMuted else Arcan.InkSoft
                 )
             }
         }
@@ -198,13 +234,13 @@ private fun NodePage(
             Text(node.label, style = MaterialTheme.typography.displaySmall)
             (node.citation?.takeIf { it != node.label } ?: node.description)?.let {
                 Spacer(Modifier.height(6.dp))
-                Text(it, style = MaterialTheme.typography.bodyMedium, color = Arcan.Muted)
+                Text(it, style = MaterialTheme.typography.bodyMedium, color = Arcan.InkSoft)
             }
             if (node.type == NodeType.CARD) {
                 Spacer(Modifier.height(8.dp))
                 Text(
                     "Abrir la ficha ›",
-                    color = Arcan.Gold,
+                    color = Arcan.Vermilion,
                     style = MaterialTheme.typography.labelLarge,
                     modifier = Modifier.clickable { onOpenCard(nodeId.substringAfter(':')) }.padding(vertical = 6.dp)
                 )
@@ -219,12 +255,12 @@ private fun NodePage(
         Text(
             "$degree relaciones con estos filtros. $DEGREE_NOTE",
             style = MaterialTheme.typography.bodySmall,
-            color = Arcan.Faint
+            color = Arcan.InkMuted
         )
         Text(
             "Trazo continuo: con fuente. Trazo discontinuo: semilla sin cita. La forma indica el tipo de nodo.",
             style = MaterialTheme.typography.bodySmall,
-            color = Arcan.Faint
+            color = Arcan.InkMuted
         )
         Column(Modifier.reveal(2, nodeId)) {
             RelationsList(graph, nodeId, filter, onShowEvidence, onOpenNode)
@@ -249,8 +285,8 @@ fun EgoNetwork(
         .sortedBy { NodeType.ofNode(it.key)?.ordinal ?: 99 }
         .take(12)
     val measurer = rememberTextMeasurer()
-    val labelStyle = TextStyle(color = Arcan.Parchment, fontSize = 11.sp)
-    val centerStyle = TextStyle(color = Arcan.GoldBright, fontSize = 13.sp)
+    val labelStyle = TextStyle(color = Arcan.Ink, fontSize = 12.sp, fontFamily = SourceSerif)
+    val centerStyle = TextStyle(color = Arcan.Ink, fontSize = 15.sp, fontFamily = Cormorant, fontWeight = FontWeight.SemiBold)
     val positions = remember { mutableStateListOf<Pair<String, Offset>>() }
     val summary = "Red de ${graph.label(nodeId)}: " +
         if (neighbors.isEmpty()) "sin vecinos con estos filtros" else neighbors.joinToString(", ") { graph.label(it.key) }
@@ -276,12 +312,12 @@ fun EgoNetwork(
             positions += id to p
             val documented = links.any { graph.isVerifiable(it) }
             drawLine(
-                if (documented) Arcan.GoldDim else Arcan.Faint, c, p,
+                if (documented) Arcan.RuleStrong else Arcan.InkMuted, c, p,
                 strokeWidth = 1.5.dp.toPx(),
                 pathEffect = if (documented) null else PathEffect.dashPathEffect(floatArrayOf(10f, 8f))
             )
             val type = NodeType.ofNode(id) ?: NodeType.CONCEPT
-            drawNodeShape(shapeOf(type), p, r, Arcan.Gold, filled = false)
+            drawNodeShape(shapeOf(type), p, r, Arcan.Vermilion, filled = false)
             val text = graph.label(id).let { if (it.length > 16) it.take(15) + "…" else it }
             val layout = measurer.measure(text, labelStyle)
             val below = p.y >= c.y
@@ -294,7 +330,7 @@ fun EgoNetwork(
             )
         }
         val type = NodeType.ofNode(nodeId) ?: NodeType.CONCEPT
-        drawNodeShape(shapeOf(type), c, r * 1.6f, Arcan.GoldBright, filled = true)
+        drawNodeShape(shapeOf(type), c, r * 1.6f, Arcan.Ink, filled = true)
         val layout = measurer.measure(graph.label(nodeId).let { if (it.length > 22) it.take(21) + "…" else it }, centerStyle)
         drawText(layout, topLeft = Offset(c.x - layout.size.width / 2, c.y + r * 1.6f + 6))
     }
@@ -302,7 +338,7 @@ fun EgoNetwork(
         Text(
             "El dibujo muestra 12 vecinos; la lista de abajo los tiene todos.",
             style = MaterialTheme.typography.bodySmall,
-            color = Arcan.Faint
+            color = Arcan.InkMuted
         )
     }
 }

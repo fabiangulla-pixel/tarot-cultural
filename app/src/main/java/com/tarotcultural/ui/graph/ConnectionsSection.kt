@@ -44,7 +44,7 @@ fun ConnectionsSection(
             "Caminos en la red de relaciones con fuente. Muestran por dónde se tocan las cartas " +
                 "según las obras citadas; no son una interpretación.",
             style = MaterialTheme.typography.bodySmall,
-            color = Arcan.Faint
+            color = Arcan.InkMuted
         )
         pairs.forEachIndexed { i, pair ->
             Column(Modifier.reveal(i, pair.a + pair.b).padding(top = 18.dp)) {
@@ -58,7 +58,7 @@ fun ConnectionsSection(
                         "La red cargada no documenta ningún vínculo entre estas dos cartas " +
                             "(hasta 4 pasos). La lectura de arriba se apoya solo en los ejes del catálogo.",
                         style = MaterialTheme.typography.bodyMedium,
-                        color = Arcan.Muted
+                        color = Arcan.InkSoft
                     )
                 }
                 for (a in pair.direct) {
@@ -73,7 +73,7 @@ fun ConnectionsSection(
                         "Según la semilla del catálogo (sin cita), comparten: " +
                             pair.seedThemes.joinToString(", ") { it.lowercase() } + ".",
                         style = MaterialTheme.typography.bodySmall,
-                        color = Arcan.Muted
+                        color = Arcan.InkSoft
                     )
                 }
             }
@@ -82,7 +82,7 @@ fun ConnectionsSection(
             Text(
                 "Se muestran los primeros ${Connections.MAX_PAIRS} pares.",
                 style = MaterialTheme.typography.bodySmall,
-                color = Arcan.Faint,
+                color = Arcan.InkMuted,
                 modifier = Modifier.padding(top = 8.dp)
             )
         }
@@ -102,7 +102,7 @@ private fun PathBlock(
             Text(
                 "Camino $number · ${path.length} pasos, inferido",
                 style = MaterialTheme.typography.labelLarge,
-                color = Arcan.Gold
+                color = Arcan.Vermilion
             )
             Spacer(Modifier.width(8.dp))
             path.traditions.forEach { Pill(Traditions.label(it) ?: it); Spacer(Modifier.width(4.dp)) }
@@ -122,7 +122,7 @@ private fun PathBlock(
         path.intermediate.firstOrNull()?.let { mid ->
             Text(
                 "Explorar ${graph.label(mid)} ›",
-                color = Arcan.Gold,
+                color = Arcan.Vermilion,
                 style = MaterialTheme.typography.labelLarge,
                 modifier = Modifier.clickable(role = Role.Button) { onExplore(mid) }.padding(vertical = 6.dp)
             )
@@ -138,6 +138,6 @@ private fun StepRow(text: String, kind: String, onClick: () -> Unit) {
             .padding(vertical = 6.dp)
     ) {
         Text(text, style = MaterialTheme.typography.bodyMedium)
-        Text("$kind · ver fuente", style = MaterialTheme.typography.bodySmall, color = Arcan.Faint)
+        Text("$kind · ver fuente", style = MaterialTheme.typography.bodySmall, color = Arcan.InkMuted)
     }
 }

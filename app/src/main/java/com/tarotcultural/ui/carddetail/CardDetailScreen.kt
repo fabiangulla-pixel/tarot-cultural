@@ -2,7 +2,9 @@ package com.tarotcultural.ui.carddetail
 
 import androidx.compose.animation.AnimatedVisibility
 import androidx.compose.animation.core.animateFloatAsState
+import androidx.compose.foundation.ExperimentalFoundationApi
 import androidx.compose.foundation.background
+import androidx.compose.foundation.border
 import androidx.compose.foundation.clickable
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Box
@@ -17,6 +19,8 @@ import androidx.compose.foundation.layout.height
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.safeDrawingPadding
 import androidx.compose.foundation.layout.size
+import androidx.compose.foundation.relocation.BringIntoViewRequester
+import androidx.compose.foundation.relocation.bringIntoViewRequester
 import androidx.compose.foundation.rememberScrollState
 import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.foundation.verticalScroll
@@ -28,11 +32,16 @@ import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.LaunchedEffect
 import androidx.compose.runtime.getValue
+import androidx.compose.runtime.mutableIntStateOf
+import androidx.compose.runtime.mutableStateMapOf
 import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.remember
+import androidx.compose.runtime.rememberCoroutineScope
+import androidx.compose.runtime.saveable.rememberSaveable
 import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
+import androidx.compose.ui.draw.clip
 import androidx.compose.ui.draw.rotate
 import androidx.compose.ui.platform.LocalUriHandler
 import androidx.compose.ui.text.font.FontStyle
@@ -41,6 +50,11 @@ import androidx.compose.ui.unit.dp
 import androidx.lifecycle.compose.collectAsStateWithLifecycle
 import com.tarotcultural.domain.graph.GraphFilter
 import com.tarotcultural.domain.graph.KnowledgeGraph
+import com.tarotcultural.domain.iconography.Iconography
+import com.tarotcultural.ui.iconography.TimelineItem
+import com.tarotcultural.ui.iconography.CenturiesBand
+import com.tarotcultural.ui.iconography.PlateHero
+import com.tarotcultural.ui.iconography.TimelineSheet
 import com.tarotcultural.ui.graph.EvidenceSheet
 import com.tarotcultural.ui.graph.FilterBar
 import com.tarotcultural.ui.graph.RelationsList
@@ -56,22 +70,26 @@ import com.tarotcultural.ui.theme.Ornament
 import com.tarotcultural.ui.theme.TopBar
 import com.tarotcultural.ui.theme.cardFlipIn
 import com.tarotcultural.ui.theme.reveal
+import kotlinx.coroutines.delay
+import kotlinx.coroutines.launch
 
 /**
  * Ficha cultural de una carta, compuesta como una página de catálogo:
  * emblema, nombre, descripción y secciones plegables por dimensión.
  */
-@OptIn(ExperimentalLayoutApi::class)
+@OptIn(ExperimentalLayoutApi::class, ExperimentalFoundationApi::class)
 @Composable
 fun CardDetailScreen(
     cardId: String,
     viewModel: ReadingViewModel,
     onBack: () -> Unit,
     graph: KnowledgeGraph? = null,
+    iconography: Iconography? = null,
     onExplore: (String) -> Unit = {}
 ) {
     LaunchedEffect(cardId) { viewModel.loadCardDetail(cardId) }
     var evidence by remember { mutableStateOf<Viewed?>(null) }
+    var version by remember { mutableStateOf<TimelineItem?>(null) }
     val knowledge = viewModel.cardDetail.collectAsStateWithLifecycle().value
     val catalog = TarotCatalog.byId(cardId)
 
@@ -85,17 +103,28 @@ fun CardDetailScreen(
                 Text(
                     if (catalog == null) "Carta desconocida." else "Cargando ficha…",
                     style = MaterialTheme.typography.bodyLarge,
-                    color = Arcan.Muted
+                    color = Arcan.InkSoft
                 )
                 return@Column
             }
 
-            // Cabecera
+            val timeline = remember(iconography, cardId) { iconography?.timeline(cardId).orEmpty() }
+            var plate by rememberSaveable(cardId, timeline.size) {
+                mutableIntStateOf(Iconography.preferredIndex(timeline).coerceAtLeast(0))
+            }
+
+            // Cabecera: la carta real si hay imágenes; si no, el emblema.
             Column(
                 modifier = Modifier.fillMaxWidth().padding(top = 8.dp),
                 horizontalAlignment = Alignment.CenterHorizontally
             ) {
-                Box(Modifier.cardFlipIn(cardId)) { CardEmblem(cardId, width = 84.dp) }
+                if (timeline.any { it.second.image != null }) {
+                    Box(Modifier.cardFlipIn(cardId)) {
+                        PlateHero(cardId, knowledge.canonicalName, timeline, plate, onSelect = { plate = it })
+                    }
+                } else {
+                    Box(Modifier.cardFlipIn(cardId)) { CardEmblem(cardId, width = 84.dp) }
+                }
                 Spacer(Modifier.height(20.dp))
                 TarotCatalog.subtitle(cardId)?.let {
                     Box(Modifier.reveal(1, cardId)) { Eyebrow(it.replace("·", " · ")) }
@@ -114,13 +143,22 @@ fun CardDetailScreen(
                         fontFamily = Cormorant,
                         fontStyle = FontStyle.Italic,
                         style = MaterialTheme.typography.titleMedium,
-                        color = Arcan.Muted,
+                        color = Arcan.InkSoft,
                         textAlign = TextAlign.Center
                     )
                 }
             }
 
-            Box(Modifier.reveal(3, cardId)) { Ornament() }
+            if (timeline.size >= 2) {
+                Spacer(Modifier.height(24.dp))
+                CenturiesBand(
+                    timeline, plate, onSelect = { plate = it }, onOpenDetails = { version = it },
+                    modifier = Modifier.reveal(3, cardId)
+                )
+                Spacer(Modifier.height(24.dp))
+            } else {
+                Box(Modifier.reveal(3, cardId)) { Ornament() }
+            }
 
             Text(
                 knowledge.longDescription,
@@ -143,23 +181,51 @@ fun CardDetailScreen(
                 }
             }
 
+
+            // Capítulos: un índice que abre y lleva a cada sección, en vez de
+            // una pared de títulos plegados que obliga a adivinar dónde está qué.
+            val chapters = buildList {
+                add("Historia cultural" to knowledge.historicalContexts)
+                add("Tradición pictórica" to knowledge.pictorialContexts)
+                add("Ecos literarios y filosóficos" to knowledge.literaryContexts)
+                add("Contexto social" to knowledge.socialContexts)
+                if (knowledge.mythologicalContexts.isNotEmpty()) add("Mitología" to knowledge.mythologicalContexts)
+                if (knowledge.esotericContexts.isNotEmpty()) add("Tradición esotérica" to knowledge.esotericContexts)
+                if (knowledge.classNotes.isNotEmpty()) add("Según la academia" to knowledge.classNotes)
+                if (knowledge.academicSummary.isNotBlank()) add("En síntesis" to listOf(knowledge.academicSummary))
+            }
+            val open = remember(cardId) { mutableStateMapOf("Historia cultural" to true) }
+            val requesters = remember(cardId) { chapters.associate { it.first to BringIntoViewRequester() } }
+            val scope = rememberCoroutineScope()
+
+            Spacer(Modifier.height(28.dp))
+            Eyebrow("Capítulos")
+            Spacer(Modifier.height(10.dp))
+            FlowRow(
+                horizontalArrangement = Arrangement.spacedBy(8.dp),
+                verticalArrangement = Arrangement.spacedBy(8.dp)
+            ) {
+                chapters.forEach { (title, _) ->
+                    ChapterChip(title, selected = open[title] == true) {
+                        open[title] = true
+                        scope.launch {
+                            delay(60) // que la sección alcance a abrirse antes de llevarla a la vista
+                            requesters[title]?.bringIntoView()
+                        }
+                    }
+                }
+            }
+
             Spacer(Modifier.height(20.dp))
             Column(Modifier.reveal(6, cardId)) {
-                Section("Historia cultural", knowledge.historicalContexts, initiallyExpanded = true)
-                Section("Tradición pictórica", knowledge.pictorialContexts)
-                Section("Ecos literarios y filosóficos", knowledge.literaryContexts)
-                Section("Contexto social", knowledge.socialContexts)
-                if (knowledge.mythologicalContexts.isNotEmpty()) {
-                    Section("Mitología", knowledge.mythologicalContexts)
-                }
-                if (knowledge.esotericContexts.isNotEmpty()) {
-                    Section("Tradición esotérica", knowledge.esotericContexts)
-                }
-                if (knowledge.classNotes.isNotEmpty()) {
-                    Section("Según la academia", knowledge.classNotes, bullets = false)
-                }
-                if (knowledge.academicSummary.isNotBlank()) {
-                    Section("En síntesis", listOf(knowledge.academicSummary), bullets = false)
+                chapters.forEach { (title, items) ->
+                    Section(
+                        title, items,
+                        expanded = open[title] == true,
+                        onToggle = { open[title] = open[title] != true },
+                        bullets = title != "Según la academia" && title != "En síntesis",
+                        modifier = Modifier.bringIntoViewRequester(requesters.getValue(title))
+                    )
                 }
                 if (knowledge.furtherReading.isNotEmpty()) {
                     ReadingSection(knowledge.furtherReading)
@@ -171,6 +237,9 @@ fun CardDetailScreen(
             // sourceSegments no se muestra: es trazabilidad interna del equipo
             // editorial (de qué fragmento salió cada idea), no contenido para el usuario.
         }
+    }
+    version?.let { v ->
+        TimelineSheet(knowledge?.canonicalName ?: catalog?.canonicalName.orEmpty(), v, onDismiss = { version = null }, cardId = cardId)
     }
     if (graph != null) {
         evidence?.let { v ->
@@ -194,7 +263,7 @@ private fun GraphSection(
     var filter by remember { mutableStateOf(GraphFilter.DEFAULT) }
     val arrow by animateFloatAsState(if (expanded) 180f else 0f, ArcanMotion.enter(360), label = "flecha")
     Column(modifier = Modifier.fillMaxWidth()) {
-        Box(Modifier.fillMaxWidth().height(1.dp).background(Arcan.Line))
+        Box(Modifier.fillMaxWidth().height(1.dp).background(Arcan.Rule))
         Row(
             modifier = Modifier.fillMaxWidth().clickable { expanded = !expanded }.padding(vertical = 16.dp),
             verticalAlignment = Alignment.CenterVertically
@@ -204,13 +273,13 @@ private fun GraphSection(
                 Text(
                     "${graph.degree(nodeId)} con fuente · ${graph.degree(nodeId, GraphFilter.WITH_SEED)} con la semilla",
                     style = MaterialTheme.typography.bodySmall,
-                    color = Arcan.Faint
+                    color = Arcan.InkMuted
                 )
             }
             Icon(
                 Icons.Outlined.ExpandMore,
                 contentDescription = if (expanded) "Plegar" else "Desplegar",
-                tint = Arcan.Gold,
+                tint = Arcan.Vermilion,
                 modifier = Modifier.rotate(arrow)
             )
         }
@@ -222,7 +291,7 @@ private fun GraphSection(
                 Text(
                     "Explorar la red de esta carta ›",
                     style = MaterialTheme.typography.labelLarge,
-                    color = Arcan.Gold,
+                    color = Arcan.Vermilion,
                     modifier = Modifier.clickable { onExplore(nodeId) }.padding(vertical = 8.dp)
                 )
             }
@@ -235,10 +304,26 @@ private fun SymbolTag(text: String) {
     Text(
         text,
         style = MaterialTheme.typography.bodyMedium,
-        color = Arcan.Parchment,
+        color = Arcan.Ink,
         modifier = Modifier
-            .background(Arcan.InkRaised, RoundedCornerShape(50))
+            .background(Arcan.Card, RoundedCornerShape(50))
             .padding(horizontal = 14.dp, vertical = 6.dp)
+    )
+}
+
+@Composable
+private fun ChapterChip(title: String, selected: Boolean, onClick: () -> Unit) {
+    val shape = RoundedCornerShape(50)
+    Text(
+        title,
+        style = MaterialTheme.typography.bodyMedium,
+        color = if (selected) Arcan.Card else Arcan.Ink,
+        modifier = Modifier
+            .clip(shape)
+            .background(if (selected) Arcan.Ink else Arcan.Paper, shape)
+            .border(1.dp, if (selected) Arcan.Ink else Arcan.RuleStrong, shape)
+            .clickable(onClick = onClick)
+            .padding(horizontal = 14.dp, vertical = 10.dp)
     )
 }
 
@@ -246,17 +331,18 @@ private fun SymbolTag(text: String) {
 private fun Section(
     title: String,
     items: List<String>,
-    initiallyExpanded: Boolean = false,
-    bullets: Boolean = true
+    expanded: Boolean,
+    onToggle: () -> Unit,
+    bullets: Boolean = true,
+    modifier: Modifier = Modifier
 ) {
-    var expanded by remember { mutableStateOf(initiallyExpanded) }
     val arrow by animateFloatAsState(
         if (expanded) 180f else 0f, ArcanMotion.enter(360), label = "flecha"
     )
-    Column(modifier = Modifier.fillMaxWidth()) {
-        Box(Modifier.fillMaxWidth().height(1.dp).background(Arcan.Line))
+    Column(modifier = modifier.fillMaxWidth()) {
+        Box(Modifier.fillMaxWidth().height(1.dp).background(Arcan.Rule))
         Row(
-            modifier = Modifier.fillMaxWidth().clickable { expanded = !expanded }
+            modifier = Modifier.fillMaxWidth().clickable(onClick = onToggle)
                 .padding(vertical = 16.dp),
             verticalAlignment = Alignment.CenterVertically
         ) {
@@ -264,7 +350,7 @@ private fun Section(
             Icon(
                 Icons.Outlined.ExpandMore,
                 contentDescription = if (expanded) "Plegar" else "Desplegar",
-                tint = Arcan.Gold,
+                tint = Arcan.Vermilion,
                 modifier = Modifier.rotate(arrow)
             )
         }
@@ -276,7 +362,7 @@ private fun Section(
                     Text(
                         "Aún sin contenido para esta sección.",
                         style = MaterialTheme.typography.bodyMedium,
-                        color = Arcan.Faint
+                        color = Arcan.InkMuted
                     )
                 }
                 items.forEach { item ->
@@ -284,7 +370,7 @@ private fun Section(
                         if (bullets) {
                             Box(
                                 Modifier.padding(top = 10.dp, end = 12.dp).size(5.dp)
-                                    .background(Arcan.Gold, RoundedCornerShape(1.dp))
+                                    .background(Arcan.Vermilion, RoundedCornerShape(1.dp))
                             )
                         }
                         Text(item, style = MaterialTheme.typography.bodyLarge)
@@ -315,7 +401,7 @@ private fun ReadingSection(references: List<String>) {
     )
     val uriHandler = LocalUriHandler.current
     Column(modifier = Modifier.fillMaxWidth()) {
-        Box(Modifier.fillMaxWidth().height(1.dp).background(Arcan.Line))
+        Box(Modifier.fillMaxWidth().height(1.dp).background(Arcan.Rule))
         Row(
             modifier = Modifier.fillMaxWidth().clickable { expanded = !expanded }
                 .padding(vertical = 16.dp),
@@ -329,7 +415,7 @@ private fun ReadingSection(references: List<String>) {
             Icon(
                 Icons.Outlined.ExpandMore,
                 contentDescription = if (expanded) "Plegar" else "Desplegar",
-                tint = Arcan.Gold,
+                tint = Arcan.Vermilion,
                 modifier = Modifier.rotate(arrow)
             )
         }
@@ -351,7 +437,7 @@ private fun ReadingSection(references: List<String>) {
                             Text(
                                 "${hostOf(url)}  ↗",
                                 style = MaterialTheme.typography.labelLarge,
-                                color = Arcan.Gold
+                                color = Arcan.Vermilion
                             )
                         }
                     }

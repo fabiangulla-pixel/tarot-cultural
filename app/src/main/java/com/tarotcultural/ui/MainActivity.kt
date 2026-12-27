@@ -8,6 +8,13 @@ import androidx.activity.enableEdgeToEdge
 import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.material3.Surface
 import androidx.compose.runtime.Composable
+import androidx.compose.runtime.getValue
+import androidx.compose.runtime.produceState
+import com.tarotcultural.domain.iconography.Iconography
+import com.tarotcultural.ui.iconography.LocalIconography
+import androidx.compose.runtime.CompositionLocalProvider
+import kotlinx.coroutines.Dispatchers
+import kotlinx.coroutines.withContext
 import androidx.compose.ui.Modifier
 import androidx.lifecycle.viewmodel.compose.viewModel
 import androidx.navigation.NavHostController
@@ -48,8 +55,9 @@ class MainActivity : ComponentActivity() {
         // Desde Android 15 (targetSdk 35) la app dibuja bajo las barras del sistema:
         // cada pantalla se retira de ellas (la cámara ocupa también la franja superior).
         enableEdgeToEdge(
-            statusBarStyle = SystemBarStyle.dark(android.graphics.Color.TRANSPARENT),
-            navigationBarStyle = SystemBarStyle.dark(android.graphics.Color.TRANSPARENT)
+            // Papel claro: íconos oscuros. El escáner los vuelve claros mientras está abierto.
+            statusBarStyle = SystemBarStyle.light(android.graphics.Color.TRANSPARENT, android.graphics.Color.TRANSPARENT),
+            navigationBarStyle = SystemBarStyle.light(android.graphics.Color.TRANSPARENT, android.graphics.Color.TRANSPARENT)
         )
         val container = (application as TarotApp).container
         setContent {
@@ -72,7 +80,11 @@ fun TarotNavHost(container: AppContainer) {
     )
     val graphViewModel: GraphViewModel = viewModel(factory = GraphViewModel.factory(container))
     val graph = graphViewModel.graph.collectAsStateWithLifecycle().value
+    val iconography by produceState<Iconography?>(null) {
+        value = withContext(Dispatchers.Default) { container.iconography }
+    }
 
+    CompositionLocalProvider(LocalIconography provides iconography) {
     NavHost(
         navController = navController,
         startDestination = Routes.SCAN,
@@ -105,6 +117,7 @@ fun TarotNavHost(container: AppContainer) {
                 cardId = cardId,
                 viewModel = readingViewModel,
                 graph = graph,
+                iconography = iconography,
                 onExplore = { nodeId -> navController.navigate(Routes.explore(nodeId)) },
                 onBack = { navController.popBackStack() }
             )
@@ -135,5 +148,6 @@ fun TarotNavHost(container: AppContainer) {
                 onBack = { navController.popBackStack() }
             )
         }
+    }
     }
 }

@@ -23,6 +23,7 @@ corpus_pipeline/fuentes/textos/pg43548.txt
 
 # notas de clase (material privado del curso): solo dentro del APK
 app/src/main/assets/seed_academia.json
+**/seed_academia.json
 
 # motor visual: pesos, modelos, vectores, bases e imágenes de cartas viven en C:\dev\arcanapp_vision
 *.pt
@@ -33,3 +34,6 @@ app/src/main/assets/seed_academia.json
 *.sqlite3
 corpus_pipeline/vision/**/*.jpg
 corpus_pipeline/vision/**/*.png
+
+# línea de tiempo iconográfica: las miniaturas se generan (linea_tiempo.py) y solo viajan en el APK
+app/src/main/assets/iconografia/img/

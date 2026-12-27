@@ -96,15 +96,15 @@ fun DrawScope.drawNodeShape(shape: NodeShape, center: Offset, r: Float, color: C
 fun TypeBadge(type: NodeType, modifier: Modifier = Modifier) {
     Row(modifier, verticalAlignment = Alignment.CenterVertically) {
         Canvas(Modifier.size(12.dp)) {
-            drawNodeShape(shapeOf(type), center, size.minDimension / 2.2f, Arcan.Gold, filled = false)
+            drawNodeShape(shapeOf(type), center, size.minDimension / 2.2f, Arcan.Vermilion, filled = false)
         }
         Spacer(Modifier.width(6.dp))
-        Text(type.label.uppercase(), style = MaterialTheme.typography.labelSmall, color = Arcan.Faint)
+        Text(type.label.uppercase(), style = MaterialTheme.typography.labelSmall, color = Arcan.InkMuted)
     }
 }
 
 @Composable
-fun Pill(text: String, color: Color = Arcan.Muted, outline: Color = Arcan.Line) {
+fun Pill(text: String, color: Color = Arcan.InkSoft, outline: Color = Arcan.Rule) {
     Text(
         text,
         style = MaterialTheme.typography.labelSmall,
@@ -118,12 +118,12 @@ fun ToggleChip(label: String, selected: Boolean, onClick: () -> Unit) {
     FilterChip(
         selected = selected,
         onClick = onClick,
-        label = { Text(label) },
+        label = { Text(label, style = MaterialTheme.typography.bodyMedium) },
         colors = FilterChipDefaults.filterChipColors(
-            containerColor = Arcan.InkRaised,
-            labelColor = Arcan.Muted,
-            selectedContainerColor = Arcan.InkHigh,
-            selectedLabelColor = Arcan.GoldBright
+            containerColor = Arcan.Paper,
+            labelColor = Arcan.Ink,
+            selectedContainerColor = Arcan.Ink,
+            selectedLabelColor = Arcan.Card
         )
     )
 }
@@ -166,7 +166,7 @@ fun RelationsList(
             if (filter.includeSeed) "No hay relaciones con estos filtros."
             else "No hay relaciones documentadas con estos filtros. Prueba a incluir la semilla sin cita.",
             style = MaterialTheme.typography.bodyMedium,
-            color = Arcan.Faint
+            color = Arcan.InkMuted
         )
         return
     }
@@ -198,19 +198,19 @@ fun RelationRow(
         verticalAlignment = Alignment.CenterVertically
     ) {
         Column(Modifier.weight(1f)) {
-            Text(verb, style = MaterialTheme.typography.bodySmall, color = Arcan.Muted)
+            Text(verb, style = MaterialTheme.typography.bodySmall, color = Arcan.InkSoft)
             Text(graph.label(other), style = MaterialTheme.typography.bodyLarge)
             Spacer(Modifier.height(4.dp))
             Row(horizontalArrangement = Arrangement.spacedBy(6.dp)) {
                 Traditions.label(a.tradition)?.let { Pill(it) }
-                if (verifiable) Pill("con fuente", Arcan.Gold, Arcan.GoldDim)
+                if (verifiable) Pill("con fuente", Arcan.Vermilion, Arcan.RuleStrong)
                 else Pill("sin cita", Arcan.Alert, Arcan.Alert.copy(alpha = 0.4f))
             }
         }
         Text(
             "abrir ›",
             style = MaterialTheme.typography.labelLarge,
-            color = Arcan.Gold,
+            color = Arcan.Vermilion,
             modifier = Modifier.clickable(role = Role.Button) { onOpenNode(other) }
                 .padding(start = 12.dp, top = 8.dp, bottom = 8.dp)
                 .semantics { contentDescription = "Abrir ${graph.label(other)}" }
@@ -232,7 +232,7 @@ fun EvidenceSheet(
     ModalBottomSheet(
         onDismissRequest = onDismiss,
         sheetState = rememberModalBottomSheetState(skipPartiallyExpanded = true),
-        containerColor = Arcan.InkRaised
+        containerColor = Arcan.Card
     ) {
         Column(
             Modifier.fillMaxWidth().verticalScroll(rememberScrollState())
@@ -243,7 +243,7 @@ fun EvidenceSheet(
             Text(graph.sentence(a, viewed.readFrom), style = MaterialTheme.typography.titleLarge)
             a.note?.let {
                 Spacer(Modifier.height(6.dp))
-                Text(it, fontFamily = Cormorant, fontStyle = FontStyle.Italic, color = Arcan.Muted)
+                Text(it, fontFamily = Cormorant, fontStyle = FontStyle.Italic, color = Arcan.InkSoft)
             }
             Spacer(Modifier.height(16.dp))
             Fact("Tipo", "${a.type.group.label}: ${a.type.forward}")
@@ -274,16 +274,16 @@ fun EvidenceSheet(
                     Text(
                         ev.locator?.let { "Localizador: $it" } ?: "Sin localizador (página o capítulo no registrados)",
                         style = MaterialTheme.typography.bodySmall,
-                        color = Arcan.Faint
+                        color = Arcan.InkMuted
                     )
                     work?.rights?.let {
-                        Text(rightsLabel(it), style = MaterialTheme.typography.bodySmall, color = Arcan.Faint)
+                        Text(rightsLabel(it), style = MaterialTheme.typography.bodySmall, color = Arcan.InkMuted)
                     }
                     if (url != null) {
                         Text(
                             url.substringAfter("://").substringBefore("/") + "  ↗",
                             style = MaterialTheme.typography.labelLarge,
-                            color = Arcan.Gold
+                            color = Arcan.Vermilion
                         )
                     }
                 }
@@ -293,7 +293,7 @@ fun EvidenceSheet(
                 for (id in listOf(a.from, a.to).distinct()) {
                     Text(
                         "Abrir ${graph.label(id)} ›",
-                        color = Arcan.Gold,
+                        color = Arcan.Vermilion,
                         style = MaterialTheme.typography.labelLarge,
                         modifier = Modifier.clickable(role = Role.Button) { onOpenNode(id) }.padding(vertical = 8.dp)
                     )
@@ -314,7 +314,7 @@ fun rightsLabel(rights: String): String = when (rights) {
 @Composable
 private fun Fact(label: String, value: String) {
     Row(Modifier.padding(bottom = 6.dp)) {
-        Text(label, style = MaterialTheme.typography.labelLarge, color = Arcan.Faint, modifier = Modifier.width(92.dp))
+        Text(label, style = MaterialTheme.typography.labelLarge, color = Arcan.InkMuted, modifier = Modifier.width(92.dp))
         Text(value, style = MaterialTheme.typography.bodyMedium)
     }
 }
@@ -325,5 +325,5 @@ const val DEGREE_NOTE =
 
 @Composable
 fun SectionBox(content: @Composable () -> Unit) {
-    Box(Modifier.fillMaxWidth().background(Arcan.InkRaised, RoundedCornerShape(14.dp)).padding(16.dp)) { content() }
+    Box(Modifier.fillMaxWidth().background(Arcan.Card, RoundedCornerShape(14.dp)).padding(16.dp)) { content() }
 }

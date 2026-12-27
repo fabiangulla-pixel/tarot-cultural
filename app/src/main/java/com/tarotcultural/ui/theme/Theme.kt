@@ -2,7 +2,7 @@ package com.tarotcultural.ui.theme
 
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.Typography
-import androidx.compose.material3.darkColorScheme
+import androidx.compose.material3.lightColorScheme
 import androidx.compose.runtime.Composable
 import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.text.ExperimentalTextApi
@@ -17,22 +17,41 @@ import androidx.compose.ui.unit.sp
 import com.tarotcultural.R
 
 /**
- * Identidad visual de ArcanApp: un gabinete de museo de noche. Tinta oscura,
- * oro viejo y pergamino; títulos en Cormorant Garamond (SIL OFL, licencia en
- * docs/licencias) y cuerpo en la serif del sistema, pensada para leer.
+ * Identidad visual de ArcanApp: un gabinete de estampas. Papel, tinta y los
+ * colores del estarcido con que se pintaban a mano los naipes de Marsella
+ * (bermellón, azul, ocre, carne). La cámara conserva un cuarto oscuro propio
+ * (Darkroom*), porque allí manda la imagen.
+ *
+ * Títulos en Cormorant Garamond, lectura en Source Serif 4 y cartelas en
+ * IBM Plex Mono, las tres con licencia SIL OFL (docs/licencias).
+ * Contrastes de texto verificados (WCAG 4.5:1 o más sobre Paper, Card y PaperHigh).
  */
 object Arcan {
-    val Ink = Color(0xFF14101E)
-    val InkRaised = Color(0xFF1D1729)
-    val InkHigh = Color(0xFF272035)
-    val Line = Color(0xFF3A3049)
-    val Gold = Color(0xFFD9B35B)
-    val GoldBright = Color(0xFFE8C26A)
-    val GoldDim = Color(0xFF8C7440)
-    val Parchment = Color(0xFFEFE6D2)
-    val Muted = Color(0xFFB0A5BF)
-    val Faint = Color(0xFF7D728C)
-    val Alert = Color(0xFFE58B72)
+    // Papel y tinta
+    val Paper = Color(0xFFF3EDE1)
+    val Card = Color(0xFFFFFDF8)
+    val PaperHigh = Color(0xFFE9E0CF)
+    val Ink = Color(0xFF1B1714)
+    val InkSoft = Color(0xFF4A4038)
+    val InkMuted = Color(0xFF665A4D)
+    val Rule = Color(0xFFD8CDBB)
+    val RuleStrong = Color(0xFFA8977F)
+
+    // Estarcido
+    val Vermilion = Color(0xFFA9301F)
+    val Blue = Color(0xFF2B4C8C)
+    val Ochre = Color(0xFFD9A435)
+    val Flesh = Color(0xFFE7C3A1)
+    val Alert = Color(0xFFA12A1E)
+
+    // Cuarto oscuro (cámara)
+    val Darkroom = Color(0xFF1B1714)
+    val DarkroomRaised = Color(0xFF2A2420)
+    val OnDark = Color(0xFFF3EDE1)
+    val OnDarkMuted = Color(0xFFCFC4B3)
+    val OnDarkFaint = Color(0xFFA89C8C)
+    val OchreDim = Color(0xFF8C7440)
+    val AlertOnDark = Color(0xFFE58B72)
 }
 
 @OptIn(ExperimentalTextApi::class)
@@ -52,7 +71,27 @@ val Cormorant = FontFamily(
     cormorant(500, italic = true)
 )
 
-private val Body = FontFamily.Serif
+@OptIn(ExperimentalTextApi::class)
+private fun sourceSerif(weight: Int, italic: Boolean = false) = Font(
+    resId = if (italic) R.font.source_serif_4_italic else R.font.source_serif_4,
+    weight = FontWeight(weight),
+    style = if (italic) FontStyle.Italic else FontStyle.Normal,
+    variationSettings = FontVariation.Settings(FontVariation.weight(weight))
+)
+
+val SourceSerif = FontFamily(
+    sourceSerif(400),
+    sourceSerif(600),
+    sourceSerif(400, italic = true)
+)
+
+/** Cartelas y metadatos, como en una ficha de inventario de museo. */
+val PlexMono = FontFamily(
+    Font(R.font.ibm_plex_mono, FontWeight.Normal),
+    Font(R.font.ibm_plex_mono_medium, FontWeight.Medium)
+)
+
+private val Body = SourceSerif
 
 /** Cifras alineadas: las de estilo antiguo de Cormorant hacen que el 0 parezca una «o». */
 private const val LINING = "lnum"
@@ -68,33 +107,35 @@ private val ArcanTypography = Typography(
     bodyLarge = TextStyle(fontFamily = Body, fontSize = 16.sp, lineHeight = 26.sp),
     bodyMedium = TextStyle(fontFamily = Body, fontSize = 14.sp, lineHeight = 21.sp),
     bodySmall = TextStyle(fontFamily = Body, fontSize = 12.sp, lineHeight = 17.sp),
-    // Etiquetas en versalitas espaciadas: «ARCANO MAYOR · XVI».
-    labelLarge = TextStyle(fontWeight = FontWeight.Medium, fontSize = 14.sp, letterSpacing = 0.06.em),
-    labelMedium = TextStyle(fontWeight = FontWeight.Medium, fontSize = 12.sp, letterSpacing = 0.14.em),
-    labelSmall = TextStyle(fontWeight = FontWeight.Medium, fontSize = 11.sp, letterSpacing = 0.14.em)
+    // Etiquetas y cartelas en monoespaciada: «ARCANO MAYOR · XVI».
+    // Botones, filtros y enlaces: serif de lectura en seminegrita (la mono pesa demasiado a este tamaño).
+    labelLarge = TextStyle(fontFamily = SourceSerif, fontWeight = FontWeight.SemiBold, fontSize = 15.sp),
+    labelMedium = TextStyle(fontFamily = PlexMono, fontWeight = FontWeight.Medium, fontSize = 12.sp, letterSpacing = 0.1.em),
+    labelSmall = TextStyle(fontFamily = PlexMono, fontWeight = FontWeight.Medium, fontSize = 11.sp, letterSpacing = 0.1.em)
 )
 
-private val ArcanColors = darkColorScheme(
-    primary = Arcan.Gold,
-    onPrimary = Arcan.Ink,
-    primaryContainer = Arcan.InkHigh,
-    onPrimaryContainer = Arcan.GoldBright,
-    secondary = Arcan.Muted,
-    onSecondary = Arcan.Ink,
-    background = Arcan.Ink,
-    onBackground = Arcan.Parchment,
-    surface = Arcan.Ink,
-    onSurface = Arcan.Parchment,
-    surfaceVariant = Arcan.InkRaised,
-    onSurfaceVariant = Arcan.Muted,
-    surfaceContainerLow = Arcan.InkRaised,
-    surfaceContainer = Arcan.InkRaised,
-    surfaceContainerHigh = Arcan.InkHigh,
-    surfaceContainerHighest = Arcan.InkHigh,
-    outline = Arcan.Line,
-    outlineVariant = Arcan.Line,
+private val ArcanColors = lightColorScheme(
+    primary = Arcan.Vermilion,
+    onPrimary = Arcan.Card,
+    primaryContainer = Arcan.PaperHigh,
+    onPrimaryContainer = Arcan.Ink,
+    secondary = Arcan.Blue,
+    onSecondary = Arcan.Card,
+    background = Arcan.Paper,
+    onBackground = Arcan.Ink,
+    surface = Arcan.Paper,
+    onSurface = Arcan.Ink,
+    surfaceVariant = Arcan.Card,
+    onSurfaceVariant = Arcan.InkSoft,
+    surfaceContainerLowest = Arcan.Card,
+    surfaceContainerLow = Arcan.Card,
+    surfaceContainer = Arcan.Card,
+    surfaceContainerHigh = Arcan.PaperHigh,
+    surfaceContainerHighest = Arcan.PaperHigh,
+    outline = Arcan.RuleStrong,
+    outlineVariant = Arcan.Rule,
     error = Arcan.Alert,
-    onError = Arcan.Ink
+    onError = Arcan.Card
 )
 
 @Composable

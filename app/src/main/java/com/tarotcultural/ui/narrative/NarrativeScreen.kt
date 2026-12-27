@@ -39,7 +39,7 @@ import androidx.compose.ui.unit.dp
 import androidx.lifecycle.compose.collectAsStateWithLifecycle
 import com.tarotcultural.ui.ReadingViewModel
 import com.tarotcultural.ui.theme.Arcan
-import com.tarotcultural.ui.theme.CardEmblem
+import com.tarotcultural.ui.iconography.CardPlate
 import com.tarotcultural.ui.theme.cardFlipIn
 import com.tarotcultural.ui.theme.reveal
 import com.tarotcultural.ui.theme.Cormorant
@@ -73,7 +73,7 @@ fun NarrativeScreen(
                 Text(
                     "La lectura aún no está construida.",
                     style = MaterialTheme.typography.bodyLarge,
-                    color = Arcan.Muted,
+                    color = Arcan.InkSoft,
                     modifier = Modifier.padding(horizontal = 24.dp)
                 )
                 return@Column
@@ -92,12 +92,12 @@ fun NarrativeScreen(
                             .clickable { onOpenCard(card.cardId) },
                         horizontalAlignment = Alignment.CenterHorizontally
                     ) {
-                        CardEmblem(card.cardId, width = 64.dp)
+                        CardPlate(card.cardId, width = 64.dp)
                         Spacer(Modifier.height(8.dp))
                         Text(
                             card.canonicalName,
                             style = MaterialTheme.typography.bodySmall,
-                            color = Arcan.Muted,
+                            color = Arcan.InkSoft,
                             textAlign = TextAlign.Center,
                             maxLines = 2,
                             overflow = TextOverflow.Ellipsis
@@ -121,7 +121,7 @@ fun NarrativeScreen(
                     fontFamily = Cormorant,
                     fontStyle = FontStyle.Italic,
                     style = MaterialTheme.typography.titleMedium,
-                    color = Arcan.Muted
+                    color = Arcan.InkSoft
                 )
 
                 if (narrative.connectiveThemes.isNotEmpty()) {
@@ -134,9 +134,9 @@ fun NarrativeScreen(
                             Text(
                                 theme,
                                 style = MaterialTheme.typography.bodyMedium,
-                                color = Arcan.GoldBright,
+                                color = Arcan.Ink,
                                 modifier = Modifier
-                                    .border(1.dp, Arcan.GoldDim, RoundedCornerShape(50))
+                                    .border(1.dp, Arcan.RuleStrong, RoundedCornerShape(50))
                                     .padding(horizontal = 14.dp, vertical = 6.dp)
                             )
                         }
@@ -157,9 +157,9 @@ fun NarrativeScreen(
                 Text(
                     "Toca una carta para abrir su ficha.",
                     style = MaterialTheme.typography.bodySmall,
-                    color = Arcan.Faint,
+                    color = Arcan.InkMuted,
                     modifier = Modifier.fillMaxWidth()
-                        .background(Arcan.InkRaised, RoundedCornerShape(12.dp))
+                        .background(Arcan.Card, RoundedCornerShape(12.dp))
                         .padding(14.dp),
                     textAlign = TextAlign.Center
                 )

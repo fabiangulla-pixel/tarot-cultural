@@ -2,20 +2,48 @@
 
 Formato basado en [Keep a Changelog](https://keepachangelog.com/es-ES/1.1.0/).
 
-## [Sin publicar]
+## [0.4.0] - 2026-12-26
 
 ### Añadido
 - Motor visual, fase 0: `corpus_pipeline/vision/` (`embeber.py`, `evaluar.py`,
   `exportar_onnx.py`) tomados de `docs/TRASPASO_MOTOR_VISUAL.md`. Datos, pesos y
-  vectores viven fuera del repositorio, en `C:\dev\arcanapp_vision`.
+  vectores viven fuera del repositorio, en `C:\dev\arcanapp_vision`. Siete
+  mazos de Wikimedia Commons descargados (`mazos_nuevos.py`) y revisados en hojas
+  de contactos (`hojas.py`): Dodal, Conver, Ben-Dov, Cary-Yale, Solesio, Minchiate
+  y Rider-Waite 1910 (este último solo para medir, nunca se muestra).
+- **Línea de tiempo iconográfica** («compara mazos»): cada carta en 12 mazos,
+  del Visconti del siglo XV al Wirth; 847 versiones, 769 con imagen libre
+  (dominio público o CC con atribución). `linea_tiempo.py` genera
+  `assets/iconografia/indice.json` (versionado) y las miniaturas (no versionadas).
+- **Láminas esquemáticas del Rider-Waite** (los 22 mayores): como los dibujos de
+  Pamela Colman Smith podrían seguir protegidos en Colombia hasta 2032, la app
+  muestra en su lugar una clave propia: qué elementos trae cada escena de 1909 y
+  en qué zona, con pictogramas y trazo de ArcanApp
+  (`assets/iconografia/esquemas_rws.json`, `ui/iconography/SchematicPlate.kt`).
+  Respeta la numeración del mazo (la Fuerza es VIII; la Justicia, XI).
+- Rediseño «gabinete de estampas»: tema claro de papel y tinta con acentos del
+  estarcido marsellés (contraste AA verificado), escáner en cuarto oscuro con
+  iconos claros en la barra de estado. Fuentes nuevas Source Serif 4 e IBM Plex
+  Mono (OFL, licencias en `docs/licencias/`).
+- Ficha: la carta real en grande con cartela de museo (mazo, lugar, fecha,
+  colección) y la regla «El paso de los siglos»; deslizar o tocar una parada
+  cambia de época. Índice de capítulos que abre y lleva a cada sección.
+- Resultados y lectura muestran la estampa de cada carta en vez del emblema
+  cuando hay imagen (`CardPlate`).
+- La red: búsqueda y tipos fijos arriba; los demás filtros, plegados.
+
+### Cambiado
+- La pantalla de material de clase (ícono del libro) se llama «Notas de clase».
+- La regla «El paso de los siglos» se desliza cuando las paradas no caben.
 
 ### Corregido
+- Los números romanos largos (XVIII) ya no tocan el marco del emblema.
+- La caché de miniaturas crece con el heap (antes 8 MB, pensada para 220 px).
 - Un número romano solo («VIII», «X») ya no identifica una carta sin aviso:
   puntúa 0,5, bajo el umbral de revisión, porque la numeración cambia según el
   mazo. Se quitó el alias «XIII» de la Muerte por la misma razón (en el Grand
   Etteilla la Muerte es la 17).
 
-### Cambiado
 - `.gitignore` excluye `*.pt`, `*.pth`, `*.onnx`, `*.npz`, `*.sqlite` e imágenes
   bajo `corpus_pipeline/vision/`.
 

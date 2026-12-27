@@ -57,6 +57,7 @@ import com.tarotcultural.domain.model.TarotCatalog
 import com.tarotcultural.ui.ReadingViewModel
 import com.tarotcultural.ui.theme.Arcan
 import com.tarotcultural.ui.theme.CardEmblem
+import com.tarotcultural.ui.iconography.CardPlate
 import com.tarotcultural.ui.theme.reveal
 import com.tarotcultural.ui.theme.Eyebrow
 import com.tarotcultural.ui.theme.TopBar
@@ -103,7 +104,7 @@ fun RecognitionResultScreen(
                     "No se leyó el nombre de ninguna carta. Añádela a mano o vuelve " +
                         "a intentarlo con buena luz y el rótulo visible.",
                     style = MaterialTheme.typography.bodyMedium,
-                    color = Arcan.Muted
+                    color = Arcan.InkSoft
                 )
             }
         }
@@ -125,13 +126,13 @@ fun RecognitionResultScreen(
             item {
                 OutlinedButton(
                     onClick = { picker = PickerMode.Add },
-                    border = BorderStroke(1.dp, Arcan.Line),
+                    border = BorderStroke(1.dp, Arcan.Rule),
                     shape = RoundedCornerShape(14.dp),
                     modifier = Modifier.fillMaxWidth().padding(horizontal = 24.dp).height(52.dp)
                 ) {
-                    Icon(Icons.Outlined.Add, contentDescription = null, tint = Arcan.Gold)
+                    Icon(Icons.Outlined.Add, contentDescription = null, tint = Arcan.Vermilion)
                     Spacer(Modifier.width(8.dp))
-                    Text("Añadir una carta", color = Arcan.Parchment)
+                    Text("Añadir una carta", color = Arcan.Ink)
                 }
             }
         }
@@ -197,13 +198,13 @@ private fun RecognizedRow(
     val shape = RoundedCornerShape(16.dp)
     Row(
         modifier = modifier.fillMaxWidth().padding(horizontal = 24.dp)
-            .background(Arcan.InkRaised, shape)
-            .border(1.dp, if (needsReview) Arcan.Alert.copy(alpha = 0.5f) else Arcan.Line, shape)
+            .background(Arcan.Card, shape)
+            .border(1.dp, if (needsReview) Arcan.Alert.copy(alpha = 0.5f) else Arcan.Rule, shape)
             .clickable(onClick = onEdit)
             .padding(14.dp),
         verticalAlignment = Alignment.CenterVertically
     ) {
-        CardEmblem(cardId, width = 46.dp)
+        CardPlate(cardId, width = 46.dp)
         Spacer(Modifier.width(16.dp))
         Column(modifier = Modifier.weight(1f)) {
             Text(name, style = MaterialTheme.typography.titleLarge)
@@ -211,18 +212,18 @@ private fun RecognizedRow(
             Text(
                 TarotCatalog.subtitle(cardId).orEmpty().uppercase(),
                 style = MaterialTheme.typography.labelSmall,
-                color = Arcan.Faint
+                color = Arcan.InkMuted
             )
             Spacer(Modifier.height(6.dp))
             Text(
                 if (needsReview) "Revisa: lectura dudosa (${(confidence * 100).toInt()} %)"
                 else "Lectura segura · ${(confidence * 100).toInt()} %",
                 style = MaterialTheme.typography.bodySmall,
-                color = if (needsReview) Arcan.Alert else Arcan.Muted
+                color = if (needsReview) Arcan.Alert else Arcan.InkSoft
             )
         }
         IconButton(onClick = onEdit) {
-            Icon(Icons.Outlined.Edit, contentDescription = "Corregir $name", tint = Arcan.Gold)
+            Icon(Icons.Outlined.Edit, contentDescription = "Corregir $name", tint = Arcan.Vermilion)
         }
     }
 }
@@ -246,8 +247,8 @@ private fun CardPickerSheet(
     ModalBottomSheet(
         onDismissRequest = onDismiss,
         sheetState = sheetState,
-        containerColor = Arcan.InkRaised,
-        contentColor = Arcan.Parchment
+        containerColor = Arcan.Card,
+        contentColor = Arcan.Ink
     ) {
         Row(
             modifier = Modifier.fillMaxWidth().padding(horizontal = 24.dp),
@@ -273,14 +274,14 @@ private fun CardPickerSheet(
                     onClick = { groupIndex = i },
                     label = { Text(name) },
                     colors = FilterChipDefaults.filterChipColors(
-                        selectedContainerColor = Arcan.Gold,
-                        selectedLabelColor = Arcan.Ink,
-                        labelColor = Arcan.Parchment
+                        selectedContainerColor = Arcan.Vermilion,
+                        selectedLabelColor = Arcan.Paper,
+                        labelColor = Arcan.Ink
                     ),
                     border = FilterChipDefaults.filterChipBorder(
                         enabled = true,
                         selected = i == groupIndex,
-                        borderColor = Arcan.Line
+                        borderColor = Arcan.Rule
                     )
                 )
             }
@@ -303,7 +304,7 @@ private fun CardPickerSheet(
                     Text(
                         arcana.canonicalName,
                         style = MaterialTheme.typography.bodySmall,
-                        color = Arcan.Parchment,
+                        color = Arcan.Ink,
                         textAlign = TextAlign.Center,
                         maxLines = 2,
                         overflow = TextOverflow.Ellipsis

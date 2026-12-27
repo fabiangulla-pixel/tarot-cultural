@@ -88,14 +88,14 @@ fun CorpusScreen(
         ) {
             Eyebrow("Material de estudio")
             Spacer(Modifier.height(6.dp))
-            Text("Corpus de clases", style = MaterialTheme.typography.headlineLarge)
+            Text("Notas de clase", style = MaterialTheme.typography.headlineLarge)
             Spacer(Modifier.height(10.dp))
             Text(
                 "Transcribe las clases en el PC con corpus_pipeline/ (Whisper local, sin " +
                     "costo) e importa aquí el .json, .srt o .txt. Lo que se importe " +
                     "enriquece las fichas de las cartas que se mencionan.",
                 style = MaterialTheme.typography.bodyMedium,
-                color = Arcan.Muted
+                color = Arcan.InkSoft
             )
             Spacer(Modifier.height(20.dp))
             Button(
@@ -113,7 +113,7 @@ fun CorpusScreen(
             }
             lastResult?.let {
                 Spacer(Modifier.height(12.dp))
-                Text(it, style = MaterialTheme.typography.bodyMedium, color = Arcan.Parchment)
+                Text(it, style = MaterialTheme.typography.bodyMedium, color = Arcan.Ink)
             }
 
             Ornament()
@@ -135,7 +135,7 @@ fun CorpusScreen(
                 Text(
                     "Fuentes: " + s.sources.joinToString(", "),
                     style = MaterialTheme.typography.bodySmall,
-                    color = Arcan.Faint
+                    color = Arcan.InkMuted
                 )
             }
         }
@@ -145,15 +145,15 @@ fun CorpusScreen(
 @Composable
 private fun Stat(value: String, label: String, modifier: Modifier) {
     Column(
-        modifier = modifier.background(Arcan.InkRaised, RoundedCornerShape(14.dp))
+        modifier = modifier.background(Arcan.Card, RoundedCornerShape(14.dp))
             .padding(vertical = 16.dp, horizontal = 8.dp),
         horizontalAlignment = androidx.compose.ui.Alignment.CenterHorizontally
     ) {
-        Text(value, style = MaterialTheme.typography.headlineMedium, color = Arcan.GoldBright)
+        Text(value, style = MaterialTheme.typography.headlineMedium, color = Arcan.Ink)
         Text(
             label.uppercase(),
             style = MaterialTheme.typography.labelSmall,
-            color = Arcan.Muted,
+            color = Arcan.InkSoft,
             textAlign = TextAlign.Center
         )
     }
