@@ -142,7 +142,7 @@
    "maker": "Pamela Colman Smith, bajo la dirección de A. E. Waite",
    "holding": "William Rider & Son",
    "tradition": "Tarot ocultista inglés",
-   "note": "Los dibujos de Pamela Colman Smith podrían seguir protegidos en Colombia hasta 2032: en su lugar va una lámina esquemática propia con los elementos de la escena."
+   "note": "Dibujos de Pamela Colman Smith. Son de dominio público en Estados Unidos, pero podrían seguir protegidos en Colombia hasta 2032."
   }
  ],
  "cards": {
@@ -212,7 +212,7 @@
    },
    {
     "deckId": "rider-waite",
-    "image": null,
+    "image": "img/rider-waite/ace_of_cups.webp",
     "variant": null,
     "license": "Public domain",
     "sourceUrl": "https://commons.wikimedia.org/wiki/File%3AAce_of_Cups_%28Rider-Waite_Smith_tarot_deck%29.png"
@@ -291,7 +291,7 @@
    },
    {
     "deckId": "rider-waite",
-    "image": null,
+    "image": "img/rider-waite/ace_of_pentacles.webp",
     "variant": null,
     "license": "Public domain",
     "sourceUrl": "https://commons.wikimedia.org/wiki/File%3AOne_of_Pentacles_%28Rider-Waite_Smith_tarot_deck%29.png"
@@ -370,7 +370,7 @@
    },
    {
     "deckId": "rider-waite",
-    "image": null,
+    "image": "img/rider-waite/ace_of_swords.webp",
     "variant": null,
     "license": "Public domain",
     "sourceUrl": "https://commons.wikimedia.org/wiki/File%3AOne_of_Swords_%28Rider-Waite_Smith_tarot_deck%29.png"
@@ -456,7 +456,7 @@
    },
    {
     "deckId": "rider-waite",
-    "image": null,
+    "image": "img/rider-waite/ace_of_wands.webp",
     "variant": null,
     "license": "Public domain",
     "sourceUrl": "https://commons.wikimedia.org/wiki/File%3AAce_of_Wands_%28Rider-Waite_Smith_tarot_deck%29.png"
@@ -542,7 +542,7 @@
    },
    {
     "deckId": "rider-waite",
-    "image": null,
+    "image": "img/rider-waite/death.webp",
     "variant": null,
     "license": "Public domain",
     "sourceUrl": "https://commons.wikimedia.org/wiki/File%3ADeath_%28Rider-Waite_Smith_tarot_deck%29.png"
@@ -621,7 +621,7 @@
    },
    {
     "deckId": "rider-waite",
-    "image": null,
+    "image": "img/rider-waite/eight_of_cups.webp",
     "variant": null,
     "license": "Public domain",
     "sourceUrl": "https://commons.wikimedia.org/wiki/File%3AEight_of_Cups_%28Rider-Waite_Smith_tarot_deck%29.png"
@@ -700,7 +700,7 @@
    },
    {
     "deckId": "rider-waite",
-    "image": null,
+    "image": "img/rider-waite/eight_of_pentacles.webp",
     "variant": null,
     "license": "Public domain",
     "sourceUrl": "https://commons.wikimedia.org/wiki/File%3AEight_of_Pentacles_%28Rider-Waite_Smith_tarot_deck%29.png"
@@ -779,7 +779,7 @@
    },
    {
     "deckId": "rider-waite",
-    "image": null,
+    "image": "img/rider-waite/eight_of_swords.webp",
     "variant": null,
     "license": "Public domain",
     "sourceUrl": "https://commons.wikimedia.org/wiki/File%3AEight_of_Swords_%28Rider-Waite_Smith_tarot_deck%29.png"
@@ -858,7 +858,7 @@
    },
    {
     "deckId": "rider-waite",
-    "image": null,
+    "image": "img/rider-waite/eight_of_wands.webp",
     "variant": null,
     "license": "Public domain",
     "sourceUrl": "https://commons.wikimedia.org/wiki/File%3AEight_of_Wands_%28Rider-Waite_Smith_tarot_deck%29.png"
@@ -937,7 +937,7 @@
    },
    {
     "deckId": "rider-waite",
-    "image": null,
+    "image": "img/rider-waite/five_of_cups.webp",
     "variant": null,
     "license": "Public domain",
     "sourceUrl": "https://commons.wikimedia.org/wiki/File%3AFive_of_Cups_%28Rider-Waite_Smith_tarot_deck%29.png"
@@ -1016,7 +1016,7 @@
    },
    {
     "deckId": "rider-waite",
-    "image": null,
+    "image": "img/rider-waite/five_of_pentacles.webp",
     "variant": null,
     "license": "Public domain",
     "sourceUrl": "https://commons.wikimedia.org/wiki/File%3AFive_of_Pentacles_%28Rider-Waite_Smith_tarot_deck%29.png"
@@ -1095,7 +1095,7 @@
    },
    {
     "deckId": "rider-waite",
-    "image": null,
+    "image": "img/rider-waite/five_of_swords.webp",
     "variant": null,
     "license": "Public domain",
     "sourceUrl": "https://commons.wikimedia.org/wiki/File%3AFive_of_Swords_%28Rider-Waite_Smith_tarot_deck%29.png"
@@ -1174,7 +1174,7 @@
    },
    {
     "deckId": "rider-waite",
-    "image": null,
+    "image": "img/rider-waite/five_of_wands.webp",
     "variant": null,
     "license": "Public domain",
     "sourceUrl": "https://commons.wikimedia.org/wiki/File%3AFive_of_Wands_%28Rider-Waite_Smith_tarot_deck%29.png"
@@ -1253,7 +1253,7 @@
    },
    {
     "deckId": "rider-waite",
-    "image": null,
+    "image": "img/rider-waite/four_of_cups.webp",
     "variant": null,
     "license": "Public domain",
     "sourceUrl": "https://commons.wikimedia.org/wiki/File%3AFour_of_Cups_%28Rider-Waite_Smith_tarot_deck%29.png"
@@ -1332,7 +1332,7 @@
    },
    {
     "deckId": "rider-waite",
-    "image": null,
+    "image": "img/rider-waite/four_of_pentacles.webp",
     "variant": null,
     "license": "Public domain",
     "sourceUrl": "https://commons.wikimedia.org/wiki/File%3AFour_of_Pentacles_%28Rider-Waite_Smith_tarot_deck%29.png"
@@ -1411,7 +1411,7 @@
    },
    {
     "deckId": "rider-waite",
-    "image": null,
+    "image": "img/rider-waite/four_of_swords.webp",
     "variant": null,
     "license": "Public domain",
     "sourceUrl": "https://commons.wikimedia.org/wiki/File%3AFour_of_Swords_%28Rider-Waite_Smith_tarot_deck%29.png"
@@ -1490,7 +1490,7 @@
    },
    {
     "deckId": "rider-waite",
-    "image": null,
+    "image": "img/rider-waite/four_of_wands.webp",
     "variant": null,
     "license": "Public domain",
     "sourceUrl": "https://commons.wikimedia.org/wiki/File%3AFour_of_Wands_%28Rider-Waite_Smith_tarot_deck%29.png"
@@ -1576,7 +1576,7 @@
    },
    {
     "deckId": "rider-waite",
-    "image": null,
+    "image": "img/rider-waite/judgement.webp",
     "variant": null,
     "license": "Public domain",
     "sourceUrl": "https://commons.wikimedia.org/wiki/File%3AJudgement_%28Rider-Waite_Smith_tarot_deck%29.png"
@@ -1655,7 +1655,7 @@
    },
    {
     "deckId": "rider-waite",
-    "image": null,
+    "image": "img/rider-waite/justice.webp",
     "variant": null,
     "license": "Public domain",
     "sourceUrl": "https://commons.wikimedia.org/wiki/File%3AJustice_%28Rider-Waite_Smith_tarot_deck%29.png"
@@ -1727,7 +1727,7 @@
    },
    {
     "deckId": "rider-waite",
-    "image": null,
+    "image": "img/rider-waite/king_of_cups.webp",
     "variant": null,
     "license": "Public domain",
     "sourceUrl": "https://commons.wikimedia.org/wiki/File%3AKing_of_Cups_%28Rider-Waite_Smith_tarot_deck%29.png"
@@ -1806,7 +1806,7 @@
    },
    {
     "deckId": "rider-waite",
-    "image": null,
+    "image": "img/rider-waite/king_of_pentacles.webp",
     "variant": null,
     "license": "Public domain",
     "sourceUrl": "https://commons.wikimedia.org/wiki/File%3AKing_of_Pentacles_%28Rider-Waite_Smith_tarot_deck%29.png"
@@ -1885,7 +1885,7 @@
    },
    {
     "deckId": "rider-waite",
-    "image": null,
+    "image": "img/rider-waite/king_of_swords.webp",
     "variant": null,
     "license": "Public domain",
     "sourceUrl": "https://commons.wikimedia.org/wiki/File%3AKing_of_Swords_%28Rider-Waite_Smith_tarot_deck%29.png"
@@ -1957,7 +1957,7 @@
    },
    {
     "deckId": "rider-waite",
-    "image": null,
+    "image": "img/rider-waite/king_of_wands.webp",
     "variant": null,
     "license": "Public domain",
     "sourceUrl": "https://commons.wikimedia.org/wiki/File%3AKing_of_Wands_%28Rider-Waite_Smith_tarot_deck%29.png"
@@ -2036,7 +2036,7 @@
    },
    {
     "deckId": "rider-waite",
-    "image": null,
+    "image": "img/rider-waite/knight_of_cups.webp",
     "variant": null,
     "license": "Public domain",
     "sourceUrl": "https://commons.wikimedia.org/wiki/File%3AKnight_of_Cups_%28Rider-Waite_Smith_tarot_deck%29.png"
@@ -2108,7 +2108,7 @@
    },
    {
     "deckId": "rider-waite",
-    "image": null,
+    "image": "img/rider-waite/knight_of_pentacles.webp",
     "variant": null,
     "license": "Public domain",
     "sourceUrl": "https://commons.wikimedia.org/wiki/File%3AKnight_of_Pentacles_%28Rider-Waite_Smith_tarot_deck%29.png"
@@ -2187,7 +2187,7 @@
    },
    {
     "deckId": "rider-waite",
-    "image": null,
+    "image": "img/rider-waite/knight_of_swords.webp",
     "variant": null,
     "license": "Public domain",
     "sourceUrl": "https://commons.wikimedia.org/wiki/File%3AKnight_of_Swords_%28Rider-Waite_Smith_tarot_deck%29.png"
@@ -2266,7 +2266,7 @@
    },
    {
     "deckId": "rider-waite",
-    "image": null,
+    "image": "img/rider-waite/knight_of_wands.webp",
     "variant": null,
     "license": "Public domain",
     "sourceUrl": "https://commons.wikimedia.org/wiki/File%3AKnight_of_Wands_%28Rider-Waite_Smith_tarot_deck%29.png"
@@ -2345,7 +2345,7 @@
    },
    {
     "deckId": "rider-waite",
-    "image": null,
+    "image": "img/rider-waite/nine_of_cups.webp",
     "variant": null,
     "license": "Public domain",
     "sourceUrl": "https://commons.wikimedia.org/wiki/File%3ANine_of_Cups_%28Rider-Waite_Smith_tarot_deck%29.png"
@@ -2424,7 +2424,7 @@
    },
    {
     "deckId": "rider-waite",
-    "image": null,
+    "image": "img/rider-waite/nine_of_pentacles.webp",
     "variant": null,
     "license": "Public domain",
     "sourceUrl": "https://commons.wikimedia.org/wiki/File%3ANine_of_Pentacles_%28Rider-Waite_Smith_tarot_deck%29.png"
@@ -2503,7 +2503,7 @@
    },
    {
     "deckId": "rider-waite",
-    "image": null,
+    "image": "img/rider-waite/nine_of_swords.webp",
     "variant": null,
     "license": "Public domain",
     "sourceUrl": "https://commons.wikimedia.org/wiki/File%3ANine_of_Swords_%28Rider-Waite_Smith_tarot_deck%29.png"
@@ -2582,7 +2582,7 @@
    },
    {
     "deckId": "rider-waite",
-    "image": null,
+    "image": "img/rider-waite/nine_of_wands.webp",
     "variant": null,
     "license": "Public domain",
     "sourceUrl": "https://commons.wikimedia.org/wiki/File%3ANine_of_Wands_%28Rider-Waite_Smith_tarot_deck%29.png"
@@ -2661,7 +2661,7 @@
    },
    {
     "deckId": "rider-waite",
-    "image": null,
+    "image": "img/rider-waite/page_of_cups.webp",
     "variant": null,
     "license": "Public domain",
     "sourceUrl": "https://commons.wikimedia.org/wiki/File%3APage_of_Cups_%28Rider-Waite_Smith_tarot_deck%29.png"
@@ -2740,7 +2740,7 @@
    },
    {
     "deckId": "rider-waite",
-    "image": null,
+    "image": "img/rider-waite/page_of_pentacles.webp",
     "variant": null,
     "license": "Public domain",
     "sourceUrl": "https://commons.wikimedia.org/wiki/File%3APage_of_Pentacles_%28Rider-Waite_Smith_tarot_deck%29.png"
@@ -2819,7 +2819,7 @@
    },
    {
     "deckId": "rider-waite",
-    "image": null,
+    "image": "img/rider-waite/page_of_swords.webp",
     "variant": null,
     "license": "Public domain",
     "sourceUrl": "https://commons.wikimedia.org/wiki/File%3APage_of_Swords_%28Rider-Waite_Smith_tarot_deck%29.png"
@@ -2898,7 +2898,7 @@
    },
    {
     "deckId": "rider-waite",
-    "image": null,
+    "image": "img/rider-waite/page_of_wands.webp",
     "variant": null,
     "license": "Public domain",
     "sourceUrl": "https://commons.wikimedia.org/wiki/File%3APage_of_Wands_%28Rider-Waite_Smith_tarot_deck%29.png"
@@ -2970,7 +2970,7 @@
    },
    {
     "deckId": "rider-waite",
-    "image": null,
+    "image": "img/rider-waite/queen_of_cups.webp",
     "variant": null,
     "license": "Public domain",
     "sourceUrl": "https://commons.wikimedia.org/wiki/File%3AQueen_of_Cups_%28Rider-Waite_Smith_tarot_deck%29.png"
@@ -3049,7 +3049,7 @@
    },
    {
     "deckId": "rider-waite",
-    "image": null,
+    "image": "img/rider-waite/queen_of_pentacles.webp",
     "variant": null,
     "license": "Public domain",
     "sourceUrl": "https://commons.wikimedia.org/wiki/File%3AQueen_of_Pentacles_%28Rider-Waite_Smith_tarot_deck%29.png"
@@ -3128,7 +3128,7 @@
    },
    {
     "deckId": "rider-waite",
-    "image": null,
+    "image": "img/rider-waite/queen_of_swords.webp",
     "variant": null,
     "license": "Public domain",
     "sourceUrl": "https://commons.wikimedia.org/wiki/File%3AQueen_of_Swords_%28Rider-Waite_Smith_tarot_deck%29.png"
@@ -3207,7 +3207,7 @@
    },
    {
     "deckId": "rider-waite",
-    "image": null,
+    "image": "img/rider-waite/queen_of_wands.webp",
     "variant": null,
     "license": "Public domain",
     "sourceUrl": "https://commons.wikimedia.org/wiki/File%3AQueen_of_Wands_%28Rider-Waite_Smith_tarot_deck%29.png"
@@ -3286,7 +3286,7 @@
    },
    {
     "deckId": "rider-waite",
-    "image": null,
+    "image": "img/rider-waite/seven_of_cups.webp",
     "variant": null,
     "license": "Public domain",
     "sourceUrl": "https://commons.wikimedia.org/wiki/File%3ASeven_of_Cups_%28Rider-Waite_Smith_tarot_deck%29.png"
@@ -3365,7 +3365,7 @@
    },
    {
     "deckId": "rider-waite",
-    "image": null,
+    "image": "img/rider-waite/seven_of_pentacles.webp",
     "variant": null,
     "license": "Public domain",
     "sourceUrl": "https://commons.wikimedia.org/wiki/File%3ASeven_of_Pentacles_%28Rider-Waite_Smith_tarot_deck%29.png"
@@ -3444,7 +3444,7 @@
    },
    {
     "deckId": "rider-waite",
-    "image": null,
+    "image": "img/rider-waite/seven_of_swords.webp",
     "variant": null,
     "license": "Public domain",
     "sourceUrl": "https://commons.wikimedia.org/wiki/File%3ASeven_of_Swords_%28Rider-Waite_Smith_tarot_deck%29.png"
@@ -3523,7 +3523,7 @@
    },
    {
     "deckId": "rider-waite",
-    "image": null,
+    "image": "img/rider-waite/seven_of_wands.webp",
     "variant": null,
     "license": "Public domain",
     "sourceUrl": "https://commons.wikimedia.org/wiki/File%3ASeven_of_Wands_%28Rider-Waite_Smith_tarot_deck%29.png"
@@ -3602,7 +3602,7 @@
    },
    {
     "deckId": "rider-waite",
-    "image": null,
+    "image": "img/rider-waite/six_of_cups.webp",
     "variant": null,
     "license": "Public domain",
     "sourceUrl": "https://commons.wikimedia.org/wiki/File%3ASix_of_Cups_%28Rider-Waite_Smith_tarot_deck%29.png"
@@ -3681,7 +3681,7 @@
    },
    {
     "deckId": "rider-waite",
-    "image": null,
+    "image": "img/rider-waite/six_of_pentacles.webp",
     "variant": null,
     "license": "Public domain",
     "sourceUrl": "https://commons.wikimedia.org/wiki/File%3ASix_of_Pentacles_%28Rider-Waite_Smith_tarot_deck%29.png"
@@ -3760,7 +3760,7 @@
    },
    {
     "deckId": "rider-waite",
-    "image": null,
+    "image": "img/rider-waite/six_of_swords.webp",
     "variant": null,
     "license": "Public domain",
     "sourceUrl": "https://commons.wikimedia.org/wiki/File%3ASix_of_Swords_%28Rider-Waite_Smith_tarot_deck%29.png"
@@ -3839,7 +3839,7 @@
    },
    {
     "deckId": "rider-waite",
-    "image": null,
+    "image": "img/rider-waite/six_of_wands.webp",
     "variant": null,
     "license": "Public domain",
     "sourceUrl": "https://commons.wikimedia.org/wiki/File%3ASix_of_Wands_%28Rider-Waite_Smith_tarot_deck%29.png"
@@ -3925,7 +3925,7 @@
    },
    {
     "deckId": "rider-waite",
-    "image": null,
+    "image": "img/rider-waite/strength.webp",
     "variant": null,
     "license": "Public domain",
     "sourceUrl": "https://commons.wikimedia.org/wiki/File%3AStrength_%28Rider-Waite_Smith_tarot_deck%29.png"
@@ -4004,7 +4004,7 @@
    },
    {
     "deckId": "rider-waite",
-    "image": null,
+    "image": "img/rider-waite/temperance.webp",
     "variant": null,
     "license": "Public domain",
     "sourceUrl": "https://commons.wikimedia.org/wiki/File%3ATemperance_%28Rider-Waite_Smith_tarot_deck%29.png"
@@ -4083,7 +4083,7 @@
    },
    {
     "deckId": "rider-waite",
-    "image": null,
+    "image": "img/rider-waite/ten_of_cups.webp",
     "variant": null,
     "license": "Public domain",
     "sourceUrl": "https://commons.wikimedia.org/wiki/File%3ATen_of_Cups_%28Rider-Waite_Smith_tarot_deck%29.png"
@@ -4162,7 +4162,7 @@
    },
    {
     "deckId": "rider-waite",
-    "image": null,
+    "image": "img/rider-waite/ten_of_pentacles.webp",
     "variant": null,
     "license": "Public domain",
     "sourceUrl": "https://commons.wikimedia.org/wiki/File%3ATen_of_Pentacles_%28Rider-Waite_Smith_tarot_deck%29.png"
@@ -4241,7 +4241,7 @@
    },
    {
     "deckId": "rider-waite",
-    "image": null,
+    "image": "img/rider-waite/ten_of_swords.webp",
     "variant": null,
     "license": "Public domain",
     "sourceUrl": "https://commons.wikimedia.org/wiki/File%3ATen_of_Swords_%28Rider-Waite_Smith_tarot_deck%29.png"
@@ -4320,7 +4320,7 @@
    },
    {
     "deckId": "rider-waite",
-    "image": null,
+    "image": "img/rider-waite/ten_of_wands.webp",
     "variant": null,
     "license": "Public domain",
     "sourceUrl": "https://commons.wikimedia.org/wiki/File%3ATen_of_Wands_%28Rider-Waite_Smith_tarot_deck%29.png"
@@ -4406,7 +4406,7 @@
    },
    {
     "deckId": "rider-waite",
-    "image": null,
+    "image": "img/rider-waite/the_chariot.webp",
     "variant": null,
     "license": "Public domain",
     "sourceUrl": "https://commons.wikimedia.org/wiki/File%3AThe_Chariot_%28Rider-Waite_Smith_tarot_deck%29.png"
@@ -4478,7 +4478,7 @@
    },
    {
     "deckId": "rider-waite",
-    "image": null,
+    "image": "img/rider-waite/the_devil.webp",
     "variant": null,
     "license": "Public domain",
     "sourceUrl": "https://commons.wikimedia.org/wiki/File%3AThe_Devil_%28Rider-Waite_Smith_tarot_deck%29.png"
@@ -4550,7 +4550,7 @@
    },
    {
     "deckId": "rider-waite",
-    "image": null,
+    "image": "img/rider-waite/the_emperor.webp",
     "variant": null,
     "license": "Public domain",
     "sourceUrl": "https://commons.wikimedia.org/wiki/File%3AThe_Emperor_%28Rider-Waite_Smith_tarot_deck%29.png"
@@ -4622,7 +4622,7 @@
    },
    {
     "deckId": "rider-waite",
-    "image": null,
+    "image": "img/rider-waite/the_empress.webp",
     "variant": null,
     "license": "Public domain",
     "sourceUrl": "https://commons.wikimedia.org/wiki/File%3AThe_Empress_%28Rider-Waite_Smith_tarot_deck%29.png"
@@ -4701,7 +4701,7 @@
    },
    {
     "deckId": "rider-waite",
-    "image": null,
+    "image": "img/rider-waite/the_fool.webp",
     "variant": null,
     "license": "Public domain",
     "sourceUrl": "https://commons.wikimedia.org/wiki/File%3AThe_Fool_%28Rider-Waite_Smith_tarot_deck%29.png"
@@ -4773,7 +4773,7 @@
    },
    {
     "deckId": "rider-waite",
-    "image": null,
+    "image": "img/rider-waite/the_hanged_man.webp",
     "variant": null,
     "license": "Public domain",
     "sourceUrl": "https://commons.wikimedia.org/wiki/File%3AThe_Hanged_Man_%28Rider-Waite_Smith_tarot_deck%29.png"
@@ -4852,7 +4852,7 @@
    },
    {
     "deckId": "rider-waite",
-    "image": null,
+    "image": "img/rider-waite/the_hermit.webp",
     "variant": null,
     "license": "Public domain",
     "sourceUrl": "https://commons.wikimedia.org/wiki/File%3AThe_Hermit_%28Rider-Waite_Smith_tarot_deck%29.png"
@@ -4917,7 +4917,7 @@
    },
    {
     "deckId": "rider-waite",
-    "image": null,
+    "image": "img/rider-waite/the_hierophant.webp",
     "variant": null,
     "license": "Public domain",
     "sourceUrl": "https://commons.wikimedia.org/wiki/File%3AThe_Hierophant_%28Rider-Waite_Smith_tarot_deck%29.png"
@@ -4982,7 +4982,7 @@
    },
    {
     "deckId": "rider-waite",
-    "image": null,
+    "image": "img/rider-waite/the_high_priestess.webp",
     "variant": null,
     "license": "Public domain",
     "sourceUrl": "https://commons.wikimedia.org/wiki/File%3AThe_High_Priestess_%28Rider-Waite_Smith_tarot_deck%29.png"
@@ -5061,7 +5061,7 @@
    },
    {
     "deckId": "rider-waite",
-    "image": null,
+    "image": "img/rider-waite/the_lovers.webp",
     "variant": null,
     "license": "Public domain",
     "sourceUrl": "https://commons.wikimedia.org/wiki/File%3AThe_Lovers_%28Rider-Waite_Smith_tarot_deck%29.png"
@@ -5140,7 +5140,7 @@
    },
    {
     "deckId": "rider-waite",
-    "image": null,
+    "image": "img/rider-waite/the_magician.webp",
     "variant": null,
     "license": "Public domain",
     "sourceUrl": "https://commons.wikimedia.org/wiki/File%3AThe_Magician_%28Rider-Waite_Smith_tarot_deck%29.png"
@@ -5219,7 +5219,7 @@
    },
    {
     "deckId": "rider-waite",
-    "image": null,
+    "image": "img/rider-waite/the_moon.webp",
     "variant": null,
     "license": "Public domain",
     "sourceUrl": "https://commons.wikimedia.org/wiki/File%3AThe_Moon_%28Rider-Waite_Smith_tarot_deck%29.png"
@@ -5298,7 +5298,7 @@
    },
    {
     "deckId": "rider-waite",
-    "image": null,
+    "image": "img/rider-waite/the_star.webp",
     "variant": null,
     "license": "Public domain",
     "sourceUrl": "https://commons.wikimedia.org/wiki/File%3AThe_Star_%28Rider-Waite_Smith_tarot_deck%29.png"
@@ -5370,7 +5370,7 @@
    },
    {
     "deckId": "rider-waite",
-    "image": null,
+    "image": "img/rider-waite/the_sun.webp",
     "variant": null,
     "license": "Public domain",
     "sourceUrl": "https://commons.wikimedia.org/wiki/File%3AThe_Sun_%28Rider-Waite_Smith_tarot_deck%29.png"
@@ -5442,7 +5442,7 @@
    },
    {
     "deckId": "rider-waite",
-    "image": null,
+    "image": "img/rider-waite/the_tower.webp",
     "variant": null,
     "license": "Public domain",
     "sourceUrl": "https://commons.wikimedia.org/wiki/File%3AThe_Tower_%28Rider-Waite_Smith_tarot_deck%29.png"
@@ -5528,7 +5528,7 @@
    },
    {
     "deckId": "rider-waite",
-    "image": null,
+    "image": "img/rider-waite/the_world.webp",
     "variant": null,
     "license": "Public domain",
     "sourceUrl": "https://commons.wikimedia.org/wiki/File%3AThe_World_%28Rider-Waite_Smith_tarot_deck%29.png"
@@ -5607,7 +5607,7 @@
    },
    {
     "deckId": "rider-waite",
-    "image": null,
+    "image": "img/rider-waite/three_of_cups.webp",
     "variant": null,
     "license": "Public domain",
     "sourceUrl": "https://commons.wikimedia.org/wiki/File%3AThree_of_Cups_%28Rider-Waite_Smith_tarot_deck%29.png"
@@ -5679,7 +5679,7 @@
    },
    {
     "deckId": "rider-waite",
-    "image": null,
+    "image": "img/rider-waite/three_of_pentacles.webp",
     "variant": null,
     "license": "Public domain",
     "sourceUrl": "https://commons.wikimedia.org/wiki/File%3AThree_of_Pentacles_%28Rider-Waite_Smith_tarot_deck%29.png"
@@ -5751,7 +5751,7 @@
    },
    {
     "deckId": "rider-waite",
-    "image": null,
+    "image": "img/rider-waite/three_of_swords.webp",
     "variant": null,
     "license": "Public domain",
     "sourceUrl": "https://commons.wikimedia.org/wiki/File%3AThree_of_Swords_%28Rider-Waite_Smith_tarot_deck%29.png"
@@ -5830,7 +5830,7 @@
    },
    {
     "deckId": "rider-waite",
-    "image": null,
+    "image": "img/rider-waite/three_of_wands.webp",
     "variant": null,
     "license": "Public domain",
     "sourceUrl": "https://commons.wikimedia.org/wiki/File%3AThree_of_Wands_%28Rider-Waite_Smith_tarot_deck%29.png"
@@ -5909,7 +5909,7 @@
    },
    {
     "deckId": "rider-waite",
-    "image": null,
+    "image": "img/rider-waite/two_of_cups.webp",
     "variant": null,
     "license": "Public domain",
     "sourceUrl": "https://commons.wikimedia.org/wiki/File%3ATwo_of_Cups_%28Rider-Waite_Smith_tarot_deck%29.png"
@@ -5988,7 +5988,7 @@
    },
    {
     "deckId": "rider-waite",
-    "image": null,
+    "image": "img/rider-waite/two_of_pentacles.webp",
     "variant": null,
     "license": "Public domain",
     "sourceUrl": "https://commons.wikimedia.org/wiki/File%3ATwo_of_Pentacles_%28Rider-Waite_Smith_tarot_deck%29.png"
@@ -6067,7 +6067,7 @@
    },
    {
     "deckId": "rider-waite",
-    "image": null,
+    "image": "img/rider-waite/two_of_swords.webp",
     "variant": null,
     "license": "Public domain",
     "sourceUrl": "https://commons.wikimedia.org/wiki/File%3ATwo_of_Swords_%28Rider-Waite_Smith_tarot_deck%29.png"
@@ -6146,7 +6146,7 @@
    },
    {
     "deckId": "rider-waite",
-    "image": null,
+    "image": "img/rider-waite/two_of_wands.webp",
     "variant": null,
     "license": "Public domain",
     "sourceUrl": "https://commons.wikimedia.org/wiki/File%3ATwo_of_Wands_%28Rider-Waite_Smith_tarot_deck%29.png"
@@ -6225,7 +6225,7 @@
    },
    {
     "deckId": "rider-waite",
-    "image": null,
+    "image": "img/rider-waite/wheel_of_fortune.webp",
     "variant": null,
     "license": "Public domain",
     "sourceUrl": "https://commons.wikimedia.org/wiki/File%3AWheel_of_Fortune_%28Rider-Waite_Smith_tarot_deck%29.png"

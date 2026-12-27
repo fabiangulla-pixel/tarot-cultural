@@ -47,8 +47,7 @@ import androidx.compose.foundation.layout.width
 import androidx.compose.foundation.shape.CircleShape
 import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.material.icons.Icons
-import androidx.compose.material.icons.automirrored.outlined.MenuBook
-import androidx.compose.material.icons.outlined.Hub
+import androidx.compose.material.icons.automirrored.filled.ArrowBack
 import androidx.compose.material.icons.outlined.PhotoCamera
 import androidx.compose.material.icons.outlined.PhotoLibrary
 import androidx.compose.material3.Button
@@ -106,8 +105,7 @@ import com.tarotcultural.ui.theme.rememberReducedMotion
 fun ScanScreen(
     viewModel: ReadingViewModel,
     onRecognized: () -> Unit,
-    onOpenCorpus: () -> Unit,
-    onOpenGraph: () -> Unit = {}
+    onBack: () -> Unit
 ) {
     val context = LocalContext.current
     val lifecycleOwner = LocalLifecycleOwner.current
@@ -223,18 +221,15 @@ fun ScanScreen(
             modifier = Modifier.fillMaxWidth().align(Alignment.TopCenter)
                 .background(Brush.verticalGradient(listOf(Color.Black.copy(alpha = 0.7f), Color.Transparent)))
                 .statusBarsPadding()
-                .padding(start = 20.dp, end = 8.dp, top = 12.dp, bottom = 28.dp),
+                .padding(start = 4.dp, end = 20.dp, top = 12.dp, bottom = 28.dp),
             verticalAlignment = Alignment.CenterVertically
         ) {
+            IconButton(onClick = onBack) {
+                Icon(Icons.AutoMirrored.Filled.ArrowBack, contentDescription = "Volver", tint = Arcan.OnDark)
+            }
             Column(modifier = Modifier.weight(1f)) {
-                Text("ArcanApp", style = MaterialTheme.typography.headlineMedium, color = Arcan.OnDark)
-                Eyebrow("Historia de las cartas", color = Arcan.Ochre)
-            }
-            IconButton(onClick = onOpenGraph) {
-                Icon(Icons.Outlined.Hub, contentDescription = "La red de relaciones", tint = Arcan.OnDark)
-            }
-            IconButton(onClick = onOpenCorpus) {
-                Icon(Icons.AutoMirrored.Outlined.MenuBook, contentDescription = "Notas de clase", tint = Arcan.OnDark)
+                Text("Escanear", style = MaterialTheme.typography.headlineMedium, color = Arcan.OnDark)
+                Eyebrow("Una carta o varias", color = Arcan.Ochre)
             }
         }
 

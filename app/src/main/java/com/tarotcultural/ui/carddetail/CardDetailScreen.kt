@@ -88,7 +88,8 @@ fun CardDetailScreen(
     onBack: () -> Unit,
     graph: KnowledgeGraph? = null,
     iconography: Iconography? = null,
-    onExplore: (String) -> Unit = {}
+    onExplore: (String) -> Unit = {},
+    onOpenJung: () -> Unit = {}
 ) {
     LaunchedEffect(cardId) { viewModel.loadCardDetail(cardId) }
     var evidence by remember { mutableStateOf<Viewed?>(null) }
@@ -231,7 +232,7 @@ fun CardDetailScreen(
                         bullets = title != "Según la academia" && title != "En síntesis",
                         modifier = Modifier.bringIntoViewRequester(requesters.getValue(title)),
                         content = if (title == JUNG && jung != null) {
-                            { JungContent(jung, cardId) }
+                            { JungContent(jung, cardId, onOpenJung) }
                         } else {
                             null
                         }

@@ -46,7 +46,10 @@ def preparar(rgb, tam, media, desv):
     recorte = rgb[y0:y1, x0:x1].astype("float64")
     wy = pesos_area(recorte.shape[0], tam)
     wx = pesos_area(recorte.shape[1], tam)
-    reducida = np.einsum("oy,yxc,px->opc", wy, recorte, wx)
+    # Dos productos de matrices (filas, luego columnas). Un einsum de tres
+    # operandos sin optimizar recorre los cuatro índices a la vez: 37 s por carta.
+    filas = np.einsum("oy,yxc->oxc", wy, recorte)
+    reducida = np.einsum("oxc,px->opc", filas, wx)
     x = reducida / 255.0
     x = (x - np.asarray(media)) / np.asarray(desv)
     return x.transpose(2, 0, 1).astype("float32")

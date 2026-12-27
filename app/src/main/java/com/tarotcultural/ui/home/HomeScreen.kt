@@ -1,0 +1,160 @@
+package com.tarotcultural.ui.home
+
+import androidx.compose.foundation.background
+import androidx.compose.foundation.border
+import androidx.compose.foundation.clickable
+import androidx.compose.foundation.layout.Arrangement
+import androidx.compose.foundation.layout.Box
+import androidx.compose.foundation.layout.Column
+import androidx.compose.foundation.layout.Row
+import androidx.compose.foundation.layout.Spacer
+import androidx.compose.foundation.layout.fillMaxSize
+import androidx.compose.foundation.layout.fillMaxWidth
+import androidx.compose.foundation.layout.height
+import androidx.compose.foundation.layout.navigationBarsPadding
+import androidx.compose.foundation.layout.padding
+import androidx.compose.foundation.layout.size
+import androidx.compose.foundation.layout.statusBarsPadding
+import androidx.compose.foundation.layout.width
+import androidx.compose.foundation.rememberScrollState
+import androidx.compose.foundation.shape.RoundedCornerShape
+import androidx.compose.foundation.verticalScroll
+import androidx.compose.material.icons.Icons
+import androidx.compose.material.icons.outlined.PhotoCamera
+import androidx.compose.material3.Icon
+import androidx.compose.material3.MaterialTheme
+import androidx.compose.material3.Text
+import androidx.compose.runtime.Composable
+import androidx.compose.runtime.remember
+import androidx.compose.ui.Alignment
+import androidx.compose.ui.Modifier
+import androidx.compose.ui.draw.clip
+import androidx.compose.ui.semantics.Role
+import androidx.compose.ui.text.font.FontStyle
+import androidx.compose.ui.unit.dp
+import com.tarotcultural.domain.model.TarotCatalog
+import com.tarotcultural.ui.iconography.CardImage
+import com.tarotcultural.ui.iconography.LocalIconography
+import com.tarotcultural.ui.theme.Arcan
+import com.tarotcultural.ui.theme.Eyebrow
+import com.tarotcultural.ui.theme.Ornament
+import java.time.LocalDate
+
+/** Destinos de la portada. */
+class HomeActions(
+    val onScan: () -> Unit,
+    val onOpenCard: (String) -> Unit,
+    val onCards: () -> Unit,
+    val onDecks: () -> Unit,
+    val onGraph: () -> Unit,
+    val onJung: () -> Unit,
+    val onNotes: () -> Unit
+)
+
+/**
+ * Portada de gabinete: la estampa del día (una carta histórica distinta cada
+ * día), el escáner como acción principal y las entradas para explorar.
+ */
+@Composable
+fun HomeScreen(actions: HomeActions) {
+    Column(
+        Modifier.fillMaxSize().background(Arcan.Paper).verticalScroll(rememberScrollState())
+            .statusBarsPadding().navigationBarsPadding().padding(horizontal = 24.dp)
+    ) {
+        Spacer(Modifier.height(28.dp))
+        Text("ArcanApp", style = MaterialTheme.typography.displaySmall)
+        Eyebrow("Historia de las cartas")
+        Spacer(Modifier.height(24.dp))
+        DailyPrintCard(actions.onOpenCard)
+        Spacer(Modifier.height(20.dp))
+        ScanButton(actions.onScan)
+        Ornament()
+        val decks = LocalIconography.current?.decksByDate.orEmpty()
+        val span = if (decks.size >= 2) "${decks.size} mazos, de ${decks.first().date} a ${decks.last().date}" else "La misma carta a lo largo de los siglos"
+        Entry("I", "Las 78 cartas", "Mayores y menores, cada una con su estampa y su ficha", actions.onCards)
+        Entry("II", "Los mazos", span, actions.onDecks)
+        Entry("III", "La red", "Cartas, símbolos y tradiciones, unidos por sus fuentes", actions.onGraph)
+        Entry("IV", "Jung y el tarot", "Arquetipos, el viaje del Loco y lo que discuten los historiadores", actions.onJung)
+        Entry("V", "Notas de clase", "Lo que se dijo en el curso, carta por carta", actions.onNotes)
+        Spacer(Modifier.height(24.dp))
+        Text(
+            "ArcanApp no lee la suerte: cuenta la historia de las cartas.",
+            style = MaterialTheme.typography.bodyMedium.copy(fontStyle = FontStyle.Italic),
+            color = Arcan.InkMuted
+        )
+        Spacer(Modifier.height(28.dp))
+    }
+}
+
+@Composable
+private fun DailyPrintCard(onOpenCard: (String) -> Unit) {
+    val iconography = LocalIconography.current
+    val print = remember(iconography) { iconography?.dailyPrint(LocalDate.now().toEpochDay()) }
+    val shape = RoundedCornerShape(4.dp)
+    Column(
+        Modifier.fillMaxWidth().clip(shape).background(Arcan.Card).border(1.dp, Arcan.Rule, shape)
+            .clickable(enabled = print != null, role = Role.Button) { print?.let { onOpenCard(it.cardId) } }
+            .padding(18.dp)
+    ) {
+        Eyebrow("Estampa del día")
+        Spacer(Modifier.height(12.dp))
+        if (print == null) {
+            Box(Modifier.fillMaxWidth().height(220.dp), contentAlignment = Alignment.Center) {
+                Text("…", style = MaterialTheme.typography.headlineMedium, color = Arcan.InkMuted)
+            }
+            return@Column
+        }
+        val card = TarotCatalog.byId(print.cardId)
+        Row(verticalAlignment = Alignment.CenterVertically) {
+            CardImage(print.entry, print.deck, Modifier.width(132.dp), cardId = print.cardId, cardName = card?.canonicalName.orEmpty())
+            Spacer(Modifier.width(18.dp))
+            Column(Modifier.weight(1f)) {
+                TarotCatalog.subtitle(print.cardId)?.let {
+                    Text(it.uppercase(), style = MaterialTheme.typography.labelSmall, color = Arcan.InkMuted)
+                }
+                Text(card?.canonicalName.orEmpty(), style = MaterialTheme.typography.headlineMedium)
+                Spacer(Modifier.height(10.dp))
+                Text(print.deck.name, style = MaterialTheme.typography.bodyLarge, color = Arcan.Ink)
+                Text("${print.deck.place} · ${print.deck.date}", style = MaterialTheme.typography.bodyMedium, color = Arcan.InkSoft)
+                print.entry.variant?.let {
+                    Text(it, style = MaterialTheme.typography.bodySmall.copy(fontStyle = FontStyle.Italic), color = Arcan.InkMuted)
+                }
+                Spacer(Modifier.height(12.dp))
+                Text("Abrir la ficha ›", style = MaterialTheme.typography.labelLarge, color = Arcan.Vermilion)
+            }
+        }
+    }
+}
+
+@Composable
+private fun ScanButton(onScan: () -> Unit) {
+    val shape = RoundedCornerShape(50)
+    Row(
+        Modifier.fillMaxWidth().clip(shape).background(Arcan.Ink).clickable(role = Role.Button, onClick = onScan)
+            .padding(horizontal = 22.dp, vertical = 16.dp),
+        verticalAlignment = Alignment.CenterVertically,
+        horizontalArrangement = Arrangement.Center
+    ) {
+        Icon(Icons.Outlined.PhotoCamera, contentDescription = null, tint = Arcan.Ochre, modifier = Modifier.size(22.dp))
+        Spacer(Modifier.width(12.dp))
+        Column {
+            Text("Escanear una carta", style = MaterialTheme.typography.labelLarge, color = Arcan.OnDark)
+            Text("o elegir una foto de la galería", style = MaterialTheme.typography.bodySmall, color = Arcan.OnDarkMuted)
+        }
+    }
+}
+
+@Composable
+private fun Entry(numeral: String, title: String, subtitle: String, onClick: () -> Unit) {
+    Row(
+        Modifier.fillMaxWidth().clickable(role = Role.Button, onClick = onClick).padding(vertical = 12.dp),
+        verticalAlignment = Alignment.Top
+    ) {
+        Text(numeral, style = MaterialTheme.typography.labelMedium, color = Arcan.Vermilion, modifier = Modifier.width(36.dp).padding(top = 9.dp))
+        Column(Modifier.weight(1f)) {
+            Text(title, style = MaterialTheme.typography.headlineSmall)
+            Text(subtitle, style = MaterialTheme.typography.bodyMedium, color = Arcan.InkSoft)
+        }
+        Text("›", style = MaterialTheme.typography.headlineSmall, color = Arcan.Vermilion, modifier = Modifier.align(Alignment.CenterVertically))
+    }
+}

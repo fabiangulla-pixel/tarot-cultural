@@ -35,10 +35,21 @@ import com.tarotcultural.ui.corpus.CorpusScreen
 import com.tarotcultural.ui.narrative.NarrativeScreen
 import com.tarotcultural.ui.scan.RecognitionResultScreen
 import com.tarotcultural.ui.scan.ScanScreen
+import com.tarotcultural.ui.home.AllCardsScreen
+import com.tarotcultural.ui.home.DeckScreen
+import com.tarotcultural.ui.home.DecksScreen
+import com.tarotcultural.ui.home.HomeActions
+import com.tarotcultural.ui.home.HomeScreen
+import com.tarotcultural.ui.jung.JungScreen
 import com.tarotcultural.ui.theme.ArcanMotion
 import com.tarotcultural.ui.theme.ArcanTheme
 
 object Routes {
+    const val HOME = "home"
+    const val CARDS = "cards"
+    const val DECKS = "decks"
+    const val DECK = "deck/{deckId}"
+    const val JUNG = "jung"
     const val SCAN = "scan"
     const val RESULTS = "results"
     const val CARD_DETAIL = "card/{cardId}"
@@ -47,6 +58,7 @@ object Routes {
     const val EXPLORE = "explore?node={node}"
 
     fun cardDetail(cardId: String) = "card/$cardId"
+    fun deck(deckId: String) = "deck/$deckId"
     fun explore(nodeId: String? = null) =
         if (nodeId == null) "explore" else "explore?node=${android.net.Uri.encode(nodeId)}"
 }
@@ -92,18 +104,57 @@ fun TarotNavHost(container: AppContainer) {
     CompositionLocalProvider(LocalIconography provides iconography, LocalJung provides jung) {
     NavHost(
         navController = navController,
-        startDestination = Routes.SCAN,
+        startDestination = Routes.HOME,
         enterTransition = ArcanMotion.navEnter,
         exitTransition = ArcanMotion.navExit,
         popEnterTransition = ArcanMotion.navPopEnter,
         popExitTransition = ArcanMotion.navPopExit
     ) {
+        composable(Routes.HOME) {
+            HomeScreen(
+                HomeActions(
+                    onScan = { navController.navigate(Routes.SCAN) },
+                    onOpenCard = { navController.navigate(Routes.cardDetail(it)) },
+                    onCards = { navController.navigate(Routes.CARDS) },
+                    onDecks = { navController.navigate(Routes.DECKS) },
+                    onGraph = { navController.navigate(Routes.explore()) },
+                    onJung = { navController.navigate(Routes.JUNG) },
+                    onNotes = { navController.navigate(Routes.CORPUS) }
+                )
+            )
+        }
         composable(Routes.SCAN) {
             ScanScreen(
                 viewModel = readingViewModel,
                 onRecognized = { navController.navigate(Routes.RESULTS) },
-                onOpenCorpus = { navController.navigate(Routes.CORPUS) },
-                onOpenGraph = { navController.navigate(Routes.explore()) }
+                onBack = { navController.popBackStack() }
+            )
+        }
+        composable(Routes.CARDS) {
+            AllCardsScreen(
+                onOpenCard = { navController.navigate(Routes.cardDetail(it)) },
+                onBack = { navController.popBackStack() }
+            )
+        }
+        composable(Routes.DECKS) {
+            DecksScreen(
+                onOpenDeck = { navController.navigate(Routes.deck(it)) },
+                onBack = { navController.popBackStack() }
+            )
+        }
+        composable(Routes.DECK) { entry ->
+            val deckId = entry.arguments?.getString("deckId") ?: return@composable
+            DeckScreen(
+                deckId = deckId,
+                onOpenCard = { navController.navigate(Routes.cardDetail(it)) },
+                onBack = { navController.popBackStack() }
+            )
+        }
+        composable(Routes.JUNG) {
+            JungScreen(
+                layer = jung,
+                onOpenCard = { navController.navigate(Routes.cardDetail(it)) },
+                onBack = { navController.popBackStack() }
             )
         }
         composable(Routes.RESULTS) {
@@ -124,6 +175,7 @@ fun TarotNavHost(container: AppContainer) {
                 graph = graph,
                 iconography = iconography,
                 onExplore = { nodeId -> navController.navigate(Routes.explore(nodeId)) },
+                onOpenJung = { navController.navigate(Routes.JUNG) },
                 onBack = { navController.popBackStack() }
             )
         }

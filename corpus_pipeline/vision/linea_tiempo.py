@@ -8,8 +8,9 @@ Salida, dentro de app/src/main/assets/iconografia/:
   Se generan antes de compilar el APK; sin ellas la app muestra solo el texto.
 
 Solo entran imágenes de dominio público o con licencia CC que permite
-redistribuir, con su crédito. El Rider-Waite aparece sin imagen: los dibujos
-de Pamela Colman Smith podrían seguir protegidos en Colombia hasta 2032.
+redistribuir, con su crédito. El Rider-Waite depende de RWS_CON_IMAGEN: los
+dibujos de Pamela Colman Smith podrían seguir protegidos en Colombia hasta
+2032; sin imagen, la app muestra una lámina esquemática propia.
 
 Uso:
     python linea_tiempo.py
@@ -30,6 +31,12 @@ CATALOGOS = [
 ]
 LICENCIAS_LIBRES = {"Public domain", "CC0", "CC BY 3.0", "CC BY 4.0", "CC BY-SA 4.0"}
 ANCHO = 400
+
+# Beta privada (decisión del usuario, 27-dic-2026): se muestran las cartas
+# originales del Rider-Waite mientras un ilustrador hace las propias. Antes de
+# publicar en Google Play para todo el público: False y volver a construir el
+# índice (las láminas esquemáticas vuelven solas).
+RWS_CON_IMAGEN = True
 
 # Datos de cada mazo: los de la página de Commons de sus archivos (descripción,
 # fecha, autor, crédito). Lo que Commons no dice no se afirma.
@@ -169,11 +176,15 @@ MAZOS = {
         "taller": "Pamela Colman Smith, bajo la dirección de A. E. Waite",
         "coleccion": "William Rider & Son",
         "tradicion": "Tarot ocultista inglés",
-        "nota": "Los dibujos de Pamela Colman Smith podrían seguir protegidos en Colombia "
-        "hasta 2032: en su lugar va una lámina esquemática propia con los elementos de la escena.",
-        "sin_imagen": True,
+        "nota": "Dibujos de Pamela Colman Smith. Son de dominio público en Estados Unidos, "
+        "pero podrían seguir protegidos en Colombia hasta 2032.",
+        "sin_imagen": not RWS_CON_IMAGEN,
     },
 }
+if not RWS_CON_IMAGEN:
+    MAZOS["rider-waite"]["nota"] += (
+        " En su lugar va una lámina esquemática propia con los elementos de la escena."
+    )
 # Mazos de la base que no entran: generado con IA (no es patrimonio) o con
 # triunfos sin equivalencia.
 EXCLUIDOS = {"soimoi", "rws-1910", "tarot-nouveau"}

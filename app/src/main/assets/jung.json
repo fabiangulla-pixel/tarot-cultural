@@ -1,100 +1,186 @@
 {
- "schemaVersion": 1,
+ "schemaVersion": 2,
  "intro": [
   "Carl Gustav Jung (1875-1961) casi no escribió sobre el tarot. En su seminario sobre las visiones (1930-1934) lo mencionó de paso: vio en las cartas imágenes de tipo arquetípico, símbolos con los que se juega como el inconsciente parece jugar con sus contenidos.",
   "La lectura que asigna a cada carta un arquetipo es posterior a Jung. La construyeron autores posjunguianos, sobre todo Sallie Nichols (Jung and Tarot: An Archetypal Journey, 1980) y Rachel Pollack (Seventy-Eight Degrees of Wisdom, 1980), que leyeron los triunfos como etapas de un viaje de individuación: el «viaje del Loco».",
   "Es una relectura del siglo XX, no la intención de quienes pintaron los naipes en el Renacimiento. ArcanApp la presenta como lo que es: un capítulo de la historia cultural del tarot, en el que la psicología sustituyó a la adivinación como forma de darle sentido a las imágenes."
  ],
- "references": [
-  "Sallie Nichols, Jung and Tarot: An Archetypal Journey (Nueva York: Samuel Weiser, 1980).",
-  "Rachel Pollack, Seventy-Eight Degrees of Wisdom (Wellingborough: Aquarian Press, 1980-1983).",
-  "C. G. Jung, Visions: Notes of the Seminar Given in 1930-1934, ed. Claire Douglas (Princeton University Press, 1997)."
+ "bibliography": [
+  {
+   "reference": "Sallie Nichols, Jung and Tarot: An Archetypal Journey (Nueva York: Samuel Weiser, 1980).",
+   "note": "El libro fundador de la lectura junguiana de los triunfos, con prólogo de Laurens van der Post. Propone el viaje del Loco en tres hileras de siete."
+  },
+  {
+   "reference": "Rachel Pollack, Seventy-Eight Degrees of Wisdom (Wellingborough: Aquarian Press, 1980-1983).",
+   "note": "Dos volúmenes, mayores y menores, que leen el Rider-Waite-Smith con vocabulario psicológico. Es la base de buena parte de las lecturas contemporáneas de los menores."
+  },
+  {
+   "reference": "C. G. Jung, Tipos psicológicos (1921; Obra completa, vol. 6).",
+   "note": "La teoría de las actitudes y las cuatro funciones, de donde viene la correspondencia de los palos."
+  },
+  {
+   "reference": "C. G. Jung, Psicología y alquimia (1944; Obra completa, vol. 12).",
+   "note": "La exposición más accesible de la lectura junguiana de la alquimia, con muchas imágenes de tratados."
+  },
+  {
+   "reference": "C. G. Jung, Los arquetipos y lo inconsciente colectivo (Obra completa, vol. 9/1).",
+   "note": "Reúne los ensayos sobre la madre, el niño, el trickster, el renacimiento, el espíritu en los cuentos y el mandala."
+  },
+  {
+   "reference": "C. G. Jung y otros, El hombre y sus símbolos (1964).",
+   "note": "Obra colectiva de divulgación, con Marie-Louise von Franz, Joseph Henderson, Jolande Jacobi y Aniela Jaffé. La mejor introducción general."
+  },
+  {
+   "reference": "C. G. Jung, Visions: Notes of the Seminar Given in 1930-1934, ed. Claire Douglas (Princeton University Press, 1997).",
+   "note": "El seminario en el que Jung menciona el tarot de paso."
+  },
+  {
+   "reference": "Michael Dummett, The Game of Tarot: From Ferrara to Salt Lake City (Londres: Duckworth, 1980).",
+   "note": "La historia del tarot como juego de cartas, y la refutación de sus supuestos orígenes antiguos."
+  },
+  {
+   "reference": "Ronald Decker, Thierry Depaulis y Michael Dummett, A Wicked Pack of Cards: The Origins of the Occult Tarot (Londres: Duckworth, 1996).",
+   "note": "Cómo y cuándo el tarot se volvió esotérico, de Court de Gébelin a Lévi."
+  },
+  {
+   "reference": "Ronald Decker y Michael Dummett, A History of the Occult Tarot, 1870-1970 (Londres: Duckworth, 2002).",
+   "note": "La continuación: la Golden Dawn, el Rider-Waite-Smith, el Thoth y el umbral de la lectura psicológica."
+  },
+  {
+   "reference": "Juan Eduardo Cirlot, Diccionario de símbolos (Barcelona, 1958).",
+   "note": "Un clásico en español que reúne símbolos de muchas tradiciones, con entradas sobre los arcanos y una fuerte influencia de Jung."
+  }
  ],
  "archetypes": {
   "sombra": {
    "name": "La sombra",
-   "definition": "Lo que el yo no reconoce como propio: rasgos negados o reprimidos que vuelven proyectados en otros. Para Jung, integrarla es el primer paso del proceso de individuación.",
+   "definition": "Lo que el yo no reconoce como propio: rasgos negados o reprimidos que vuelven proyectados en otros. Para Jung, integrarla es el primer paso del proceso de individuación, y también el más incómodo, porque obliga a admitir que lo que se detesta afuera habita adentro.",
    "source": "C. G. Jung, Aion (Obra completa, vol. 9/2)"
   },
   "persona": {
    "name": "La persona",
-   "definition": "La máscara social: el papel con el que el individuo se presenta ante los demás. Es necesaria, pero se vuelve un problema cuando el yo se confunde con ella.",
+   "definition": "La máscara social: el papel con el que el individuo se presenta ante los demás. Jung tomó la palabra de la máscara del teatro latino. Es necesaria para vivir en sociedad, pero se vuelve un problema cuando el yo se confunde con ella y ya no sabe quién es sin el cargo, el título o el uniforme.",
    "source": "C. G. Jung, Las relaciones entre el yo y lo inconsciente (Obra completa, vol. 7)"
   },
   "anima": {
    "name": "Ánima y ánimus",
-   "definition": "La imagen de lo femenino en el inconsciente del hombre (ánima) y de lo masculino en el de la mujer (ánimus): mediadores entre la conciencia y lo inconsciente. Hoy se discute su planteamiento binario.",
+   "definition": "La imagen de lo femenino en el inconsciente del hombre (ánima) y de lo masculino en el de la mujer (ánimus): figuras mediadoras entre la conciencia y lo inconsciente, que aparecen en sueños, mitos y enamoramientos. Hoy se discute su planteamiento binario, ligado a las ideas de género de su época.",
    "source": "C. G. Jung, Aion (Obra completa, vol. 9/2)"
   },
   "si_mismo": {
    "name": "El sí-mismo",
-   "definition": "La totalidad de la psique, consciente e inconsciente, y su centro ordenador. Jung lo veía expresado en imágenes de plenitud: el círculo, el mandala, el niño divino.",
+   "definition": "La totalidad de la psique, consciente e inconsciente, y su centro ordenador. El yo es solo una parte de ella. Jung lo veía expresado en imágenes de plenitud: el círculo, el cuadrado inscrito, el mandala, el niño divino, la figura de Cristo o de Buda.",
    "source": "C. G. Jung, Aion (Obra completa, vol. 9/2)"
   },
   "gran_madre": {
    "name": "La Gran Madre",
-   "definition": "El arquetipo materno en su doble cara: la que nutre y protege, y la que devora o retiene. Aparece en diosas de la tierra, vírgenes y brujas.",
+   "definition": "El arquetipo materno en su doble cara: la que nutre, protege y hace crecer, y la que devora, retiene o asfixia. Aparece en diosas de la tierra, en la Virgen, en la ciudad, la Iglesia o el mar, y también en la bruja de los cuentos.",
    "source": "C. G. Jung, Los aspectos psicológicos del arquetipo de la madre (Obra completa, vol. 9/1)"
   },
   "padre": {
    "name": "El padre",
-   "definition": "La figura de la ley, el orden y la autoridad. Jung estudió el peso de la imagen paterna en el destino individual.",
-   "source": "C. G. Jung, El significado del padre para el destino del individuo (Obra completa, vol. 4)"
+   "definition": "La figura de la ley, el orden y la autoridad. En este ensayo temprano (1909), Jung estudió cómo la imagen paterna, más que el padre real, condiciona elecciones y conflictos de toda una vida.",
+   "source": "C. G. Jung, El significado del padre en el destino del individuo (Obra completa, vol. 4)"
   },
   "viejo_sabio": {
    "name": "El viejo sabio",
-   "definition": "El espíritu como figura de anciano que aparece en el momento de crisis y ofrece consejo, orientación o luz. Mago, ermitaño, maestro.",
+   "definition": "El espíritu como figura de anciano que aparece en el momento de crisis, cuando el héroe ya no sabe qué hacer, y ofrece consejo, una pregunta o una luz. Mago, ermitaño, maestro, rey anciano. Jung tuvo su propia versión en Filemón, el guía de sus visiones del Libro rojo.",
    "source": "C. G. Jung, Acerca de la fenomenología del espíritu en los cuentos (Obra completa, vol. 9/1)"
   },
   "embaucador": {
    "name": "El embaucador",
-   "definition": "El trickster: figura burlona, ambigua, a la vez tonta y astuta, que transgrede las reglas y con ello abre lo nuevo. Jung lo comparó con el bufón y con el Mercurius de los alquimistas.",
+   "definition": "El trickster: figura burlona, ambigua, a la vez tonta y astuta, que transgrede las reglas y con ello abre lo nuevo. Jung lo encontró en los mitos de los pueblos originarios de Norteamérica, en el Mercurio de los alquimistas y en las fiestas de locos de la Edad Media, cuando el orden se invertía un día al año.",
    "source": "C. G. Jung, Acerca de la psicología de la figura del trickster (Obra completa, vol. 9/1)"
   },
   "nino_divino": {
    "name": "El niño divino",
-   "definition": "El niño como imagen de lo que está por venir: comienzo, posibilidad, unión de opuestos. No remite a la infancia biográfica sino a un futuro en germen.",
+   "definition": "El niño como imagen de lo que está por venir: comienzo, posibilidad, unión de opuestos. No remite a la infancia biográfica sino a un futuro en germen. Es a la vez vulnerable y extraordinariamente poderoso, como los niños de los mitos que sobreviven al abandono.",
    "source": "C. G. Jung, Acerca de la psicología del arquetipo del niño (Obra completa, vol. 9/1)"
   },
   "heroe": {
    "name": "El héroe",
-   "definition": "La figura que se separa de lo conocido, atraviesa pruebas y vuelve transformada. Jung la estudió en mitos de lucha contra el monstruo y de descenso.",
+   "definition": "La figura que se separa de lo conocido, atraviesa pruebas, desciende a lo oscuro y vuelve transformada. Jung leyó el combate del héroe contra el monstruo como la lucha de la conciencia por separarse de lo inconsciente que la engendró.",
    "source": "C. G. Jung, Símbolos de transformación (Obra completa, vol. 5)"
   },
   "individuacion": {
    "name": "La individuación",
-   "definition": "El proceso por el que alguien llega a ser quien es: integra la sombra, se distancia de la persona y se orienta hacia el sí-mismo. Es la idea que los posjunguianos proyectaron sobre la secuencia de los triunfos.",
+   "definition": "El proceso por el que alguien llega a ser quien es: integra la sombra, se distancia de la persona, se confronta con el ánima o el ánimus y se orienta hacia el sí-mismo. No es perfección sino totalidad. Es la idea que los autores posjunguianos proyectaron sobre la secuencia de los triunfos.",
    "source": "C. G. Jung, Consciencia, inconsciente e individuación (Obra completa, vol. 9/1)"
   },
   "inconsciente_colectivo": {
    "name": "El inconsciente colectivo",
-   "definition": "Una capa de la psique que, según Jung, no procede de la experiencia personal: la comparten los seres humanos y en ella habitan los arquetipos.",
+   "definition": "Una capa de la psique que, según Jung, no procede de la experiencia personal: la comparten los seres humanos y en ella habitan los arquetipos, formas que organizan la experiencia y se llenan de imágenes distintas en cada cultura.",
    "source": "C. G. Jung, Sobre los arquetipos de lo inconsciente colectivo (Obra completa, vol. 9/1)"
   },
   "mandala": {
    "name": "El mandala",
-   "definition": "El círculo ordenado en torno a un centro, que Jung encontró en dibujos de pacientes y en tradiciones religiosas de todo el mundo, como imagen del sí-mismo.",
+   "definition": "El círculo ordenado en torno a un centro, a menudo dividido en cuatro. Jung lo dibujó él mismo durante su crisis de 1916-1918, lo encontró en dibujos de pacientes que no conocían tradición alguna y lo comparó con los mandalas tibetanos y los rosetones cristianos, como imagen del sí-mismo.",
    "source": "C. G. Jung, Sobre el simbolismo del mandala (Obra completa, vol. 9/1)"
   },
   "coniunctio": {
    "name": "La coniunctio",
-   "definition": "La «unión de los opuestos» de la alquimia: masculino y femenino, sol y luna, agua y fuego. Jung leyó en los tratados alquímicos una imagen de la integración psíquica.",
+   "definition": "La «unión de los opuestos» de la alquimia: masculino y femenino, sol y luna, rey y reina, agua y fuego. Jung leyó en los tratados alquímicos, y en los grabados del Rosarium philosophorum, una imagen de la integración psíquica.",
    "source": "C. G. Jung, Mysterium coniunctionis (Obra completa, vol. 14)"
   },
   "renacimiento": {
    "name": "El renacimiento",
-   "definition": "La muerte simbólica seguida de una vida nueva: ritos de paso, transformación interior, resurrección. Jung distinguió varias formas de esa experiencia.",
+   "definition": "La muerte simbólica seguida de una vida nueva: ritos de paso, conversiones, transformación interior, resurrección. Jung distinguió varias formas de esa experiencia, desde el rito colectivo hasta el cambio que sucede en silencio dentro de una persona.",
    "source": "C. G. Jung, Acerca del renacimiento (Obra completa, vol. 9/1)"
   },
   "enantiodromia": {
    "name": "La enantiodromía",
-   "definition": "El vuelco de algo en su contrario cuando se lleva al extremo. Jung tomó la palabra de Heráclito para describir cómo lo reprimido acaba por imponerse.",
+   "definition": "El vuelco de algo en su contrario cuando se lleva al extremo. Jung tomó la palabra de Heráclito para describir cómo una actitud unilateral termina por despertar su opuesto: el asceta que se vuelve libertino, el racionalista que cae en la superstición.",
    "source": "C. G. Jung, Tipos psicológicos (Obra completa, vol. 6)"
   },
   "funciones": {
    "name": "Las cuatro funciones",
-   "definition": "Pensamiento, sentimiento, sensación e intuición: los cuatro modos de orientarse en el mundo que Jung describió en su teoría de los tipos.",
+   "definition": "Pensamiento, sentimiento, sensación e intuición: los cuatro modos de orientarse en el mundo que Jung describió en su teoría de los tipos. El pensamiento y el sentimiento juzgan (qué es y cuánto vale); la sensación y la intuición perciben (qué está aquí y qué podría ser). Cada persona desarrolla una más que las otras.",
    "source": "C. G. Jung, Tipos psicológicos (Obra completa, vol. 6)"
+  },
+  "actitudes": {
+   "name": "Extraversión e introversión",
+   "definition": "Las dos actitudes de la energía psíquica: hacia el objeto y el mundo exterior (extraversión) o hacia el sujeto y su mundo interior (introversión). Combinadas con las cuatro funciones dan los ocho tipos psicológicos de Jung. Los términos pasaron al habla común con un sentido más pobre que el original.",
+   "source": "C. G. Jung, Tipos psicológicos (Obra completa, vol. 6)"
+  },
+  "proyeccion": {
+   "name": "La proyección",
+   "definition": "El mecanismo por el que un contenido inconsciente propio se percibe como si fuera una cualidad del otro o de las cosas. No se elige: sucede. Para los junguianos, mirar una imagen como las del tarot es un modo de ver qué proyecta uno sobre ella.",
+   "source": "C. G. Jung, Aion (Obra completa, vol. 9/2)"
+  },
+  "inflacion": {
+   "name": "La inflación",
+   "definition": "El estado del yo que se identifica con un contenido más grande que él, un arquetipo, un papel o una idea, y se cree más de lo que es. Jung la comparó con la desmesura de Ícaro y advirtió que suele terminar en caída.",
+   "source": "C. G. Jung, Las relaciones entre el yo y lo inconsciente (Obra completa, vol. 7)"
+  },
+  "funcion_trascendente": {
+   "name": "La función trascendente",
+   "definition": "La capacidad de la psique de producir, entre dos opuestos en tensión, un tercer término que no es ninguno de los dos: un símbolo nuevo. Jung la consideraba el motor del cambio psíquico y el sentido de trabajar con imágenes.",
+   "source": "C. G. Jung, La función trascendente (Obra completa, vol. 8)"
+  },
+  "complejo": {
+   "name": "El complejo",
+   "definition": "Un núcleo de recuerdos, emociones e imágenes con carga afectiva propia, que actúa casi como una personalidad parcial. Jung llegó a él con sus experimentos de asociación de palabras, antes de hablar de arquetipos.",
+   "source": "C. G. Jung, Consideraciones generales sobre la teoría de los complejos (Obra completa, vol. 8)"
+  },
+  "opus": {
+   "name": "La obra alquímica",
+   "definition": "El proceso de los alquimistas en sus fases de color: ennegrecimiento (nigredo), blanqueamiento (albedo) y enrojecimiento (rubedo). Jung propuso que, sin saberlo, los alquimistas proyectaban sobre la materia un proceso psíquico de transformación.",
+   "source": "C. G. Jung, Psicología y alquimia (Obra completa, vol. 12)"
+  },
+  "mercurio": {
+   "name": "Mercurio",
+   "definition": "El dios y el metal de los alquimistas: volátil, doble, a la vez veneno y remedio, principio y fin de la obra. Jung lo vio como imagen del inconsciente mismo y lo emparentó con el embaucador.",
+   "source": "C. G. Jung, El espíritu Mercurio (Obra completa, vol. 13)"
+  },
+  "sincronicidad": {
+   "name": "La sincronicidad",
+   "definition": "La coincidencia significativa entre un estado interior y un hecho exterior que no tienen relación causal. Jung la formuló en 1952, en diálogo con el físico Wolfgang Pauli, y la usó para pensar oráculos como el I Ching. Es el concepto más discutido de su obra.",
+   "source": "C. G. Jung, La sincronicidad como principio de conexiones acausales (Obra completa, vol. 8)"
+  },
+  "numinoso": {
+   "name": "Lo numinoso",
+   "definition": "La experiencia de algo que sobrecoge, fascina y atemoriza a la vez. Jung tomó el término del teólogo Rudolf Otto y lo usó para describir la carga que tienen las imágenes arquetípicas cuando irrumpen en la conciencia.",
+   "source": "C. G. Jung, Psicología y religión (Obra completa, vol. 11)"
   }
  },
  "cards": {
@@ -104,146 +190,1033 @@
     "nino_divino",
     "individuacion"
    ],
-   "text": "La lectura posjunguiana hizo del Loco el protagonista de toda la serie: el viajero sin número que recorre los triunfos como etapas de un camino interior. Tiene algo del embaucador, que se ríe de las reglas, y algo del niño divino, pura posibilidad todavía sin forma."
+   "text": "La lectura posjunguiana hizo del Loco el protagonista de toda la serie: el viajero sin número que recorre los triunfos como etapas de un camino interior. Tiene algo del embaucador, que se ríe de las reglas, y algo del niño divino, pura posibilidad todavía sin forma.",
+   "sections": [
+    {
+     "title": "La imagen",
+     "text": "En el tarot de Marsella, el Loco es un vagabundo con un hatillo al hombro y un bastón, al que un animal le desgarra las calzas. No lleva número. En el juego de cartas del Renacimiento no era el principio de nada: servía de excusa, una carta que se jugaba para no tener que seguir el palo. El Rider-Waite-Smith (1909) lo volvió un joven luminoso al borde de un precipicio, con una rosa blanca y un perro que salta a su lado."
+    },
+    {
+     "title": "El arquetipo",
+     "text": "Para la lectura junguiana, el Loco reúne dos figuras. Es el embaucador, que no respeta las fronteras y por eso las hace visibles, y es el niño divino, el comienzo absoluto que todavía no se ha decidido por nada. Su número, el cero, se leyó como la totalidad indiferenciada de la que parte la conciencia y a la que vuelve al final del camino."
+    },
+    {
+     "title": "En la obra de Jung",
+     "text": "En su ensayo sobre el trickster, Jung recordó las fiestas de locos de la Edad Media, cuando los clérigos jóvenes elegían un obispo de burla y el orden de la iglesia se invertía durante un día. Para él, esas fiestas mostraban una necesidad psíquica: dar lugar, de vez en cuando, a lo que el orden excluye. El bufón de corte, que dice la verdad porque nadie lo toma en serio, pertenece a la misma familia."
+    },
+    {
+     "title": "En el viaje del Loco",
+     "text": "Sallie Nichols colocó al Loco fuera de las tres hileras de siete en que ordenó los demás triunfos: es el que las recorre todas. Cada carta sería un encuentro de ese viajero con una fuerza que lo transforma, desde el Mago hasta el Mundo, donde la figura que baila vuelve a ser libre, pero ahora con conciencia."
+    },
+    {
+     "title": "Lo que se discute",
+     "text": "La idea de un viaje que empieza en el cero depende de dónde se ponga al Loco, y los ocultistas no se pusieron de acuerdo. Éliphas Lévi lo colocó entre el Juicio y el Mundo, asociado a la letra hebrea shin; la Golden Dawn lo puso al principio, con la letra aleph, y de ahí lo tomó el Rider-Waite-Smith. La lectura posjunguiana hereda esta última decisión, que no tiene apoyo en los mazos del siglo XV."
+    }
+   ]
   },
   "the_magician": {
    "archetypes": [
-    "embaucador"
+    "embaucador",
+    "mercurio"
    ],
-   "text": "El prestidigitador de feria, con sus cubiletes, se volvió en el siglo XX figura del embaucador: el que maneja las apariencias y, con ello, el primer despertar de la conciencia y la voluntad. Nichols lo emparentó con el Mercurius de los alquimistas."
+   "text": "El prestidigitador de feria, con sus cubiletes, se volvió en el siglo XX figura del embaucador: el que maneja las apariencias y, con ello, el primer despertar de la conciencia y la voluntad. Nichols lo emparentó con el Mercurio de los alquimistas.",
+   "sections": [
+    {
+     "title": "La imagen",
+     "text": "El Bateleur de Marsella es un charlatán de plaza: detrás de una mesa con cubiletes, dados, un cuchillo y monedas, sostiene una varita y mira de reojo. Su sombrero de ala ancha dibuja una curva que los ocultistas leyeron como el signo del infinito. En el Rider-Waite-Smith ya no es un tramposo sino un mago ceremonial que levanta una mano al cielo y señala la tierra con la otra, con los cuatro símbolos de los palos sobre la mesa."
+    },
+    {
+     "title": "El arquetipo",
+     "text": "La lectura junguiana ve en el Mago la primera chispa de la conciencia: alguien que separa, elige y actúa. Pero conserva su ambigüedad de embaucador. Quien maneja las apariencias puede crear o engañar, y la carta no dice cuál de las dos cosas está haciendo. Por eso los junguianos la asocian con la energía del yo que empieza a sentirse capaz, todavía sin medir sus límites."
+    },
+    {
+     "title": "En la obra de Jung",
+     "text": "Jung dedicó un ensayo largo al espíritu Mercurio de la alquimia, una figura doble que es a la vez el metal que se transforma y el espíritu que transforma, el veneno y el remedio. Mercurio es también el dios de los ladrones, los mercaderes y los mensajeros. Nichols vio en el Bateleur, con su varita y sus objetos de oficio, una imagen popular de ese mismo principio cambiante."
+    },
+    {
+     "title": "En el viaje del Loco",
+     "text": "Es la primera carta numerada, el primer encuentro del viajero. Nichols lo emparejó con la Papisa: él actúa hacia afuera, ella guarda el saber hacia adentro. Juntos abren la hilera que ella llamó el reino de los dioses, las grandes figuras de autoridad y poder que el niño encuentra antes de tener un yo propio."
+    },
+    {
+     "title": "Lo que se discute",
+     "text": "El ascenso del Bateleur a mago es obra del ocultismo francés e inglés del siglo XIX, no de la psicología. En la literatura moral del Renacimiento, el bagatto era una figura baja, un estafador de feria. La lectura junguiana parte del mago que inventaron Lévi y la Golden Dawn y le da una profundidad que el naipe original no reclamaba."
+    }
+   ]
   },
   "the_high_priestess": {
    "archetypes": [
     "anima",
     "inconsciente_colectivo"
    ],
-   "text": "La Papisa, sentada entre columnas y con un libro cerrado, fue leída como imagen del ánima: la mediadora con lo inconsciente, el saber que no se dice. Jung asoció a Sofía con la sabiduría femenina, y los posjunguianos proyectaron esa figura sobre la carta."
+   "text": "La Papisa, sentada entre columnas y con un libro en las manos, fue leída como imagen del ánima: la mediadora con lo inconsciente, el saber que no se dice. Jung asoció a Sofía con la sabiduría femenina, y los posjunguianos proyectaron esa figura sobre la carta.",
+   "sections": [
+    {
+     "title": "La imagen",
+     "text": "En Marsella es una mujer con tiara papal y un libro abierto, detrás de un velo. Evoca la leyenda medieval de la papisa Juana, la mujer que habría llegado a papa disfrazada de hombre. En el mazo Visconti-Sforza, la historiadora Gertrude Moakley propuso ver a Maifreda da Pirovano, una pariente de los Visconti elegida papisa por una secta herética. En algunos mazos franceses fue sustituida por Juno. El Rider-Waite-Smith la sentó entre dos columnas, con una luna a los pies y un rollo de la Torá."
+    },
+    {
+     "title": "El arquetipo",
+     "text": "Para los junguianos, la Papisa es el ánima en su forma más interior: la que sabe sin decir, la que custodia un libro que no se puede leer de un tirón. Es la complementaria del Mago. Donde él hace, ella espera; donde él muestra, ella oculta. El velo que la separa del espectador se leyó como el umbral entre la conciencia y lo inconsciente."
+    },
+    {
+     "title": "En la obra de Jung",
+     "text": "En Respuesta a Job (1952), Jung dio un lugar central a Sofía, la Sabiduría que el Antiguo Testamento presenta como compañera de Dios desde el principio de la creación. Para él, la recuperación de esa figura femenina era una necesidad de la cultura cristiana. Los posjunguianos vieron a Sofía en la Papisa, y también a la Shekhiná de la cábala, la presencia divina femenina."
+    },
+    {
+     "title": "En el viaje del Loco",
+     "text": "Es el segundo encuentro, la primera figura materna antes de la Emperatriz: no la madre que nutre, sino la que sabe. En la lectura de Nichols, el viajero todavía no puede entenderla; solo puede intuir que hay un saber detrás del velo que tendrá que conquistar más adelante, cuando llegue a la Estrella y a la Luna."
+    },
+    {
+     "title": "Lo que se discute",
+     "text": "La carta nació, con toda probabilidad, de la sátira o del escándalo eclesiástico. Hacer de ella una sabiduría femenina intemporal borra esa historia. Además, que la Papisa pudiera ser reemplazada por Juno en el siglo XVIII muestra que los fabricantes la entendían como una figura de rango, intercambiable, no como un arquetipo."
+    }
+   ]
   },
   "the_empress": {
    "archetypes": [
     "gran_madre"
    ],
-   "text": "La Emperatriz encarna, para la lectura arquetípica, a la Gran Madre: fecundidad, tierra, cosecha. La psicología analítica insiste en su doble cara: la que da vida y la que puede retener."
+   "text": "La Emperatriz encarna, para la lectura arquetípica, a la Gran Madre: fecundidad, tierra, cosecha. La psicología analítica insiste en su doble cara: la que da vida y la que puede retener.",
+   "sections": [
+    {
+     "title": "La imagen",
+     "text": "En Marsella es una soberana de frente, con corona, cetro y un escudo con el águila imperial. Es una figura de poder político, la esposa del emperador. El Rider-Waite-Smith la cambió por completo: una mujer que parece embarazada, sentada en un jardín, con un campo de trigo a los pies y el signo de Venus en un corazón."
+    },
+    {
+     "title": "El arquetipo",
+     "text": "La lectura junguiana ve en ella a la Gran Madre en su cara luminosa: la naturaleza que crece, el cuerpo, la abundancia. Pero toda madre arquetípica tiene una sombra, la que no deja ir, la que devora a sus hijos para conservarlos. La Emperatriz recuerda que la fertilidad también puede volverse posesión."
+    },
+    {
+     "title": "En la obra de Jung",
+     "text": "En su ensayo sobre el arquetipo de la madre, Jung reunió una lista de imágenes en que aparece: la madre personal, la abuela, la Virgen, la diosa, la ciudad, la Iglesia, la tierra, el bosque, el mar, la cueva, el árbol, el pozo, la vasija. Todas comparten dos rasgos, lo que protege y lo que encierra. Para él, el complejo materno de una persona no depende solo de su madre real sino de esa imagen colectiva que la precede."
+    },
+    {
+     "title": "En el viaje del Loco",
+     "text": "Nichols leyó a la Emperatriz y al Emperador como la pareja parental del viajero, el primer mundo que encuentra. Ella es la madre naturaleza; él, el padre ley. Crecer será, en parte, separarse de los dos sin renegar de ellos."
+    },
+    {
+     "title": "Lo que se discute",
+     "text": "En los mazos del siglo XV, la Papisa, la Emperatriz, el Emperador y el Papa forman una jerarquía de poderes temporales y espirituales, no una familia. La Emperatriz como diosa madre es una creación del siglo XX, apoyada en el dibujo de Pamela Colman Smith más que en la tradición de Marsella."
+    }
+   ]
   },
   "the_emperor": {
    "archetypes": [
     "padre"
    ],
-   "text": "El Emperador es la figura del padre: la ley, el orden, el límite. En el viaje del Loco representa el mundo de las normas que hay que aprender antes de poder cuestionarlas."
+   "text": "El Emperador es la figura del padre: la ley, el orden, el límite. En el viaje del Loco representa el mundo de las normas que hay que aprender antes de poder cuestionarlas.",
+   "sections": [
+    {
+     "title": "La imagen",
+     "text": "En Marsella, un soberano de perfil, sentado, con las piernas cruzadas, cetro y escudo con el águila. Es el emperador del Sacro Imperio, la cabeza del poder temporal en la Europa cristiana. El Rider-Waite-Smith lo puso en un trono de piedra con cabezas de carnero, el signo de Aries, frente a montañas áridas."
+    },
+    {
+     "title": "El arquetipo",
+     "text": "La lectura junguiana lo ve como el padre en su cara ordenadora: el que pone límites, funda leyes, protege el territorio. Su sombra es la rigidez, el tirano que no admite cambio. Los junguianos también lo asocian con el logos, el principio que nombra, separa y organiza, frente al eros que une."
+    },
+    {
+     "title": "En la obra de Jung",
+     "text": "En un ensayo de 1909, El significado del padre en el destino del individuo, Jung estudió casos en los que la imagen paterna dominaba la vida adulta de sus pacientes: elecciones de pareja, de oficio, de fe. Para él, esa imagen no es solo el recuerdo del padre real; es una figura colectiva que el padre real encarna, bien o mal."
+    },
+    {
+     "title": "En el viaje del Loco",
+     "text": "Es el cuarto paso: después de la madre, la ley. Nichols subrayó que el niño necesita un orden firme antes de poder rebelarse contra él. Sin Emperador no hay héroe, porque el héroe es siempre el que sale de un reino ordenado para encontrar otro."
+    },
+    {
+     "title": "Lo que se discute",
+     "text": "El Emperador del siglo XV es una figura política concreta, no una imagen del padre. Además, la lectura del logos como masculino y el eros como femenino, que Jung sostuvo, hoy se considera un reflejo de las ideas de género de su época más que una estructura de la psique."
+    }
+   ]
   },
   "the_hierophant": {
    "archetypes": [
     "padre",
-    "persona"
+    "persona",
+    "numinoso"
    ],
-   "text": "El Papa o Hierofante es la autoridad espiritual institucional: la tradición recibida. La lectura junguiana lo ve como el padre en el plano colectivo y como el papel social que la comunidad ofrece para dar sentido."
+   "text": "El Papa o Hierofante es la autoridad espiritual institucional: la tradición recibida. La lectura junguiana lo ve como el padre en el plano colectivo y como el papel social que la comunidad ofrece para dar sentido.",
+   "sections": [
+    {
+     "title": "La imagen",
+     "text": "En Marsella, un papa con tiara triple, sentado entre dos columnas, bendice a dos clérigos tonsurados de espaldas al espectador. En Besançon y en otros mazos del siglo XVIII fue sustituido por Júpiter, para no ofender a la Iglesia. El Rider-Waite-Smith lo llamó Hierofante, el sacerdote de los misterios de Eleusis, y le puso dos llaves cruzadas a los pies."
+    },
+    {
+     "title": "El arquetipo",
+     "text": "La lectura junguiana lo ve como la función religiosa organizada: la tradición, el rito, la enseñanza transmitida. Es un padre colectivo, el que da al individuo un lugar en una comunidad de sentido. Su ambigüedad está en la persona: la tradición puede ser un camino o un uniforme detrás del cual ya no hay nadie."
+    },
+    {
+     "title": "En la obra de Jung",
+     "text": "En Psicología y religión (1938), Jung distinguió entre la experiencia religiosa, el encuentro con lo numinoso, y las confesiones, que la organizan y la protegen. Para él, los dogmas y los ritos eran formas de mantener a raya una experiencia que puede ser abrumadora. El Papa sería esa mediación: el que pone la experiencia en palabras compartidas."
+    },
+    {
+     "title": "En el viaje del Loco",
+     "text": "Es el quinto paso: la entrada del niño en la cultura, la escuela, la fe heredada. Nichols lo vio como el maestro que enseña lo que la comunidad ya sabe. Más adelante, el Ermitaño será su contraparte, la búsqueda personal que ya no depende de una institución."
+    },
+    {
+     "title": "Lo que se discute",
+     "text": "Que el Papa pudiera convertirse en Júpiter sin que el juego cambiara muestra que la carta funcionaba como figura de rango. Y llamarlo Hierofante fue una decisión de los ocultistas ingleses, que buscaban misterios antiguos detrás de los naipes y que la lectura junguiana dio por buena."
+    }
+   ]
   },
   "the_lovers": {
    "archetypes": [
     "anima",
-    "coniunctio"
+    "coniunctio",
+    "proyeccion"
    ],
-   "text": "La carta de la elección se leyó como el encuentro con el ánima o el ánimus y como prefiguración de la coniunctio, la unión de opuestos. El Cupido que dispara desde arriba marca que esa unión no se decide del todo por voluntad propia."
+   "text": "La carta de la elección se leyó como el encuentro con el ánima o el ánimus y como prefiguración de la coniunctio, la unión de opuestos. El Cupido que dispara desde arriba marca que esa unión no se decide del todo por voluntad propia.",
+   "sections": [
+    {
+     "title": "La imagen",
+     "text": "En Marsella, un joven entre dos mujeres, una mayor y una joven, mientras un Cupido le apunta con su arco desde un sol. Se ha leído como Hércules en la encrucijada, eligiendo entre el vicio y la virtud, o como una escena de boda. En el mazo Visconti-Sforza es una pareja que se da la mano bajo un Cupido con los ojos vendados. El Rider-Waite-Smith la convirtió en Adán y Eva, desnudos bajo un ángel."
+    },
+    {
+     "title": "El arquetipo",
+     "text": "Para la lectura junguiana, enamorarse es proyectar: ver en el otro la imagen del ánima o del ánimus que uno lleva dentro. La carta muestra ese momento, cuando la fascinación decide antes que la voluntad. Pero también anuncia la coniunctio, la unión de lo masculino y lo femenino que la alquimia ponía en el centro de la obra."
+    },
+    {
+     "title": "En la obra de Jung",
+     "text": "En La psicología de la transferencia (1946), Jung comentó una serie de grabados del Rosarium philosophorum, un tratado alquímico de 1550, en los que un rey y una reina se encuentran, se desnudan, se bañan juntos, se unen, mueren y renacen como un solo ser. Usó esa serie para describir lo que ocurre entre el paciente y el analista. Los posjunguianos vieron en los Enamorados el primer grabado de esa serie."
+    },
+    {
+     "title": "En el viaje del Loco",
+     "text": "Es el sexto paso: la primera elección propia, fuera de la tutela de los padres y de la tradición. Nichols subrayó que la decisión del joven queda en suspenso, porque el que dispara es Cupido. La carta enseña que las elecciones decisivas rara vez se toman con plena conciencia."
+    },
+    {
+     "title": "Lo que se discute",
+     "text": "La escena tiene una historia iconográfica propia, de bodas y alegorías morales, anterior a cualquier lectura alquímica. Y el paso del joven entre dos mujeres a la pareja de Adán y Eva es una invención del Rider-Waite-Smith que la lectura junguiana suele leer como si fuera la carta de siempre."
+    }
+   ]
   },
   "the_chariot": {
    "archetypes": [
     "heroe",
-    "persona"
+    "persona",
+    "inflacion"
    ],
-   "text": "El auriga triunfante es el héroe que sale al mundo, y también el yo que se identifica con su armadura: la persona. Los posjunguianos subrayan que los dos animales tiran en direcciones opuestas."
+   "text": "El auriga triunfante es el héroe que sale al mundo, y también el yo que se identifica con su armadura: la persona. Los posjunguianos subrayan que los dos animales tiran en direcciones opuestas.",
+   "sections": [
+    {
+     "title": "La imagen",
+     "text": "En Marsella, un joven coronado y con armadura, de pie en un carro con dosel, tirado por dos caballos que miran a lados distintos. En el Rider-Waite-Smith los caballos se volvieron dos esfinges, una negra y una blanca. No hay riendas visibles: el auriga parece guiar con la voluntad."
+    },
+    {
+     "title": "El arquetipo",
+     "text": "Para la lectura junguiana, el Carro es el héroe en su primer triunfo: el yo que ha aprendido a dominar fuerzas opuestas y avanza. Pero su armadura es también la persona, la imagen pública con la que se identifica. Hay un riesgo de inflación: el que triunfa demasiado pronto puede creer que es su victoria."
+    },
+    {
+     "title": "En la obra de Jung",
+     "text": "En Símbolos de transformación (1912), el libro que lo separó de Freud, Jung leyó los mitos de héroes como la historia de la libido que se separa de la madre y sale a conquistar el mundo. El héroe triunfante es una etapa necesaria, pero no la última: tras la conquista exterior viene el descenso."
+    },
+    {
+     "title": "En el viaje del Loco",
+     "text": "Cierra la primera hilera de Nichols. El viajero tiene ya un yo fuerte, un lugar en el mundo, una armadura. Lo que sigue, la segunda hilera, es el trabajo interior que el triunfo exterior no resuelve. Nichols advierte que muchas vidas se detienen aquí, en la identificación con el éxito."
+    },
+    {
+     "title": "Lo que se discute",
+     "text": "El Carro es quizá la carta más ligada al origen del tarot. Los triunfos del siglo XV tomaron su nombre de los cortejos triunfales, carros alegóricos como los que describe Petrarca en sus Triunfos, donde cada figura vence a la anterior. Leerlo como héroe interior olvida que el carro es, literalmente, el triunfo del que el juego tomó su nombre."
+    }
+   ]
   },
   "justice": {
    "archetypes": [
-    "enantiodromia"
+    "enantiodromia",
+    "funciones"
    ],
-   "text": "La Justicia, con la balanza y la espada, se leyó como la exigencia de equilibrar los opuestos: lo que se lleva al extremo termina por volverse contra sí mismo, que es lo que Jung llamó enantiodromía."
+   "text": "La Justicia, con la balanza y la espada, se leyó como la exigencia de equilibrar los opuestos: lo que se lleva al extremo termina por volverse contra sí mismo, que es lo que Jung llamó enantiodromía.",
+   "sections": [
+    {
+     "title": "La imagen",
+     "text": "En Marsella lleva el número VIII: una mujer coronada, sentada entre dos columnas, con una espada en alto y una balanza. Es la virtud cardinal de la justicia, tal como aparece en los palacios de gobierno de las ciudades italianas. La Golden Dawn la cambió de lugar con la Fuerza, y en el Rider-Waite-Smith lleva el número XI."
+    },
+    {
+     "title": "El arquetipo",
+     "text": "La lectura junguiana ve en la balanza el equilibrio de los opuestos y en la espada la capacidad de distinguir. No es la justicia de un tribunal sino la de la psique: la exigencia de compensar lo que se ha llevado demasiado lejos. Es también la imagen del juicio, del pensamiento que pesa y decide."
+    },
+    {
+     "title": "En la obra de Jung",
+     "text": "Jung sostuvo que la psique es un sistema que se autorregula: cuando la conciencia se vuelve unilateral, lo inconsciente compensa, con sueños, síntomas o vuelcos de carácter. La enantiodromía, el paso de algo a su contrario, es la forma extrema de esa compensación. La balanza de la Justicia se leyó como imagen de esa ley interior."
+    },
+    {
+     "title": "En el viaje del Loco",
+     "text": "Abre la segunda hilera de Nichols, el reino de la realidad terrenal y la conciencia del yo. Después del triunfo del Carro, el viajero encuentra una ley que no es la del padre: la de las consecuencias. Lo que se hace vuelve."
+    },
+    {
+     "title": "Lo que se discute",
+     "text": "Las tres virtudes cardinales del tarot (Justicia, Fuerza y Templanza) pertenecen a un programa moral cristiano reconocible. Los historiadores llevan tiempo preguntándose por qué falta la cuarta, la Prudencia. La lectura junguiana no suele hacerse esa pregunta, porque lee cada carta por separado como un arquetipo y no como parte de un ciclo de virtudes."
+    }
+   ]
   },
   "the_hermit": {
    "archetypes": [
-    "viejo_sabio"
+    "viejo_sabio",
+    "actitudes"
    ],
-   "text": "El Ermitaño es el ejemplo más claro del viejo sabio: el anciano que alumbra el camino con su farol. Es la imagen del espíritu que guía cuando el héroe ya no sabe adónde ir."
+   "text": "El Ermitaño es el ejemplo más claro del viejo sabio: el anciano que alumbra el camino con su farol. Es la imagen del espíritu que guía cuando el héroe ya no sabe adónde ir.",
+   "sections": [
+    {
+     "title": "La imagen",
+     "text": "En Marsella, un anciano encapuchado con bastón levanta un farol. En los mazos italianos más antiguos sostenía un reloj de arena: era el Tiempo, el Viejo, a veces el Jorobado, una figura de Saturno. El farol llegó después y lo acercó a Diógenes, el filósofo que buscaba con una lámpara a un hombre honesto. El Rider-Waite-Smith puso dentro del farol una estrella de seis puntas."
+    },
+    {
+     "title": "El arquetipo",
+     "text": "El viejo sabio aparece en los cuentos cuando el héroe está perdido: el anciano del bosque que da un consejo, una pregunta o un objeto mágico. El Ermitaño es esa figura, pero también la actitud introvertida que se retira del mundo para buscar adentro. Su luz es pequeña: no ilumina todo el camino, solo el siguiente paso."
+    },
+    {
+     "title": "En la obra de Jung",
+     "text": "En su ensayo sobre la fenomenología del espíritu en los cuentos, Jung estudió la figura del anciano que aparece en la necesidad. Él mismo tuvo un viejo sabio en sus visiones de 1913-1916, Filemón, un anciano con alas de martín pescador al que pintó en el Libro rojo y con el que conversaba. Decía que Filemón le había enseñado que hay cosas en la psique que uno no produce sino que le suceden."
+    },
+    {
+     "title": "En el viaje del Loco",
+     "text": "Es el noveno paso, el giro hacia adentro. El Papa enseñaba la sabiduría de la comunidad; el Ermitaño busca la propia. Nichols lo vio como el momento en que el viajero deja de buscar guías fuera y descubre que la luz la lleva él."
+    },
+    {
+     "title": "Lo que se discute",
+     "text": "El paso del reloj de arena al farol es una transformación iconográfica documentada: de una imagen del Tiempo que todo lo consume a la de un buscador. La lectura junguiana del sabio interior se apoya en la segunda versión y deja de lado la melancolía saturnina de la primera."
+    }
+   ]
   },
   "wheel_of_fortune": {
    "archetypes": [
     "mandala",
-    "si_mismo"
+    "si_mismo",
+    "enantiodromia"
    ],
-   "text": "La Rueda de la Fortuna medieval, que sube y baja a los poderosos, se volvió en la lectura junguiana un mandala: un centro inmóvil en torno al cual gira todo lo que cambia."
+   "text": "La Rueda de la Fortuna medieval, que sube y baja a los poderosos, se volvió en la lectura junguiana un mandala: un centro inmóvil en torno al cual gira todo lo que cambia.",
+   "sections": [
+    {
+     "title": "La imagen",
+     "text": "En Marsella, una rueda con manivela por la que suben y bajan criaturas con rasgos de animal, coronadas por una esfinge. Es la rota fortunae medieval, que en los manuscritos lleva cuatro inscripciones: reinaré, reino, reiné, estoy sin reino. El Rider-Waite-Smith la llenó de símbolos ocultistas: letras hebreas, las palabras TARO y ROTA, Anubis, una serpiente y los cuatro vivientes en las esquinas."
+    },
+    {
+     "title": "El arquetipo",
+     "text": "Para la lectura junguiana, la rueda es un mandala: un círculo con un centro. Lo que importa no es quién sube y quién baja, sino el eje que no se mueve. Quien se identifica con el borde de la rueda queda a merced de la fortuna; quien encuentra el centro, que es imagen del sí-mismo, puede ver los cambios sin perderse en ellos."
+    },
+    {
+     "title": "En la obra de Jung",
+     "text": "Jung pintó mandalas durante su crisis de 1916-1918 y notó que le daban un orden cuando todo lo demás se deshacía. En su ensayo sobre el simbolismo del mandala reunió imágenes de pacientes, de la tradición tibetana y del arte cristiano. La rueda que gira en torno a un centro es una de las formas que más se repiten."
+    },
+    {
+     "title": "En el viaje del Loco",
+     "text": "Es el décimo paso y el centro de la serie. Nichols lo leyó como el momento en que el viajero toma conciencia de que su vida no depende solo de su voluntad: hay ciclos, golpes de suerte, caídas que no se eligen. Aprender a mirarlos desde el centro es el trabajo de la segunda mitad del camino."
+    },
+    {
+     "title": "Lo que se discute",
+     "text": "La Rueda medieval enseñaba la vanidad del poder: el rey de hoy será el mendigo de mañana. Es una lección moral sobre la caída de los poderosos, no una imagen del centro de la psique. La lectura del mandala requiere ignorar las inscripciones y fijarse solo en la forma."
+    }
+   ]
   },
   "strength": {
    "archetypes": [
     "sombra",
     "anima"
    ],
-   "text": "La mujer que doma al león sin violencia fue leída como la relación con la sombra instintiva: no se la destruye, se la integra. La fuerza aparece aquí como dominio interior, no como músculo."
+   "text": "La mujer que doma al león sin violencia fue leída como la relación con la sombra instintiva: no se la destruye, se la integra. La fuerza aparece aquí como dominio interior, no como músculo.",
+   "sections": [
+    {
+     "title": "La imagen",
+     "text": "En Marsella lleva el número XI: una mujer con un sombrero de ala ancha abre, o cierra, las fauces de un león sin esfuerzo aparente. En algunos mazos italianos antiguos la Fuerza era Hércules golpeando al león con una maza, o una mujer que quiebra una columna. El Rider-Waite-Smith la pasó al número VIII y le puso sobre la cabeza el mismo signo de infinito que al Mago."
+    },
+    {
+     "title": "El arquetipo",
+     "text": "Para la lectura junguiana, el león es el instinto, la pasión, la parte animal que la conciencia teme. La carta no muestra una lucha sino una relación: la mujer no mata al león, lo acompaña. Es la integración de la sombra instintiva, que pierde su peligro cuando deja de ser reprimida. Que la figura sea femenina se leyó como la intervención del ánima, que media entre el yo y lo salvaje."
+    },
+    {
+     "title": "En la obra de Jung",
+     "text": "Jung insistió en que los instintos no son enemigos de la conciencia sino su base. Reprimirlos los vuelve autónomos y peligrosos; reconocerlos permite que su energía se transforme. En sus comentarios de textos alquímicos aparece a menudo el león, a veces verde, a veces rojo, que devora el sol: una imagen de la fuerza bruta que la obra debe transformar sin destruir."
+    },
+    {
+     "title": "En el viaje del Loco",
+     "text": "En el orden de Marsella que sigue Nichols, la Fuerza viene después de la Rueda: tras descubrir que no domina su destino, el viajero aprende a dominarse a sí mismo. Es una fuerza nueva, distinta de la del Carro, que vencía hacia afuera."
+    },
+    {
+     "title": "Lo que se discute",
+     "text": "La Fuerza es una de las virtudes cardinales del programa moral del tarot, la fortaleza, y su iconografía de Hércules o de la mujer con la columna viene de la alegoría de las virtudes. Leerla como integración del instinto desplaza una virtud cristiana hacia una psicología del siglo XX."
+    }
+   ]
   },
   "the_hanged_man": {
    "archetypes": [
     "individuacion",
     "heroe"
    ],
-   "text": "El Colgado, que en el Renacimiento era la pena infamante del traidor, se volvió en el siglo XX una imagen del sacrificio voluntario: ver el mundo al revés como paso necesario de la individuación."
+   "text": "El Colgado, que en el Renacimiento era la pena infamante del traidor, se volvió en el siglo XX una imagen del sacrificio voluntario: ver el mundo al revés como paso necesario de la individuación.",
+   "sections": [
+    {
+     "title": "La imagen",
+     "text": "En Marsella, un hombre colgado de un pie de un travesaño entre dos árboles podados, con las manos a la espalda y una pierna cruzada detrás de la otra. En Italia se lo llamaba el Traidor: en las ciudades del siglo XV se pintaba así a los traidores y deudores fugados, en los muros públicos, para infamarlos. El Rider-Waite-Smith le dio una aureola y lo colgó de una cruz en forma de tau, con expresión serena."
+    },
+    {
+     "title": "El arquetipo",
+     "text": "Para la lectura junguiana, el Colgado es el sacrificio: el yo que renuncia a su posición habitual y acepta ver las cosas al revés. No es un castigo sino una suspensión necesaria, un tiempo en que no se puede actuar y solo cabe esperar. Es una forma de la iniciación, el héroe que en vez de luchar se deja colgar."
+    },
+    {
+     "title": "En la obra de Jung",
+     "text": "En Símbolos de transformación, Jung comentó el mito de Odín, que según la Edda estuvo colgado nueve noches del árbol del mundo, herido por su propia lanza, sacrificado a sí mismo, hasta que obtuvo las runas. Lo comparó con otros dioses colgados o crucificados. Para Jung, el sacrificio del héroe era el sacrificio de una actitud infantil de la libido para que pudiera nacer otra."
+    },
+    {
+     "title": "En el viaje del Loco",
+     "text": "Es el duodécimo paso y anuncia la crisis central del camino. Nichols lo leyó como el momento en que todo lo aprendido se pone cabeza abajo. Antes de la Muerte viene esta suspensión: el viajero deja de hacer y empieza a padecer."
+    },
+    {
+     "title": "Lo que se discute",
+     "text": "El paso de la pittura infamante, una imagen de vergüenza pública, a una imagen de sacrificio espiritual es uno de los mejores ejemplos de cómo el ocultismo y luego la psicología invirtieron el sentido de una carta. El colgado del siglo XV no se había sacrificado: lo habían condenado."
+    }
+   ]
   },
   "death": {
    "archetypes": [
-    "renacimiento"
+    "renacimiento",
+    "opus"
    ],
-   "text": "La carta sin nombre fue leída como muerte simbólica: el fin de una forma de vida que precede a otra. Jung dedicó un ensayo a las formas del renacimiento, y los posjunguianos lo aplicaron a este triunfo."
+   "text": "La carta sin nombre fue leída como muerte simbólica: el fin de una forma de vida que precede a otra. Jung dedicó un ensayo a las formas del renacimiento, y los posjunguianos lo aplicaron a este triunfo.",
+   "sections": [
+    {
+     "title": "La imagen",
+     "text": "En Marsella, el arcano XIII no lleva nombre: un esqueleto siega con su guadaña un campo del que asoman cabezas, manos y pies, entre ellas una cabeza coronada. El Rider-Waite-Smith lo convirtió en un jinete con armadura sobre un caballo blanco, con un estandarte con una rosa, ante el que caen un rey, un obispo y una niña."
+    },
+    {
+     "title": "El arquetipo",
+     "text": "Para la lectura junguiana, la muerte de la carta no es la muerte física sino la de una actitud, una identidad, una etapa. Es la condición del renacimiento: algo tiene que terminar para que algo empiece. La siega remite a la cosecha, al ciclo de la tierra en el que lo que muere se vuelve semilla."
+    },
+    {
+     "title": "En la obra de Jung",
+     "text": "En su ensayo Acerca del renacimiento, Jung distinguió varias formas de esa experiencia: la reencarnación, la resurrección, el renacimiento ritual y la transformación interior. En sus estudios de alquimia comentó la nigredo, el ennegrecimiento, la fase de putrefacción en la que la materia se descompone para poder transformarse. Los grabados alquímicos la representan a menudo con un esqueleto o un cadáver."
+    },
+    {
+     "title": "En el viaje del Loco",
+     "text": "Es el decimotercer paso y el punto más bajo antes de la reconstrucción. Nichols vio en la carta el final del yo heroico que se había formado en la primera hilera. Lo que viene después, la Templanza, es ya el trabajo de recomponer."
+    },
+    {
+     "title": "Lo que se discute",
+     "text": "La Muerte del siglo XV pertenece al imaginario del memento mori, las danzas macabras y el Triunfo de la Muerte de Petrarca, en el que la muerte vence a la castidad y luego es vencida por la fama. Es una lección sobre la igualdad ante la muerte, que se lleva por igual al rey y al campesino, más que una imagen de transformación."
+    }
+   ]
   },
   "temperance": {
    "archetypes": [
-    "coniunctio"
+    "coniunctio",
+    "funcion_trascendente"
    ],
-   "text": "El ángel que trasvasa agua entre dos jarras recuerda las operaciones de la alquimia: mezclar, templar, unir lo que estaba separado. La lectura junguiana lo asocia con la coniunctio."
+   "text": "El ángel que trasvasa agua entre dos jarras recuerda las operaciones de la alquimia: mezclar, templar, unir lo que estaba separado. La lectura junguiana lo asocia con la coniunctio y con la función trascendente.",
+   "sections": [
+    {
+     "title": "La imagen",
+     "text": "En Marsella, una figura alada vierte un líquido de una jarra a otra. Es la iconografía clásica de la Templanza, la virtud cardinal que mezcla el vino con agua para moderarlo. El Rider-Waite-Smith la convirtió en un ángel con un pie en el agua y otro en la tierra, con un camino que lleva a una corona entre montañas."
+    },
+    {
+     "title": "El arquetipo",
+     "text": "Para la lectura junguiana, la Templanza es la mediación entre opuestos: el líquido que pasa de un recipiente a otro sin perderse, el equilibrio que no es inmovilidad sino flujo. Después de la Muerte, es la primera recomposición, la capacidad de reunir lo que se había separado."
+    },
+    {
+     "title": "En la obra de Jung",
+     "text": "En La función trascendente (escrito en 1916 y publicado en 1958), Jung describió cómo, cuando dos actitudes opuestas se mantienen en tensión sin que una venza a la otra, la psique produce un tercer término: un símbolo nuevo que las une. Los posjunguianos vieron en el ángel que trasvasa el agua esa operación. En la alquimia, la solutio, la disolución en el agua, es también una fase de la obra."
+    },
+    {
+     "title": "En el viaje del Loco",
+     "text": "Cierra la segunda hilera de Nichols. Tras la crisis del Colgado y de la Muerte, el viajero aprende a moderar, a mezclar, a esperar. Llega preparado para el descenso más difícil, el de la tercera hilera, que empieza con el Diablo."
+    },
+    {
+     "title": "Lo que se discute",
+     "text": "La Templanza es la tercera virtud cardinal del tarot, y su gesto viene de una práctica cotidiana, aguar el vino. Su lectura alquímica, muy extendida, no tiene apoyo en la iconografía original, que es moral. Los historiadores recuerdan que la serie de virtudes del tarot es incompleta, y que esa falta pide una explicación histórica, no simbólica."
+    }
+   ]
   },
   "the_devil": {
    "archetypes": [
-    "sombra"
+    "sombra",
+    "proyeccion",
+    "complejo"
    ],
-   "text": "El Diablo es, en la lectura junguiana, la sombra: lo que nos domina precisamente porque no lo reconocemos. Las figuras encadenadas, con los lazos flojos, sugieren que la servidumbre es en parte consentida."
+   "text": "El Diablo es, en la lectura junguiana, la sombra: lo que nos domina precisamente porque no lo reconocemos. Las figuras encadenadas, con los lazos flojos, sugieren que la servidumbre es en parte consentida.",
+   "sections": [
+    {
+     "title": "La imagen",
+     "text": "En Marsella, un diablo con alas de murciélago, pechos, cuernos y garras, de pie sobre un pedestal al que están atados por el cuello dos diablillos con cuernos y cola. En el mazo Visconti-Sforza que se conserva, el Diablo y la Torre faltan: no se sabe si se perdieron o si nunca se pintaron. El Rider-Waite-Smith tomó del Baphomet de Éliphas Lévi la cabeza de macho cabrío y encadenó a un Adán y una Eva con cuernos."
+    },
+    {
+     "title": "El arquetipo",
+     "text": "Para la lectura junguiana, el Diablo es la sombra, y su fuerza depende de no ser vista. Las cadenas de los dos prisioneros son flojas: podrían quitárselas. Es la imagen del complejo que nos tiene, de la adicción, del deseo o del miedo que gobierna sin que lo admitamos. Mirarlo de frente es el primer paso para que pierda su poder."
+    },
+    {
+     "title": "En la obra de Jung",
+     "text": "En Aion, Jung describió la sombra como la parte de la personalidad que el yo rechaza y que, por eso, se proyecta en los demás: el enemigo, el extranjero, el vecino detestado. Advirtió que la sombra colectiva podía tomar formas monstruosas, y escribió con la experiencia de las guerras mundiales. Para él, el diablo de la tradición cristiana era en buena parte esa sombra proyectada fuera del alma."
+    },
+    {
+     "title": "En el viaje del Loco",
+     "text": "Abre la tercera hilera de Nichols, el reino de la iluminación y la autorrealización. Es significativo que empiece con el Diablo: no hay iluminación sin descenso a la sombra. El viajero tiene que reconocer lo que lo ata antes de llegar a la Estrella."
+    },
+    {
+     "title": "Lo que se discute",
+     "text": "El Diablo del tarot pertenece al imaginario cristiano del Juicio: el que encadena a los condenados. Su versión moderna, la del Rider-Waite-Smith, depende de la invención de Lévi en el siglo XIX. La lectura junguiana mezcla las dos y le añade la psicología de la proyección, una capa más sobre una imagen que ha cambiado mucho."
+    }
+   ]
   },
   "the_tower": {
    "archetypes": [
+    "inflacion",
     "enantiodromia",
     "persona"
    ],
-   "text": "La torre fulminada se leyó como el derrumbe de una construcción del yo demasiado alta: la persona inflada que un golpe de lo inconsciente echa abajo. Es la enantiodromía hecha imagen."
+   "text": "La torre fulminada se leyó como el derrumbe de una construcción del yo demasiado alta: la persona inflada que un golpe de lo inconsciente echa abajo. Es la enantiodromía hecha imagen.",
+   "sections": [
+    {
+     "title": "La imagen",
+     "text": "En Marsella se llama la Casa de Dios: una torre almenada a la que un rayo, o una llama que baja del cielo, le arranca la corona, mientras dos hombres caen al suelo entre una lluvia de bolas de colores. En Italia se la llamó la Saeta, el Fuego o la Casa del Diablo. El Rider-Waite-Smith la puso sobre un peñasco, en la noche, con figuras que caen de cabeza."
+    },
+    {
+     "title": "El arquetipo",
+     "text": "Para la lectura junguiana, la torre es la construcción del yo cuando se eleva demasiado: la inflación de quien se identifica con su papel, su éxito o sus ideas. El rayo es la irrupción de lo inconsciente, que derriba lo que la conciencia había levantado sin cimientos. Es una catástrofe y una liberación a la vez."
+    },
+    {
+     "title": "En la obra de Jung",
+     "text": "En Las relaciones entre el yo y lo inconsciente, Jung describió la inflación como el estado del yo que se cree más de lo que es al identificarse con un contenido colectivo. La comparó con la desmesura que los griegos castigaban, la hybris. Para él, la caída era casi inevitable: la psique compensa el exceso con un vuelco hacia su contrario."
+    },
+    {
+     "title": "En el viaje del Loco",
+     "text": "Es el decimosexto paso, después del Diablo. Nichols lo leyó como la liberación violenta de las cadenas que el viajero había descubierto: si no se las quita él, se las rompen. Tras la Torre, el cielo queda abierto y aparece la Estrella."
+    },
+    {
+     "title": "Lo que se discute",
+     "text": "La Casa de Dios se ha relacionado con la torre de Babel, con la boca del infierno de las representaciones medievales y con la expulsión del paraíso. Es una imagen del castigo divino al orgullo, coherente con el imaginario cristiano del resto de la serie. La lectura junguiana conserva la idea del orgullo castigado, pero la traslada del cielo a la psique."
+    }
+   ]
   },
   "the_star": {
    "archetypes": [
     "anima",
     "renacimiento"
    ],
-   "text": "Tras la caída de la Torre, la Estrella muestra a una mujer desnuda que vierte agua bajo el cielo abierto. La lectura arquetípica la ve como el ánima sin máscara y como esperanza de renovación."
+   "text": "Tras la caída de la Torre, la Estrella muestra a una mujer desnuda que vierte agua bajo el cielo abierto. La lectura arquetípica la ve como el ánima sin máscara y como esperanza de renovación.",
+   "sections": [
+    {
+     "title": "La imagen",
+     "text": "En Marsella, una mujer desnuda, arrodillada junto a un río, vierte agua de dos jarras, una sobre la tierra y otra sobre el agua, bajo una gran estrella rodeada de siete más pequeñas. Un pájaro se posa en un árbol. En algunos mazos italianos antiguos la Estrella era una mujer que sostenía una estrella, o unos astrónomos que la observaban. El Rider-Waite-Smith conservó la composición de Marsella."
+    },
+    {
+     "title": "El arquetipo",
+     "text": "Para la lectura junguiana, la Estrella es el ánima desnuda, sin máscara ni defensa, después de que la Torre ha derribado la persona. Es la esperanza que no depende de nada exterior: el agua que se vierte sin agotarse. Algunos autores vieron en ella a Sofía, la sabiduría que reaparece tras la catástrofe, y la emparentaron con la Papisa, ahora sin velo."
+    },
+    {
+     "title": "En la obra de Jung",
+     "text": "Jung comentó en sus obras alquímicas el agua permanente, el aqua permanens, un agua que disuelve y regenera, y la imagen de la fuente o el baño de renovación. También la estrella como chispa de luz en la oscuridad, las scintillae de los textos alquímicos, que él leyó como pequeños núcleos de conciencia dispersos en lo inconsciente."
+    },
+    {
+     "title": "En el viaje del Loco",
+     "text": "Es el decimoséptimo paso, la primera luz después de la noche de la Torre. Nichols la vio como la recuperación de la esperanza, pero una esperanza nueva, que ya no depende del éxito del Carro. Lo que sigue es atravesar la Luna, la última oscuridad antes del Sol."
+    },
+    {
+     "title": "Lo que se discute",
+     "text": "Estrella, Luna y Sol forman en el tarot del siglo XV una secuencia de cuerpos celestes que asciende hacia el Juicio y el Mundo: un orden cósmico cristiano, de lo más bajo a lo más alto. La desnudez de la figura de Marsella, sin equivalente en los mazos más antiguos, es la que permitió la lectura del ánima sin máscara."
+    }
+   ]
   },
   "the_moon": {
    "archetypes": [
     "inconsciente_colectivo",
     "sombra"
    ],
-   "text": "La Luna, con su camino entre torres y la criatura que sale del agua, se volvió el paisaje del inconsciente: el territorio nocturno donde las formas se confunden y hay que avanzar sin mapa."
+   "text": "La Luna, con su camino entre torres y la criatura que sale del agua, se volvió el paisaje del inconsciente: el territorio nocturno donde las formas se confunden y hay que avanzar sin mapa.",
+   "sections": [
+    {
+     "title": "La imagen",
+     "text": "En Marsella, una luna con rostro de perfil derrama gotas sobre dos perros, o un perro y un lobo, que aúllan entre dos torres, mientras un cangrejo de río sale de un estanque. En algunos mazos italianos antiguos había una mujer que sostenía una media luna, o un astrónomo midiéndola. El Rider-Waite-Smith añadió un camino que sale del agua y se pierde entre montañas."
+    },
+    {
+     "title": "El arquetipo",
+     "text": "Para la lectura junguiana, la Luna es el paisaje del inconsciente, donde nada es lo que parece y los instintos aúllan. El cangrejo que sale del agua es lo más arcaico de la psique que emerge a la superficie. El camino entre las torres se leyó como un paso obligado, sin mapa, en el que solo queda confiar en lo que no se ve."
+    },
+    {
+     "title": "En la obra de Jung",
+     "text": "En Mysterium coniunctionis, Jung dedicó capítulos enteros al Sol y a la Luna de la alquimia, la pareja que debía unirse en la obra. La Luna era lo húmedo, lo cambiante, lo femenino, lo nocturno, pero también la luz que permite ver en la oscuridad. Para él, la conciencia lunar no es menos valiosa que la solar: es otra forma de ver."
+    },
+    {
+     "title": "En el viaje del Loco",
+     "text": "Es el decimoctavo paso, la última noche. Nichols la leyó como la prueba de atravesar lo inconsciente sin perderse, con la esperanza de la Estrella como única guía. Es la etapa en que el viajero ya no puede volver atrás y todavía no ve la salida. Del otro lado está el Sol."
+    },
+    {
+     "title": "Lo que se discute",
+     "text": "En la tradición médica y astrológica del Renacimiento, la Luna gobernaba los humores, las mareas y la locura, como dice la palabra lunático. Los tratados de melancolía asociaban su influencia con los extravíos de la mente. La lectura junguiana conserva esa asociación con lo irracional, pero la valora en sentido opuesto: lo que el Renacimiento temía, la psicología lo busca."
+    }
+   ]
   },
   "the_sun": {
    "archetypes": [
     "nino_divino",
-    "si_mismo"
+    "si_mismo",
+    "coniunctio"
    ],
-   "text": "El Sol, con sus niños bajo la luz, se leyó como la conciencia clara después de la noche de la Luna, y como el niño divino: un nuevo comienzo que reúne lo que estaba dividido."
+   "text": "El Sol, con sus niños bajo la luz, se leyó como la conciencia clara después de la noche de la Luna, y como el niño divino: un nuevo comienzo que reúne lo que estaba dividido.",
+   "sections": [
+    {
+     "title": "La imagen",
+     "text": "En Marsella, un gran sol con rostro derrama gotas sobre dos niños casi desnudos que se abrazan frente a un muro bajo. En algunos mazos italianos antiguos era un niño alado que sostenía la cabeza del sol. El Rider-Waite-Smith lo cambió por un niño desnudo sobre un caballo blanco, con un estandarte rojo, delante de un muro de girasoles."
+    },
+    {
+     "title": "El arquetipo",
+     "text": "Para la lectura junguiana, el Sol es la conciencia clara después de la noche de la Luna. Los dos niños se leyeron como los gemelos de los mitos, los opuestos reconciliados, y el niño del Rider-Waite-Smith como el niño divino, el renacimiento de la inocencia, ahora consciente. Es la alegría de quien ha atravesado la noche."
+    },
+    {
+     "title": "En la obra de Jung",
+     "text": "En su ensayo sobre el arquetipo del niño, Jung lo describió como imagen de un futuro en germen, de una totalidad que todavía no se ha realizado. En los textos alquímicos, el Sol es la pareja de la Luna en la coniunctio, y los gemelos son una imagen frecuente del fruto de esa unión. Los Dioscuros, los gemelos divinos de la mitología griega, aparecen en la obra de Jung como imagen de los opuestos complementarios."
+    },
+    {
+     "title": "En el viaje del Loco",
+     "text": "Es el decimonoveno paso. Nichols lo leyó como la recompensa del descenso: el viajero ve con claridad lo que la Luna confundía. No es todavía el final, porque falta el Juicio, la llamada que lo despierta del todo."
+    },
+    {
+     "title": "Lo que se discute",
+     "text": "El Sol del siglo XV es el más alto de los cuerpos celestes en la serie que asciende hacia el Juicio. Los dos niños de Marsella se han interpretado también como los gemelos del signo de Géminis o como una pareja de amantes. La lectura junguiana del niño divino depende sobre todo del jinete infantil del Rider-Waite-Smith."
+    }
+   ]
   },
   "judgement": {
    "archetypes": [
     "renacimiento",
-    "individuacion"
+    "individuacion",
+    "numinoso"
    ],
-   "text": "El Juicio, con los muertos que se levantan al son de la trompeta, fue leído como renacimiento psíquico: el despertar que culmina una etapa del proceso de individuación."
+   "text": "El Juicio, con los muertos que se levantan al son de la trompeta, fue leído como renacimiento psíquico: el despertar que culmina una etapa del proceso de individuación.",
+   "sections": [
+    {
+     "title": "La imagen",
+     "text": "En Marsella, un ángel entre nubes toca una trompeta con un estandarte cruzado, mientras de una tumba se levantan un hombre, una mujer y un niño con las manos juntas. Es la iconografía cristiana del Juicio Final y la resurrección de los muertos. En Italia se la llamaba también el Ángel. El Rider-Waite-Smith conservó la escena y la puso sobre un mar con témpanos."
+    },
+    {
+     "title": "El arquetipo",
+     "text": "Para la lectura junguiana, el Juicio es el renacimiento: la llamada que despierta lo que estaba muerto o dormido en la psique. No es un juicio moral sino una vocación, el momento en que una persona oye lo que de verdad la convoca. Tiene la cualidad de lo numinoso: sobrecoge y transforma."
+    },
+    {
+     "title": "En la obra de Jung",
+     "text": "En Acerca del renacimiento, Jung distinguió la resurrección, en la que el cuerpo transformado vuelve a la vida, del renacimiento interior. En sus escritos sobre la vocación habló de una voz interior que llama a un camino propio, contra las convenciones. Los posjunguianos leyeron la trompeta del ángel como esa voz."
+    },
+    {
+     "title": "En el viaje del Loco",
+     "text": "Es el vigésimo paso, la penúltima carta. Nichols lo leyó como la resurrección del viajero tras haber muerto a su antiguo yo: lo que se levanta de la tumba es una persona nueva, lista para la totalidad del Mundo."
+    },
+    {
+     "title": "Lo que se discute",
+     "text": "El Juicio es quizá la carta más inequívocamente cristiana de la serie: la resurrección de los muertos al final de los tiempos. Leerla como despertar psicológico es una secularización radical, que convierte la escatología en biografía interior."
+    }
+   ]
   },
   "the_world": {
    "archetypes": [
     "si_mismo",
-    "mandala"
+    "mandala",
+    "coniunctio"
    ],
-   "text": "El Mundo cierra el viaje del Loco: una figura que danza dentro de una mandorla, rodeada por los cuatro vivientes. Para la lectura junguiana es la imagen del sí-mismo, la totalidad alcanzada."
+   "text": "El Mundo cierra el viaje del Loco: una figura que danza dentro de una mandorla, rodeada por los cuatro vivientes. Para la lectura junguiana es la imagen del sí-mismo, la totalidad alcanzada.",
+   "sections": [
+    {
+     "title": "La imagen",
+     "text": "En Marsella, una figura casi desnuda, con un velo, danza dentro de una guirnalda ovalada, sosteniendo una vara. En las esquinas están los cuatro vivientes del Apocalipsis, que la tradición cristiana asoció con los evangelistas: el ángel, el águila, el león y el toro. En los mazos italianos antiguos era a menudo un globo con una ciudad, sostenido por niños o ángeles. El Rider-Waite-Smith conservó la composición de Marsella."
+    },
+    {
+     "title": "El arquetipo",
+     "text": "Para la lectura junguiana, el Mundo es el sí-mismo: la totalidad de la psique, con un centro y cuatro lados. La figura que baila se ha leído como andrógina, la unión de lo masculino y lo femenino, la coniunctio realizada. Es el final del viaje, pero no un final quieto: la figura danza."
+    },
+    {
+     "title": "En la obra de Jung",
+     "text": "Jung insistió en la cuaternidad como imagen de la totalidad: las cuatro funciones, los cuatro elementos, los cuatro puntos cardinales, el círculo dividido en cuatro del mandala. En Psicología y religión, Aion y otros textos, comentó la figura de Cristo rodeado de los cuatro evangelistas como una imagen del sí-mismo en la tradición cristiana."
+    },
+    {
+     "title": "En el viaje del Loco",
+     "text": "Es el vigésimo primer paso y el final del camino. Nichols vio en la figura que baila al Loco del principio, ahora consciente: el viajero que vuelve a ser libre, pero sabiendo. La serie se cierra en círculo, y el camino puede volver a empezar."
+    },
+    {
+     "title": "Lo que se discute",
+     "text": "La composición de la figura en la mandorla rodeada por los cuatro vivientes es la de la Maiestas Domini, el Cristo en majestad del arte románico y gótico. El Mundo del siglo XV es el triunfo final, el orden cósmico cristiano o la ciudad de Dios. Que la lectura junguiana vea ahí el sí-mismo no es arbitrario, porque Jung mismo leyó así al Cristo en majestad, pero sí es una relectura."
+    }
+   ]
+  },
+  "ace_of_wands": {
+   "archetypes": [
+    "funciones"
+   ],
+   "text": "Una mano sale de una nube con un bastón que todavía echa brotes. Es la intuición en estado puro, antes de tener objeto: el presentimiento de que algo puede empezar. En términos junguianos, una posibilidad que se anuncia antes de que la conciencia sepa qué hacer con ella."
+  },
+  "two_of_wands": {
+   "archetypes": [
+    "funciones"
+   ],
+   "text": "Un hombre en lo alto de una muralla sostiene un globo terráqueo y mira a lo lejos. La intuición se divide entre lo que ya posee y lo que imagina: el mundo pequeño en la mano y el mundo ancho en el horizonte. Es la primera tensión de quien ve más posibilidades de las que puede abarcar."
+  },
+  "three_of_wands": {
+   "archetypes": [
+    "funciones"
+   ],
+   "text": "De espaldas, en un acantilado, un hombre mira barcos que se alejan sobre el mar. La intuición encuentra su primera forma: un proyecto lanzado que todavía no ha llegado. Es la síntesis entre la visión y la espera, el momento en que lo intuido empieza a moverse fuera de uno."
+  },
+  "four_of_wands": {
+   "archetypes": [
+    "funciones"
+   ],
+   "text": "Cuatro bastones sostienen una guirnalda y, detrás, unas figuras celebran frente a un castillo. La intuición se asienta en una fiesta, un umbral, un hogar provisional. El cuatro estabiliza, y la lectura junguiana advierte que para la intuición la estabilidad es siempre breve: celebra para seguir."
+  },
+  "five_of_wands": {
+   "archetypes": [
+    "funciones",
+    "enantiodromia"
+   ],
+   "text": "Cinco jóvenes agitan sus bastones en una refriega que parece más juego que guerra. Es la crisis de la intuición cuando muchas posibilidades compiten sin orden. La energía se dispersa en choques que no llevan a nada, y la tarea es descubrir cuál de esos impulsos es propio."
+  },
+  "six_of_wands": {
+   "archetypes": [
+    "funciones",
+    "persona"
+   ],
+   "text": "Un jinete coronado de laurel avanza entre una multitud que lo aclama. La intuición recobra su rumbo y es reconocida por los demás. La lectura junguiana subraya el riesgo de la persona: el aplauso puede volverse el objetivo y la visión, un papel."
+  },
+  "seven_of_wands": {
+   "archetypes": [
+    "funciones"
+   ],
+   "text": "Desde una altura, un hombre se defiende con un bastón de otros seis que suben hacia él. Es la prueba de la intuición que tiene que sostener lo que ve contra la opinión de los demás. Defender una posibilidad que nadie más percibe exige una firmeza que la intuición no suele tener."
+  },
+  "eight_of_wands": {
+   "archetypes": [
+    "funciones"
+   ],
+   "text": "Ocho bastones vuelan en diagonal sobre un paisaje, sin nadie que los sostenga. Es la intuición en pleno movimiento: noticias, decisiones rápidas, cosas que se precipitan. Para la lectura junguiana, el momento en que lo intuido sucede más deprisa de lo que la conciencia puede seguir."
+  },
+  "nine_of_wands": {
+   "archetypes": [
+    "funciones",
+    "sombra"
+   ],
+   "text": "Un hombre vendado, con un bastón en la mano, vigila con recelo delante de otros ocho. La intuición ha llegado lejos, pero herida y desconfiada. Es la plenitud de una función que se ha defendido sola demasiado tiempo y ve amenazas en todas partes."
+  },
+  "ten_of_wands": {
+   "archetypes": [
+    "funciones",
+    "enantiodromia"
+   ],
+   "text": "Un hombre encorvado carga diez bastones que le tapan la vista. Es el exceso de la intuición: tantos proyectos asumidos que ya no ve el camino. La enantiodromía está cerca: la función que vivía de posibilidades se ha vuelto una carga concreta que pide otra forma de vida."
+  },
+  "page_of_wands": {
+   "archetypes": [
+    "funciones"
+   ],
+   "text": "Un joven en un paisaje desértico mira con atención el bastón que sostiene. Es la intuición en su forma más joven: entusiasmo, curiosidad, el mensaje de algo que podría ser. Todavía no sabe qué hará con esa chispa, pero ya la ha visto.",
+   "type": "Intuición que despierta"
+  },
+  "knight_of_wands": {
+   "archetypes": [
+    "funciones",
+    "heroe"
+   ],
+   "text": "Un jinete sobre un caballo encabritado, con el bastón en alto. Es la intuición lanzada al mundo con toda su fuerza y su impaciencia. La lectura junguiana ve en él al héroe impetuoso y también el riesgo de la unilateralidad: correr tras cada posibilidad sin terminar ninguna.",
+   "type": "Intuición en acción"
+  },
+  "queen_of_wands": {
+   "archetypes": [
+    "funciones",
+    "actitudes"
+   ],
+   "text": "Sentada en un trono con leones, con un girasol en la mano y un gato negro a los pies. En el esquema de ArcanApp, la Reina es la intuición vuelta hacia dentro: la que percibe imágenes interiores, como el visionario o el artista de Jung, que ve más de lo que puede explicar. El gato negro se leyó como su cercanía a lo inconsciente.",
+   "type": "Intuición introvertida"
+  },
+  "king_of_wands": {
+   "archetypes": [
+    "funciones",
+    "actitudes"
+   ],
+   "text": "Un rey en un trono decorado con salamandras sostiene el bastón con decisión. Es la intuición extravertida tal como la describió Jung: la del emprendedor que huele las posibilidades del mundo, funda, inaugura, convence, y se aburre en cuanto lo nuevo se vuelve rutina.",
+   "type": "Intuición extravertida"
+  },
+  "ace_of_cups": {
+   "archetypes": [
+    "funciones"
+   ],
+   "text": "Una mano ofrece una copa de la que brotan cinco chorros de agua, mientras una paloma deja caer una hostia. Es el sentimiento en germen: la capacidad de valorar, de amar, de ser tocado. La lectura junguiana lo asocia con la fuente, una imagen que Jung leyó como renovación de la vida psíquica."
+  },
+  "two_of_cups": {
+   "archetypes": [
+    "funciones",
+    "anima"
+   ],
+   "text": "Un joven y una muchacha intercambian copas bajo un caduceo coronado por una cabeza de león alada. Es la primera polaridad del sentimiento: el encuentro con otro. Para los junguianos, la proyección del ánima o el ánimus que hace del otro un espejo, y el comienzo de una relación."
+  },
+  "three_of_cups": {
+   "archetypes": [
+    "funciones"
+   ],
+   "text": "Tres mujeres levantan sus copas y bailan en un jardín de frutos. El sentimiento encuentra su primera forma compartida: la amistad, la fiesta, la comunidad. Es una síntesis alegre, que la lectura junguiana relaciona con las tres Gracias de la tradición clásica."
+  },
+  "four_of_cups": {
+   "archetypes": [
+    "funciones",
+    "actitudes"
+   ],
+   "text": "Un joven sentado bajo un árbol, de brazos cruzados, ignora la copa que una mano le ofrece desde una nube. El sentimiento se estanca en la apatía. Es la introversión que se cierra demasiado: lo que se ofrece no llega porque no se quiere ver."
+  },
+  "five_of_cups": {
+   "archetypes": [
+    "funciones",
+    "sombra"
+   ],
+   "text": "Una figura con capa negra llora tres copas derramadas y no ve las dos que siguen en pie detrás. Es la crisis del sentimiento: el duelo, la pérdida. La lectura junguiana insiste en que el duelo es necesario, pero que fijarse solo en lo perdido es también una forma de no avanzar."
+  },
+  "six_of_cups": {
+   "archetypes": [
+    "funciones",
+    "nino_divino"
+   ],
+   "text": "En un jardín, un niño ofrece a una niña una copa llena de flores. El sentimiento se reequilibra volviendo a la infancia: la nostalgia, los recuerdos, la inocencia. Para la lectura junguiana, el niño interior que conserva valores que el adulto olvidó, con el riesgo de quedarse en el pasado."
+  },
+  "seven_of_cups": {
+   "archetypes": [
+    "funciones",
+    "proyeccion"
+   ],
+   "text": "Una figura de espaldas contempla siete copas suspendidas en las nubes, cada una con una visión: un castillo, joyas, una serpiente, un rostro velado. Es la prueba del sentimiento ante las fantasías. La lectura junguiana lo ve como un mundo de proyecciones, deseos que todavía no se distinguen de la realidad."
+  },
+  "eight_of_cups": {
+   "archetypes": [
+    "funciones",
+    "individuacion"
+   ],
+   "text": "Bajo la luna, un hombre se aleja de ocho copas apiladas y sube hacia las montañas. El sentimiento se pone en movimiento: abandonar lo que ya no tiene valor, aunque esté entero. Es una imagen de la individuación como partida voluntaria hacia lo desconocido."
+  },
+  "nine_of_cups": {
+   "archetypes": [
+    "funciones",
+    "persona"
+   ],
+   "text": "Un hombre satisfecho, de brazos cruzados, sentado delante de nueve copas alineadas. Es la plenitud del sentimiento en solitario: el deseo cumplido. Los junguianos señalan que la satisfacción puede ser también una fachada, una persona contenta que no deja ver nada más."
+  },
+  "ten_of_cups": {
+   "archetypes": [
+    "funciones",
+    "coniunctio"
+   ],
+   "text": "Una pareja abrazada contempla un arco iris de diez copas mientras dos niños bailan a su lado. Es la culminación del sentimiento en una comunidad de afecto. Para la lectura junguiana, una imagen de totalidad en el plano de las relaciones, y también un final de ciclo: después del arco iris, la vida sigue."
+  },
+  "page_of_cups": {
+   "archetypes": [
+    "funciones"
+   ],
+   "text": "Un joven elegante mira, sorprendido, un pez que asoma de su copa. Es el sentimiento joven, abierto a lo inesperado. El pez, que sale del agua, se leyó como un contenido de lo inconsciente que aparece por sorpresa: una emoción, un sueño, una intuición sobre otro.",
+   "type": "Sentimiento que despierta"
+  },
+  "knight_of_cups": {
+   "archetypes": [
+    "funciones",
+    "anima"
+   ],
+   "text": "Un jinete avanza al paso, con la copa por delante como una ofrenda. Es el sentimiento en movimiento: el enamorado, el poeta, el que busca un ideal. La lectura junguiana advierte el exceso: perseguir una imagen del ánima en el mundo sin reconocer que viene de dentro.",
+   "type": "Sentimiento en acción"
+  },
+  "queen_of_cups": {
+   "archetypes": [
+    "funciones",
+    "actitudes"
+   ],
+   "text": "Sentada a la orilla del mar, contempla una copa cerrada y adornada. Es el sentimiento introvertido que describió Jung con un proverbio: las aguas tranquilas son profundas. Valores intensos que casi no se expresan, una vida afectiva rica que no busca mostrarse.",
+   "type": "Sentimiento introvertido"
+  },
+  "king_of_cups": {
+   "archetypes": [
+    "funciones",
+    "actitudes"
+   ],
+   "text": "Su trono flota en un mar agitado; un pez salta y un barco navega al fondo. Es el sentimiento extravertido: el que armoniza, acoge, sabe qué conviene decir y hacer en cada situación. Jung advertía su riesgo: ajustarse tanto a lo que se espera que el sentimiento propio desaparezca.",
+   "type": "Sentimiento extravertido"
+  },
+  "ace_of_swords": {
+   "archetypes": [
+    "funciones"
+   ],
+   "text": "Una mano sale de una nube con una espada en alto, coronada. Es el pensamiento en germen: la capacidad de distinguir, nombrar, cortar. La lectura junguiana ve en la espada la conciencia que separa lo que en lo inconsciente estaba mezclado."
+  },
+  "two_of_swords": {
+   "archetypes": [
+    "funciones",
+    "actitudes"
+   ],
+   "text": "Una mujer con los ojos vendados cruza dos espadas sobre el pecho, de espaldas al mar. Es la primera polaridad del pensamiento: dos razones igual de fuertes y la decisión en suspenso. Para los junguianos, un equilibrio que se sostiene a costa de no mirar lo que hay detrás."
+  },
+  "three_of_swords": {
+   "archetypes": [
+    "funciones",
+    "sombra"
+   ],
+   "text": "Un corazón atravesado por tres espadas bajo la lluvia. Es la primera síntesis del pensamiento, y es dolorosa: comprender algo que hiere. La lectura junguiana ve aquí el choque entre el pensamiento y el sentimiento, la verdad que se impone aunque duela."
+  },
+  "four_of_swords": {
+   "archetypes": [
+    "funciones"
+   ],
+   "text": "La efigie de un caballero yace sobre una tumba, con las manos juntas, bajo una vidriera. Es la estabilidad del pensamiento como retiro: el descanso, la convalecencia, el silencio. Para los junguianos, la necesidad de retirarse para que lo pensado madure."
+  },
+  "five_of_swords": {
+   "archetypes": [
+    "funciones",
+    "sombra"
+   ],
+   "text": "Un hombre recoge espadas con una sonrisa mientras otros dos se alejan derrotados. Es la crisis del pensamiento que se usa para ganar a toda costa. La lectura junguiana ve en él la sombra de la razón: la astucia, la humillación del otro, la victoria vacía."
+  },
+  "six_of_swords": {
+   "archetypes": [
+    "funciones"
+   ],
+   "text": "Un barquero lleva en su barca a una mujer encapuchada y a un niño hacia una orilla más tranquila. El pensamiento se reequilibra alejándose del conflicto. La travesía del agua se leyó como el paso de una actitud a otra, con lo inconsciente como medio."
+  },
+  "seven_of_swords": {
+   "archetypes": [
+    "funciones",
+    "embaucador"
+   ],
+   "text": "Un hombre se aleja de puntillas de un campamento, con cinco espadas en los brazos. Es la prueba del pensamiento cuando se vuelve estrategia y engaño. La lectura junguiana lo emparenta con el embaucador: el ingenio que salta las reglas, para bien o para mal."
+  },
+  "eight_of_swords": {
+   "archetypes": [
+    "funciones",
+    "complejo"
+   ],
+   "text": "Una mujer atada y vendada, rodeada de espadas clavadas en el suelo, en un terreno encharcado. El pensamiento se mueve en círculos y se encierra a sí mismo. Para los junguianos, el complejo que se vive como prisión, aunque las ataduras estén flojas y el camino esté abierto."
+  },
+  "nine_of_swords": {
+   "archetypes": [
+    "funciones",
+    "sombra"
+   ],
+   "text": "Alguien se incorpora en la cama, con la cara entre las manos, bajo nueve espadas en la pared oscura. Es la plenitud negativa del pensamiento: la angustia, el insomnio, la culpa. La lectura junguiana lo ve como la sombra que vuelve de noche, cuando la conciencia baja la guardia."
+  },
+  "ten_of_swords": {
+   "archetypes": [
+    "funciones",
+    "renacimiento"
+   ],
+   "text": "Un hombre yace boca abajo con diez espadas clavadas en la espalda, mientras amanece en el horizonte. Es el exceso del pensamiento que acaba consigo mismo. El amanecer al fondo permite la lectura junguiana del renacimiento: algo termina del todo y por eso puede empezar otra cosa."
+  },
+  "page_of_swords": {
+   "archetypes": [
+    "funciones"
+   ],
+   "text": "Un joven en lo alto de una colina ventosa, con la espada en alto, mira alrededor. Es el pensamiento joven: curioso, vigilante, rápido para preguntar. Todavía no sabe juzgar con matices, pero ya distingue.",
+   "type": "Pensamiento que despierta"
+  },
+  "knight_of_swords": {
+   "archetypes": [
+    "funciones",
+    "heroe"
+   ],
+   "text": "Un jinete carga a toda velocidad contra el viento, con la espada adelante. Es el pensamiento lanzado a la acción, con toda su eficacia y su violencia. La lectura junguiana advierte el exceso de una función que corta sin escuchar.",
+   "type": "Pensamiento en acción"
+  },
+  "queen_of_swords": {
+   "archetypes": [
+    "funciones",
+    "actitudes"
+   ],
+   "text": "De perfil, con la espada vertical y una mano levantada. Es el pensamiento introvertido que describió Jung: el que busca sus propias ideas más que los hechos, el teórico que sigue su lógica interior aunque lo aleje de los demás. Claridad, y también distancia.",
+   "type": "Pensamiento introvertido"
+  },
+  "king_of_swords": {
+   "archetypes": [
+    "funciones",
+    "actitudes"
+   ],
+   "text": "Sentado de frente, sostiene la espada con firmeza. Es el pensamiento extravertido: el que ordena la vida según reglas y datos objetivos, el juez, el administrador. Jung advertía su sombra: una fórmula que se aplica a todos sin atender a nadie.",
+   "type": "Pensamiento extravertido"
+  },
+  "ace_of_pentacles": {
+   "archetypes": [
+    "funciones"
+   ],
+   "text": "Una mano sostiene un pentáculo de oro sobre un jardín con un arco de flores. Es la sensación en germen: la realidad concreta, el cuerpo, lo que se puede tocar. Para la lectura junguiana, la base material sin la que ninguna otra función tiene dónde apoyarse."
+  },
+  "two_of_pentacles": {
+   "archetypes": [
+    "funciones"
+   ],
+   "text": "Un joven hace malabares con dos pentáculos unidos por una cinta en forma de ocho, mientras al fondo los barcos suben y bajan en olas altas. Es la primera polaridad de la sensación: equilibrar exigencias concretas que cambian. La cinta en forma de infinito se leyó como el ritmo de la vida práctica."
+  },
+  "three_of_pentacles": {
+   "archetypes": [
+    "funciones"
+   ],
+   "text": "En una catedral, un artesano trabaja sobre un banco mientras un monje y un arquitecto le muestran un plano. La sensación encuentra su primera forma en el oficio compartido. Es la síntesis del trabajo bien hecho, en el que la habilidad de las manos se une al proyecto de otros."
+  },
+  "four_of_pentacles": {
+   "archetypes": [
+    "funciones",
+    "complejo"
+   ],
+   "text": "Un hombre sentado aprieta un pentáculo contra el pecho, con otro sobre la cabeza y dos bajo los pies, de espaldas a la ciudad. Es la sensación que se estabiliza en posesión. La lectura junguiana ve aquí la rigidez de quien se aferra a lo concreto por miedo a perderlo."
+  },
+  "five_of_pentacles": {
+   "archetypes": [
+    "funciones",
+    "sombra"
+   ],
+   "text": "Dos mendigos caminan en la nieve junto a la ventana iluminada de una iglesia, sin verla. Es la crisis de la sensación: la carencia, la enfermedad, la exclusión. Para los junguianos, el desamparo que no logra ver la ayuda que está a un paso."
+  },
+  "six_of_pentacles": {
+   "archetypes": [
+    "funciones",
+    "persona"
+   ],
+   "text": "Un mercader con una balanza da monedas a dos mendigos arrodillados. La sensación se reequilibra en el intercambio. La lectura junguiana subraya la ambigüedad del gesto: la generosidad puede ser también una forma de poder y una persona de benefactor."
+  },
+  "seven_of_pentacles": {
+   "archetypes": [
+    "funciones"
+   ],
+   "text": "Un campesino, apoyado en su azada, mira los pentáculos que han crecido en una planta. Es la prueba de la sensación: la paciencia. Lo que se ha cultivado tarda, y la tarea es evaluar el trabajo sin precipitar la cosecha."
+  },
+  "eight_of_pentacles": {
+   "archetypes": [
+    "funciones"
+   ],
+   "text": "Un artesano talla un pentáculo tras otro en su banco de trabajo. La sensación en movimiento es la práctica, la repetición, el aprendizaje del oficio. Para la lectura junguiana, una forma humilde de concentración, en la que la atención a lo concreto ordena la psique."
+  },
+  "nine_of_pentacles": {
+   "archetypes": [
+    "funciones",
+    "actitudes"
+   ],
+   "text": "Una mujer elegante pasea por un viñedo cargado de uvas, con un halcón encapuchado en la mano. Es la plenitud de la sensación en solitario: el disfrute de lo propio, ganado con esfuerzo. El halcón domesticado se leyó como el instinto disciplinado al servicio del goce."
+  },
+  "ten_of_pentacles": {
+   "archetypes": [
+    "funciones",
+    "si_mismo"
+   ],
+   "text": "Un anciano con dos perros, una pareja y un niño bajo un arco que da a una casa señorial. Es la culminación de la sensación en la herencia, la familia y el patrimonio. Para la lectura junguiana, una totalidad en el mundo material, y un final de ciclo en el que lo concreto pasa a la generación siguiente."
+  },
+  "page_of_pentacles": {
+   "archetypes": [
+    "funciones"
+   ],
+   "text": "Un joven en un campo florido contempla con atención el pentáculo que sostiene en alto. Es la sensación joven: el estudiante, el aprendiz que se fija en los detalles. Su virtud es mirar despacio lo que tiene delante.",
+   "type": "Sensación que despierta"
+  },
+  "knight_of_pentacles": {
+   "archetypes": [
+    "funciones"
+   ],
+   "text": "Un jinete sobre un caballo pesado y quieto, en un campo arado, mira el pentáculo que sostiene. Es la sensación en acción, que avanza despacio y con constancia. El exceso de esta función es la inmovilidad: tanto apego a lo seguro que no se avanza.",
+   "type": "Sensación en acción"
+  },
+  "queen_of_pentacles": {
+   "archetypes": [
+    "funciones",
+    "actitudes",
+    "gran_madre"
+   ],
+   "text": "Sentada en un jardín, sostiene un pentáculo en el regazo, rodeada de flores; un conejo corre a sus pies. Es la sensación introvertida que describió Jung: impresiones de lo concreto vividas con intensidad interior. Su cercanía a la tierra y a la fertilidad la emparentó con la Gran Madre.",
+   "type": "Sensación introvertida"
+  },
+  "king_of_pentacles": {
+   "archetypes": [
+    "funciones",
+    "actitudes"
+   ],
+   "text": "Un rey en un trono decorado con cabezas de toro, vestido con racimos de uvas, frente a un castillo. Es la sensación extravertida: el realismo, el disfrute de los bienes, el que sabe hacer rendir lo que tiene. Jung advertía su exceso: reducir la vida a lo que se puede tocar.",
+   "type": "Sensación extravertida"
   }
  },
  "suits": {
@@ -267,5 +1240,171 @@
    "text": "Oros y sensación: la función que percibe lo concreto, lo que está aquí.",
    "note": "Correspondencia frecuente en el tarot posjunguiano, no unánime: algunos autores intercambian bastos y espadas."
   }
- }
+ },
+ "essays": [
+  {
+   "id": "jung",
+   "title": "Lo que Jung dijo, y lo que no",
+   "lead": [],
+   "sections": [
+    {
+     "title": "Un interés lateral",
+     "text": "El tarot ocupa unas pocas líneas en una obra de más de veinte volúmenes. Jung se refirió a él en el seminario sobre las visiones que dio en Zúrich entre 1930 y 1934, a propósito de las imágenes que producía una paciente. Lo situó junto a otros sistemas de imágenes, como la astrología o el I Ching, que a su juicio mostraban cómo la mente humana organiza su experiencia en figuras típicas. No escribió ningún ensayo sobre las cartas, no propuso correspondencias entre triunfos y arquetipos y no usó el tarot en su práctica clínica conocida."
+    },
+    {
+     "title": "Lo que sí le interesaba",
+     "text": "Lo que Jung estudió a fondo fueron los materiales de los que el tarot ocultista se había alimentado: la alquimia, la astrología, la gnosis, la cábala cristiana, los mitos y los cuentos. Entre 1928 y su muerte dedicó buena parte de su obra a los tratados alquímicos, y en ellos encontró imágenes muy parecidas a las de los triunfos: el rey y la reina, el sol y la luna, la muerte y la resurrección, la unión de los opuestos. Por eso sus lectores pudieron trasladar su vocabulario a las cartas con tanta naturalidad."
+    },
+    {
+     "title": "Las imágenes como espejo",
+     "text": "Una idea de Jung fue decisiva para el tarot psicológico: que las imágenes cargadas de sentido no se interpretan como un código fijo, sino que activan algo en quien las mira. Jung llamó imaginación activa a un método en que el paciente dialogaba con las figuras de sus sueños y fantasías. Los autores posjunguianos propusieron mirar las cartas de un modo parecido: no para saber el futuro, sino para ver qué despiertan en uno."
+    },
+    {
+     "title": "La herencia",
+     "text": "Después de su muerte, el vocabulario de Jung se volvió el idioma común del tarot en el mundo anglosajón. Desde los años setenta, casi todos los libros de tarot hablan de arquetipos, sombra, ánima o individuación, a menudo sin citar a Jung y con un sentido más vago que el suyo. ArcanApp distingue los conceptos, que se definen con su obra de Jung, de las correspondencias con las cartas, que son de sus lectores."
+    }
+   ]
+  },
+  {
+   "id": "viaje",
+   "title": "El viaje del Loco",
+   "lead": [
+    "Sallie Nichols propuso en 1980 leer los triunfos como un relato: el Loco, sin número, es un viajero que se encuentra uno tras otro con los veintiuno restantes. Los ordenó en tres hileras de siete, con la numeración de Marsella, y llamó a cada hilera un reino. Rachel Pollack, el mismo año, dividió también los triunfos en tres grupos de siete. La idea de un viaje de individuación a través de las cartas viene de ahí."
+   ],
+   "sections": [
+    {
+     "title": "El viajero",
+     "text": "El Loco queda fuera de las hileras porque las recorre todas. Es a la vez el que empieza sin saber nada y el que, al final, en el Mundo, baila libre. Su cero se leyó como la totalidad indiferenciada de la que parte la conciencia.",
+     "cards": [
+      "the_fool"
+     ]
+    },
+    {
+     "title": "El reino de los dioses",
+     "text": "La primera hilera reúne las grandes figuras que el niño encuentra antes de tener un yo propio: el que hace y la que sabe, la madre y el padre, el maestro de la tradición. Termina con la primera elección propia, los Enamorados, y con el primer triunfo, el Carro: un yo fuerte, con un lugar en el mundo y una armadura.",
+     "cards": [
+      "the_magician",
+      "the_high_priestess",
+      "the_empress",
+      "the_emperor",
+      "the_hierophant",
+      "the_lovers",
+      "the_chariot"
+     ]
+    },
+    {
+     "title": "El reino de la realidad terrenal y del yo",
+     "text": "La segunda hilera es el trabajo interior que el triunfo exterior no resuelve: la ley de las consecuencias, el retiro, la conciencia de los ciclos que no se eligen, el dominio del instinto. En el centro de la hilera, el Colgado y la Muerte desarman el yo heroico. La Templanza enseña a recomponerlo.",
+     "cards": [
+      "justice",
+      "the_hermit",
+      "wheel_of_fortune",
+      "strength",
+      "the_hanged_man",
+      "death",
+      "temperance"
+     ]
+    },
+    {
+     "title": "El reino de la iluminación",
+     "text": "La tercera hilera empieza por abajo, con el Diablo: no hay luz sin descenso a la sombra. Después del derrumbe de la Torre aparecen las luces del cielo, la Estrella, la Luna y el Sol, y la llamada del Juicio. El Mundo cierra el círculo con la figura que danza en el centro de los cuatro vivientes, imagen del sí-mismo.",
+     "cards": [
+      "the_devil",
+      "the_tower",
+      "the_star",
+      "the_moon",
+      "the_sun",
+      "judgement",
+      "the_world"
+     ]
+    },
+    {
+     "title": "Un relato posible entre otros",
+     "text": "El viaje del Loco es una lectura, no un descubrimiento. Depende de un orden concreto de los triunfos, el de Marsella, y de poner al Loco al principio. Con el orden de Bolonia o el de Ferrara, y con el Loco donde lo puso Lévi, el relato sería otro. Su fuerza está en que convierte una serie de imágenes en una historia que cualquiera puede reconocer como propia.",
+     "cards": []
+    }
+   ]
+  },
+  {
+   "id": "alquimia",
+   "title": "Alquimia, I Ching y sincronicidad",
+   "lead": [],
+   "sections": [
+    {
+     "title": "La alquimia como espejo",
+     "text": "En 1928, el sinólogo Richard Wilhelm envió a Jung un tratado taoísta de alquimia interior, El secreto de la flor de oro, que Jung comentó al año siguiente. A partir de entonces reunió una gran biblioteca de alquimia europea. En Psicología y alquimia (1944) y Mysterium coniunctionis (1955-1956) sostuvo que los alquimistas, al trabajar con la materia, proyectaban sobre ella un proceso psíquico: la obra con sus fases de ennegrecimiento, blanqueamiento y enrojecimiento sería una imagen de la transformación de la personalidad."
+    },
+    {
+     "title": "Del laboratorio a la carta",
+     "text": "Muchas imágenes de los grabados alquímicos tienen parientes en los triunfos: el rey y la reina, el sol y la luna, el esqueleto, el ángel que vierte agua, el andrógino. Los autores posjunguianos usaron la lectura que Jung hizo de la alquimia como puente para leer el tarot, y por eso las fichas de ArcanApp hablan de coniunctio, de nigredo o de Mercurio. Conviene recordar que el parentesco es de familia, no de origen: las cartas del siglo XV no salieron de los laboratorios."
+    },
+    {
+     "title": "El I Ching",
+     "text": "Jung escribió en 1949 el prólogo a la traducción inglesa del I Ching de Richard Wilhelm. Contó que había consultado el libro durante años y que las respuestas le parecían pertinentes de un modo que no podía explicar por el azar. No afirmó que el libro predijera el futuro: propuso que el momento de la consulta, el estado de quien pregunta y el hexagrama que sale forman un todo con sentido."
+    },
+    {
+     "title": "La sincronicidad",
+     "text": "En 1952 publicó, junto con un ensayo del físico Wolfgang Pauli sobre Kepler, La sincronicidad como principio de conexiones acausales. Llamó sincronicidad a la coincidencia significativa entre un estado interior y un hecho exterior sin relación de causa. Incluyó un experimento estadístico con horóscopos de parejas casadas, cuyos resultados él mismo consideró ambiguos. El tarot psicológico adoptó el concepto para explicar por qué una carta sacada al azar puede resultar pertinente."
+    },
+    {
+     "title": "Lo que esto no prueba",
+     "text": "La sincronicidad es el concepto más discutido de Jung. Para sus críticos, describe la tendencia humana a encontrar sentido en las coincidencias y no prueba ninguna conexión real. ArcanApp no hace tiradas adivinatorias: presenta la idea porque forma parte de la historia de cómo se leyó el tarot en el siglo XX, no porque la dé por demostrada."
+    }
+   ]
+  },
+  {
+   "id": "tipos",
+   "title": "Las cuatro funciones y los palos",
+   "lead": [],
+   "sections": [
+    {
+     "title": "Los tipos psicológicos",
+     "text": "En Tipos psicológicos (1921), Jung describió dos actitudes, extraversión e introversión, y cuatro funciones: pensamiento, sentimiento, sensación e intuición. Cada persona tiende a desarrollar una función más que las otras, y la opuesta queda en la sombra: quien piensa mucho suele tener un sentimiento poco elaborado, y quien vive de intuiciones suele descuidar lo concreto. Combinando actitudes y funciones se obtienen ocho tipos."
+    },
+    {
+     "title": "La correspondencia con los palos",
+     "text": "El tarot posjunguiano asignó una función a cada palo, a partir de las correspondencias de los cuatro elementos que el ocultismo del siglo XIX ya había fijado: Bastos (fuego), intuición; Copas (agua), sentimiento; Espadas (aire), pensamiento; Oros (tierra), sensación. No es una correspondencia unánime: algunos autores intercambian Bastos y Espadas."
+    },
+    {
+     "title": "Los números y las figuras",
+     "text": "ArcanApp sigue un esquema didáctico para las cartas menores. El número indica la etapa en que está la función: del germen del As al exceso del Diez, que obliga a cambiar de ciclo. En las figuras de la corte, la Sota es la función que despierta, el Caballo la función lanzada a la acción, la Reina la función vuelta hacia dentro y el Rey la función ejercida en el mundo. Así, las Reinas y los Reyes corresponden a los ocho tipos de Jung. Es una síntesis propia, no una regla de Jung ni de un autor concreto."
+    },
+    {
+     "title": "Escenas de 1909",
+     "text": "La mayoría de las lecturas psicológicas de los menores se apoyan en las escenas que Pamela Colman Smith dibujó para el Rider-Waite-Smith en 1909. En los mazos de Marsella, las cartas numeradas solo muestran los signos del palo: dos copas, siete espadas. La psicología de los menores es, en buena medida, la psicología de esas escenas."
+    }
+   ]
+  },
+  {
+   "id": "critica",
+   "title": "Lo que discuten los historiadores",
+   "lead": [],
+   "sections": [
+    {
+     "title": "El tarot fue un juego",
+     "text": "Los historiadores del juego de cartas, con Michael Dummett a la cabeza, documentaron que el tarot nació en el norte de Italia en la primera mitad del siglo XV como un juego de bazas con una serie de cartas de triunfo, y que durante más de tres siglos fue solo eso. La lectura ocultista empezó en 1781, cuando Antoine Court de Gébelin afirmó en Le Monde primitif que las cartas eran un libro egipcio. Todo lo que vino después, Etteilla, Lévi, la Golden Dawn, el Rider-Waite-Smith y, por último, la psicología, se construyó sobre esa ficción."
+    },
+    {
+     "title": "Imágenes con contexto",
+     "text": "Los triunfos del siglo XV tienen un vocabulario reconocible: virtudes cardinales, cuerpos celestes, la Muerte, el Juicio Final, figuras de poder como el Papa y el Emperador, los cortejos triunfales de Petrarca. Leerlos como arquetipos universales borra ese contexto. Los historiadores señalan, por ejemplo, que la Papisa pudo ser sátira, que el Colgado era una pena infamante y que la falta de la Prudencia entre las virtudes pide una explicación histórica."
+    },
+    {
+     "title": "El orden no estaba fijo",
+     "text": "El viaje del Loco depende de un orden de las cartas. Pero en el Renacimiento había varios: Dummett distinguió tres familias de orden en Italia, y el número que hoy parece natural es el de Marsella, que se impuso tarde. La Golden Dawn cambió de lugar la Justicia y la Fuerza en el siglo XIX. Un relato que depende de un orden que cambió varias veces difícilmente puede ser intrínseco a las cartas."
+    },
+    {
+     "title": "La teoría misma",
+     "text": "Desde la psicología académica se objeta que la teoría de los arquetipos y del inconsciente colectivo es difícil de contrastar, y que sus pruebas son interpretaciones de mitos y sueños hechas con la propia teoría. Los conceptos de ánima y ánimus se discuten por su planteamiento binario del género. Los junguianos responden que su objeto no es medible como el de la psicología experimental, sino comprensible como el de las humanidades."
+    },
+    {
+     "title": "La respuesta junguiana",
+     "text": "Los mejores autores posjunguianos no afirman que los pintores del siglo XV quisieran representar arquetipos. Su tesis es otra: que imágenes nacidas en un contexto concreto pueden seguir significando algo para lectores de otros tiempos, porque tocan experiencias humanas comunes. Esa tesis no se refiere a la historia de las cartas sino a su recepción."
+    },
+    {
+     "title": "Dónde se sitúa ArcanApp",
+     "text": "ArcanApp presenta la lectura junguiana como un capítulo de la historia cultural del tarot: el momento en que, en el siglo XX, la psicología reemplazó a la adivinación como forma de dar sentido a las imágenes. Por eso cada ficha dice de dónde sale la imagen y qué se discute de su lectura. La recepción también es historia."
+    }
+   ]
+  }
+ ]
 }

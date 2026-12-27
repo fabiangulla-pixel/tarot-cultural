@@ -2,6 +2,42 @@
 
 Formato basado en [Keep a Changelog](https://keepachangelog.com/es-ES/1.1.0/).
 
+## [0.6.0] - 2026-12-27
+
+### Añadido
+- **Portada**: la app ya no abre en la cámara. Abre en una portada con la
+  estampa del día (una carta histórica distinta cada día), el botón
+  «Escanear una carta» y cinco entradas: Las 78 cartas, Los mazos, La red,
+  Jung y el tarot y Notas de clase.
+- **Las 78 cartas**: cuadrícula con la estampa de cada carta, por grupos.
+- **Los mazos**: la línea de tiempo como lista de mazos; cada mazo abre su
+  ficha (lugar, taller, tradición, colección) y todas sus cartas.
+- **Jung y el tarot**: pantalla propia con qué dijo Jung y qué no, el viaje
+  del Loco en las tres hileras de Nichols con las estampas de cada etapa,
+  alquimia, I Ching y sincronicidad, funciones y palos, lo que discuten los
+  historiadores (Dummett, Decker, Depaulis), glosario de 26 conceptos y
+  bibliografía comentada.
+- **Lectura junguiana ampliada** (de ~1.500 a ~15.000 palabras): cada mayor
+  tiene un ensayo en cinco apartados (la imagen, el arquetipo, en la obra de
+  Jung, en el viaje del Loco, lo que se discute); cada una de las 56 menores
+  tiene su lectura, y las figuras de la corte su tipo psicológico. Las
+  fuentes viven en `corpus_pipeline/jung/*.md`; `construir.py` genera
+  `assets/jung.json` (esquema 2) y una prueba exige que esté al día.
+
+### Cambiado
+- **Beta privada con el Rider-Waite original**: por decisión del usuario,
+  mientras un ilustrador hace las cartas propias, el mazo se muestra con los
+  dibujos de Pamela Colman Smith (dominio público en Estados Unidos; podrían
+  estar protegidos en Colombia hasta 2032). Interruptor `RWS_CON_IMAGEN` en
+  `linea_tiempo.py`: hay que apagarlo antes de publicar para todo el público.
+- El escáner tiene botón de volver; La red y Notas de clase se abren desde
+  la portada.
+
+### Corregido
+- Preprocesado de visión 480 veces más rápido (37 s → 0,08 s por imagen):
+  un `einsum` de tres operandos sin optimizar. Mismo resultado: la
+  referencia compartida con Kotlin no cambia.
+
 ## [0.5.1] - 2026-12-27
 
 ### Cambiado

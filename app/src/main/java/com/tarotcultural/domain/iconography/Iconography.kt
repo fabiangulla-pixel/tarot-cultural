@@ -25,6 +25,9 @@ data class IconographyEntry(
     val sourceUrl: String?
 )
 
+/** Una estampa concreta: qué carta, de qué mazo y con qué imagen. */
+data class DailyPrint(val cardId: String, val deck: DeckInfo, val entry: IconographyEntry)
+
 /** La línea de tiempo iconográfica de las 78 cartas. */
 class Iconography(
     val decks: Map<String, DeckInfo>,
@@ -46,7 +49,34 @@ class Iconography(
 
     val cardCount: Int get() = cards.size
 
+    /** Los mazos de la línea de tiempo, del más antiguo al más reciente. */
+    val decksByDate: List<DeckInfo> get() = decks.values.sortedBy { it.sortYear }
+
+    /**
+     * Las cartas que un mazo tiene en el índice, en el orden que se pase
+     * (el del catálogo: mayores y luego los cuatro palos).
+     */
+    fun deckCards(deckId: String, order: List<String>): List<Pair<String, IconographyEntry>> =
+        order.mapNotNull { cardId -> cards[cardId]?.firstOrNull { it.deckId == deckId }?.let { cardId to it } }
+
+    /**
+     * La estampa del día: una carta con imagen, la misma durante todo el día y
+     * distinta al siguiente. Recorre las estampas en un orden barajado fijo
+     * para que días seguidos no caigan en la misma carta ni en el mismo mazo.
+     */
+    fun dailyPrint(epochDay: Long): DailyPrint? {
+        val pool = cards.entries.sortedBy { it.key }.flatMap { (cardId, entries) ->
+            entries.filter { it.image != null && decks.containsKey(it.deckId) }.map { cardId to it }
+        }
+        if (pool.isEmpty()) return null
+        val shuffled = pool.shuffled(kotlin.random.Random(SHUFFLE_SEED))
+        val (cardId, entry) = shuffled[Math.floorMod(epochDay, shuffled.size.toLong()).toInt()]
+        return DailyPrint(cardId, decks.getValue(entry.deckId), entry)
+    }
+
     companion object {
+        private const val SHUFFLE_SEED = 1392L
+
         val EMPTY = Iconography(emptyMap(), emptyMap())
 
         /**

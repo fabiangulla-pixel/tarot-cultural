@@ -39,20 +39,23 @@ val LocalJung = staticCompositionLocalOf<JungLayer?> { null }
 fun JungLayer.hasContent(cardId: String): Boolean = reading(cardId) != null || suitFunction(cardId) != null
 
 /**
- * Contenido del capítulo «Lectura junguiana» de una ficha: el texto, los
- * arquetipos como fichas que abren su definición y su fuente, y un enlace a
- * «Jung y el tarot», que explica que es una relectura del siglo XX.
+ * Contenido del capítulo «Lectura junguiana» de una ficha: el tipo (corte), el
+ * texto, los arquetipos como fichas que abren su definición y su fuente, el
+ * ensayo por apartados (mayores) y un enlace a «Jung y el tarot».
  */
-@OptIn(ExperimentalLayoutApi::class, ExperimentalMaterial3Api::class)
+@OptIn(ExperimentalLayoutApi::class)
 @Composable
-fun JungContent(layer: JungLayer, cardId: String) {
+fun JungContent(layer: JungLayer, cardId: String, onOpenJung: () -> Unit) {
     var shown by remember(cardId) { mutableStateOf<Archetype?>(null) }
-    var about by remember(cardId) { mutableStateOf(false) }
     val reading = layer.reading(cardId)
     val suit = layer.suitFunction(cardId)
 
     Column(Modifier.padding(bottom = 18.dp)) {
         if (reading != null) {
+            reading.type?.let {
+                Text("TIPO PSICOLÓGICO · ${it.uppercase()}", style = MaterialTheme.typography.labelSmall, color = Arcan.Vermilion)
+                Spacer(Modifier.height(8.dp))
+            }
             Text(reading.text, style = MaterialTheme.typography.bodyLarge)
             Spacer(Modifier.height(14.dp))
             Text("ARQUETIPOS", style = MaterialTheme.typography.labelSmall, color = Arcan.Vermilion)
@@ -60,60 +63,51 @@ fun JungContent(layer: JungLayer, cardId: String) {
             FlowRow(horizontalArrangement = Arrangement.spacedBy(8.dp), verticalArrangement = Arrangement.spacedBy(8.dp)) {
                 reading.archetypes.forEach { a -> ArchetypeChip(a.name) { shown = a } }
             }
+            reading.sections.forEach { section ->
+                Spacer(Modifier.height(20.dp))
+                Text(section.title, style = MaterialTheme.typography.titleLarge, color = Arcan.Ink)
+                Spacer(Modifier.height(6.dp))
+                Text(section.text, style = MaterialTheme.typography.bodyLarge)
+            }
         }
         if (suit != null) {
+            Spacer(Modifier.height(16.dp))
+            Text("LA FUNCIÓN DEL PALO", style = MaterialTheme.typography.labelSmall, color = Arcan.Vermilion)
+            Spacer(Modifier.height(6.dp))
             Text(suit.text, style = MaterialTheme.typography.bodyLarge)
             Spacer(Modifier.height(8.dp))
             Text(suit.note, style = MaterialTheme.typography.bodyMedium, color = Arcan.InkSoft)
-            layer.archetype("funciones")?.let { f ->
-                Spacer(Modifier.height(10.dp))
-                ArchetypeChip(f.name) { shown = f }
-            }
         }
         Text(
-            "Jung y el tarot: de dónde sale esta lectura ›",
+            "Jung y el tarot: el viaje del Loco, la alquimia y lo que se discute ›",
             style = MaterialTheme.typography.labelLarge,
             color = Arcan.Vermilion,
-            modifier = Modifier.padding(top = 14.dp).clickable(role = Role.Button) { about = true }.padding(vertical = 8.dp)
+            modifier = Modifier.padding(top = 14.dp).clickable(role = Role.Button, onClick = onOpenJung).padding(vertical = 8.dp)
         )
     }
 
-    shown?.let { a ->
-        ModalBottomSheet(onDismissRequest = { shown = null }, containerColor = Arcan.Card) {
-            Column(Modifier.padding(horizontal = 24.dp).padding(bottom = 32.dp)) {
-                Text("CONCEPTO DE LA PSICOLOGÍA ANALÍTICA", style = MaterialTheme.typography.labelSmall, color = Arcan.Vermilion)
-                Spacer(Modifier.height(6.dp))
-                Text(a.name, style = MaterialTheme.typography.headlineSmall)
-                Spacer(Modifier.height(10.dp))
-                Text(a.definition, style = MaterialTheme.typography.bodyLarge)
-                Spacer(Modifier.height(12.dp))
-                Text(a.source, style = MaterialTheme.typography.bodyMedium.copy(fontStyle = FontStyle.Italic), color = Arcan.InkSoft)
-            }
-        }
-    }
-    if (about) {
-        ModalBottomSheet(onDismissRequest = { about = false }, containerColor = Arcan.Card) {
-            Column(Modifier.padding(horizontal = 24.dp).padding(bottom = 32.dp).verticalScroll(rememberScrollState())) {
-                Text("UNA RELECTURA DEL SIGLO XX", style = MaterialTheme.typography.labelSmall, color = Arcan.Vermilion)
-                Spacer(Modifier.height(6.dp))
-                Text("Jung y el tarot", style = MaterialTheme.typography.headlineSmall)
-                layer.intro.forEach {
-                    Spacer(Modifier.height(10.dp))
-                    Text(it, style = MaterialTheme.typography.bodyLarge)
-                }
-                Spacer(Modifier.height(16.dp))
-                Text("PARA SEGUIR LEYENDO", style = MaterialTheme.typography.labelSmall, color = Arcan.Vermilion)
-                layer.references.forEach {
-                    Spacer(Modifier.height(6.dp))
-                    Text(it, style = MaterialTheme.typography.bodyMedium, color = Arcan.InkSoft)
-                }
-            }
+    shown?.let { a -> ArchetypeSheet(a) { shown = null } }
+}
+
+/** Hoja con la definición de un concepto y su obra de Jung. */
+@OptIn(ExperimentalMaterial3Api::class)
+@Composable
+internal fun ArchetypeSheet(a: Archetype, onDismiss: () -> Unit) {
+    ModalBottomSheet(onDismissRequest = onDismiss, containerColor = Arcan.Card) {
+        Column(Modifier.padding(horizontal = 24.dp).padding(bottom = 32.dp).verticalScroll(rememberScrollState())) {
+            Text("CONCEPTO DE LA PSICOLOGÍA ANALÍTICA", style = MaterialTheme.typography.labelSmall, color = Arcan.Vermilion)
+            Spacer(Modifier.height(6.dp))
+            Text(a.name, style = MaterialTheme.typography.headlineSmall)
+            Spacer(Modifier.height(10.dp))
+            Text(a.definition, style = MaterialTheme.typography.bodyLarge)
+            Spacer(Modifier.height(12.dp))
+            Text(a.source, style = MaterialTheme.typography.bodyMedium.copy(fontStyle = FontStyle.Italic), color = Arcan.InkSoft)
         }
     }
 }
 
 @Composable
-private fun ArchetypeChip(name: String, onClick: () -> Unit) {
+internal fun ArchetypeChip(name: String, onClick: () -> Unit) {
     val shape = RoundedCornerShape(50)
     Text(
         name,

@@ -3,7 +3,6 @@ package com.tarotcultural.data.iconography
 import com.tarotcultural.domain.model.TarotCatalog
 import java.io.File
 import org.junit.Assert.assertEquals
-import org.junit.Assert.assertNull
 import org.junit.Assert.assertTrue
 import org.junit.Test
 
@@ -57,12 +56,17 @@ class IconographyLoaderTest {
         if (!f.exists()) return // se genera con linea_tiempo.py
         val icon = IconographyLoader.build(f.readText())
         assertTrue("pocas cartas: ${icon.cardCount}", icon.cardCount >= 70)
+        // El Rider-Waite va entero con imagen o entero con láminas: nunca mezclado.
+        val rws = TarotCatalog.cards.mapNotNull { c -> icon.timeline(c.cardId).firstOrNull { it.first.id == "rider-waite" }?.second }
+        assertTrue(rws.all { it.image != null } || rws.all { it.image == null })
         for (card in TarotCatalog.cards) {
             val t = icon.timeline(card.cardId)
             assertEquals(t.map { it.first.sortYear }.sorted(), t.map { it.first.sortYear })
             for ((deck, entry) in t) {
-                // Los dibujos de Pamela Colman Smith no se muestran (derechos en Colombia).
-                if (deck.id == "rider-waite") assertNull(entry.image)
+                // Los dibujos de Pamela Colman Smith pueden estar protegidos en Colombia:
+                // solo se muestran en la beta privada (RWS_CON_IMAGEN en linea_tiempo.py),
+                // y la nota del mazo lo advierte.
+                if (deck.id == "rider-waite") assertTrue(deck.note, "Colombia" in deck.note)
                 // Las IA no son patrimonio: el mazo Soimoi no entra.
                 assertTrue(deck.id != "soimoi")
                 if (entry.image != null) {
