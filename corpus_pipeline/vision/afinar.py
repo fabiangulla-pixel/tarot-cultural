@@ -196,13 +196,13 @@ def cargar_fotos(media, desv):
     return filas
 
 
-@torch.no_grad()
 def cifras(r):
     """«mayores  74.5%/ 91.8%  78  44.7%/ 61.1%» (primera opción / entre tres)."""
     may, todas = r["mayores"], r["78"]
     return f"mayores {may[0]:6.1%}/{may[1]:6.1%}  78 {todas[0]:6.1%}/{todas[1]:6.1%}"
 
 
+@torch.no_grad()
 def evaluar(modelo, filas, clases, beta, dev, con_giro=False):
     modelo.eval()
     v = np.array([f[1] for f in filas])
