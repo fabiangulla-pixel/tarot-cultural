@@ -2,6 +2,13 @@
 
 Formato basado en [Keep a Changelog](https://keepachangelog.com/es-ES/1.1.0/).
 
+## [0.5.1] - 2026-12-27
+
+### Cambiado
+- `compileSdk` y `targetSdk` 36 (Android 16): Google Play lo exige a las apps
+  nuevas desde el 31 de agosto de 2026. La app ya dibujaba de borde a borde;
+  se comprobaron barras, márgenes y el gesto de atrás en Android 17.
+
 ## [0.5.0] - 2026-12-27
 
 ### Añadido

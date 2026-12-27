@@ -10,16 +10,16 @@ plugins {
 
 android {
     namespace = "com.tarotcultural"
-    compileSdk = 35
+    compileSdk = 36
 
     defaultConfig {
         // Identificador permanente en Google Play (arcanapp.app al revés). El
         // namespace del código sigue siendo com.tarotcultural: no se ve fuera.
         applicationId = "app.arcanapp"
         minSdk = 26
-        targetSdk = 35
-        versionCode = 6
-        versionName = "0.5.0"
+        targetSdk = 36
+        versionCode = 7
+        versionName = "0.5.1"
         testInstrumentationRunner = "androidx.test.runner.AndroidJUnitRunner"
     }
 
