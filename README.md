@@ -81,7 +81,7 @@ y una regla «El paso de los siglos» para cambiar de época; resultados y lectu
 usan esa misma estampa (`CardPlate.kt`). Sin imagen empaquetada —por derechos o
 porque falta— queda el emblema propio, que no reproduce ningún mazo. Para el
 Rider-Waite (dibujos posiblemente protegidos en Colombia hasta 2032) hay en su
-lugar láminas esquemáticas propias de los 22 mayores: qué elementos trae cada
+lugar láminas esquemáticas propias de las 78 cartas: qué elementos trae cada
 escena y dónde, sin copiar el dibujo (`SchematicPlate.kt`, `esquemas_rws.json`).
 
 Fuentes, todas con SIL Open Font License (`docs/licencias/`): Cormorant Garamond

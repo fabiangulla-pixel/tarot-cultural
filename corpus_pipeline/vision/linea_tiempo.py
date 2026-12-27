@@ -170,7 +170,7 @@ MAZOS = {
         "coleccion": "William Rider & Son",
         "tradicion": "Tarot ocultista inglés",
         "nota": "Los dibujos de Pamela Colman Smith podrían seguir protegidos en Colombia "
-        "hasta 2032. En los arcanos mayores va en su lugar una lámina esquemática propia.",
+        "hasta 2032: en su lugar va una lámina esquemática propia con los elementos de la escena.",
         "sin_imagen": True,
     },
 }

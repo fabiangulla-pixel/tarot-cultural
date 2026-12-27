@@ -3,7 +3,7 @@ package com.tarotcultural.data.iconography
 import com.tarotcultural.domain.iconography.Glyph
 import com.tarotcultural.domain.iconography.Iconography
 import com.tarotcultural.domain.iconography.Zone
-import com.tarotcultural.domain.model.CanonicalArcana
+import com.tarotcultural.domain.model.TarotCatalog
 import java.io.File
 import org.junit.Assert.assertEquals
 import org.junit.Assert.assertNotNull
@@ -51,13 +51,14 @@ class SchemeLoaderTest {
     }
 
     @Test
-    fun `el archivo real cubre los 22 mayores y cabe en la lamina`() {
+    fun `el archivo real cubre las 78 cartas y cabe en la lamina`() {
         val f = File("src/main/assets/iconografia/${IconographyLoader.SCHEMES}")
         val warnings = mutableListOf<String>()
         val (deck, byCard) = IconographyLoader.buildSchemes(f.readText()) { warnings += it }!!
         assertEquals("rider-waite", deck)
         assertEquals(emptyList<String>(), warnings)
-        for (card in CanonicalArcana.cards) {
+        assertEquals(78, byCard.size)
+        for (card in TarotCatalog.cards) {
             val s = byCard[card.cardId]
             assertNotNull("falta ${card.cardId}", s)
             s!!
@@ -72,6 +73,6 @@ class SchemeLoaderTest {
             }
         }
         // Solo cartas reales del catálogo.
-        assertTrue(byCard.keys.all { id -> CanonicalArcana.byId(id) != null })
+        assertTrue(byCard.keys.all { id -> TarotCatalog.cards.any { it.cardId == id } })
     }
 }

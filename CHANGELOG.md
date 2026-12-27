@@ -2,6 +2,13 @@
 
 Formato basado en [Keep a Changelog](https://keepachangelog.com/es-ES/1.1.0/).
 
+## [0.4.1] - 2026-12-27
+
+### Añadido
+- Láminas esquemáticas de los 56 arcanos menores del Rider-Waite, con siete
+  pictogramas nuevos (mano, barca, arcoíris, lecho, corazón, pez, mariposa).
+  Los numerales llevan su número romano arriba, como en el mazo de 1909.
+
 ## [0.4.0] - 2026-12-26
 
 ### Añadido

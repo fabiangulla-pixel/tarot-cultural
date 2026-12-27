@@ -45,6 +45,7 @@ import com.tarotcultural.domain.model.CanonicalArcana
 import com.tarotcultural.ui.theme.Arcan
 import com.tarotcultural.ui.theme.Cormorant
 import com.tarotcultural.ui.theme.PlexMono
+import com.tarotcultural.ui.theme.minorRankLabel
 import com.tarotcultural.ui.theme.romanNumeral
 import kotlin.math.PI
 import kotlin.math.cos
@@ -76,7 +77,8 @@ fun SchematicPlate(cardId: String, cardName: String, scheme: CardScheme, modifie
             horizontalAlignment = Alignment.CenterHorizontally
         ) {
             Text(
-                scheme.numeral ?: major?.let { romanNumeral(it.number) } ?: "",
+                scheme.numeral ?: major?.let { romanNumeral(it.number) }
+                    ?: minorRankLabel(cardId).takeIf { r -> r.isNotEmpty() && r.all { it in "IVX" } } ?: "",
                 style = TextStyle(fontFamily = Cormorant, fontWeight = FontWeight.SemiBold, fontSize = (w.value * 0.075f).sp),
                 color = Arcan.Ink
             )
@@ -461,6 +463,49 @@ internal fun DrawScope.drawGlyph(glyph: Glyph) {
             shape(path(0.5f to 0.26f, 0.74f to 0.74f, 0.26f to 0.74f, close = true), Arcan.Ochre)
         }
         Glyph.PENTAGRAM -> rotate(180f, p(0.5f, 0.5f)) { star(0.5f, 0.52f, 0.42f, fill = null, inner = 0.38f) }
+        Glyph.HAND -> {
+            // Mano abierta que sale de la izquierda, como de una nube.
+            shape(path(0.06f to 0.62f, 0.4f to 0.56f, 0.4f to 0.8f, 0.06f to 0.78f, close = true), Arcan.Card)
+            shape(path(0.4f to 0.54f, 0.4f to 0.84f, 0.7f to 0.84f, 0.76f to 0.6f, 0.62f to 0.5f, close = true), Arcan.Flesh)
+            for (k in 0..3) line(0.46f + k * 0.08f, 0.52f, 0.48f + k * 0.09f, 0.2f + k * 0.04f)
+            line(0.74f, 0.66f, 0.92f, 0.5f)
+        }
+        Glyph.BOAT -> {
+            shape(path(0.06f to 0.56f, 0.94f to 0.56f, 0.78f to 0.8f, 0.22f to 0.8f, close = true), Arcan.Flesh)
+            line(0.5f, 0.56f, 0.5f, 0.1f)
+            shape(path(0.54f to 0.14f, 0.54f to 0.5f, 0.84f to 0.5f, close = true), Arcan.Card)
+            line(0.02f, 0.9f, 0.98f, 0.9f, Arcan.Blue)
+        }
+        Glyph.RAINBOW -> for ((k, c) in listOf(Arcan.Vermilion, Arcan.Ochre, Arcan.Blue).withIndex()) {
+            val r = 0.42f - k * 0.1f
+            drawArc(c, 180f, 180f, false, p(0.5f - r, 0.82f - r), Size(size.width * r * 2, size.height * r * 2), style = glyphStroke())
+        }
+        Glyph.BED -> {
+            shape(path(0.08f to 0.5f, 0.92f to 0.5f, 0.92f to 0.74f, 0.08f to 0.74f, close = true), Arcan.Vermilion.copy(alpha = 0.6f))
+            line(0.08f, 0.3f, 0.08f, 0.92f); line(0.92f, 0.42f, 0.92f, 0.92f)
+            ring(0.24f, 0.4f, 0.09f, fill = Arcan.Card)
+        }
+        Glyph.HEART -> {
+            val h = Path().apply {
+                moveTo(0.5f * size.width, 0.88f * size.height)
+                cubicTo(0.02f * size.width, 0.56f * size.height, 0.12f * size.width, 0.12f * size.height, 0.5f * size.width, 0.3f * size.height)
+                cubicTo(0.88f * size.width, 0.12f * size.height, 0.98f * size.width, 0.56f * size.height, 0.5f * size.width, 0.88f * size.height)
+                close()
+            }
+            shape(h, Arcan.Vermilion)
+        }
+        Glyph.FISH -> {
+            shape(Path().apply { addOval(Rect(p(0.12f, 0.34f), Size(size.width * 0.6f, size.height * 0.32f))) }, Arcan.Blue.copy(alpha = 0.45f))
+            shape(path(0.7f to 0.5f, 0.94f to 0.3f, 0.94f to 0.7f, close = true), Arcan.Blue.copy(alpha = 0.45f))
+            ring(0.26f, 0.46f, 0.03f, fill = Arcan.Ink)
+        }
+        Glyph.BUTTERFLY -> {
+            shape(Path().apply { addOval(Rect(p(0.1f, 0.16f), Size(size.width * 0.38f, size.height * 0.4f))) }, Arcan.Ochre)
+            shape(Path().apply { addOval(Rect(p(0.52f, 0.16f), Size(size.width * 0.38f, size.height * 0.4f))) }, Arcan.Ochre)
+            shape(Path().apply { addOval(Rect(p(0.18f, 0.5f), Size(size.width * 0.28f, size.height * 0.3f))) }, Arcan.Vermilion)
+            shape(Path().apply { addOval(Rect(p(0.54f, 0.5f), Size(size.width * 0.28f, size.height * 0.3f))) }, Arcan.Vermilion)
+            line(0.5f, 0.18f, 0.5f, 0.86f)
+        }
         Glyph.BUNDLE -> {
             line(0.14f, 0.9f, 0.7f, 0.24f)
             shape(Path().apply { addOval(Rect(p(0.56f, 0.06f), Size(size.width * 0.34f, size.height * 0.3f))) }, Arcan.Vermilion)

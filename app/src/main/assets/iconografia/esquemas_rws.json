@@ -1,269 +1,2605 @@
 {
-  "schemaVersion": 1,
-  "deckId": "rider-waite",
-  "about": "Clave iconográfica propia de ArcanApp: qué elementos trae cada escena del tarot de Waite y Smith (Londres, 1909) y en qué zona de la carta. Las ideas y los motivos no tienen dueño; el dibujo de Pamela Colman Smith no se reproduce.",
-  "zones": "NW N NE / W C E / SW S SE: arriba, centro y abajo; izquierda, centro y derecha",
-  "cards": {
-    "the_fool": {
-      "note": "Un joven camina distraído hacia el borde de un risco, con un perro blanco a los pies.",
-      "elements": [
-        {"glyph": "SUN", "label": "sol blanco", "zone": "NW"},
-        {"glyph": "MOUNTAIN", "label": "cumbres", "zone": "NE"},
-        {"glyph": "FIGURE", "label": "el viajero", "zone": "C"},
-        {"glyph": "BUNDLE", "label": "hatillo", "zone": "N"},
-        {"glyph": "FLOWER", "label": "rosa blanca", "zone": "W"},
-        {"glyph": "BEAST", "label": "perro blanco", "zone": "SE"},
-        {"glyph": "CLIFF", "label": "el risco", "zone": "SW"}
-      ]
+ "schemaVersion": 1,
+ "deckId": "rider-waite",
+ "about": "Clave iconográfica propia de ArcanApp: qué elementos trae cada escena del tarot de Waite y Smith (Londres, 1909) y en qué zona de la carta. Las ideas y los motivos no tienen dueño; el dibujo de Pamela Colman Smith no se reproduce.",
+ "zones": "NW N NE / W C E / SW S SE: arriba, centro y abajo; izquierda, centro y derecha",
+ "cards": {
+  "the_fool": {
+   "note": "Un joven camina distraído hacia el borde de un risco, con un perro blanco a los pies.",
+   "elements": [
+    {
+     "glyph": "SUN",
+     "label": "sol blanco",
+     "zone": "NW"
     },
-    "the_magician": {
-      "note": "El mago alza una vara al cielo y señala la tierra; sobre la mesa, los cuatro palos.",
-      "elements": [
-        {"glyph": "INFINITY", "label": "lemniscata", "zone": "N"},
-        {"glyph": "WAND", "label": "vara en alto", "zone": "NW"},
-        {"glyph": "FIGURE", "label": "el mago", "zone": "C"},
-        {"glyph": "CUP", "label": "copa", "zone": "W"},
-        {"glyph": "SWORD", "label": "espada", "zone": "E"},
-        {"glyph": "PENTACLE", "label": "oro", "zone": "SW"},
-        {"glyph": "FLOWER", "label": "rosas y lirios", "zone": "S"},
-        {"glyph": "TABLE", "label": "la mesa", "zone": "SE"}
-      ]
+    {
+     "glyph": "MOUNTAIN",
+     "label": "cumbres",
+     "zone": "NE"
     },
-    "the_high_priestess": {
-      "note": "Sentada entre dos columnas, con un rollo en el regazo y la luna a los pies.",
-      "elements": [
-        {"glyph": "PILLAR", "label": "columna B", "zone": "W"},
-        {"glyph": "PILLAR", "label": "columna J", "zone": "E"},
-        {"glyph": "CROWN", "label": "tocado lunar", "zone": "N"},
-        {"glyph": "SEATED", "label": "la sacerdotisa", "zone": "C"},
-        {"glyph": "FRUIT", "label": "velo de granadas", "zone": "NE"},
-        {"glyph": "SCROLL", "label": "rollo «TORA»", "zone": "SW"},
-        {"glyph": "MOON", "label": "creciente", "zone": "S"}
-      ]
+    {
+     "glyph": "FIGURE",
+     "label": "el viajero",
+     "zone": "C"
     },
-    "the_empress": {
-      "note": "Sentada en un jardín, coronada de estrellas, entre trigo maduro y una cascada.",
-      "elements": [
-        {"glyph": "STARS", "label": "doce estrellas", "zone": "N"},
-        {"glyph": "TREE", "label": "bosque", "zone": "NE"},
-        {"glyph": "SEATED", "label": "la emperatriz", "zone": "C"},
-        {"glyph": "WAND", "label": "cetro", "zone": "E"},
-        {"glyph": "VENUS", "label": "escudo de Venus", "zone": "SW"},
-        {"glyph": "WATER", "label": "cascada", "zone": "W"},
-        {"glyph": "WHEAT", "label": "trigal", "zone": "S"}
-      ]
+    {
+     "glyph": "BUNDLE",
+     "label": "hatillo",
+     "zone": "N"
     },
-    "the_emperor": {
-      "note": "Un rey armado en un trono de piedra con cabezas de carnero, ante montañas áridas.",
-      "elements": [
-        {"glyph": "MOUNTAIN", "label": "montañas", "zone": "N"},
-        {"glyph": "CROWN", "label": "corona", "zone": "NE"},
-        {"glyph": "ANKH", "label": "cetro de anj", "zone": "W"},
-        {"glyph": "SEATED", "label": "el emperador", "zone": "C"},
-        {"glyph": "ORB", "label": "orbe", "zone": "E"},
-        {"glyph": "THRONE", "label": "trono", "zone": "S"},
-        {"glyph": "HORNS", "label": "carneros", "zone": "SW"}
-      ]
+    {
+     "glyph": "FLOWER",
+     "label": "rosa blanca",
+     "zone": "W"
     },
-    "the_hierophant": {
-      "note": "Un pontífice entre dos columnas bendice a dos acólitos; a sus pies, dos llaves cruzadas.",
-      "elements": [
-        {"glyph": "CROWN", "label": "triple tiara", "zone": "N"},
-        {"glyph": "PILLAR", "label": "columna", "zone": "NW"},
-        {"glyph": "PILLAR", "label": "columna", "zone": "NE"},
-        {"glyph": "SEATED", "label": "el hierofante", "zone": "C"},
-        {"glyph": "CROSS", "label": "cruz triple", "zone": "W"},
-        {"glyph": "KEYS", "label": "llaves cruzadas", "zone": "S"},
-        {"glyph": "FIGURE", "label": "dos acólitos", "zone": "SE"}
-      ]
+    {
+     "glyph": "BEAST",
+     "label": "perro blanco",
+     "zone": "SE"
     },
-    "the_lovers": {
-      "note": "Un ángel bajo el sol bendice a un hombre y una mujer desnudos, cada uno ante un árbol.",
-      "elements": [
-        {"glyph": "SUN", "label": "sol", "zone": "N"},
-        {"glyph": "ANGEL", "label": "ángel", "zone": "C"},
-        {"glyph": "FIGURE", "label": "el hombre", "zone": "SW"},
-        {"glyph": "FIGURE", "label": "la mujer", "zone": "SE"},
-        {"glyph": "FLAME", "label": "árbol de llamas", "zone": "W"},
-        {"glyph": "SERPENT", "label": "árbol y serpiente", "zone": "E"},
-        {"glyph": "MOUNTAIN", "label": "monte", "zone": "S"}
-      ]
-    },
-    "the_chariot": {
-      "note": "Un guerrero en un carro bajo un dosel de estrellas, tirado por dos esfinges; atrás, una ciudad.",
-      "elements": [
-        {"glyph": "STARS", "label": "dosel estrellado", "zone": "N"},
-        {"glyph": "CITY", "label": "ciudad amurallada", "zone": "NE"},
-        {"glyph": "FIGURE", "label": "el auriga", "zone": "C"},
-        {"glyph": "WAND", "label": "vara", "zone": "E"},
-        {"glyph": "MOON", "label": "lunas en los hombros", "zone": "W"},
-        {"glyph": "SPHINX", "label": "esfinge negra", "zone": "SW"},
-        {"glyph": "SPHINX", "label": "esfinge blanca", "zone": "SE"}
-      ]
-    },
-    "strength": {
-      "numeral": "VIII",
-      "note": "Una mujer cierra con calma las fauces de un león. En este mazo es la VIII, no la XI.",
-      "elements": [
-        {"glyph": "INFINITY", "label": "lemniscata", "zone": "N"},
-        {"glyph": "MOUNTAIN", "label": "monte", "zone": "NE"},
-        {"glyph": "FIGURE", "label": "la mujer", "zone": "W"},
-        {"glyph": "FLOWER", "label": "guirnalda", "zone": "C"},
-        {"glyph": "BEAST", "label": "león", "zone": "E"}
-      ]
-    },
-    "the_hermit": {
-      "note": "Un anciano en lo alto de una cumbre nevada alumbra con un farol que encierra una estrella.",
-      "elements": [
-        {"glyph": "LANTERN", "label": "farol con estrella", "zone": "NE"},
-        {"glyph": "FIGURE", "label": "el ermitaño", "zone": "C"},
-        {"glyph": "WAND", "label": "bastón", "zone": "W"},
-        {"glyph": "MOUNTAIN", "label": "cumbre nevada", "zone": "S"}
-      ]
-    },
-    "wheel_of_fortune": {
-      "note": "Una rueda en el cielo con letras; una esfinge la corona, una serpiente baja y Anubis sube. En las esquinas, los cuatro vivientes leen.",
-      "elements": [
-        {"glyph": "ANGEL", "label": "ángel", "zone": "NW"},
-        {"glyph": "SPHINX", "label": "esfinge con espada", "zone": "N"},
-        {"glyph": "BIRD", "label": "águila", "zone": "NE"},
-        {"glyph": "SERPENT", "label": "serpiente", "zone": "W"},
-        {"glyph": "WHEEL", "label": "rueda: TARO, IHVH", "zone": "C"},
-        {"glyph": "FIGURE", "label": "Anubis", "zone": "E"},
-        {"glyph": "BEAST", "label": "toro", "zone": "SW"},
-        {"glyph": "CLOUD", "label": "nubes", "zone": "S"},
-        {"glyph": "BEAST", "label": "león", "zone": "SE"}
-      ]
-    },
-    "justice": {
-      "numeral": "XI",
-      "note": "Una figura sentada entre columnas, con la espada en alto y la balanza. En este mazo es la XI.",
-      "elements": [
-        {"glyph": "CROWN", "label": "corona", "zone": "N"},
-        {"glyph": "PILLAR", "label": "columna", "zone": "NW"},
-        {"glyph": "PILLAR", "label": "columna", "zone": "NE"},
-        {"glyph": "SWORD", "label": "espada", "zone": "W"},
-        {"glyph": "SEATED", "label": "la justicia", "zone": "C"},
-        {"glyph": "SCALES", "label": "balanza", "zone": "E"},
-        {"glyph": "VEIL", "label": "velo", "zone": "S"}
-      ]
-    },
-    "the_hanged_man": {
-      "note": "Un hombre cuelga de un pie de un árbol en forma de T, sereno, con la cabeza nimbada.",
-      "elements": [
-        {"glyph": "TREE", "label": "árbol en T", "zone": "N"},
-        {"glyph": "HANGED", "label": "el colgado", "zone": "C"},
-        {"glyph": "HALO", "label": "nimbo", "zone": "S"}
-      ]
-    },
-    "death": {
-      "note": "Un esqueleto con armadura en un caballo blanco; ante él caen un rey, un obispo, una doncella y un niño.",
-      "elements": [
-        {"glyph": "BANNER", "label": "bandera de la rosa", "zone": "NE"},
-        {"glyph": "SKELETON", "label": "esqueleto jinete", "zone": "N"},
-        {"glyph": "BEAST", "label": "caballo blanco", "zone": "C"},
-        {"glyph": "TOWER", "label": "dos torres", "zone": "E"},
-        {"glyph": "SUN", "label": "sol naciente", "zone": "SE"},
-        {"glyph": "CROWN", "label": "rey caído", "zone": "SW"},
-        {"glyph": "FIGURE", "label": "obispo, doncella, niño", "zone": "S"},
-        {"glyph": "WATER", "label": "río y barca", "zone": "W"}
-      ]
-    },
-    "temperance": {
-      "note": "Un ángel trasvasa agua entre dos copas, con un pie en el agua y otro en la tierra.",
-      "elements": [
-        {"glyph": "CROWN", "label": "luz en la cumbre", "zone": "NE"},
-        {"glyph": "ANGEL", "label": "ángel", "zone": "C"},
-        {"glyph": "TRIANGLE", "label": "triángulo en el pecho", "zone": "N"},
-        {"glyph": "CUP", "label": "dos copas", "zone": "W"},
-        {"glyph": "FLOWER", "label": "lirios", "zone": "SW"},
-        {"glyph": "PATH", "label": "camino", "zone": "E"},
-        {"glyph": "WATER", "label": "estanque", "zone": "S"}
-      ]
-    },
-    "the_devil": {
-      "note": "Una figura con cuernos y alas de murciélago sobre un pedestal; a él están encadenados un hombre y una mujer.",
-      "elements": [
-        {"glyph": "PENTAGRAM", "label": "pentagrama invertido", "zone": "N"},
-        {"glyph": "HORNS", "label": "el diablo", "zone": "C"},
-        {"glyph": "FLAME", "label": "antorcha", "zone": "E"},
-        {"glyph": "THRONE", "label": "pedestal", "zone": "S"},
-        {"glyph": "FIGURE", "label": "el hombre", "zone": "SW"},
-        {"glyph": "FIGURE", "label": "la mujer", "zone": "SE"},
-        {"glyph": "CHAIN", "label": "cadenas", "zone": "W"}
-      ]
-    },
-    "the_tower": {
-      "note": "Un rayo descorona una torre en un peñasco; caen dos figuras entre llamas y gotas de fuego.",
-      "elements": [
-        {"glyph": "LIGHTNING", "label": "rayo", "zone": "NW"},
-        {"glyph": "CROWN", "label": "corona que cae", "zone": "N"},
-        {"glyph": "DROPS", "label": "gotas de fuego", "zone": "NE"},
-        {"glyph": "TOWER", "label": "la torre", "zone": "C"},
-        {"glyph": "FLAME", "label": "llamas", "zone": "E"},
-        {"glyph": "FALLING", "label": "dos que caen", "zone": "SW"},
-        {"glyph": "CLIFF", "label": "peñasco", "zone": "S"}
-      ]
-    },
-    "the_star": {
-      "note": "Una mujer desnuda, de rodillas junto a un estanque, vierte agua de dos jarras; arriba, una gran estrella y siete menores.",
-      "elements": [
-        {"glyph": "STAR", "label": "gran estrella", "zone": "N"},
-        {"glyph": "STARS", "label": "siete estrellas", "zone": "NE"},
-        {"glyph": "BIRD", "label": "ave en el árbol", "zone": "W"},
-        {"glyph": "FIGURE", "label": "la mujer", "zone": "C"},
-        {"glyph": "CUP", "label": "dos jarras", "zone": "E"},
-        {"glyph": "WATER", "label": "estanque", "zone": "S"}
-      ]
-    },
-    "the_moon": {
-      "note": "Bajo una luna con rostro, un perro y un lobo aúllan; un cangrejo sale del agua y un camino pasa entre dos torres.",
-      "elements": [
-        {"glyph": "MOON", "label": "luna con rostro", "zone": "N"},
-        {"glyph": "DROPS", "label": "gotas", "zone": "NE"},
-        {"glyph": "TOWER", "label": "torre", "zone": "W"},
-        {"glyph": "PATH", "label": "camino", "zone": "C"},
-        {"glyph": "TOWER", "label": "torre", "zone": "E"},
-        {"glyph": "BEAST", "label": "perro", "zone": "SW"},
-        {"glyph": "CRAYFISH", "label": "cangrejo", "zone": "S"},
-        {"glyph": "BEAST", "label": "lobo", "zone": "SE"}
-      ]
-    },
-    "the_sun": {
-      "note": "Un niño desnudo en un caballo blanco lleva un estandarte rojo; detrás, un muro y girasoles.",
-      "elements": [
-        {"glyph": "SUN", "label": "sol con rostro", "zone": "N"},
-        {"glyph": "FLOWER", "label": "girasoles", "zone": "NE"},
-        {"glyph": "WALL", "label": "muro", "zone": "W"},
-        {"glyph": "FIGURE", "label": "el niño", "zone": "C"},
-        {"glyph": "BANNER", "label": "estandarte rojo", "zone": "E"},
-        {"glyph": "BEAST", "label": "caballo blanco", "zone": "S"}
-      ]
-    },
-    "judgement": {
-      "note": "Un ángel toca la trompeta desde las nubes; abajo, hombre, mujer y niño se alzan de sus ataúdes.",
-      "elements": [
-        {"glyph": "ANGEL", "label": "ángel", "zone": "N"},
-        {"glyph": "TRUMPET", "label": "trompeta", "zone": "NW"},
-        {"glyph": "BANNER", "label": "bandera con cruz", "zone": "NE"},
-        {"glyph": "CLOUD", "label": "nubes", "zone": "C"},
-        {"glyph": "MOUNTAIN", "label": "montes", "zone": "E"},
-        {"glyph": "COFFIN", "label": "ataúdes", "zone": "SW"},
-        {"glyph": "FIGURE", "label": "los que se alzan", "zone": "S"},
-        {"glyph": "WATER", "label": "mar", "zone": "SE"}
-      ]
-    },
-    "the_world": {
-      "note": "Una figura danza con dos varas dentro de una corona de laurel; en las esquinas, los cuatro vivientes.",
-      "elements": [
-        {"glyph": "ANGEL", "label": "ángel", "zone": "NW"},
-        {"glyph": "BIRD", "label": "águila", "zone": "NE"},
-        {"glyph": "WREATH", "label": "corona de laurel", "zone": "N"},
-        {"glyph": "FIGURE", "label": "la danzante", "zone": "C"},
-        {"glyph": "WAND", "label": "dos varas", "zone": "E"},
-        {"glyph": "BEAST", "label": "toro", "zone": "SW"},
-        {"glyph": "BEAST", "label": "león", "zone": "SE"}
-      ]
+    {
+     "glyph": "CLIFF",
+     "label": "el risco",
+     "zone": "SW"
     }
+   ]
+  },
+  "the_magician": {
+   "note": "El mago alza una vara al cielo y señala la tierra; sobre la mesa, los cuatro palos.",
+   "elements": [
+    {
+     "glyph": "INFINITY",
+     "label": "lemniscata",
+     "zone": "N"
+    },
+    {
+     "glyph": "WAND",
+     "label": "vara en alto",
+     "zone": "NW"
+    },
+    {
+     "glyph": "FIGURE",
+     "label": "el mago",
+     "zone": "C"
+    },
+    {
+     "glyph": "CUP",
+     "label": "copa",
+     "zone": "W"
+    },
+    {
+     "glyph": "SWORD",
+     "label": "espada",
+     "zone": "E"
+    },
+    {
+     "glyph": "PENTACLE",
+     "label": "oro",
+     "zone": "SW"
+    },
+    {
+     "glyph": "FLOWER",
+     "label": "rosas y lirios",
+     "zone": "S"
+    },
+    {
+     "glyph": "TABLE",
+     "label": "la mesa",
+     "zone": "SE"
+    }
+   ]
+  },
+  "the_high_priestess": {
+   "note": "Sentada entre dos columnas, con un rollo en el regazo y la luna a los pies.",
+   "elements": [
+    {
+     "glyph": "PILLAR",
+     "label": "columna B",
+     "zone": "W"
+    },
+    {
+     "glyph": "PILLAR",
+     "label": "columna J",
+     "zone": "E"
+    },
+    {
+     "glyph": "CROWN",
+     "label": "tocado lunar",
+     "zone": "N"
+    },
+    {
+     "glyph": "SEATED",
+     "label": "la sacerdotisa",
+     "zone": "C"
+    },
+    {
+     "glyph": "FRUIT",
+     "label": "velo de granadas",
+     "zone": "NE"
+    },
+    {
+     "glyph": "SCROLL",
+     "label": "rollo «TORA»",
+     "zone": "SW"
+    },
+    {
+     "glyph": "MOON",
+     "label": "creciente",
+     "zone": "S"
+    }
+   ]
+  },
+  "the_empress": {
+   "note": "Sentada en un jardín, coronada de estrellas, entre trigo maduro y una cascada.",
+   "elements": [
+    {
+     "glyph": "STARS",
+     "label": "doce estrellas",
+     "zone": "N"
+    },
+    {
+     "glyph": "TREE",
+     "label": "bosque",
+     "zone": "NE"
+    },
+    {
+     "glyph": "SEATED",
+     "label": "la emperatriz",
+     "zone": "C"
+    },
+    {
+     "glyph": "WAND",
+     "label": "cetro",
+     "zone": "E"
+    },
+    {
+     "glyph": "VENUS",
+     "label": "escudo de Venus",
+     "zone": "SW"
+    },
+    {
+     "glyph": "WATER",
+     "label": "cascada",
+     "zone": "W"
+    },
+    {
+     "glyph": "WHEAT",
+     "label": "trigal",
+     "zone": "S"
+    }
+   ]
+  },
+  "the_emperor": {
+   "note": "Un rey armado en un trono de piedra con cabezas de carnero, ante montañas áridas.",
+   "elements": [
+    {
+     "glyph": "MOUNTAIN",
+     "label": "montañas",
+     "zone": "N"
+    },
+    {
+     "glyph": "CROWN",
+     "label": "corona",
+     "zone": "NE"
+    },
+    {
+     "glyph": "ANKH",
+     "label": "cetro de anj",
+     "zone": "W"
+    },
+    {
+     "glyph": "SEATED",
+     "label": "el emperador",
+     "zone": "C"
+    },
+    {
+     "glyph": "ORB",
+     "label": "orbe",
+     "zone": "E"
+    },
+    {
+     "glyph": "THRONE",
+     "label": "trono",
+     "zone": "S"
+    },
+    {
+     "glyph": "HORNS",
+     "label": "carneros",
+     "zone": "SW"
+    }
+   ]
+  },
+  "the_hierophant": {
+   "note": "Un pontífice entre dos columnas bendice a dos acólitos; a sus pies, dos llaves cruzadas.",
+   "elements": [
+    {
+     "glyph": "CROWN",
+     "label": "triple tiara",
+     "zone": "N"
+    },
+    {
+     "glyph": "PILLAR",
+     "label": "columna",
+     "zone": "NW"
+    },
+    {
+     "glyph": "PILLAR",
+     "label": "columna",
+     "zone": "NE"
+    },
+    {
+     "glyph": "SEATED",
+     "label": "el hierofante",
+     "zone": "C"
+    },
+    {
+     "glyph": "CROSS",
+     "label": "cruz triple",
+     "zone": "W"
+    },
+    {
+     "glyph": "KEYS",
+     "label": "llaves cruzadas",
+     "zone": "S"
+    },
+    {
+     "glyph": "FIGURE",
+     "label": "dos acólitos",
+     "zone": "SE"
+    }
+   ]
+  },
+  "the_lovers": {
+   "note": "Un ángel bajo el sol bendice a un hombre y una mujer desnudos, cada uno ante un árbol.",
+   "elements": [
+    {
+     "glyph": "SUN",
+     "label": "sol",
+     "zone": "N"
+    },
+    {
+     "glyph": "ANGEL",
+     "label": "ángel",
+     "zone": "C"
+    },
+    {
+     "glyph": "FIGURE",
+     "label": "el hombre",
+     "zone": "SW"
+    },
+    {
+     "glyph": "FIGURE",
+     "label": "la mujer",
+     "zone": "SE"
+    },
+    {
+     "glyph": "FLAME",
+     "label": "árbol de llamas",
+     "zone": "W"
+    },
+    {
+     "glyph": "SERPENT",
+     "label": "árbol y serpiente",
+     "zone": "E"
+    },
+    {
+     "glyph": "MOUNTAIN",
+     "label": "monte",
+     "zone": "S"
+    }
+   ]
+  },
+  "the_chariot": {
+   "note": "Un guerrero en un carro bajo un dosel de estrellas, tirado por dos esfinges; atrás, una ciudad.",
+   "elements": [
+    {
+     "glyph": "STARS",
+     "label": "dosel estrellado",
+     "zone": "N"
+    },
+    {
+     "glyph": "CITY",
+     "label": "ciudad amurallada",
+     "zone": "NE"
+    },
+    {
+     "glyph": "FIGURE",
+     "label": "el auriga",
+     "zone": "C"
+    },
+    {
+     "glyph": "WAND",
+     "label": "vara",
+     "zone": "E"
+    },
+    {
+     "glyph": "MOON",
+     "label": "lunas en los hombros",
+     "zone": "W"
+    },
+    {
+     "glyph": "SPHINX",
+     "label": "esfinge negra",
+     "zone": "SW"
+    },
+    {
+     "glyph": "SPHINX",
+     "label": "esfinge blanca",
+     "zone": "SE"
+    }
+   ]
+  },
+  "strength": {
+   "numeral": "VIII",
+   "note": "Una mujer cierra con calma las fauces de un león. En este mazo es la VIII, no la XI.",
+   "elements": [
+    {
+     "glyph": "INFINITY",
+     "label": "lemniscata",
+     "zone": "N"
+    },
+    {
+     "glyph": "MOUNTAIN",
+     "label": "monte",
+     "zone": "NE"
+    },
+    {
+     "glyph": "FIGURE",
+     "label": "la mujer",
+     "zone": "W"
+    },
+    {
+     "glyph": "FLOWER",
+     "label": "guirnalda",
+     "zone": "C"
+    },
+    {
+     "glyph": "BEAST",
+     "label": "león",
+     "zone": "E"
+    }
+   ]
+  },
+  "the_hermit": {
+   "note": "Un anciano en lo alto de una cumbre nevada alumbra con un farol que encierra una estrella.",
+   "elements": [
+    {
+     "glyph": "LANTERN",
+     "label": "farol con estrella",
+     "zone": "NE"
+    },
+    {
+     "glyph": "FIGURE",
+     "label": "el ermitaño",
+     "zone": "C"
+    },
+    {
+     "glyph": "WAND",
+     "label": "bastón",
+     "zone": "W"
+    },
+    {
+     "glyph": "MOUNTAIN",
+     "label": "cumbre nevada",
+     "zone": "S"
+    }
+   ]
+  },
+  "wheel_of_fortune": {
+   "note": "Una rueda en el cielo con letras; una esfinge la corona, una serpiente baja y Anubis sube. En las esquinas, los cuatro vivientes leen.",
+   "elements": [
+    {
+     "glyph": "ANGEL",
+     "label": "ángel",
+     "zone": "NW"
+    },
+    {
+     "glyph": "SPHINX",
+     "label": "esfinge con espada",
+     "zone": "N"
+    },
+    {
+     "glyph": "BIRD",
+     "label": "águila",
+     "zone": "NE"
+    },
+    {
+     "glyph": "SERPENT",
+     "label": "serpiente",
+     "zone": "W"
+    },
+    {
+     "glyph": "WHEEL",
+     "label": "rueda: TARO, IHVH",
+     "zone": "C"
+    },
+    {
+     "glyph": "FIGURE",
+     "label": "Anubis",
+     "zone": "E"
+    },
+    {
+     "glyph": "BEAST",
+     "label": "toro",
+     "zone": "SW"
+    },
+    {
+     "glyph": "CLOUD",
+     "label": "nubes",
+     "zone": "S"
+    },
+    {
+     "glyph": "BEAST",
+     "label": "león",
+     "zone": "SE"
+    }
+   ]
+  },
+  "justice": {
+   "numeral": "XI",
+   "note": "Una figura sentada entre columnas, con la espada en alto y la balanza. En este mazo es la XI.",
+   "elements": [
+    {
+     "glyph": "CROWN",
+     "label": "corona",
+     "zone": "N"
+    },
+    {
+     "glyph": "PILLAR",
+     "label": "columna",
+     "zone": "NW"
+    },
+    {
+     "glyph": "PILLAR",
+     "label": "columna",
+     "zone": "NE"
+    },
+    {
+     "glyph": "SWORD",
+     "label": "espada",
+     "zone": "W"
+    },
+    {
+     "glyph": "SEATED",
+     "label": "la justicia",
+     "zone": "C"
+    },
+    {
+     "glyph": "SCALES",
+     "label": "balanza",
+     "zone": "E"
+    },
+    {
+     "glyph": "VEIL",
+     "label": "velo",
+     "zone": "S"
+    }
+   ]
+  },
+  "the_hanged_man": {
+   "note": "Un hombre cuelga de un pie de un árbol en forma de T, sereno, con la cabeza nimbada.",
+   "elements": [
+    {
+     "glyph": "TREE",
+     "label": "árbol en T",
+     "zone": "N"
+    },
+    {
+     "glyph": "HANGED",
+     "label": "el colgado",
+     "zone": "C"
+    },
+    {
+     "glyph": "HALO",
+     "label": "nimbo",
+     "zone": "S"
+    }
+   ]
+  },
+  "death": {
+   "note": "Un esqueleto con armadura en un caballo blanco; ante él caen un rey, un obispo, una doncella y un niño.",
+   "elements": [
+    {
+     "glyph": "BANNER",
+     "label": "bandera de la rosa",
+     "zone": "NE"
+    },
+    {
+     "glyph": "SKELETON",
+     "label": "esqueleto jinete",
+     "zone": "N"
+    },
+    {
+     "glyph": "BEAST",
+     "label": "caballo blanco",
+     "zone": "C"
+    },
+    {
+     "glyph": "TOWER",
+     "label": "dos torres",
+     "zone": "E"
+    },
+    {
+     "glyph": "SUN",
+     "label": "sol naciente",
+     "zone": "SE"
+    },
+    {
+     "glyph": "CROWN",
+     "label": "rey caído",
+     "zone": "SW"
+    },
+    {
+     "glyph": "FIGURE",
+     "label": "obispo, doncella, niño",
+     "zone": "S"
+    },
+    {
+     "glyph": "WATER",
+     "label": "río y barca",
+     "zone": "W"
+    }
+   ]
+  },
+  "temperance": {
+   "note": "Un ángel trasvasa agua entre dos copas, con un pie en el agua y otro en la tierra.",
+   "elements": [
+    {
+     "glyph": "CROWN",
+     "label": "luz en la cumbre",
+     "zone": "NE"
+    },
+    {
+     "glyph": "ANGEL",
+     "label": "ángel",
+     "zone": "C"
+    },
+    {
+     "glyph": "TRIANGLE",
+     "label": "triángulo en el pecho",
+     "zone": "N"
+    },
+    {
+     "glyph": "CUP",
+     "label": "dos copas",
+     "zone": "W"
+    },
+    {
+     "glyph": "FLOWER",
+     "label": "lirios",
+     "zone": "SW"
+    },
+    {
+     "glyph": "PATH",
+     "label": "camino",
+     "zone": "E"
+    },
+    {
+     "glyph": "WATER",
+     "label": "estanque",
+     "zone": "S"
+    }
+   ]
+  },
+  "the_devil": {
+   "note": "Una figura con cuernos y alas de murciélago sobre un pedestal; a él están encadenados un hombre y una mujer.",
+   "elements": [
+    {
+     "glyph": "PENTAGRAM",
+     "label": "pentagrama invertido",
+     "zone": "N"
+    },
+    {
+     "glyph": "HORNS",
+     "label": "el diablo",
+     "zone": "C"
+    },
+    {
+     "glyph": "FLAME",
+     "label": "antorcha",
+     "zone": "E"
+    },
+    {
+     "glyph": "THRONE",
+     "label": "pedestal",
+     "zone": "S"
+    },
+    {
+     "glyph": "FIGURE",
+     "label": "el hombre",
+     "zone": "SW"
+    },
+    {
+     "glyph": "FIGURE",
+     "label": "la mujer",
+     "zone": "SE"
+    },
+    {
+     "glyph": "CHAIN",
+     "label": "cadenas",
+     "zone": "W"
+    }
+   ]
+  },
+  "the_tower": {
+   "note": "Un rayo descorona una torre en un peñasco; caen dos figuras entre llamas y gotas de fuego.",
+   "elements": [
+    {
+     "glyph": "LIGHTNING",
+     "label": "rayo",
+     "zone": "NW"
+    },
+    {
+     "glyph": "CROWN",
+     "label": "corona que cae",
+     "zone": "N"
+    },
+    {
+     "glyph": "DROPS",
+     "label": "gotas de fuego",
+     "zone": "NE"
+    },
+    {
+     "glyph": "TOWER",
+     "label": "la torre",
+     "zone": "C"
+    },
+    {
+     "glyph": "FLAME",
+     "label": "llamas",
+     "zone": "E"
+    },
+    {
+     "glyph": "FALLING",
+     "label": "dos que caen",
+     "zone": "SW"
+    },
+    {
+     "glyph": "CLIFF",
+     "label": "peñasco",
+     "zone": "S"
+    }
+   ]
+  },
+  "the_star": {
+   "note": "Una mujer desnuda, de rodillas junto a un estanque, vierte agua de dos jarras; arriba, una gran estrella y siete menores.",
+   "elements": [
+    {
+     "glyph": "STAR",
+     "label": "gran estrella",
+     "zone": "N"
+    },
+    {
+     "glyph": "STARS",
+     "label": "siete estrellas",
+     "zone": "NE"
+    },
+    {
+     "glyph": "BIRD",
+     "label": "ave en el árbol",
+     "zone": "W"
+    },
+    {
+     "glyph": "FIGURE",
+     "label": "la mujer",
+     "zone": "C"
+    },
+    {
+     "glyph": "CUP",
+     "label": "dos jarras",
+     "zone": "E"
+    },
+    {
+     "glyph": "WATER",
+     "label": "estanque",
+     "zone": "S"
+    }
+   ]
+  },
+  "the_moon": {
+   "note": "Bajo una luna con rostro, un perro y un lobo aúllan; un cangrejo sale del agua y un camino pasa entre dos torres.",
+   "elements": [
+    {
+     "glyph": "MOON",
+     "label": "luna con rostro",
+     "zone": "N"
+    },
+    {
+     "glyph": "DROPS",
+     "label": "gotas",
+     "zone": "NE"
+    },
+    {
+     "glyph": "TOWER",
+     "label": "torre",
+     "zone": "W"
+    },
+    {
+     "glyph": "PATH",
+     "label": "camino",
+     "zone": "C"
+    },
+    {
+     "glyph": "TOWER",
+     "label": "torre",
+     "zone": "E"
+    },
+    {
+     "glyph": "BEAST",
+     "label": "perro",
+     "zone": "SW"
+    },
+    {
+     "glyph": "CRAYFISH",
+     "label": "cangrejo",
+     "zone": "S"
+    },
+    {
+     "glyph": "BEAST",
+     "label": "lobo",
+     "zone": "SE"
+    }
+   ]
+  },
+  "the_sun": {
+   "note": "Un niño desnudo en un caballo blanco lleva un estandarte rojo; detrás, un muro y girasoles.",
+   "elements": [
+    {
+     "glyph": "SUN",
+     "label": "sol con rostro",
+     "zone": "N"
+    },
+    {
+     "glyph": "FLOWER",
+     "label": "girasoles",
+     "zone": "NE"
+    },
+    {
+     "glyph": "WALL",
+     "label": "muro",
+     "zone": "W"
+    },
+    {
+     "glyph": "FIGURE",
+     "label": "el niño",
+     "zone": "C"
+    },
+    {
+     "glyph": "BANNER",
+     "label": "estandarte rojo",
+     "zone": "E"
+    },
+    {
+     "glyph": "BEAST",
+     "label": "caballo blanco",
+     "zone": "S"
+    }
+   ]
+  },
+  "judgement": {
+   "note": "Un ángel toca la trompeta desde las nubes; abajo, hombre, mujer y niño se alzan de sus ataúdes.",
+   "elements": [
+    {
+     "glyph": "ANGEL",
+     "label": "ángel",
+     "zone": "N"
+    },
+    {
+     "glyph": "TRUMPET",
+     "label": "trompeta",
+     "zone": "NW"
+    },
+    {
+     "glyph": "BANNER",
+     "label": "bandera con cruz",
+     "zone": "NE"
+    },
+    {
+     "glyph": "CLOUD",
+     "label": "nubes",
+     "zone": "C"
+    },
+    {
+     "glyph": "MOUNTAIN",
+     "label": "montes",
+     "zone": "E"
+    },
+    {
+     "glyph": "COFFIN",
+     "label": "ataúdes",
+     "zone": "SW"
+    },
+    {
+     "glyph": "FIGURE",
+     "label": "los que se alzan",
+     "zone": "S"
+    },
+    {
+     "glyph": "WATER",
+     "label": "mar",
+     "zone": "SE"
+    }
+   ]
+  },
+  "the_world": {
+   "note": "Una figura danza con dos varas dentro de una corona de laurel; en las esquinas, los cuatro vivientes.",
+   "elements": [
+    {
+     "glyph": "ANGEL",
+     "label": "ángel",
+     "zone": "NW"
+    },
+    {
+     "glyph": "BIRD",
+     "label": "águila",
+     "zone": "NE"
+    },
+    {
+     "glyph": "WREATH",
+     "label": "corona de laurel",
+     "zone": "N"
+    },
+    {
+     "glyph": "FIGURE",
+     "label": "la danzante",
+     "zone": "C"
+    },
+    {
+     "glyph": "WAND",
+     "label": "dos varas",
+     "zone": "E"
+    },
+    {
+     "glyph": "BEAST",
+     "label": "toro",
+     "zone": "SW"
+    },
+    {
+     "glyph": "BEAST",
+     "label": "león",
+     "zone": "SE"
+    }
+   ]
+  },
+  "ace_of_wands": {
+   "note": "Una mano sale de una nube y empuña una vara que echa hojas; abajo, un castillo en un monte.",
+   "elements": [
+    {
+     "glyph": "CLOUD",
+     "label": "nube",
+     "zone": "NW"
+    },
+    {
+     "glyph": "HAND",
+     "label": "mano",
+     "zone": "W"
+    },
+    {
+     "glyph": "WAND",
+     "label": "vara que brota",
+     "zone": "C"
+    },
+    {
+     "glyph": "DROPS",
+     "label": "hojas que caen",
+     "zone": "NE"
+    },
+    {
+     "glyph": "CITY",
+     "label": "castillo en el monte",
+     "zone": "SE"
+    },
+    {
+     "glyph": "WATER",
+     "label": "río",
+     "zone": "S"
+    }
+   ]
+  },
+  "two_of_wands": {
+   "note": "Desde una almena, un señor con un globo en la mano mira el mar y las tierras.",
+   "elements": [
+    {
+     "glyph": "MOUNTAIN",
+     "label": "tierras",
+     "zone": "NW"
+    },
+    {
+     "glyph": "WATER",
+     "label": "mar",
+     "zone": "NE"
+    },
+    {
+     "glyph": "WAND",
+     "label": "dos varas",
+     "zone": "W"
+    },
+    {
+     "glyph": "FIGURE",
+     "label": "el señor",
+     "zone": "C"
+    },
+    {
+     "glyph": "ORB",
+     "label": "globo",
+     "zone": "E"
+    },
+    {
+     "glyph": "FLOWER",
+     "label": "rosas y lirios",
+     "zone": "SW"
+    },
+    {
+     "glyph": "WALL",
+     "label": "almena",
+     "zone": "S"
+    }
+   ]
+  },
+  "three_of_wands": {
+   "note": "De espaldas sobre un acantilado, un hombre entre tres varas mira pasar las naves.",
+   "elements": [
+    {
+     "glyph": "BOAT",
+     "label": "naves",
+     "zone": "N"
+    },
+    {
+     "glyph": "MOUNTAIN",
+     "label": "montes",
+     "zone": "NE"
+    },
+    {
+     "glyph": "WAND",
+     "label": "tres varas",
+     "zone": "W"
+    },
+    {
+     "glyph": "FIGURE",
+     "label": "de espaldas",
+     "zone": "C"
+    },
+    {
+     "glyph": "CLIFF",
+     "label": "acantilado",
+     "zone": "S"
+    }
+   ]
+  },
+  "four_of_wands": {
+   "note": "Cuatro varas sostienen una guirnalda; dos figuras alzan ramos ante un castillo.",
+   "elements": [
+    {
+     "glyph": "FLOWER",
+     "label": "guirnalda",
+     "zone": "N"
+    },
+    {
+     "glyph": "CITY",
+     "label": "castillo",
+     "zone": "NE"
+    },
+    {
+     "glyph": "WAND",
+     "label": "cuatro varas",
+     "zone": "W"
+    },
+    {
+     "glyph": "FIGURE",
+     "label": "dos con ramos",
+     "zone": "C"
+    },
+    {
+     "glyph": "FIGURE",
+     "label": "gente en fiesta",
+     "zone": "SE"
+    }
+   ]
+  },
+  "five_of_wands": {
+   "note": "Cinco jóvenes cruzan sus varas en una lucha que parece juego.",
+   "elements": [
+    {
+     "glyph": "WAND",
+     "label": "varas cruzadas",
+     "zone": "N"
+    },
+    {
+     "glyph": "FIGURE",
+     "label": "cinco jóvenes",
+     "zone": "C"
+    },
+    {
+     "glyph": "CLIFF",
+     "label": "terreno desigual",
+     "zone": "S"
+    }
+   ]
+  },
+  "six_of_wands": {
+   "note": "Un jinete coronado de laurel avanza entre gente que lleva varas.",
+   "elements": [
+    {
+     "glyph": "WREATH",
+     "label": "corona de laurel",
+     "zone": "N"
+    },
+    {
+     "glyph": "WAND",
+     "label": "vara con corona",
+     "zone": "NE"
+    },
+    {
+     "glyph": "FIGURE",
+     "label": "el jinete",
+     "zone": "W"
+    },
+    {
+     "glyph": "BEAST",
+     "label": "caballo",
+     "zone": "C"
+    },
+    {
+     "glyph": "FIGURE",
+     "label": "la multitud",
+     "zone": "SW"
+    },
+    {
+     "glyph": "WAND",
+     "label": "varas de los otros",
+     "zone": "SE"
+    }
+   ]
+  },
+  "seven_of_wands": {
+   "note": "Desde lo alto, un hombre se defiende con su vara de seis que suben.",
+   "elements": [
+    {
+     "glyph": "WAND",
+     "label": "su vara",
+     "zone": "N"
+    },
+    {
+     "glyph": "FIGURE",
+     "label": "el defensor",
+     "zone": "C"
+    },
+    {
+     "glyph": "CLIFF",
+     "label": "lo alto",
+     "zone": "SW"
+    },
+    {
+     "glyph": "WAND",
+     "label": "seis varas",
+     "zone": "S"
+    }
+   ]
+  },
+  "eight_of_wands": {
+   "note": "Ocho varas vuelan en diagonal sobre un paisaje con río y una casa en la colina.",
+   "elements": [
+    {
+     "glyph": "WAND",
+     "label": "ocho varas en vuelo",
+     "zone": "C"
+    },
+    {
+     "glyph": "CITY",
+     "label": "casa en la colina",
+     "zone": "E"
+    },
+    {
+     "glyph": "MOUNTAIN",
+     "label": "colina",
+     "zone": "SE"
+    },
+    {
+     "glyph": "WATER",
+     "label": "río",
+     "zone": "S"
+    }
+   ]
+  },
+  "nine_of_wands": {
+   "note": "Un hombre con la cabeza vendada se apoya en su vara; detrás, ocho varas en fila.",
+   "elements": [
+    {
+     "glyph": "MOUNTAIN",
+     "label": "montes",
+     "zone": "NE"
+    },
+    {
+     "glyph": "WAND",
+     "label": "su vara",
+     "zone": "W"
+    },
+    {
+     "glyph": "FIGURE",
+     "label": "el vendado",
+     "zone": "C"
+    },
+    {
+     "glyph": "WAND",
+     "label": "ocho varas detrás",
+     "zone": "E"
+    }
+   ]
+  },
+  "ten_of_wands": {
+   "note": "Un hombre carga un haz de diez varas camino de un pueblo.",
+   "elements": [
+    {
+     "glyph": "WAND",
+     "label": "diez varas",
+     "zone": "N"
+    },
+    {
+     "glyph": "CITY",
+     "label": "pueblo",
+     "zone": "NE"
+    },
+    {
+     "glyph": "FIGURE",
+     "label": "el cargador",
+     "zone": "C"
+    },
+    {
+     "glyph": "WHEAT",
+     "label": "campos arados",
+     "zone": "S"
+    }
+   ]
+  },
+  "page_of_wands": {
+   "note": "Un joven en el desierto mira su vara; al fondo, pirámides. Salamandras en la túnica.",
+   "elements": [
+    {
+     "glyph": "MOUNTAIN",
+     "label": "pirámides",
+     "zone": "NE"
+    },
+    {
+     "glyph": "WAND",
+     "label": "vara alta",
+     "zone": "W"
+    },
+    {
+     "glyph": "FIGURE",
+     "label": "el paje",
+     "zone": "C"
+    },
+    {
+     "glyph": "SERPENT",
+     "label": "salamandras",
+     "zone": "E"
+    }
+   ]
+  },
+  "knight_of_wands": {
+   "note": "Un caballero de penacho rojo sobre un caballo encabritado, con su vara; detrás, pirámides.",
+   "elements": [
+    {
+     "glyph": "FLAME",
+     "label": "penacho",
+     "zone": "NW"
+    },
+    {
+     "glyph": "FIGURE",
+     "label": "el caballero",
+     "zone": "N"
+    },
+    {
+     "glyph": "WAND",
+     "label": "vara",
+     "zone": "NE"
+    },
+    {
+     "glyph": "SERPENT",
+     "label": "salamandras",
+     "zone": "W"
+    },
+    {
+     "glyph": "BEAST",
+     "label": "caballo encabritado",
+     "zone": "C"
+    },
+    {
+     "glyph": "MOUNTAIN",
+     "label": "pirámides",
+     "zone": "SE"
+    }
+   ]
+  },
+  "queen_of_wands": {
+   "note": "Una reina en un trono de leones, con vara y girasol; a sus pies, un gato negro.",
+   "elements": [
+    {
+     "glyph": "THRONE",
+     "label": "trono de leones",
+     "zone": "N"
+    },
+    {
+     "glyph": "WAND",
+     "label": "vara",
+     "zone": "W"
+    },
+    {
+     "glyph": "SEATED",
+     "label": "la reina",
+     "zone": "C"
+    },
+    {
+     "glyph": "FLOWER",
+     "label": "girasol",
+     "zone": "E"
+    },
+    {
+     "glyph": "BEAST",
+     "label": "gato negro",
+     "zone": "S"
+    }
+   ]
+  },
+  "king_of_wands": {
+   "note": "Un rey en un trono de leones y salamandras, con su vara; una salamandra a sus pies.",
+   "elements": [
+    {
+     "glyph": "THRONE",
+     "label": "trono de leones",
+     "zone": "N"
+    },
+    {
+     "glyph": "CROWN",
+     "label": "corona",
+     "zone": "NE"
+    },
+    {
+     "glyph": "WAND",
+     "label": "vara",
+     "zone": "W"
+    },
+    {
+     "glyph": "SEATED",
+     "label": "el rey",
+     "zone": "C"
+    },
+    {
+     "glyph": "SERPENT",
+     "label": "salamandra",
+     "zone": "S"
+    }
+   ]
+  },
+  "ace_of_cups": {
+   "note": "Una mano sale de una nube con una copa de la que manan cinco chorros; una paloma baja con una hostia.",
+   "elements": [
+    {
+     "glyph": "CLOUD",
+     "label": "nube",
+     "zone": "NW"
+    },
+    {
+     "glyph": "BIRD",
+     "label": "paloma con hostia",
+     "zone": "N"
+    },
+    {
+     "glyph": "DROPS",
+     "label": "gotas",
+     "zone": "NE"
+    },
+    {
+     "glyph": "HAND",
+     "label": "mano",
+     "zone": "W"
+    },
+    {
+     "glyph": "CUP",
+     "label": "copa",
+     "zone": "C"
+    },
+    {
+     "glyph": "WATER",
+     "label": "cinco chorros",
+     "zone": "E"
+    },
+    {
+     "glyph": "WATER",
+     "label": "estanque",
+     "zone": "S"
+    },
+    {
+     "glyph": "FLOWER",
+     "label": "nenúfares",
+     "zone": "SE"
+    }
+   ]
+  },
+  "two_of_cups": {
+   "note": "Un joven y una muchacha intercambian copas bajo un caduceo coronado por una cabeza de león alada.",
+   "elements": [
+    {
+     "glyph": "CITY",
+     "label": "casa",
+     "zone": "NW"
+    },
+    {
+     "glyph": "SERPENT",
+     "label": "caduceo",
+     "zone": "N"
+    },
+    {
+     "glyph": "BEAST",
+     "label": "cabeza de león alada",
+     "zone": "NE"
+    },
+    {
+     "glyph": "FIGURE",
+     "label": "él",
+     "zone": "W"
+    },
+    {
+     "glyph": "CUP",
+     "label": "dos copas",
+     "zone": "C"
+    },
+    {
+     "glyph": "FIGURE",
+     "label": "ella",
+     "zone": "E"
+    }
+   ]
+  },
+  "three_of_cups": {
+   "note": "Tres mujeres alzan sus copas y bailan en un huerto de cosecha.",
+   "elements": [
+    {
+     "glyph": "CUP",
+     "label": "copas en alto",
+     "zone": "N"
+    },
+    {
+     "glyph": "FLOWER",
+     "label": "guirnaldas",
+     "zone": "NE"
+    },
+    {
+     "glyph": "FIGURE",
+     "label": "tres mujeres",
+     "zone": "C"
+    },
+    {
+     "glyph": "FRUIT",
+     "label": "frutos",
+     "zone": "S"
+    }
+   ]
+  },
+  "four_of_cups": {
+   "note": "Un joven sentado bajo un árbol, de brazos cruzados, no mira la copa que le ofrece una mano desde una nube.",
+   "elements": [
+    {
+     "glyph": "TREE",
+     "label": "árbol",
+     "zone": "NW"
+    },
+    {
+     "glyph": "CLOUD",
+     "label": "nube",
+     "zone": "NE"
+    },
+    {
+     "glyph": "SEATED",
+     "label": "brazos cruzados",
+     "zone": "C"
+    },
+    {
+     "glyph": "HAND",
+     "label": "mano que ofrece",
+     "zone": "E"
+    },
+    {
+     "glyph": "CUP",
+     "label": "tres copas",
+     "zone": "S"
+    }
+   ]
+  },
+  "five_of_cups": {
+   "note": "Una figura de negro llora tres copas derramadas; detrás quedan dos en pie, un río y un puente.",
+   "elements": [
+    {
+     "glyph": "CITY",
+     "label": "castillo",
+     "zone": "NE"
+    },
+    {
+     "glyph": "FIGURE",
+     "label": "figura de negro",
+     "zone": "C"
+    },
+    {
+     "glyph": "WALL",
+     "label": "puente",
+     "zone": "E"
+    },
+    {
+     "glyph": "CUP",
+     "label": "tres derramadas",
+     "zone": "SW"
+    },
+    {
+     "glyph": "WATER",
+     "label": "río",
+     "zone": "S"
+    },
+    {
+     "glyph": "CUP",
+     "label": "dos en pie",
+     "zone": "SE"
+    }
+   ]
+  },
+  "six_of_cups": {
+   "note": "En una aldea vieja, un niño ofrece a una niña una copa llena de flores.",
+   "elements": [
+    {
+     "glyph": "FIGURE",
+     "label": "guardia que se aleja",
+     "zone": "NW"
+    },
+    {
+     "glyph": "CITY",
+     "label": "aldea",
+     "zone": "NE"
+    },
+    {
+     "glyph": "FIGURE",
+     "label": "niño",
+     "zone": "W"
+    },
+    {
+     "glyph": "FLOWER",
+     "label": "copa con flores",
+     "zone": "C"
+    },
+    {
+     "glyph": "FIGURE",
+     "label": "niña",
+     "zone": "E"
+    },
+    {
+     "glyph": "CUP",
+     "label": "seis copas",
+     "zone": "S"
+    }
+   ]
+  },
+  "seven_of_cups": {
+   "note": "Alguien de espaldas mira siete copas en las nubes: un castillo, joyas, una corona de laurel, una serpiente, un dragón, una figura velada.",
+   "elements": [
+    {
+     "glyph": "CITY",
+     "label": "castillo",
+     "zone": "NW"
+    },
+    {
+     "glyph": "VEIL",
+     "label": "figura velada",
+     "zone": "N"
+    },
+    {
+     "glyph": "SERPENT",
+     "label": "serpiente",
+     "zone": "NE"
+    },
+    {
+     "glyph": "ORB",
+     "label": "joyas",
+     "zone": "W"
+    },
+    {
+     "glyph": "CUP",
+     "label": "siete copas en nubes",
+     "zone": "C"
+    },
+    {
+     "glyph": "WREATH",
+     "label": "corona de laurel",
+     "zone": "E"
+    },
+    {
+     "glyph": "BEAST",
+     "label": "dragón",
+     "zone": "SW"
+    },
+    {
+     "glyph": "FIGURE",
+     "label": "el que mira",
+     "zone": "S"
+    }
+   ]
+  },
+  "eight_of_cups": {
+   "note": "Bajo la luna, una figura deja ocho copas apiladas y sube hacia los montes.",
+   "elements": [
+    {
+     "glyph": "MOON",
+     "label": "luna",
+     "zone": "N"
+    },
+    {
+     "glyph": "MOUNTAIN",
+     "label": "montes",
+     "zone": "NE"
+    },
+    {
+     "glyph": "FIGURE",
+     "label": "el que se va",
+     "zone": "C"
+    },
+    {
+     "glyph": "WAND",
+     "label": "bastón",
+     "zone": "E"
+    },
+    {
+     "glyph": "WATER",
+     "label": "agua",
+     "zone": "SW"
+    },
+    {
+     "glyph": "CUP",
+     "label": "ocho copas apiladas",
+     "zone": "S"
+    }
+   ]
+  },
+  "nine_of_cups": {
+   "note": "Un hombre satisfecho, sentado de brazos cruzados ante nueve copas en una repisa.",
+   "elements": [
+    {
+     "glyph": "CUP",
+     "label": "nueve copas",
+     "zone": "N"
+    },
+    {
+     "glyph": "VEIL",
+     "label": "paño azul",
+     "zone": "W"
+    },
+    {
+     "glyph": "SEATED",
+     "label": "el satisfecho",
+     "zone": "C"
+    },
+    {
+     "glyph": "THRONE",
+     "label": "banco",
+     "zone": "S"
+    }
+   ]
+  },
+  "ten_of_cups": {
+   "note": "Una pareja abraza el cielo, donde diez copas forman un arcoíris; dos niños bailan; al fondo, su casa.",
+   "elements": [
+    {
+     "glyph": "RAINBOW",
+     "label": "arcoíris de copas",
+     "zone": "N"
+    },
+    {
+     "glyph": "CITY",
+     "label": "casa",
+     "zone": "NE"
+    },
+    {
+     "glyph": "FIGURE",
+     "label": "la pareja",
+     "zone": "C"
+    },
+    {
+     "glyph": "FIGURE",
+     "label": "dos niños",
+     "zone": "E"
+    },
+    {
+     "glyph": "WATER",
+     "label": "río",
+     "zone": "S"
+    },
+    {
+     "glyph": "TREE",
+     "label": "árboles",
+     "zone": "SE"
+    }
+   ]
+  },
+  "page_of_cups": {
+   "note": "Un joven de túnica floreada mira un pez que asoma de su copa; detrás, el mar.",
+   "elements": [
+    {
+     "glyph": "FISH",
+     "label": "pez en la copa",
+     "zone": "NE"
+    },
+    {
+     "glyph": "FLOWER",
+     "label": "túnica de lotos",
+     "zone": "W"
+    },
+    {
+     "glyph": "FIGURE",
+     "label": "el paje",
+     "zone": "C"
+    },
+    {
+     "glyph": "CUP",
+     "label": "copa",
+     "zone": "E"
+    },
+    {
+     "glyph": "WATER",
+     "label": "mar",
+     "zone": "S"
+    }
+   ]
+  },
+  "knight_of_cups": {
+   "note": "Un caballero de casco alado avanza al paso con una copa en la mano; un río cruza el valle.",
+   "elements": [
+    {
+     "glyph": "MOUNTAIN",
+     "label": "colinas",
+     "zone": "NW"
+    },
+    {
+     "glyph": "FIGURE",
+     "label": "el caballero",
+     "zone": "N"
+    },
+    {
+     "glyph": "CUP",
+     "label": "copa",
+     "zone": "NE"
+    },
+    {
+     "glyph": "BEAST",
+     "label": "caballo al paso",
+     "zone": "C"
+    },
+    {
+     "glyph": "WATER",
+     "label": "río",
+     "zone": "S"
+    }
+   ]
+  },
+  "queen_of_cups": {
+   "note": "Una reina en la orilla contempla una copa cerrada y labrada; querubines en el trono.",
+   "elements": [
+    {
+     "glyph": "ANGEL",
+     "label": "querubines",
+     "zone": "N"
+    },
+    {
+     "glyph": "SEATED",
+     "label": "la reina",
+     "zone": "C"
+    },
+    {
+     "glyph": "CUP",
+     "label": "copa cerrada",
+     "zone": "E"
+    },
+    {
+     "glyph": "CLIFF",
+     "label": "orilla",
+     "zone": "SW"
+    },
+    {
+     "glyph": "WATER",
+     "label": "mar",
+     "zone": "S"
+    }
+   ]
+  },
+  "king_of_cups": {
+   "note": "Un rey en un trono que flota en el mar, con copa y cetro; detrás, un barco y un pez que salta.",
+   "elements": [
+    {
+     "glyph": "BOAT",
+     "label": "barco",
+     "zone": "NW"
+    },
+    {
+     "glyph": "FISH",
+     "label": "pez que salta",
+     "zone": "NE"
+    },
+    {
+     "glyph": "CUP",
+     "label": "copa",
+     "zone": "W"
+    },
+    {
+     "glyph": "SEATED",
+     "label": "el rey",
+     "zone": "C"
+    },
+    {
+     "glyph": "WAND",
+     "label": "cetro",
+     "zone": "E"
+    },
+    {
+     "glyph": "WATER",
+     "label": "mar",
+     "zone": "S"
+    }
+   ]
+  },
+  "ace_of_swords": {
+   "note": "Una mano sale de una nube con una espada en alto, coronada y con ramas de olivo y palma.",
+   "elements": [
+    {
+     "glyph": "FLOWER",
+     "label": "olivo y palma",
+     "zone": "NW"
+    },
+    {
+     "glyph": "CROWN",
+     "label": "corona",
+     "zone": "N"
+    },
+    {
+     "glyph": "DROPS",
+     "label": "gotas",
+     "zone": "NE"
+    },
+    {
+     "glyph": "SWORD",
+     "label": "espada en alto",
+     "zone": "C"
+    },
+    {
+     "glyph": "HAND",
+     "label": "mano en la nube",
+     "zone": "E"
+    },
+    {
+     "glyph": "MOUNTAIN",
+     "label": "montes",
+     "zone": "S"
+    }
+   ]
+  },
+  "two_of_swords": {
+   "note": "Una mujer con los ojos vendados sostiene dos espadas cruzadas ante el mar, bajo una luna creciente.",
+   "elements": [
+    {
+     "glyph": "SWORD",
+     "label": "dos espadas cruzadas",
+     "zone": "N"
+    },
+    {
+     "glyph": "MOON",
+     "label": "creciente",
+     "zone": "NE"
+    },
+    {
+     "glyph": "SEATED",
+     "label": "la vendada",
+     "zone": "C"
+    },
+    {
+     "glyph": "WATER",
+     "label": "mar",
+     "zone": "S"
+    },
+    {
+     "glyph": "CLIFF",
+     "label": "rocas",
+     "zone": "SE"
+    }
+   ]
+  },
+  "three_of_swords": {
+   "note": "Tres espadas atraviesan un corazón bajo nubes y lluvia.",
+   "elements": [
+    {
+     "glyph": "CLOUD",
+     "label": "nubes",
+     "zone": "NW"
+    },
+    {
+     "glyph": "SWORD",
+     "label": "tres espadas",
+     "zone": "N"
+    },
+    {
+     "glyph": "HEART",
+     "label": "corazón",
+     "zone": "C"
+    },
+    {
+     "glyph": "DROPS",
+     "label": "lluvia",
+     "zone": "S"
+    }
+   ]
+  },
+  "four_of_swords": {
+   "note": "Un caballero yace en oración sobre un sepulcro; tres espadas cuelgan en la pared y una va al costado.",
+   "elements": [
+    {
+     "glyph": "SWORD",
+     "label": "tres espadas colgadas",
+     "zone": "N"
+    },
+    {
+     "glyph": "FIGURE",
+     "label": "yacente en oración",
+     "zone": "C"
+    },
+    {
+     "glyph": "SWORD",
+     "label": "una al costado",
+     "zone": "SW"
+    },
+    {
+     "glyph": "COFFIN",
+     "label": "sepulcro",
+     "zone": "S"
+    }
+   ]
+  },
+  "five_of_swords": {
+   "note": "Un hombre recoge espadas con sonrisa; dos se alejan vencidos; el cielo está rasgado.",
+   "elements": [
+    {
+     "glyph": "CLOUD",
+     "label": "nubes rasgadas",
+     "zone": "N"
+    },
+    {
+     "glyph": "WATER",
+     "label": "mar",
+     "zone": "NE"
+    },
+    {
+     "glyph": "FIGURE",
+     "label": "el que recoge",
+     "zone": "C"
+    },
+    {
+     "glyph": "FIGURE",
+     "label": "dos que se van",
+     "zone": "E"
+    },
+    {
+     "glyph": "SWORD",
+     "label": "dos en el suelo",
+     "zone": "S"
+    }
+   ]
+  },
+  "six_of_swords": {
+   "note": "Un barquero lleva en su barca a una mujer y un niño, con seis espadas clavadas, hacia la otra orilla.",
+   "elements": [
+    {
+     "glyph": "SWORD",
+     "label": "seis espadas",
+     "zone": "N"
+    },
+    {
+     "glyph": "MOUNTAIN",
+     "label": "orilla lejana",
+     "zone": "NE"
+    },
+    {
+     "glyph": "FIGURE",
+     "label": "el barquero",
+     "zone": "W"
+    },
+    {
+     "glyph": "BOAT",
+     "label": "barca",
+     "zone": "C"
+    },
+    {
+     "glyph": "FIGURE",
+     "label": "mujer y niño",
+     "zone": "E"
+    },
+    {
+     "glyph": "WATER",
+     "label": "agua",
+     "zone": "S"
+    }
+   ]
+  },
+  "seven_of_swords": {
+   "note": "Un hombre se escabulle de un campamento con cinco espadas; deja dos clavadas.",
+   "elements": [
+    {
+     "glyph": "FIGURE",
+     "label": "soldados lejanos",
+     "zone": "NW"
+    },
+    {
+     "glyph": "CITY",
+     "label": "tiendas",
+     "zone": "NE"
+    },
+    {
+     "glyph": "SWORD",
+     "label": "dos clavadas",
+     "zone": "W"
+    },
+    {
+     "glyph": "FIGURE",
+     "label": "el que se escabulle",
+     "zone": "C"
+    },
+    {
+     "glyph": "SWORD",
+     "label": "cinco que se lleva",
+     "zone": "E"
+    }
+   ]
+  },
+  "eight_of_swords": {
+   "note": "Una mujer atada y vendada entre ocho espadas; a lo lejos, un castillo en un risco.",
+   "elements": [
+    {
+     "glyph": "CITY",
+     "label": "castillo",
+     "zone": "NE"
+    },
+    {
+     "glyph": "SWORD",
+     "label": "espadas",
+     "zone": "W"
+    },
+    {
+     "glyph": "FIGURE",
+     "label": "atada y vendada",
+     "zone": "C"
+    },
+    {
+     "glyph": "SWORD",
+     "label": "más espadas",
+     "zone": "E"
+    },
+    {
+     "glyph": "WATER",
+     "label": "charcos",
+     "zone": "S"
+    }
+   ]
+  },
+  "nine_of_swords": {
+   "note": "Una mujer sentada en su lecho se cubre el rostro; nueve espadas sobre el fondo negro.",
+   "elements": [
+    {
+     "glyph": "SWORD",
+     "label": "nueve espadas",
+     "zone": "N"
+    },
+    {
+     "glyph": "FIGURE",
+     "label": "rostro entre manos",
+     "zone": "C"
+    },
+    {
+     "glyph": "FLOWER",
+     "label": "colcha de rosas",
+     "zone": "SW"
+    },
+    {
+     "glyph": "BED",
+     "label": "lecho",
+     "zone": "S"
+    }
+   ]
+  },
+  "ten_of_swords": {
+   "note": "Un hombre yace boca abajo con diez espadas clavadas; el cielo es negro y amanece sobre el agua.",
+   "elements": [
+    {
+     "glyph": "CLOUD",
+     "label": "cielo oscuro",
+     "zone": "N"
+    },
+    {
+     "glyph": "SWORD",
+     "label": "diez espadas",
+     "zone": "C"
+    },
+    {
+     "glyph": "SUN",
+     "label": "alba",
+     "zone": "E"
+    },
+    {
+     "glyph": "FIGURE",
+     "label": "el caído",
+     "zone": "S"
+    },
+    {
+     "glyph": "WATER",
+     "label": "agua",
+     "zone": "SE"
+    }
+   ]
+  },
+  "page_of_swords": {
+   "note": "Un joven en terreno alto empuña su espada; el viento mueve nubes, aves y árboles.",
+   "elements": [
+    {
+     "glyph": "BIRD",
+     "label": "aves",
+     "zone": "NW"
+    },
+    {
+     "glyph": "CLOUD",
+     "label": "nubes",
+     "zone": "N"
+    },
+    {
+     "glyph": "SWORD",
+     "label": "espada en alto",
+     "zone": "NE"
+    },
+    {
+     "glyph": "TREE",
+     "label": "árboles al viento",
+     "zone": "W"
+    },
+    {
+     "glyph": "FIGURE",
+     "label": "el paje",
+     "zone": "C"
+    },
+    {
+     "glyph": "CLIFF",
+     "label": "terreno alto",
+     "zone": "S"
+    }
+   ]
+  },
+  "knight_of_swords": {
+   "note": "Un caballero carga al galope con la espada en alto; los árboles se doblan al viento.",
+   "elements": [
+    {
+     "glyph": "BIRD",
+     "label": "aves",
+     "zone": "NW"
+    },
+    {
+     "glyph": "FIGURE",
+     "label": "el caballero",
+     "zone": "N"
+    },
+    {
+     "glyph": "SWORD",
+     "label": "espada en alto",
+     "zone": "NE"
+    },
+    {
+     "glyph": "CLOUD",
+     "label": "nubes",
+     "zone": "W"
+    },
+    {
+     "glyph": "BEAST",
+     "label": "caballo al galope",
+     "zone": "C"
+    },
+    {
+     "glyph": "TREE",
+     "label": "árboles doblados",
+     "zone": "SW"
+    }
+   ]
+  },
+  "queen_of_swords": {
+   "note": "Una reina de perfil alza su espada; mariposas en el trono, nubes bajas y un ave.",
+   "elements": [
+    {
+     "glyph": "SWORD",
+     "label": "espada en alto",
+     "zone": "N"
+    },
+    {
+     "glyph": "BIRD",
+     "label": "ave",
+     "zone": "NE"
+    },
+    {
+     "glyph": "SEATED",
+     "label": "la reina",
+     "zone": "C"
+    },
+    {
+     "glyph": "BUTTERFLY",
+     "label": "mariposas",
+     "zone": "E"
+    },
+    {
+     "glyph": "CLOUD",
+     "label": "nubes bajas",
+     "zone": "S"
+    }
+   ]
+  },
+  "king_of_swords": {
+   "note": "Un rey de frente con la espada en alto; mariposas en el trono, árboles y aves.",
+   "elements": [
+    {
+     "glyph": "SWORD",
+     "label": "espada en alto",
+     "zone": "N"
+    },
+    {
+     "glyph": "BIRD",
+     "label": "aves",
+     "zone": "NE"
+    },
+    {
+     "glyph": "TREE",
+     "label": "árboles",
+     "zone": "W"
+    },
+    {
+     "glyph": "SEATED",
+     "label": "el rey",
+     "zone": "C"
+    },
+    {
+     "glyph": "BUTTERFLY",
+     "label": "mariposas",
+     "zone": "E"
+    },
+    {
+     "glyph": "CLOUD",
+     "label": "nubes",
+     "zone": "S"
+    }
+   ]
+  },
+  "ace_of_pentacles": {
+   "note": "Una mano sale de una nube con un oro; abajo, un jardín de lirios y un arco de seto que abre a los montes.",
+   "elements": [
+    {
+     "glyph": "PENTACLE",
+     "label": "oro",
+     "zone": "N"
+    },
+    {
+     "glyph": "CLOUD",
+     "label": "nube",
+     "zone": "W"
+    },
+    {
+     "glyph": "HAND",
+     "label": "mano",
+     "zone": "C"
+    },
+    {
+     "glyph": "FLOWER",
+     "label": "lirios",
+     "zone": "SW"
+    },
+    {
+     "glyph": "PATH",
+     "label": "arco del seto",
+     "zone": "S"
+    },
+    {
+     "glyph": "MOUNTAIN",
+     "label": "montes",
+     "zone": "SE"
+    }
+   ]
+  },
+  "two_of_pentacles": {
+   "note": "Un joven baila con dos oros unidos por una cinta en forma de lemniscata; detrás, naves en olas altas.",
+   "elements": [
+    {
+     "glyph": "INFINITY",
+     "label": "cinta en lemniscata",
+     "zone": "N"
+    },
+    {
+     "glyph": "BOAT",
+     "label": "naves",
+     "zone": "NE"
+    },
+    {
+     "glyph": "PENTACLE",
+     "label": "dos oros",
+     "zone": "W"
+    },
+    {
+     "glyph": "FIGURE",
+     "label": "el que danza",
+     "zone": "C"
+    },
+    {
+     "glyph": "WATER",
+     "label": "olas",
+     "zone": "E"
+    }
+   ]
+  },
+  "three_of_pentacles": {
+   "note": "En una iglesia, un escultor en su banco escucha a un monje y a un arquitecto con planos.",
+   "elements": [
+    {
+     "glyph": "PENTACLE",
+     "label": "tres oros en el arco",
+     "zone": "N"
+    },
+    {
+     "glyph": "FIGURE",
+     "label": "el escultor",
+     "zone": "W"
+    },
+    {
+     "glyph": "PILLAR",
+     "label": "arco gótico",
+     "zone": "C"
+    },
+    {
+     "glyph": "FIGURE",
+     "label": "monje y arquitecto",
+     "zone": "E"
+    },
+    {
+     "glyph": "TABLE",
+     "label": "banco",
+     "zone": "SW"
+    },
+    {
+     "glyph": "SCROLL",
+     "label": "planos",
+     "zone": "SE"
+    }
+   ]
+  },
+  "four_of_pentacles": {
+   "note": "Un hombre coronado abraza un oro; otro en la corona y dos bajo los pies; detrás, la ciudad.",
+   "elements": [
+    {
+     "glyph": "CROWN",
+     "label": "oro en la corona",
+     "zone": "N"
+    },
+    {
+     "glyph": "CITY",
+     "label": "ciudad",
+     "zone": "NE"
+    },
+    {
+     "glyph": "SEATED",
+     "label": "el que retiene",
+     "zone": "C"
+    },
+    {
+     "glyph": "PENTACLE",
+     "label": "oro abrazado",
+     "zone": "E"
+    },
+    {
+     "glyph": "PENTACLE",
+     "label": "dos bajo los pies",
+     "zone": "S"
+    }
+   ]
+  },
+  "five_of_pentacles": {
+   "note": "Dos mendigos, uno con muletas, pasan en la nieve junto a una vidriera iluminada de cinco oros.",
+   "elements": [
+    {
+     "glyph": "PENTACLE",
+     "label": "vidriera de cinco oros",
+     "zone": "N"
+    },
+    {
+     "glyph": "WAND",
+     "label": "muletas",
+     "zone": "W"
+    },
+    {
+     "glyph": "FIGURE",
+     "label": "dos mendigos",
+     "zone": "C"
+    },
+    {
+     "glyph": "DROPS",
+     "label": "nieve",
+     "zone": "S"
+    }
+   ]
+  },
+  "six_of_pentacles": {
+   "note": "Un mercader con una balanza da monedas a dos que se arrodillan.",
+   "elements": [
+    {
+     "glyph": "PENTACLE",
+     "label": "seis oros",
+     "zone": "N"
+    },
+    {
+     "glyph": "FIGURE",
+     "label": "el mercader",
+     "zone": "C"
+    },
+    {
+     "glyph": "SCALES",
+     "label": "balanza",
+     "zone": "E"
+    },
+    {
+     "glyph": "FIGURE",
+     "label": "dos que reciben",
+     "zone": "S"
+    }
+   ]
+  },
+  "seven_of_pentacles": {
+   "note": "Un labrador apoyado en su azada mira un arbusto con siete oros.",
+   "elements": [
+    {
+     "glyph": "PENTACLE",
+     "label": "siete oros",
+     "zone": "NE"
+    },
+    {
+     "glyph": "WAND",
+     "label": "azada",
+     "zone": "W"
+    },
+    {
+     "glyph": "FIGURE",
+     "label": "el labrador",
+     "zone": "C"
+    },
+    {
+     "glyph": "TREE",
+     "label": "arbusto",
+     "zone": "E"
+    }
+   ]
+  },
+  "eight_of_pentacles": {
+   "note": "Un artesano talla oros en su banco; los terminados cuelgan de un poste; a lo lejos, una ciudad.",
+   "elements": [
+    {
+     "glyph": "CITY",
+     "label": "ciudad lejana",
+     "zone": "NW"
+    },
+    {
+     "glyph": "FIGURE",
+     "label": "el artesano",
+     "zone": "C"
+    },
+    {
+     "glyph": "PENTACLE",
+     "label": "oros en el poste",
+     "zone": "E"
+    },
+    {
+     "glyph": "PENTACLE",
+     "label": "uno en el suelo",
+     "zone": "SW"
+    },
+    {
+     "glyph": "TABLE",
+     "label": "banco de trabajo",
+     "zone": "S"
+    }
+   ]
+  },
+  "nine_of_pentacles": {
+   "note": "Una dama ricamente vestida, con un halcón en la mano, pasea por un viñedo lleno de oros.",
+   "elements": [
+    {
+     "glyph": "BIRD",
+     "label": "halcón",
+     "zone": "NW"
+    },
+    {
+     "glyph": "CITY",
+     "label": "castillo",
+     "zone": "NE"
+    },
+    {
+     "glyph": "PENTACLE",
+     "label": "nueve oros",
+     "zone": "W"
+    },
+    {
+     "glyph": "FIGURE",
+     "label": "la dama",
+     "zone": "C"
+    },
+    {
+     "glyph": "FRUIT",
+     "label": "viñedo",
+     "zone": "E"
+    }
+   ]
+  },
+  "ten_of_pentacles": {
+   "note": "Bajo un arco, un anciano con dos perros, una pareja y un niño; diez oros dispuestos como un árbol.",
+   "elements": [
+    {
+     "glyph": "CITY",
+     "label": "casa y castillo",
+     "zone": "NW"
+    },
+    {
+     "glyph": "PILLAR",
+     "label": "arco",
+     "zone": "N"
+    },
+    {
+     "glyph": "PENTACLE",
+     "label": "diez oros en árbol",
+     "zone": "NE"
+    },
+    {
+     "glyph": "FIGURE",
+     "label": "el anciano",
+     "zone": "W"
+    },
+    {
+     "glyph": "FIGURE",
+     "label": "la pareja",
+     "zone": "C"
+    },
+    {
+     "glyph": "FIGURE",
+     "label": "el niño",
+     "zone": "E"
+    },
+    {
+     "glyph": "BEAST",
+     "label": "dos perros",
+     "zone": "SW"
+    }
+   ]
+  },
+  "page_of_pentacles": {
+   "note": "Un joven en el campo sostiene un oro en alto y lo contempla.",
+   "elements": [
+    {
+     "glyph": "PENTACLE",
+     "label": "oro en alto",
+     "zone": "N"
+    },
+    {
+     "glyph": "TREE",
+     "label": "arboleda",
+     "zone": "W"
+    },
+    {
+     "glyph": "FIGURE",
+     "label": "el paje",
+     "zone": "C"
+    },
+    {
+     "glyph": "MOUNTAIN",
+     "label": "monte",
+     "zone": "E"
+    },
+    {
+     "glyph": "WHEAT",
+     "label": "campo arado",
+     "zone": "S"
+    }
+   ]
+  },
+  "knight_of_pentacles": {
+   "note": "Un caballero inmóvil sobre un caballo negro pesado, con un oro en la mano, ante un campo arado.",
+   "elements": [
+    {
+     "glyph": "FIGURE",
+     "label": "el caballero",
+     "zone": "N"
+    },
+    {
+     "glyph": "PENTACLE",
+     "label": "oro",
+     "zone": "NE"
+    },
+    {
+     "glyph": "BEAST",
+     "label": "caballo quieto",
+     "zone": "C"
+    },
+    {
+     "glyph": "WHEAT",
+     "label": "campo arado",
+     "zone": "S"
+    }
+   ]
+  },
+  "queen_of_pentacles": {
+   "note": "Una reina en un jardín mira el oro en su regazo; rosas arriba, un conejo, cabras en el trono.",
+   "elements": [
+    {
+     "glyph": "FLOWER",
+     "label": "pérgola de rosas",
+     "zone": "N"
+    },
+    {
+     "glyph": "MOUNTAIN",
+     "label": "montes",
+     "zone": "NE"
+    },
+    {
+     "glyph": "HORNS",
+     "label": "cabras del trono",
+     "zone": "W"
+    },
+    {
+     "glyph": "SEATED",
+     "label": "la reina",
+     "zone": "C"
+    },
+    {
+     "glyph": "PENTACLE",
+     "label": "oro en el regazo",
+     "zone": "S"
+    },
+    {
+     "glyph": "BEAST",
+     "label": "conejo",
+     "zone": "SE"
+    }
+   ]
+  },
+  "king_of_pentacles": {
+   "note": "Un rey en un trono con cabezas de toro, con oro y cetro; su manto lleva racimos; detrás, un castillo.",
+   "elements": [
+    {
+     "glyph": "CITY",
+     "label": "castillo",
+     "zone": "NE"
+    },
+    {
+     "glyph": "WAND",
+     "label": "cetro",
+     "zone": "W"
+    },
+    {
+     "glyph": "SEATED",
+     "label": "el rey",
+     "zone": "C"
+    },
+    {
+     "glyph": "PENTACLE",
+     "label": "oro",
+     "zone": "E"
+    },
+    {
+     "glyph": "HORNS",
+     "label": "toros del trono",
+     "zone": "SW"
+    },
+    {
+     "glyph": "FRUIT",
+     "label": "racimos de uvas",
+     "zone": "S"
+    }
+   ]
   }
+ }
 }
