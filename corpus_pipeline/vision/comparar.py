@@ -30,6 +30,23 @@ CATALOGOS = [
 RESERVADOS = {"minchiate-florence", "solesio"}
 # Otra impresión de un mazo de la base: sirve para medir «mazo registrado».
 SOLO_PRUEBA = {"rws-1910"}
+# Mazos que son el mismo mazo (una restauración del otro): al retirar uno para
+# medirlo, su gemelo tampoco entrena; si no, el «mazo nunca visto» ya se vio.
+GEMELOS = {"conver-1760": {"ben-dov"}, "ben-dov": {"conver-1760"}}
+
+
+# Medición estricta: se retira la familia entera (mismo grabado de base).
+FAMILIAS = [{"dodal", "conver-1760", "ben-dov", "marseille"}]
+
+
+def retirados(m, estricto=False):
+    fuera = {m} | GEMELOS.get(m, set())
+    if estricto:
+        for fam in FAMILIAS:
+            if m in fam:
+                fuera |= fam
+    return fuera
+
 
 MODELOS = {
     # nombre: (biblioteca, arquitectura, pesos)
@@ -190,7 +207,7 @@ def acierto(p, verdad, clases):
     return bien[:, 0], bien.any(1)
 
 
-def medir(rutas, final=False):
+def medir(rutas, final=False, estricto=False):
     for ruta in rutas:
         z = np.load(ruta)
         X, mazo, carta, copia = z["X"], z["mazo"], z["carta"], z["copia"]
@@ -209,7 +226,8 @@ def medir(rutas, final=False):
             extra = sorted(RESERVADOS & set(mazo)) if final else []
             for m in desarrollo + extra:
                 te = (mazo == m) & (copia == 0) & alcance
-                tr = (mazo != m) & np.isin(mazo, desarrollo) & alcance
+                fuera = list(retirados(m, estricto))
+                tr = ~np.isin(mazo, fuera) & np.isin(mazo, desarrollo) & alcance
                 if te.sum() < 5:
                     continue
                 pts = puntajes(X, carta, tr, te, clases, T)
@@ -238,11 +256,12 @@ def main():
     m = sub.add_parser("medir")
     m.add_argument("rutas", nargs="+")
     m.add_argument("--final", action="store_true", help="incluye los mazos reservados")
+    m.add_argument("--estricto", action="store_true", help="retira la familia del mazo medido")
     a = p.parse_args()
     if a.orden == "vectores":
         vectores(a)
     else:
-        medir(a.rutas, a.final)
+        medir(a.rutas, a.final, a.estricto)
 
 
 if __name__ == "__main__":
