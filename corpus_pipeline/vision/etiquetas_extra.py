@@ -49,6 +49,9 @@ MAYORES_ET = {
 }
 
 
+PALOS = ("_of_cups", "_of_pentacles", "_of_swords", "_of_wands")
+
+
 def sola_busca(n):
     if n == 0:
         return "the_fool", "Mato, el Loco del Sola Busca"
@@ -85,7 +88,7 @@ def main():
         card, nota = regla(n)
         if card:
             x["card_id"] = card
-            x["arcano"] = "menor" if "_of_" in card else "mayor"
+            x["arcano"] = "menor" if card.endswith(PALOS) else "mayor"
             x["variante"] = nota
             x["estado"] = REVISADA
             cambios += 1

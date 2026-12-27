@@ -175,7 +175,8 @@ def vectores(a):
 
 
 def es_menor(c):
-    return "_of_" in c
+    # Por el palo, no por «_of_»: wheel_of_fortune es un arcano mayor.
+    return c.endswith(("_of_cups", "_of_pentacles", "_of_swords", "_of_wands"))
 
 
 def softmax(s, t):
