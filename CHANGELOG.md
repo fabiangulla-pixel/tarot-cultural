@@ -2,6 +2,35 @@
 
 Formato basado en [Keep a Changelog](https://keepachangelog.com/es-ES/1.1.0/).
 
+## [0.7.0] - 2026-12-28
+
+### Añadido
+- **Literatura y filosofía con escena**: «Ecos literarios y filosóficos» ya no
+  dice solo que un autor publicó un libro. Cada obra trae la escena resumida,
+  qué hace la obra con esa carta y la fuente: Boecio, Dante, Petrarca, Eliot
+  (*La tierra baldía*), Calvino (tres historias de *El castillo de los destinos
+  cruzados*, carta por carta), Charles Williams, Meyrink (*El Golem*), Breton
+  (*Arcano 17*) y Stephen King. Las menciones breves de antes quedan debajo,
+  como «También se ha dicho».
+- **Cultura popular**: capítulo nuevo con *JoJo's Bizarre Adventure: Stardust
+  Crusaders* (los 22 Stands de los arcanos mayores), Persona, *Vive y deja
+  morir*, *Cleo de 5 a 7*, el Jardín del Tarot de Niki de Saint Phalle, Led
+  Zeppelin IV, Balatro y el corazón atravesado del Tres de Espadas.
+  Fuentes en `corpus_pipeline/literatura/obras.md`; `construir.py` genera
+  `assets/literatura.json` y una prueba exige que esté al día. Solo hechos
+  verificados: cinco mayores (Sacerdotisa, Justicia, Fuerza, Templanza, Sol)
+  aún no tienen obra literaria comprobada y no se rellenan.
+- Símbolos: tesauro (99 símbolos, Iconclass verificado) y fichas
+  iconográficas de las 22 mayores en las tradiciones Rider-Waite y Marsella.
+
+### Visión (fuera de la app todavía)
+- Medición sobre fotos reales de dos mazos de artista (nunca usadas para
+  entrenar) y afinado de SigLIP2 (`corpus_pipeline/vision/afinar.py`):
+  mayores 86,7 % / 95,6 % (cumple el criterio 85/95); 78 cartas 59,4 % /
+  85,8 %, y 60,6 % / 89,0 % sumando el conteo de objetos del palo
+  (`contar.py`, `fusionar_conteo.py`); falta la primera opción (criterio 65).
+  No se integra hasta cumplir ambos. Traspaso en `docs/TRASPASO_VISION_2.md`.
+
 ## [0.6.0] - 2026-12-27
 
 ### Añadido
