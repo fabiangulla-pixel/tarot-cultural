@@ -1,3 +1,5 @@
+import java.util.Properties
+
 plugins {
     id("com.android.application")
     id("org.jetbrains.kotlin.android")
@@ -11,16 +13,35 @@ android {
     compileSdk = 35
 
     defaultConfig {
-        applicationId = "com.tarotcultural"
+        // Identificador permanente en Google Play (arcanapp.app al revés). El
+        // namespace del código sigue siendo com.tarotcultural: no se ve fuera.
+        applicationId = "app.arcanapp"
         minSdk = 26
         targetSdk = 35
-        versionCode = 5
-        versionName = "0.4.1"
+        versionCode = 6
+        versionName = "0.5.0"
         testInstrumentationRunner = "androidx.test.runner.AndroidJUnitRunner"
+    }
+
+    // Firma de lanzamiento: la clave vive fuera del repositorio, en
+    // ~/.arcanapp/firma.properties. Sin ese archivo (CI, otro PC) la versión de
+    // lanzamiento sale sin firmar y nada se rompe.
+    val firma = File(System.getProperty("user.home"), ".arcanapp/firma.properties")
+    if (firma.exists()) {
+        val p = Properties().apply { firma.inputStream().use { load(it) } }
+        signingConfigs {
+            create("subida") {
+                storeFile = file(p.getProperty("storeFile"))
+                storePassword = p.getProperty("storePassword")
+                keyAlias = p.getProperty("keyAlias")
+                keyPassword = p.getProperty("keyPassword")
+            }
+        }
     }
 
     buildTypes {
         release {
+            signingConfigs.findByName("subida")?.let { signingConfig = it }
             isMinifyEnabled = false
             proguardFiles(
                 getDefaultProguardFile("proguard-android-optimize.txt"),

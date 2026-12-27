@@ -2,6 +2,26 @@
 
 Formato basado en [Keep a Changelog](https://keepachangelog.com/es-ES/1.1.0/).
 
+## [0.5.0] - 2026-12-27
+
+### Añadido
+- **Lectura junguiana**: capítulo nuevo en cada ficha. Los 22 mayores traen la
+  lectura arquetípica posjunguiana (Nichols, Pollack) y sus arquetipos como
+  fichas que abren la definición del concepto con su obra de Jung (17
+  conceptos: sombra, persona, ánima y ánimus, sí-mismo, Gran Madre, viejo
+  sabio, embaucador, individuación…). Los menores traen la función psicológica
+  de su palo (Tipos psicológicos). «Jung y el tarot» explica que es una
+  relectura del siglo XX, no la intención de los creadores del tarot
+  (`assets/jung.json`, `ui/jung/JungSection.kt`).
+- Firma de lanzamiento para Google Play: la clave vive fuera del repositorio
+  (`~/.arcanapp/firma.properties`); sin ella, la versión de lanzamiento sale
+  sin firmar y la compilación no se rompe.
+
+### Cambiado
+- Identificador permanente de la app: `app.arcanapp` (antes
+  `com.tarotcultural`). Se instala como app nueva: hay que desinstalar una vez
+  la anterior.
+
 ## [0.4.1] - 2026-12-27
 
 ### Añadido

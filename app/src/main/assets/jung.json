@@ -1,0 +1,271 @@
+{
+ "schemaVersion": 1,
+ "intro": [
+  "Carl Gustav Jung (1875-1961) casi no escribió sobre el tarot. En su seminario sobre las visiones (1930-1934) lo mencionó de paso: vio en las cartas imágenes de tipo arquetípico, símbolos con los que se juega como el inconsciente parece jugar con sus contenidos.",
+  "La lectura que asigna a cada carta un arquetipo es posterior a Jung. La construyeron autores posjunguianos, sobre todo Sallie Nichols (Jung and Tarot: An Archetypal Journey, 1980) y Rachel Pollack (Seventy-Eight Degrees of Wisdom, 1980), que leyeron los triunfos como etapas de un viaje de individuación: el «viaje del Loco».",
+  "Es una relectura del siglo XX, no la intención de quienes pintaron los naipes en el Renacimiento. ArcanApp la presenta como lo que es: un capítulo de la historia cultural del tarot, en el que la psicología sustituyó a la adivinación como forma de darle sentido a las imágenes."
+ ],
+ "references": [
+  "Sallie Nichols, Jung and Tarot: An Archetypal Journey (Nueva York: Samuel Weiser, 1980).",
+  "Rachel Pollack, Seventy-Eight Degrees of Wisdom (Wellingborough: Aquarian Press, 1980-1983).",
+  "C. G. Jung, Visions: Notes of the Seminar Given in 1930-1934, ed. Claire Douglas (Princeton University Press, 1997)."
+ ],
+ "archetypes": {
+  "sombra": {
+   "name": "La sombra",
+   "definition": "Lo que el yo no reconoce como propio: rasgos negados o reprimidos que vuelven proyectados en otros. Para Jung, integrarla es el primer paso del proceso de individuación.",
+   "source": "C. G. Jung, Aion (Obra completa, vol. 9/2)"
+  },
+  "persona": {
+   "name": "La persona",
+   "definition": "La máscara social: el papel con el que el individuo se presenta ante los demás. Es necesaria, pero se vuelve un problema cuando el yo se confunde con ella.",
+   "source": "C. G. Jung, Las relaciones entre el yo y lo inconsciente (Obra completa, vol. 7)"
+  },
+  "anima": {
+   "name": "Ánima y ánimus",
+   "definition": "La imagen de lo femenino en el inconsciente del hombre (ánima) y de lo masculino en el de la mujer (ánimus): mediadores entre la conciencia y lo inconsciente. Hoy se discute su planteamiento binario.",
+   "source": "C. G. Jung, Aion (Obra completa, vol. 9/2)"
+  },
+  "si_mismo": {
+   "name": "El sí-mismo",
+   "definition": "La totalidad de la psique, consciente e inconsciente, y su centro ordenador. Jung lo veía expresado en imágenes de plenitud: el círculo, el mandala, el niño divino.",
+   "source": "C. G. Jung, Aion (Obra completa, vol. 9/2)"
+  },
+  "gran_madre": {
+   "name": "La Gran Madre",
+   "definition": "El arquetipo materno en su doble cara: la que nutre y protege, y la que devora o retiene. Aparece en diosas de la tierra, vírgenes y brujas.",
+   "source": "C. G. Jung, Los aspectos psicológicos del arquetipo de la madre (Obra completa, vol. 9/1)"
+  },
+  "padre": {
+   "name": "El padre",
+   "definition": "La figura de la ley, el orden y la autoridad. Jung estudió el peso de la imagen paterna en el destino individual.",
+   "source": "C. G. Jung, El significado del padre para el destino del individuo (Obra completa, vol. 4)"
+  },
+  "viejo_sabio": {
+   "name": "El viejo sabio",
+   "definition": "El espíritu como figura de anciano que aparece en el momento de crisis y ofrece consejo, orientación o luz. Mago, ermitaño, maestro.",
+   "source": "C. G. Jung, Acerca de la fenomenología del espíritu en los cuentos (Obra completa, vol. 9/1)"
+  },
+  "embaucador": {
+   "name": "El embaucador",
+   "definition": "El trickster: figura burlona, ambigua, a la vez tonta y astuta, que transgrede las reglas y con ello abre lo nuevo. Jung lo comparó con el bufón y con el Mercurius de los alquimistas.",
+   "source": "C. G. Jung, Acerca de la psicología de la figura del trickster (Obra completa, vol. 9/1)"
+  },
+  "nino_divino": {
+   "name": "El niño divino",
+   "definition": "El niño como imagen de lo que está por venir: comienzo, posibilidad, unión de opuestos. No remite a la infancia biográfica sino a un futuro en germen.",
+   "source": "C. G. Jung, Acerca de la psicología del arquetipo del niño (Obra completa, vol. 9/1)"
+  },
+  "heroe": {
+   "name": "El héroe",
+   "definition": "La figura que se separa de lo conocido, atraviesa pruebas y vuelve transformada. Jung la estudió en mitos de lucha contra el monstruo y de descenso.",
+   "source": "C. G. Jung, Símbolos de transformación (Obra completa, vol. 5)"
+  },
+  "individuacion": {
+   "name": "La individuación",
+   "definition": "El proceso por el que alguien llega a ser quien es: integra la sombra, se distancia de la persona y se orienta hacia el sí-mismo. Es la idea que los posjunguianos proyectaron sobre la secuencia de los triunfos.",
+   "source": "C. G. Jung, Consciencia, inconsciente e individuación (Obra completa, vol. 9/1)"
+  },
+  "inconsciente_colectivo": {
+   "name": "El inconsciente colectivo",
+   "definition": "Una capa de la psique que, según Jung, no procede de la experiencia personal: la comparten los seres humanos y en ella habitan los arquetipos.",
+   "source": "C. G. Jung, Sobre los arquetipos de lo inconsciente colectivo (Obra completa, vol. 9/1)"
+  },
+  "mandala": {
+   "name": "El mandala",
+   "definition": "El círculo ordenado en torno a un centro, que Jung encontró en dibujos de pacientes y en tradiciones religiosas de todo el mundo, como imagen del sí-mismo.",
+   "source": "C. G. Jung, Sobre el simbolismo del mandala (Obra completa, vol. 9/1)"
+  },
+  "coniunctio": {
+   "name": "La coniunctio",
+   "definition": "La «unión de los opuestos» de la alquimia: masculino y femenino, sol y luna, agua y fuego. Jung leyó en los tratados alquímicos una imagen de la integración psíquica.",
+   "source": "C. G. Jung, Mysterium coniunctionis (Obra completa, vol. 14)"
+  },
+  "renacimiento": {
+   "name": "El renacimiento",
+   "definition": "La muerte simbólica seguida de una vida nueva: ritos de paso, transformación interior, resurrección. Jung distinguió varias formas de esa experiencia.",
+   "source": "C. G. Jung, Acerca del renacimiento (Obra completa, vol. 9/1)"
+  },
+  "enantiodromia": {
+   "name": "La enantiodromía",
+   "definition": "El vuelco de algo en su contrario cuando se lleva al extremo. Jung tomó la palabra de Heráclito para describir cómo lo reprimido acaba por imponerse.",
+   "source": "C. G. Jung, Tipos psicológicos (Obra completa, vol. 6)"
+  },
+  "funciones": {
+   "name": "Las cuatro funciones",
+   "definition": "Pensamiento, sentimiento, sensación e intuición: los cuatro modos de orientarse en el mundo que Jung describió en su teoría de los tipos.",
+   "source": "C. G. Jung, Tipos psicológicos (Obra completa, vol. 6)"
+  }
+ },
+ "cards": {
+  "the_fool": {
+   "archetypes": [
+    "embaucador",
+    "nino_divino",
+    "individuacion"
+   ],
+   "text": "La lectura posjunguiana hizo del Loco el protagonista de toda la serie: el viajero sin número que recorre los triunfos como etapas de un camino interior. Tiene algo del embaucador, que se ríe de las reglas, y algo del niño divino, pura posibilidad todavía sin forma."
+  },
+  "the_magician": {
+   "archetypes": [
+    "embaucador"
+   ],
+   "text": "El prestidigitador de feria, con sus cubiletes, se volvió en el siglo XX figura del embaucador: el que maneja las apariencias y, con ello, el primer despertar de la conciencia y la voluntad. Nichols lo emparentó con el Mercurius de los alquimistas."
+  },
+  "the_high_priestess": {
+   "archetypes": [
+    "anima",
+    "inconsciente_colectivo"
+   ],
+   "text": "La Papisa, sentada entre columnas y con un libro cerrado, fue leída como imagen del ánima: la mediadora con lo inconsciente, el saber que no se dice. Jung asoció a Sofía con la sabiduría femenina, y los posjunguianos proyectaron esa figura sobre la carta."
+  },
+  "the_empress": {
+   "archetypes": [
+    "gran_madre"
+   ],
+   "text": "La Emperatriz encarna, para la lectura arquetípica, a la Gran Madre: fecundidad, tierra, cosecha. La psicología analítica insiste en su doble cara: la que da vida y la que puede retener."
+  },
+  "the_emperor": {
+   "archetypes": [
+    "padre"
+   ],
+   "text": "El Emperador es la figura del padre: la ley, el orden, el límite. En el viaje del Loco representa el mundo de las normas que hay que aprender antes de poder cuestionarlas."
+  },
+  "the_hierophant": {
+   "archetypes": [
+    "padre",
+    "persona"
+   ],
+   "text": "El Papa o Hierofante es la autoridad espiritual institucional: la tradición recibida. La lectura junguiana lo ve como el padre en el plano colectivo y como el papel social que la comunidad ofrece para dar sentido."
+  },
+  "the_lovers": {
+   "archetypes": [
+    "anima",
+    "coniunctio"
+   ],
+   "text": "La carta de la elección se leyó como el encuentro con el ánima o el ánimus y como prefiguración de la coniunctio, la unión de opuestos. El Cupido que dispara desde arriba marca que esa unión no se decide del todo por voluntad propia."
+  },
+  "the_chariot": {
+   "archetypes": [
+    "heroe",
+    "persona"
+   ],
+   "text": "El auriga triunfante es el héroe que sale al mundo, y también el yo que se identifica con su armadura: la persona. Los posjunguianos subrayan que los dos animales tiran en direcciones opuestas."
+  },
+  "justice": {
+   "archetypes": [
+    "enantiodromia"
+   ],
+   "text": "La Justicia, con la balanza y la espada, se leyó como la exigencia de equilibrar los opuestos: lo que se lleva al extremo termina por volverse contra sí mismo, que es lo que Jung llamó enantiodromía."
+  },
+  "the_hermit": {
+   "archetypes": [
+    "viejo_sabio"
+   ],
+   "text": "El Ermitaño es el ejemplo más claro del viejo sabio: el anciano que alumbra el camino con su farol. Es la imagen del espíritu que guía cuando el héroe ya no sabe adónde ir."
+  },
+  "wheel_of_fortune": {
+   "archetypes": [
+    "mandala",
+    "si_mismo"
+   ],
+   "text": "La Rueda de la Fortuna medieval, que sube y baja a los poderosos, se volvió en la lectura junguiana un mandala: un centro inmóvil en torno al cual gira todo lo que cambia."
+  },
+  "strength": {
+   "archetypes": [
+    "sombra",
+    "anima"
+   ],
+   "text": "La mujer que doma al león sin violencia fue leída como la relación con la sombra instintiva: no se la destruye, se la integra. La fuerza aparece aquí como dominio interior, no como músculo."
+  },
+  "the_hanged_man": {
+   "archetypes": [
+    "individuacion",
+    "heroe"
+   ],
+   "text": "El Colgado, que en el Renacimiento era la pena infamante del traidor, se volvió en el siglo XX una imagen del sacrificio voluntario: ver el mundo al revés como paso necesario de la individuación."
+  },
+  "death": {
+   "archetypes": [
+    "renacimiento"
+   ],
+   "text": "La carta sin nombre fue leída como muerte simbólica: el fin de una forma de vida que precede a otra. Jung dedicó un ensayo a las formas del renacimiento, y los posjunguianos lo aplicaron a este triunfo."
+  },
+  "temperance": {
+   "archetypes": [
+    "coniunctio"
+   ],
+   "text": "El ángel que trasvasa agua entre dos jarras recuerda las operaciones de la alquimia: mezclar, templar, unir lo que estaba separado. La lectura junguiana lo asocia con la coniunctio."
+  },
+  "the_devil": {
+   "archetypes": [
+    "sombra"
+   ],
+   "text": "El Diablo es, en la lectura junguiana, la sombra: lo que nos domina precisamente porque no lo reconocemos. Las figuras encadenadas, con los lazos flojos, sugieren que la servidumbre es en parte consentida."
+  },
+  "the_tower": {
+   "archetypes": [
+    "enantiodromia",
+    "persona"
+   ],
+   "text": "La torre fulminada se leyó como el derrumbe de una construcción del yo demasiado alta: la persona inflada que un golpe de lo inconsciente echa abajo. Es la enantiodromía hecha imagen."
+  },
+  "the_star": {
+   "archetypes": [
+    "anima",
+    "renacimiento"
+   ],
+   "text": "Tras la caída de la Torre, la Estrella muestra a una mujer desnuda que vierte agua bajo el cielo abierto. La lectura arquetípica la ve como el ánima sin máscara y como esperanza de renovación."
+  },
+  "the_moon": {
+   "archetypes": [
+    "inconsciente_colectivo",
+    "sombra"
+   ],
+   "text": "La Luna, con su camino entre torres y la criatura que sale del agua, se volvió el paisaje del inconsciente: el territorio nocturno donde las formas se confunden y hay que avanzar sin mapa."
+  },
+  "the_sun": {
+   "archetypes": [
+    "nino_divino",
+    "si_mismo"
+   ],
+   "text": "El Sol, con sus niños bajo la luz, se leyó como la conciencia clara después de la noche de la Luna, y como el niño divino: un nuevo comienzo que reúne lo que estaba dividido."
+  },
+  "judgement": {
+   "archetypes": [
+    "renacimiento",
+    "individuacion"
+   ],
+   "text": "El Juicio, con los muertos que se levantan al son de la trompeta, fue leído como renacimiento psíquico: el despertar que culmina una etapa del proceso de individuación."
+  },
+  "the_world": {
+   "archetypes": [
+    "si_mismo",
+    "mandala"
+   ],
+   "text": "El Mundo cierra el viaje del Loco: una figura que danza dentro de una mandorla, rodeada por los cuatro vivientes. Para la lectura junguiana es la imagen del sí-mismo, la totalidad alcanzada."
+  }
+ },
+ "suits": {
+  "wands": {
+   "function": "intuicion",
+   "text": "Bastos e intuición: la función que capta posibilidades y lo que está por venir.",
+   "note": "Correspondencia frecuente en el tarot posjunguiano, no unánime: algunos autores intercambian bastos y espadas."
+  },
+  "cups": {
+   "function": "sentimiento",
+   "text": "Copas y sentimiento: la función que valora, que dice qué importa y qué no.",
+   "note": "Correspondencia frecuente en el tarot posjunguiano, no unánime: algunos autores intercambian bastos y espadas."
+  },
+  "swords": {
+   "function": "pensamiento",
+   "text": "Espadas y pensamiento: la función que distingue, nombra y juzga.",
+   "note": "Correspondencia frecuente en el tarot posjunguiano, no unánime: algunos autores intercambian bastos y espadas."
+  },
+  "pentacles": {
+   "function": "sensacion",
+   "text": "Oros y sensación: la función que percibe lo concreto, lo que está aquí.",
+   "note": "Correspondencia frecuente en el tarot posjunguiano, no unánime: algunos autores intercambian bastos y espadas."
+  }
+ }
+}

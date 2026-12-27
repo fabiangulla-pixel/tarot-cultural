@@ -15,6 +15,7 @@ import com.tarotcultural.domain.usecase.GetCardKnowledgeUseCase
 import com.tarotcultural.domain.usecase.IngestTranscriptUseCase
 import com.tarotcultural.domain.usecase.RecognizeCardsUseCase
 import com.tarotcultural.data.iconography.IconographyLoader
+import com.tarotcultural.data.jung.JungLoader
 
 /**
  * Inyección de dependencias manual (el proyecto es pequeño; Hilt sería
@@ -45,4 +46,7 @@ class AppContainer(context: Context) {
 
     /** Línea de tiempo iconográfica: índice pequeño; las miniaturas se leen al mostrarse. */
     val iconography by lazy { IconographyLoader.load(appContext) }
+
+    /** Lectura junguiana y posjunguiana: un JSON pequeño con texto propio. */
+    val jung by lazy { JungLoader.load(appContext) }
 }

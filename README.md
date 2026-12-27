@@ -84,6 +84,11 @@ Rider-Waite (dibujos posiblemente protegidos en Colombia hasta 2032) hay en su
 lugar láminas esquemáticas propias de las 78 cartas: qué elementos trae cada
 escena y dónde, sin copiar el dibujo (`SchematicPlate.kt`, `esquemas_rws.json`).
 
+La ficha incluye una «Lectura junguiana» (`assets/jung.json`): la relectura
+arquetípica que hicieron autores posjunguianos en el siglo XX, presentada como
+capítulo de la historia cultural del tarot. Cada concepto remite a su obra de
+Jung; la asignación carta → arquetipo se atribuye a quienes la hicieron.
+
 Fuentes, todas con SIL Open Font License (`docs/licencias/`): Cormorant Garamond
 (títulos), Source Serif 4 (texto) e IBM Plex Mono (cartelas y etiquetas).
 

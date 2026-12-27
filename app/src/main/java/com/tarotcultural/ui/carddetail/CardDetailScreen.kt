@@ -51,6 +51,9 @@ import androidx.lifecycle.compose.collectAsStateWithLifecycle
 import com.tarotcultural.domain.graph.GraphFilter
 import com.tarotcultural.domain.graph.KnowledgeGraph
 import com.tarotcultural.domain.iconography.Iconography
+import com.tarotcultural.ui.jung.JungContent
+import com.tarotcultural.ui.jung.LocalJung
+import com.tarotcultural.ui.jung.hasContent
 import com.tarotcultural.ui.iconography.TimelineItem
 import com.tarotcultural.ui.iconography.CenturiesBand
 import com.tarotcultural.ui.iconography.PlateHero
@@ -184,6 +187,7 @@ fun CardDetailScreen(
 
             // Capítulos: un índice que abre y lleva a cada sección, en vez de
             // una pared de títulos plegados que obliga a adivinar dónde está qué.
+            val jung = LocalJung.current
             val chapters = buildList {
                 add("Historia cultural" to knowledge.historicalContexts)
                 add("Tradición pictórica" to knowledge.pictorialContexts)
@@ -192,6 +196,7 @@ fun CardDetailScreen(
                 if (knowledge.mythologicalContexts.isNotEmpty()) add("Mitología" to knowledge.mythologicalContexts)
                 if (knowledge.esotericContexts.isNotEmpty()) add("Tradición esotérica" to knowledge.esotericContexts)
                 if (knowledge.classNotes.isNotEmpty()) add("Según la academia" to knowledge.classNotes)
+                if (jung?.hasContent(cardId) == true) add(JUNG to emptyList())
                 if (knowledge.academicSummary.isNotBlank()) add("En síntesis" to listOf(knowledge.academicSummary))
             }
             val open = remember(cardId) { mutableStateMapOf("Historia cultural" to true) }
@@ -224,7 +229,12 @@ fun CardDetailScreen(
                         expanded = open[title] == true,
                         onToggle = { open[title] = open[title] != true },
                         bullets = title != "Según la academia" && title != "En síntesis",
-                        modifier = Modifier.bringIntoViewRequester(requesters.getValue(title))
+                        modifier = Modifier.bringIntoViewRequester(requesters.getValue(title)),
+                        content = if (title == JUNG && jung != null) {
+                            { JungContent(jung, cardId) }
+                        } else {
+                            null
+                        }
                     )
                 }
                 if (knowledge.furtherReading.isNotEmpty()) {
@@ -334,7 +344,8 @@ private fun Section(
     expanded: Boolean,
     onToggle: () -> Unit,
     bullets: Boolean = true,
-    modifier: Modifier = Modifier
+    modifier: Modifier = Modifier,
+    content: (@Composable () -> Unit)? = null
 ) {
     val arrow by animateFloatAsState(
         if (expanded) 180f else 0f, ArcanMotion.enter(360), label = "flecha"
@@ -357,6 +368,10 @@ private fun Section(
         AnimatedVisibility(
             visible = expanded, enter = ArcanMotion.expand, exit = ArcanMotion.collapse
         ) {
+            if (content != null) {
+                content()
+                return@AnimatedVisibility
+            }
             Column(modifier = Modifier.padding(bottom = 18.dp)) {
                 if (items.isEmpty()) {
                     Text(
@@ -381,6 +396,8 @@ private fun Section(
     }
 }
 
+
+private const val JUNG = "Lectura junguiana"
 
 /** «cita <https://…>» → (cita, url); sin enlace → (cita, null). */
 internal fun splitReference(reference: String): Pair<String, String?> {
