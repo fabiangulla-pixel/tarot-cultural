@@ -65,6 +65,12 @@ Codex)/».
   misma en todas las épocas** en todas mis corridas. Codex lo corrigió con un
   tensor en memoria compartida solo en sus corridas nuevas (semillas 1/2/3); mis
   cifras de afinado de esta bitácora se obtuvieron con la aumentación congelada.
+- **Otro fallo mío que encontró Codex (28-dic):** en el CSV de la prueba sellada
+  de Roboflow marqué las 4 fotos de la Rueda de la Fortuna como menores, porque
+  filtré por la subcadena `_of_`. Es **el mismo error** que ya había tenido
+  `es_menor`. Codex lo corrigió antes de la única inferencia (150 mayores, no
+  146). Regla: clasificar mayores contra la lista de los 22 ids, nunca por
+  subcadena.
 - **La capa simbólica** se calibró en un dev de la base, no en la validación de
   terceros: su ganancia con el modelo afinado no está medida.
 
