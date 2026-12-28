@@ -6,9 +6,12 @@ import androidx.lifecycle.ViewModelProvider
 import androidx.lifecycle.viewModelScope
 import com.tarotcultural.di.AppContainer
 import com.tarotcultural.domain.model.MajorArcanaKnowledge
+import com.tarotcultural.domain.model.RecognitionSource
 import com.tarotcultural.domain.model.RecognizedTarotCard
 import com.tarotcultural.domain.model.TarotNarrative
 import com.tarotcultural.domain.usecase.BuildReadingUseCase
+import com.tarotcultural.domain.recognition.CardRegion
+import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.flow.MutableStateFlow
 import kotlinx.coroutines.flow.StateFlow
 import kotlinx.coroutines.flow.asStateFlow
@@ -39,11 +42,19 @@ class ReadingViewModel(private val container: AppContainer) : ViewModel() {
 
     val narrative: TarotNarrative? get() = _reading.value?.narrative
 
-    fun recognize(image: Bitmap) {
+    /** Abre el modelo de visión en segundo plano para que la primera captura no espere. */
+    fun warmUpVision() {
+        val model = container.visionClassifier ?: return
+        viewModelScope.launch(Dispatchers.Default) {
+            runCatching { model.warmUp() }
+        }
+    }
+
+    fun recognize(image: Bitmap, cardRegion: CardRegion? = null) {
         _recognition.value = RecognitionState.Processing
         viewModelScope.launch {
             try {
-                val cards = container.recognizeCards(image)
+                val cards = container.recognizeCards(image, cardRegion)
                 _recognition.value = RecognitionState.Done(cards)
             } catch (e: Exception) {
                 _recognition.value = RecognitionState.Error(
@@ -66,7 +77,9 @@ class ReadingViewModel(private val container: AppContainer) : ViewModel() {
         updated[index] = updated[index].copy(
             cardId = newCardId,
             name = newName,
-            confidence = 1.0f // corregida por el usuario: confianza plena
+            confidence = 1.0f, // corregida por el usuario: confianza plena
+            source = RecognitionSource.MANUAL,
+            alternatives = emptyList()
         )
         _recognition.value = RecognitionState.Done(updated)
     }
@@ -86,7 +99,7 @@ class ReadingViewModel(private val container: AppContainer) : ViewModel() {
         _recognition.value = RecognitionState.Done(
             current.cards + RecognizedTarotCard(
                 cardId = cardId, name = name, confidence = 1.0f,
-                boundingBox = "", orientation = null
+                boundingBox = "", orientation = null, source = RecognitionSource.MANUAL
             )
         )
     }

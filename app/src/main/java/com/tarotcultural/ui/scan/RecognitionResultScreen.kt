@@ -28,6 +28,7 @@ import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.outlined.Add
 import androidx.compose.material.icons.outlined.Delete
 import androidx.compose.material.icons.outlined.Edit
+import androidx.compose.material3.AssistChip
 import androidx.compose.material3.Button
 import androidx.compose.material3.ExperimentalMaterial3Api
 import androidx.compose.material3.FilterChip
@@ -53,6 +54,7 @@ import androidx.compose.ui.text.style.TextOverflow
 import androidx.compose.ui.unit.dp
 import androidx.lifecycle.compose.collectAsStateWithLifecycle
 import com.tarotcultural.domain.model.MajorArcanaCard
+import com.tarotcultural.domain.model.RecognitionSource
 import com.tarotcultural.domain.model.TarotCatalog
 import com.tarotcultural.ui.ReadingViewModel
 import com.tarotcultural.ui.theme.Arcan
@@ -101,8 +103,8 @@ fun RecognitionResultScreen(
             if (cards.isEmpty()) {
                 Spacer(Modifier.height(10.dp))
                 Text(
-                    "No se leyó el nombre de ninguna carta. Añádela a mano o vuelve " +
-                        "a intentarlo con buena luz y el rótulo visible.",
+                    "No se reconoció ninguna carta. Añádela a mano o vuelve a " +
+                        "intentarlo con buena luz y la carta dentro del marco.",
                     style = MaterialTheme.typography.bodyMedium,
                     color = Arcan.InkSoft
                 )
@@ -120,7 +122,12 @@ fun RecognitionResultScreen(
                     name = card.name,
                     confidence = card.confidence,
                     needsReview = card.needsManualReview,
-                    onEdit = { picker = PickerMode.Correct(index) }
+                    source = card.source,
+                    alternatives = card.alternatives,
+                    onEdit = { picker = PickerMode.Correct(index) },
+                    onPickAlternative = { id ->
+                        TarotCatalog.byId(id)?.let { viewModel.correctCard(index, id, it.canonicalName) }
+                    }
                 )
             }
             item {
@@ -192,40 +199,72 @@ private fun RecognizedRow(
     name: String,
     confidence: Float,
     needsReview: Boolean,
+    source: RecognitionSource,
+    alternatives: List<String>,
     onEdit: () -> Unit,
+    onPickAlternative: (String) -> Unit,
     modifier: Modifier = Modifier
 ) {
     val shape = RoundedCornerShape(16.dp)
-    Row(
+    Column(
         modifier = modifier.fillMaxWidth().padding(horizontal = 24.dp)
             .background(Arcan.Card, shape)
             .border(1.dp, if (needsReview) Arcan.Alert.copy(alpha = 0.5f) else Arcan.Rule, shape)
-            .clickable(onClick = onEdit)
-            .padding(14.dp),
-        verticalAlignment = Alignment.CenterVertically
     ) {
-        CardPlate(cardId, width = 46.dp)
-        Spacer(Modifier.width(16.dp))
-        Column(modifier = Modifier.weight(1f)) {
-            Text(name, style = MaterialTheme.typography.titleLarge)
-            Spacer(Modifier.height(2.dp))
-            Text(
-                TarotCatalog.subtitle(cardId).orEmpty().uppercase(),
-                style = MaterialTheme.typography.labelSmall,
-                color = Arcan.InkMuted
-            )
-            Spacer(Modifier.height(6.dp))
-            Text(
-                if (needsReview) "Revisa: lectura dudosa (${(confidence * 100).toInt()} %)"
-                else "Lectura segura · ${(confidence * 100).toInt()} %",
-                style = MaterialTheme.typography.bodySmall,
-                color = if (needsReview) Arcan.Alert else Arcan.InkSoft
-            )
+        Row(
+            modifier = Modifier.fillMaxWidth()
+                .clickable(onClick = onEdit)
+                .padding(14.dp),
+            verticalAlignment = Alignment.CenterVertically
+        ) {
+            CardPlate(cardId, width = 46.dp)
+            Spacer(Modifier.width(16.dp))
+            Column(modifier = Modifier.weight(1f)) {
+                Text(name, style = MaterialTheme.typography.titleLarge)
+                Spacer(Modifier.height(2.dp))
+                Text(
+                    TarotCatalog.subtitle(cardId).orEmpty().uppercase(),
+                    style = MaterialTheme.typography.labelSmall,
+                    color = Arcan.InkMuted
+                )
+                Spacer(Modifier.height(6.dp))
+                Text(
+                    when {
+                        source == RecognitionSource.MANUAL -> sourceLabel(source)
+                        needsReview -> sourceLabel(source) + " · dudosa (${(confidence * 100).toInt()} %)"
+                        else -> sourceLabel(source) + " · segura (${(confidence * 100).toInt()} %)"
+                    },
+                    style = MaterialTheme.typography.bodySmall,
+                    color = if (needsReview) Arcan.Alert else Arcan.InkSoft
+                )
+            }
+            IconButton(onClick = onEdit) {
+                Icon(Icons.Outlined.Edit, contentDescription = "Corregir $name", tint = Arcan.Vermilion)
+            }
         }
-        IconButton(onClick = onEdit) {
-            Icon(Icons.Outlined.Edit, contentDescription = "Corregir $name", tint = Arcan.Vermilion)
+        // Las otras hipótesis del modelo: corregir de un toque sin abrir las 78.
+        val options = alternatives.mapNotNull { id -> TarotCatalog.byId(id)?.let { id to it.canonicalName } }
+        if (options.isNotEmpty()) {
+            Row(
+                modifier = Modifier.fillMaxWidth().horizontalScroll(rememberScrollState())
+                    .padding(start = 14.dp, end = 14.dp, bottom = 12.dp),
+                horizontalArrangement = Arrangement.spacedBy(8.dp),
+                verticalAlignment = Alignment.CenterVertically
+            ) {
+                Text("¿O es…?", style = MaterialTheme.typography.labelMedium, color = Arcan.InkMuted)
+                for ((id, label) in options) {
+                    AssistChip(onClick = { onPickAlternative(id) }, label = { Text(label) })
+                }
+            }
         }
     }
+}
+
+private fun sourceLabel(source: RecognitionSource): String = when (source) {
+    RecognitionSource.LABEL -> "Leída en el rótulo"
+    RecognitionSource.IMAGE -> "Reconocida por la imagen"
+    RecognitionSource.LABEL_AND_IMAGE -> "Rótulo e imagen coinciden"
+    RecognitionSource.MANUAL -> "Elegida a mano"
 }
 
 /**

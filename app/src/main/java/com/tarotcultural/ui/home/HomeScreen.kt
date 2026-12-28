@@ -58,8 +58,11 @@ class HomeActions(
 @Composable
 fun HomeScreen(actions: HomeActions) {
     Column(
-        Modifier.fillMaxSize().background(Arcan.Paper).verticalScroll(rememberScrollState())
-            .statusBarsPadding().navigationBarsPadding().padding(horizontal = 24.dp)
+        // Las barras del sistema van fuera del desplazamiento: si no, el texto pasa
+        // por debajo de la hora y la batería.
+        Modifier.fillMaxSize().background(Arcan.Paper).statusBarsPadding()
+            .verticalScroll(rememberScrollState())
+            .navigationBarsPadding().padding(horizontal = 24.dp)
     ) {
         Spacer(Modifier.height(28.dp))
         Text("ArcanApp", style = MaterialTheme.typography.displaySmall)
@@ -80,6 +83,20 @@ fun HomeScreen(actions: HomeActions) {
         Text(
             "ArcanApp no lee la suerte: cuenta la historia de las cartas.",
             style = MaterialTheme.typography.bodyMedium.copy(fontStyle = FontStyle.Italic),
+            color = Arcan.InkMuted
+        )
+        Spacer(Modifier.height(16.dp))
+        // Atribuciones del reconocimiento por imagen: tres de los doce mazos del
+        // entrenamiento no son de dominio público (licencias en catalogo_base_v2.csv
+        // y commons/catalogo_commons.csv de C:\dev\arcanapp_vision).
+        Text(
+            "El reconocimiento por imagen funciona sin conexión, en el teléfono. Usa " +
+                "SigLIP 2 (Google, Apache 2.0) y ONNX Runtime (MIT), afinado con mazos de " +
+                "dominio público y con «CBD Tarot de Marseille» de Yoav Ben-Dov " +
+                "(cbdtarot.com, CC BY 3.0), fotografías del Tarot de Nicolas Conver (1760) " +
+                "de Tarot World Project (Wikimedia Commons, CC BY-SA 4.0) y «Soimoi Tarot» " +
+                "de Mike Koz (koz.tv, CC BY 4.0).",
+            style = MaterialTheme.typography.bodySmall,
             color = Arcan.InkMuted
         )
         Spacer(Modifier.height(28.dp))

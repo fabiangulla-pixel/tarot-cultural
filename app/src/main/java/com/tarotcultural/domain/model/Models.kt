@@ -63,7 +63,11 @@ data class RecognizedTarotCard(
     val name: String,
     val confidence: Float,
     val boundingBox: String,
-    val orientation: String? = null
+    val orientation: String? = null,
+    /** De dónde sale la identificación: el rótulo impreso, la imagen o ambos. */
+    val source: RecognitionSource = RecognitionSource.LABEL,
+    /** Otras cartas que el modelo de visión considera posibles, en orden. */
+    val alternatives: List<String> = emptyList()
 ) {
     /** Bajo este umbral la UI debe ofrecer corrección manual. */
     val needsManualReview: Boolean get() = confidence < LOW_CONFIDENCE_THRESHOLD
@@ -72,6 +76,9 @@ data class RecognizedTarotCard(
         const val LOW_CONFIDENCE_THRESHOLD = 0.65f
     }
 }
+
+/** Origen de una identificación. */
+enum class RecognitionSource { LABEL, IMAGE, LABEL_AND_IMAGE, MANUAL }
 
 /** Narración relacional generada para dos o más cartas. */
 data class TarotNarrative(

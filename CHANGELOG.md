@@ -2,6 +2,33 @@
 
 Formato basado en [Keep a Changelog](https://keepachangelog.com/es-ES/1.1.0/).
 
+## [0.8.0] - 2026-12-28
+
+### Añadido
+- **Reconocimiento por imagen**, sin conexión, en el teléfono. Es el modelo de
+  Codex: un promedio de los pesos de cuatro afinados de SigLIP 2, con una cabeza
+  para los menores que puntúa rango y palo, y pesos en 8 bits (96 MB). Mira la
+  carta que está dentro del marco de la cámara, o la foto entera si viene de la
+  galería, en las dos orientaciones.
+  - Rótulo e imagen trabajan juntos. Si se lee el rótulo, manda él, y la imagen
+    lo confirma o propone alternativas. Si no se lee, porque el mazo no tiene
+    nombre impreso, está en otra lengua o hay mala luz, la carta sale de la
+    imagen.
+  - Cada lectura dice de dónde sale (rótulo, imagen, ambos o elegida a mano).
+    Debajo aparecen las otras dos hipótesis del modelo («¿O es…?») para
+    corregir de un toque.
+  - El bicúbico de Pillow está replicado byte por byte en Kotlin (`PilBicubic`),
+    con prueba. Sin él se perdían 2,6 puntos en las 78 cartas.
+  - En las fotos de prueba conocidas: mayores 91,1 / 95,6, las 78 71,6 / 89,0
+    (primera opción / entre tres). En las fotos nuevas de Roboflow (RWS alemán,
+    modelo anterior): mayores 81,3 / 94,0, las 78 71,0 / 89,6. **Falta una
+    prueba independiente con un mazo de artista nuevo.**
+- Créditos del modelo al pie de la portada (SigLIP 2, ONNX Runtime y los tres
+  mazos con licencia CC del entrenamiento).
+
+### Cambiado
+- Un APK por arquitectura. El del teléfono (arm64) pesa 196 MB.
+
 ## [0.7.1] - 2026-12-28
 
 ### Cambiado

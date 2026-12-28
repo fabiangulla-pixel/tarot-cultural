@@ -18,9 +18,22 @@ android {
         applicationId = "app.arcanapp"
         minSdk = 26
         targetSdk = 36
-        versionCode = 10
-        versionName = "0.7.1"
+        versionCode = 11
+        versionName = "0.8.0"
         testInstrumentationRunner = "androidx.test.runner.AndroidJUnitRunner"
+    }
+    // Sin comprimir: el modelo apenas gana con la compresión y así la
+    // copia a disco del primer arranque es más rápida.
+    androidResources { noCompress += "onnx" }
+    // Un APK por arquitectura para instalar a mano: el del teléfono (arm64) no
+    // carga las bibliotecas del emulador. Google Play usa el AAB y reparte solo.
+    splits {
+        abi {
+            isEnable = true
+            reset()
+            include("arm64-v8a", "armeabi-v7a", "x86_64")
+            isUniversalApk = false
+        }
     }
 
     // Firma de lanzamiento: la clave vive fuera del repositorio, en
@@ -97,6 +110,8 @@ dependencies {
 
     // ML Kit Text Recognition ON-DEVICE (motor OCR del MVP; sin red)
     implementation("com.google.mlkit:text-recognition:16.0.1")
+    // Modelo de visión local (assets/vision, fuera del repositorio).
+    implementation("com.microsoft.onnxruntime:onnxruntime-android:1.22.0")
 
     // Serialización (semilla de conocimiento y salida del pipeline de corpus)
     implementation("org.jetbrains.kotlinx:kotlinx-serialization-json:1.7.3")

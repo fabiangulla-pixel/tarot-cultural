@@ -5,6 +5,7 @@ import com.tarotcultural.domain.model.MajorArcanaKnowledge
 import com.tarotcultural.domain.model.RecognizedTarotCard
 import com.tarotcultural.domain.model.TarotNarrative
 import com.tarotcultural.domain.model.TranscriptSegment
+import com.tarotcultural.domain.recognition.CardRegion
 import com.tarotcultural.domain.recognition.TarotRecognitionEngine
 import com.tarotcultural.domain.repository.CardKnowledgeRepository
 import com.tarotcultural.domain.repository.CorpusRepository
@@ -12,8 +13,8 @@ import com.tarotcultural.domain.storytelling.TarotNarrativeEngine
 
 /** Reconoce las cartas presentes en una captura. */
 class RecognizeCardsUseCase(private val engine: TarotRecognitionEngine) {
-    suspend operator fun invoke(image: Bitmap): List<RecognizedTarotCard> =
-        engine.recognize(image)
+    suspend operator fun invoke(image: Bitmap, cardRegion: CardRegion? = null): List<RecognizedTarotCard> =
+        engine.recognize(image, cardRegion)
 }
 
 /** Recupera la ficha cultural de una o varias cartas. */

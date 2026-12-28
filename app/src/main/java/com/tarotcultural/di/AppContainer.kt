@@ -4,7 +4,9 @@ import android.content.Context
 import com.tarotcultural.data.graph.GraphLoader
 import com.tarotcultural.data.local.TarotDatabase
 import com.tarotcultural.data.parser.TranscriptSegmenter
+import com.tarotcultural.data.recognition.HybridRecognitionEngine
 import com.tarotcultural.data.recognition.OcrTarotRecognitionEngine
+import com.tarotcultural.data.recognition.OnnxCardClassifier
 import com.tarotcultural.data.repository.KnowledgeMerger
 import com.tarotcultural.data.repository.RoomCardKnowledgeRepository
 import com.tarotcultural.data.repository.RoomCorpusRepository
@@ -34,7 +36,9 @@ class AppContainer(context: Context) {
     }
     val corpusRepository = RoomCorpusRepository(db, segmenter, knowledgeRepository, merger)
 
-    val recognitionEngine = OcrTarotRecognitionEngine()
+    /** Modelo de visión local; null si el APK no lo trae (entonces solo se lee el rótulo). */
+    val visionClassifier = OnnxCardClassifier.create(appContext)
+    val recognitionEngine = HybridRecognitionEngine(OcrTarotRecognitionEngine(), visionClassifier)
     val narrativeEngine = RuleBasedNarrativeEngine()
 
     val recognizeCards = RecognizeCardsUseCase(recognitionEngine)

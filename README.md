@@ -124,6 +124,16 @@ adb install -r app\build\outputs\apk\debug\app-debug.apk
 
 `local.properties` (no versionado) debe apuntar al SDK: `sdk.dir=C\:\\...\\Sdk`.
 
+**Modelo de visión (opcional, 96 MB, fuera del repositorio).** Antes de compilar
+la versión que reconoce por imagen:
+
+```powershell
+python scripts\instalar_modelo_vision.py   # copia y verifica la huella sha256
+```
+
+Sin el modelo la app compila igual y solo lee el rótulo impreso. Los APK salen
+uno por arquitectura: `app-arm64-v8a-release.apk` es el de los teléfonos.
+
 Tests Kotlin (43): normalización de nombres y rótulos OCR, catálogo de 78
 cartas, segmentación de transcripciones, recuperación de fichas, temas comunes,
 narrativa (artículos y enumeración en español) y fallback de baja confianza.

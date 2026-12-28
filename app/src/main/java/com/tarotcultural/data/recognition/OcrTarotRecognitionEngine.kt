@@ -7,6 +7,7 @@ import com.google.mlkit.vision.text.latin.TextRecognizerOptions
 import com.tarotcultural.domain.model.RecognizedTarotCard
 import com.tarotcultural.domain.model.TarotCatalog
 import com.tarotcultural.domain.normalization.ArcanaNameNormalizer
+import com.tarotcultural.domain.recognition.CardRegion
 import com.tarotcultural.domain.recognition.TarotRecognitionEngine
 import kotlin.coroutines.resume
 import kotlin.coroutines.resumeWithException
@@ -31,7 +32,7 @@ class OcrTarotRecognitionEngine : TarotRecognitionEngine {
 
     private val recognizer = TextRecognition.getClient(TextRecognizerOptions.DEFAULT_OPTIONS)
 
-    override suspend fun recognize(image: Bitmap): List<RecognizedTarotCard> {
+    override suspend fun recognize(image: Bitmap, cardRegion: CardRegion?): List<RecognizedTarotCard> {
         val input = InputImage.fromBitmap(image, 0)
         val text = suspendCancellableCoroutine { cont ->
             recognizer.process(input)

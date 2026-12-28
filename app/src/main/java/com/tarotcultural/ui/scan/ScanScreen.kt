@@ -1,5 +1,8 @@
 package com.tarotcultural.ui.scan
 
+import androidx.compose.ui.layout.onSizeChanged
+import androidx.compose.ui.unit.IntSize
+import com.tarotcultural.domain.recognition.CardFrame
 import android.Manifest
 import android.content.Context
 import android.content.pm.PackageManager
@@ -131,12 +134,15 @@ fun ScanScreen(
     LaunchedEffect(Unit) {
         if (!hasPermission) permissionLauncher.launch(Manifest.permission.CAMERA)
         viewModel.resetForNewScan()
+        viewModel.warmUpVision()
         viewModel.recognition.collect { state ->
             if (state is ReadingViewModel.RecognitionState.Done) currentOnRecognized()
         }
     }
 
     val imageCapture = remember { ImageCapture.Builder().build() }
+    // Tamaño de la vista previa: con él se sabe qué parte de la foto cae en el marco.
+    var viewSize by remember { mutableStateOf(IntSize.Zero) }
 
     // Elegir una foto ya tomada: el selector del sistema no requiere permisos.
     val photoPicker = rememberLauncherForActivityResult(
@@ -159,7 +165,14 @@ fun ScanScreen(
                 override fun onCaptureSuccess(image: ImageProxy) {
                     val bitmap = image.toUprightBitmap()
                     image.close()
-                    viewModel.recognize(bitmap)
+                    val region = if (viewSize.width > 0 && viewSize.height > 0) {
+                        CardFrame.regionInImage(
+                            viewSize.width.toFloat(), viewSize.height.toFloat(), bitmap.width, bitmap.height
+                        )
+                    } else {
+                        null
+                    }
+                    viewModel.recognize(bitmap, region)
                 }
 
                 override fun onError(exception: ImageCaptureException) {
@@ -174,7 +187,7 @@ fun ScanScreen(
         photoPicker.launch(PickVisualMediaRequest(ActivityResultContracts.PickVisualMedia.ImageOnly))
     }
 
-    Box(modifier = Modifier.fillMaxSize().background(Color.Black)) {
+    Box(modifier = Modifier.fillMaxSize().background(Color.Black).onSizeChanged { viewSize = it }) {
         if (hasPermission) {
             AndroidView(
                 modifier = Modifier.fillMaxSize(),
@@ -254,7 +267,7 @@ fun ScanScreen(
                 )
             } else if (hasPermission) {
                 Text(
-                    "Encuadra la carta con su nombre visible",
+                    "Encuadra una carta dentro del marco",
                     style = MaterialTheme.typography.bodyMedium,
                     color = Arcan.OnDark.copy(alpha = 0.85f),
                     modifier = Modifier.padding(bottom = 18.dp)
@@ -309,9 +322,8 @@ private fun CardFrameOverlay(modifier: Modifier) {
         label = "brillo"
     )
     Canvas(modifier) {
-        val frameW = size.width * 0.64f
-        val frameH = frameW / 0.58f
-        val topLeft = Offset((size.width - frameW) / 2, (size.height - frameH) / 2 - size.height * 0.03f)
+        val (left, top, frameW, frameH) = CardFrame.inView(size.width, size.height).toList()
+        val topLeft = Offset(left, top)
         val frame = Size(frameW, frameH)
         val radius = CornerRadius(frameW * 0.05f)
         val hole = Path().apply { addRoundRect(RoundRect(Rect(topLeft, frame), radius)) }
