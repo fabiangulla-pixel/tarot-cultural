@@ -59,6 +59,12 @@ Codex)/».
   no fotos; Hello Kitty y Art Nouveau dominan las 78.
 - **Selección por suma de primeras opciones** (mayores + 78): es una decisión
   mía; otra métrica podría elegir otra variante.
+- **Fallo mío que encontró Codex (27-dic):** en `afinar.py`, los workers del
+  DataLoader son persistentes y en Windows cada uno tiene su propia copia del
+  dataset, así que nunca vieron `datos.semilla = ep + 1`: **la aumentación fue la
+  misma en todas las épocas** en todas mis corridas. Codex lo corrigió con un
+  tensor en memoria compartida solo en sus corridas nuevas (semillas 1/2/3); mis
+  cifras de afinado de esta bitácora se obtuvieron con la aumentación congelada.
 - **La capa simbólica** se calibró en un dev de la base, no en la validación de
   terceros: su ganancia con el modelo afinado no está medida.
 
