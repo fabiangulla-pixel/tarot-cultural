@@ -4,11 +4,14 @@ import android.content.Context
 import android.graphics.Bitmap
 import android.graphics.BitmapFactory
 import android.util.LruCache
+import com.tarotcultural.domain.iconography.CardLens
 import com.tarotcultural.domain.iconography.CardScheme
 import com.tarotcultural.domain.iconography.DeckInfo
 import com.tarotcultural.domain.iconography.Glyph
 import com.tarotcultural.domain.iconography.Iconography
 import com.tarotcultural.domain.iconography.IconographyEntry
+import com.tarotcultural.domain.iconography.LensNote
+import com.tarotcultural.domain.iconography.LensSpot
 import com.tarotcultural.domain.iconography.SchemeElement
 import com.tarotcultural.domain.iconography.Zone
 import kotlinx.serialization.Serializable
@@ -32,13 +35,53 @@ object IconographyLoader {
             warn("sin índice iconográfico: ${e.message}")
             return Iconography.EMPTY
         }
-        return try {
+        val withSchemes = try {
             val text = context.assets.open("$DIR/$SCHEMES").bufferedReader().use { it.readText() }
             buildSchemes(text, warn)?.let { (deck, byCard) -> base.withSchemes(deck, byCard) } ?: base
         } catch (e: java.io.IOException) {
             warn("sin láminas esquemáticas: ${e.message}")
             base
         }
+        return try {
+            val text = context.assets.open("$DIR/$LENSES").bufferedReader().use { it.readText() }
+            buildLenses(text, warn)?.let { (deck, byCard) -> withSchemes.withLenses(deck, byCard) } ?: withSchemes
+        } catch (e: java.io.IOException) {
+            warn("sin lupa de símbolos: ${e.message}")
+            withSchemes
+        }
+    }
+
+    const val LENSES = "lupa_rws.json"
+
+    /**
+     * Lupa de símbolos de un mazo: (deckId, cardId → lupa), generada por
+     * corpus_pipeline/simbolos/construir_lupa.py. Un símbolo fuera de la carta
+     * se salta con aviso; una carta sin símbolos no entra.
+     */
+    fun buildLenses(text: String, warn: (String) -> Unit = {}): Pair<String, Map<String, CardLens>>? {
+        val file = try {
+            json.decodeFromString<LensFile>(text)
+        } catch (e: kotlinx.serialization.SerializationException) {
+            warn("lupa de símbolos ilegible: ${e.message}")
+            return null
+        }
+        if (file.schemaVersion != SCHEMA_VERSION) {
+            warn("lupa con esquema ${file.schemaVersion}: se ignora")
+            return null
+        }
+        val byCard = file.cards.mapNotNull { (cardId, dto) ->
+            val spots = dto.spots.mapNotNull { s ->
+                if (s.x !in 0f..1f || s.y !in 0f..1f) {
+                    warn("$cardId: «${s.title}» fuera de la carta")
+                    null
+                } else {
+                    LensSpot(s.x, s.y, s.title, s.text, s.quote, s.source)
+                }
+            }
+            if (spots.isEmpty()) null
+            else cardId to CardLens(dto.overall?.let { LensNote(it.text, it.quote, it.source) }, spots)
+        }.toMap()
+        return file.deckId to byCard
     }
 
     const val SCHEMES = "esquemas_rws.json"
@@ -133,6 +176,25 @@ object IconographyLoader {
 
     @Serializable
     internal data class SchemeElementDto(val glyph: String, val label: String, val zone: String)
+
+    @Serializable
+    internal data class LensFile(val schemaVersion: Int, val deckId: String, val cards: Map<String, LensDto>)
+
+    @Serializable
+    internal data class LensDto(val overall: LensNoteDto? = null, val spots: List<LensSpotDto>)
+
+    @Serializable
+    internal data class LensNoteDto(val text: String, val quote: String, val source: String)
+
+    @Serializable
+    internal data class LensSpotDto(
+        val x: Float,
+        val y: Float,
+        val title: String,
+        val text: String,
+        val quote: String = "",
+        val source: String
+    )
 
     @Serializable
     internal data class IndexFile(

@@ -1,0 +1,114 @@
+{
+ "ace_of_cups": {
+  "conjunto": ["Para Waite, este as insinúa lo que podría haber detrás de los arcanos menores.", "It is an intimation of that which may lie behind the Lesser Arcana"],
+  "spots": [
+   [0.48, 0.10, "La paloma", "Una paloma, con una hostia marcada con la cruz en el pico, desciende a dejarla en la copa.", "a dove, bearing in its bill a cross-marked Host, descends to place the Wafer in the Cup"],
+   [0.49, 0.20, "La hostia", "Una hostia marcada con la cruz, que la paloma deposita en la copa.", "a cross-marked Host"],
+   [0.49, 0.30, "La copa", "La mano sostiene la copa en la palma.", "holding in its palm the cup"],
+   [0.31, 0.47, "La mano", "La mano sale de la nube.", "the hand issues from the cloud"],
+   [0.85, 0.42, "La nube", "La mano sale de la nube, como en todos los ases.", "the hand issues from the cloud"],
+   [0.58, 0.63, "Los cuatro chorros", "De la copa caen cuatro chorros.", "from which four streams are pouring"],
+   [0.31, 0.67, "El rocío", "El rocío del agua cae por todos lados.", "the dew of water is falling on all sides"],
+   [0.49, 0.84, "Los nenúfares", "Abajo están las aguas y, sobre ellas, nenúfares.", "The waters are beneath, and thereon are water-lilies"]
+  ]
+ },
+ "two_of_cups": {
+  "conjunto": null,
+  "spots": [
+   [0.50, 0.16, "La cabeza de león", "Entre las grandes alas del caduceo aparece una cabeza de león.", "between the great wings of which there appears a lion's head"],
+   [0.50, 0.31, "El caduceo", "Sobre las copas se alza el caduceo de Hermes. Waite dice que tiene significados emblemáticos curiosos, pero que no vienen al caso.", "above their cups rises the Caduceus of Hermes"],
+   [0.24, 0.46, "La doncella", "Un joven y una doncella brindan el uno por el otro.", "A youth and maiden are pledging one another"],
+   [0.50, 0.46, "Las copas", "Brindan con sus copas.", "pledging one another"],
+   [0.75, 0.40, "El joven", "Un joven y una doncella brindan el uno por el otro.", "A youth and maiden are pledging one another"]
+  ]
+ },
+ "three_of_cups": {
+  "conjunto": null,
+  "spots": [
+   [0.51, 0.12, "Las copas alzadas", "Alzan las copas como si brindaran unas por otras.", "with cups uplifted, as if pledging one another"],
+   [0.49, 0.54, "Las doncellas", "Doncellas en un jardín.", "Maidens in a garden-ground"],
+   [0.16, 0.77, "Los frutos", "Waite solo dice que están en un jardín; no comenta los frutos.", ""]
+  ]
+ },
+ "four_of_cups": {
+  "conjunto": null,
+  "spots": [
+   [0.62, 0.23, "El árbol", "Un joven sentado bajo un árbol.", "A young man is seated under a tree"],
+   [0.38, 0.49, "La copa ofrecida", "Un brazo que sale de una nube le ofrece otra copa.", "an arm issuing from a cloud offers him another cup"],
+   [0.74, 0.54, "El joven", "Su expresión es de descontento con lo que lo rodea.", "His expression notwithstanding is one of discontent with his environment."],
+   [0.29, 0.83, "Las tres copas", "Contempla tres copas puestas en la hierba delante de él.", "contemplates three cups set on the grass before him"]
+  ]
+ },
+ "five_of_cups": {
+  "conjunto": null,
+  "spots": [
+   [0.55, 0.49, "La figura del manto", "Una figura oscura, envuelta en un manto, mira de lado tres copas caídas.", "A dark, cloaked figure, looking sideways at three prone cups"],
+   [0.16, 0.61, "El torreón", "El puente lleva a una pequeña torre o heredad.", "leading to a small keep or holding"],
+   [0.76, 0.67, "El puente", "Al fondo hay un puente.", "a bridge is in the background"],
+   [0.22, 0.84, "Las tres copas caídas", "Tres copas volcadas.", "three prone cups"],
+   [0.81, 0.81, "Las dos copas en pie", "Detrás de él, otras dos siguen en pie.", "two others stand upright behind him"]
+  ]
+ },
+ "six_of_cups": {
+  "conjunto": null,
+  "spots": [
+   [0.21, 0.28, "El jardín antiguo", "Niños en un jardín antiguo.", "Children in an old garden"],
+   [0.18, 0.46, "Las copas con flores", "Sus copas están llenas de flores.", "their cups filled with flowers"],
+   [0.42, 0.51, "El niño", "Niños en un jardín antiguo.", "Children in an old garden"],
+   [0.75, 0.58, "La niña", "Niños en un jardín antiguo.", "Children in an old garden"]
+  ]
+ },
+ "seven_of_cups": {
+  "conjunto": ["Para Waite son cálices de visión, y sus imágenes son sobre todo las del espíritu fantástico.", "Strange chalices of vision"],
+  "spots": [
+   [0.20, 0.17, "La cabeza", "Waite no nombra las imágenes una por una: son visiones del espíritu fantástico.", "the images are more especially those of the fantastic spirit"],
+   [0.51, 0.17, "La figura velada", "Waite no nombra las imágenes una por una: son visiones del espíritu fantástico.", "the images are more especially those of the fantastic spirit"],
+   [0.75, 0.12, "La serpiente", "Waite no nombra las imágenes una por una: son visiones del espíritu fantástico.", "the images are more especially those of the fantastic spirit"],
+   [0.15, 0.46, "La torre", "Waite no nombra las imágenes una por una: son visiones del espíritu fantástico.", "the images are more especially those of the fantastic spirit"],
+   [0.40, 0.49, "Las joyas", "Waite no nombra las imágenes una por una: son visiones del espíritu fantástico.", "the images are more especially those of the fantastic spirit"],
+   [0.61, 0.49, "La corona de laurel", "Waite no nombra las imágenes una por una: son visiones del espíritu fantástico.", "the images are more especially those of the fantastic spirit"],
+   [0.82, 0.49, "El dragón", "Waite no nombra las imágenes una por una: son visiones del espíritu fantástico.", "the images are more especially those of the fantastic spirit"],
+   [0.22, 0.76, "La figura", "Waite no describe a quien mira; solo habla de los cálices de visión.", ""]
+  ]
+ },
+ "eight_of_cups": {
+  "conjunto": null,
+  "spots": [
+   [0.23, 0.24, "La luna", "Waite no comenta la luna. Sin fuente, no le damos sentido.", ""],
+   [0.62, 0.58, "El hombre", "Un hombre abatido abandona las copas de su felicidad, de su empresa o de lo que antes le importaba.", "A man of dejected aspect is deserting the cups of his felicity"],
+   [0.41, 0.72, "Las copas", "Las copas que deja atrás.", "deserting the cups of his felicity, enterprise, under-taking or previous concern"]
+  ]
+ },
+ "nine_of_cups": {
+  "conjunto": null,
+  "spots": [
+   [0.49, 0.30, "Las copas en el mostrador", "Sobre el mostrador arqueado hay abundante vino, como si el futuro también estuviera asegurado.", "abundant refreshment of wine is on the arched counter behind him"],
+   [0.49, 0.58, "El personaje", "Un personaje de buen aspecto que ha comido a gusto. Waite advierte que la imagen solo muestra el lado material.", "A goodly personage has feasted to his heart's content"]
+  ]
+ },
+ "ten_of_cups": {
+  "conjunto": null,
+  "spots": [
+   [0.50, 0.21, "Las copas en el arcoíris", "Copas que aparecen en un arcoíris.", "Appearance of Cups in a rainbow"],
+   [0.36, 0.70, "La pareja", "Un hombre y una mujer, marido y mujer, lo contemplan con asombro y éxtasis. Él la abraza y alza el otro brazo; ella alza el suyo.", "it is contemplated in wonder and ecstacy by a man and woman below"],
+   [0.63, 0.65, "La casa", "Más allá, una escena hogareña.", "There is a home-scene beyond."],
+   [0.78, 0.79, "Los niños", "Los dos niños que bailan no han visto el prodigio, pero son felices a su manera.", "The two children dancing near them have not observed the prodigy"]
+  ]
+ },
+ "page_of_cups": {
+  "conjunto": null,
+  "spots": [
+   [0.22, 0.30, "El pez en la copa", "Un pez sale de una copa para mirarlo: las imágenes de la mente que toman forma.", "It is the pictures of the mind taking form."],
+   [0.49, 0.44, "El paje", "Un paje agradable, de aire estudioso y atento, contempla el pez.", "of studious and intent aspect"]
+  ]
+ },
+ "knight_of_cups": {
+  "conjunto": null,
+  "spots": [
+   [0.35, 0.16, "El yelmo alado", "Lleva un yelmo alado, que alude a las gracias superiores de la imaginación.", "wearing a winged helmet, referring to those higher graces of the imagination"],
+   [0.62, 0.31, "La copa", "Waite no comenta la copa del caballero. Sin fuente, no le damos sentido.", ""],
+   [0.29, 0.46, "El caballero", "Elegante, pero no guerrero. También es un soñador.", "He too is a dreamer"],
+   [0.71, 0.63, "El caballo", "Cabalga tranquilo.", "riding quietly"]
+  ]
+ }
+}

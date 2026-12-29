@@ -1,0 +1,616 @@
+{
+ "the_fool": {
+  "conjunto": [
+   "Para Waite, el Loco es el espíritu en busca de experiencia: un príncipe del otro mundo de viaje por este.",
+   "He is the spirit in search of experience."
+  ],
+  "spots": [
+   [
+    0.86,
+    0.06,
+    "El sol",
+    "El sol que brilla a su espalda sabe de dónde viene, adónde va y cómo volverá por otro camino.",
+    "The sun, which shines behind him, knows whence he came, whither he is going"
+   ],
+   [
+    0.5,
+    0.14,
+    "El rostro",
+    "Su rostro está lleno de inteligencia y de sueño expectante.",
+    "His countenance is full of intelligence and expectant dream."
+   ],
+   [
+    0.71,
+    0.14,
+    "La alforja bordada",
+    "De una vara costosa cuelga, sobre su hombro derecho, una alforja curiosamente bordada.",
+    "a wallet curiously embroidered"
+   ],
+   [
+    0.83,
+    0.25,
+    "La rosa",
+    "En una mano lleva una rosa; en la otra, la vara.",
+    "He has a rose in one hand"
+   ],
+   [
+    0.4,
+    0.4,
+    "Las vestiduras",
+    "Un joven con ropas suntuosas y paso ligero, como si la tierra apenas pudiera retenerlo.",
+    "With light step, as if earth and its trammels had little power to restrain him"
+   ],
+   [
+    0.89,
+    0.53,
+    "Las cumbres",
+    "Mira la distancia azul que tiene delante: más el cielo que lo que hay abajo.",
+    "he surveys the blue distance before him"
+   ],
+   [
+    0.68,
+    0.67,
+    "El perro",
+    "Se ha detenido un instante, pero su perro sigue saltando.",
+    "his dog is still bounding"
+   ],
+   [
+    0.31,
+    0.79,
+    "El borde del abismo",
+    "El borde no le da miedo: es como si ángeles esperaran para sostenerlo si saltara.",
+    "The edge which opens on the depth has no terror"
+   ]
+  ]
+ },
+ "the_magician": {
+  "conjunto": [
+   "Para Waite significa el motivo divino en el ser humano: la voluntad, liberada en su unión con lo que está arriba.",
+   "This card signifies the divine motive in man"
+  ],
+  "spots": [
+   [
+    0.1,
+    0.13,
+    "La vara en alto",
+    "La mano derecha alza una vara hacia el cielo. Con la otra forma un signo doble: la gracia y la luz bajan de lo alto a lo de abajo.",
+    "a wand raised towards heaven, while the left hand is pointing to the earth"
+   ],
+   [
+    0.84,
+    0.07,
+    "Rosas en lo alto",
+    "Waite no comenta estas rosas: solo describe las flores de abajo. Sin fuente, no les damos sentido.",
+    ""
+   ],
+   [
+    0.43,
+    0.21,
+    "El ocho tendido",
+    "El signo del Espíritu Santo, el signo de la vida: un cordón sin fin que forma un 8 horizontal.",
+    "like an endless cord, forming the figure 8 in a horizontal position"
+   ],
+   [
+    0.4,
+    0.29,
+    "El rostro",
+    "Un joven con el semblante del divino Apolo, sonrisa confiada y ojos brillantes.",
+    "the countenance of divine Apollo, with smile of confidence and shining eyes"
+   ],
+   [
+    0.19,
+    0.49,
+    "La copa",
+    "Sobre la mesa, los cuatro palos del tarot: los elementos de la vida natural. Yacen ante el adepto como fichas, y él los dispone a su voluntad.",
+    "which lie like counters before the adept, and he adapts them as he wills"
+   ],
+   [
+    0.13,
+    0.62,
+    "El oro",
+    "Uno de los cuatro palos sobre la mesa: los elementos de la vida natural, que el adepto dispone a su voluntad.",
+    "the symbols of the four Tarot suits, signifying the elements of natural life"
+   ],
+   [
+    0.4,
+    0.53,
+    "La serpiente del cinto",
+    "Una serpiente que se muerde la cola. Suele ser la eternidad; aquí, sobre todo, la eternidad de lo alcanzado en el espíritu.",
+    "the eternity of attainment in the spirit"
+   ],
+   [
+    0.78,
+    0.56,
+    "La mano hacia la tierra",
+    "Completa el gesto de la vara: lo que viene de arriba se transmite a lo de abajo.",
+    "the descent of grace, virtue and light, drawn from things above and derived to things below"
+   ],
+   [
+    0.45,
+    0.62,
+    "La espada",
+    "Uno de los cuatro palos sobre la mesa: los elementos de la vida natural, que el adepto dispone a su voluntad.",
+    "the symbols of the four Tarot suits, signifying the elements of natural life"
+   ],
+   [
+    0.15,
+    0.78,
+    "Las rosas",
+    "Rosas y lirios, la «flor del campo» y el «lirio de los valles», vueltos flores de jardín: el cultivo de la aspiración.",
+    "changed into garden flowers, to shew the culture of aspiration"
+   ],
+   [
+    0.48,
+    0.73,
+    "Los lirios",
+    "Rosas y lirios, la «flor del campo» y el «lirio de los valles», vueltos flores de jardín: el cultivo de la aspiración.",
+    "the flos campi and lilium convallium"
+   ]
+  ]
+ },
+ "the_high_priestess": {
+  "conjunto": [
+   "Para Waite no es la ciencia oculta sino la Iglesia secreta, la casa de Dios y del hombre; la tradición escondida.",
+   "she is really the Secret Church, the House which is of God and man"
+  ],
+  "spots": [
+   [
+    0.49,
+    0.12,
+    "El velo del templo",
+    "Detrás de ella cuelga el velo del templo, bordado con palmas y granadas.",
+    "the veil of the Temple is behind her: it is embroidered with palms and pomegranates"
+   ],
+   [
+    0.49,
+    0.24,
+    "La diadema con cuernos",
+    "Lleva en la cabeza una diadema con cuernos y un globo en el centro.",
+    "a horned diadem on her head, with a globe in the middle place"
+   ],
+   [
+    0.13,
+    0.43,
+    "La columna B",
+    "Está sentada entre las columnas blanca y negra, J y B, del templo místico.",
+    "seated between the white and black pillars—J. and B.—of the mystic Temple"
+   ],
+   [
+    0.81,
+    0.43,
+    "La columna J",
+    "La otra columna del templo místico, J. Delante de ellas cuelga el velo del templo.",
+    "the white and black pillars—J. and B.—of the mystic Temple"
+   ],
+   [
+    0.49,
+    0.45,
+    "La cruz solar",
+    "Sobre el pecho, una gran cruz solar.",
+    "a large solar cross on her breast"
+   ],
+   [
+    0.46,
+    0.59,
+    "El rollo de la Tora",
+    "El rollo dice Tora: la Ley mayor, la Ley secreta. El manto lo cubre en parte: unas cosas se insinúan y otras se dicen.",
+    "to shew that some things are implied and some spoken"
+   ],
+   [
+    0.34,
+    0.79,
+    "El manto",
+    "Las vestiduras son fluidas y vaporosas; el manto sugiere luz, un resplandor tornasolado.",
+    "the mantle suggests light—a shimmering radiance"
+   ],
+   [
+    0.67,
+    0.81,
+    "La luna a sus pies",
+    "Tiene a sus pies la media luna. Waite la llama reina de la luz prestada.",
+    "She has the lunar crescent at her feet"
+   ]
+  ]
+ },
+ "the_empress": {
+  "conjunto": [
+   "Para Waite es ante todo la fecundidad universal y el sentido exterior de la Palabra; el paraíso terrenal.",
+   "She is above all things universal fecundity and the outer sense of the Word."
+  ],
+  "spots": [
+   [
+    0.44,
+    0.09,
+    "La diadema de doce estrellas",
+    "Su diadema es de doce estrellas, reunidas en un racimo.",
+    "Her diadem is of twelve stars, gathered in a cluster."
+   ],
+   [
+    0.29,
+    0.15,
+    "El cetro",
+    "El cetro que lleva está coronado por el globo de este mundo.",
+    "The sceptre which she bears is surmounted by the globe of this world."
+   ],
+   [
+    0.59,
+    0.54,
+    "Las vestiduras",
+    "Una figura majestuosa, sentada, de ropas ricas y aspecto regio, como hija del cielo y de la tierra.",
+    "as of a daughter of heaven and earth"
+   ],
+   [
+    0.92,
+    0.57,
+    "La cascada",
+    "Más allá del trigal cae una corriente de agua.",
+    "beyond there is a fall of water"
+   ],
+   [
+    0.26,
+    0.67,
+    "El escudo de Venus",
+    "El símbolo de Venus está en el escudo que reposa junto a ella.",
+    "The symbol of Venus is on the shield which rests near her."
+   ],
+   [
+    0.5,
+    0.84,
+    "El trigal",
+    "Delante de ella madura un campo de trigo.",
+    "A field of corn is ripening in front of her"
+   ]
+  ]
+ },
+ "the_emperor": {
+  "conjunto": [
+   "Para Waite es la ejecución y la realización: el poder de este mundo, y en lo alto, la realeza del pensamiento.",
+   "He is executive and realization, the power of this world"
+  ],
+  "spots": [
+   [
+    0.5,
+    0.2,
+    "La corona",
+    "Un monarca coronado: imperioso, majestuoso, sentado en un trono.",
+    "He is a crowned monarch—commanding, stately, seated on a throne"
+   ],
+   [
+    0.15,
+    0.3,
+    "El cetro en cruz",
+    "Su cetro tiene forma de cruz ansada.",
+    "He has a form of the Crux ansata for his sceptre"
+   ],
+   [
+    0.83,
+    0.47,
+    "El globo",
+    "En la mano izquierda sostiene un globo.",
+    "a globe in his left hand"
+   ],
+   [
+    0.15,
+    0.55,
+    "Las cabezas de carnero",
+    "Los brazos del trono llevan al frente cabezas de carnero.",
+    "the arms of which are fronted by rams' heads"
+   ]
+  ]
+ },
+ "the_hierophant": {
+  "conjunto": [
+   "Para Waite es el poder que rige la religión exterior, así como la Sacerdotisa es el genio de lo esotérico y retirado.",
+   "He is the ruling power of external religion"
+  ],
+  "spots": [
+   [
+    0.5,
+    0.23,
+    "La triple corona",
+    "Lleva la triple corona.",
+    "He wears the triple crown"
+   ],
+   [
+    0.19,
+    0.3,
+    "La mano que bendice",
+    "Con la derecha hace el signo eclesiástico del esoterismo, que distingue la parte manifiesta de la oculta de la doctrina.",
+    "distinguishing between the manifest and concealed part of doctrine"
+   ],
+   [
+    0.75,
+    0.26,
+    "El cetro de triple cruz",
+    "En la mano izquierda sostiene un cetro que remata en la triple cruz.",
+    "a sceptre terminating in the triple cross"
+   ],
+   [
+    0.15,
+    0.55,
+    "Las columnas",
+    "Está sentado entre dos columnas, pero no son las del templo que guarda la Sacerdotisa.",
+    "they are not those of the Temple which is guarded by the High Priestess"
+   ],
+   [
+    0.15,
+    0.76,
+    "Los ministros",
+    "Dos ministros sacerdotales con alba se arrodillan ante él.",
+    "two priestly ministers in albs kneel before him"
+   ],
+   [
+    0.5,
+    0.84,
+    "Las llaves cruzadas",
+    "A sus pies, las llaves cruzadas: el poder de las llaves.",
+    "At his feet are the crossed keys"
+   ]
+  ]
+ },
+ "the_lovers": {
+  "conjunto": [
+   "Para Waite es, con toda sencillez, la carta del amor humano, que reemplaza a la antigua carta del matrimonio.",
+   "This is in all simplicity the card of human love"
+  ],
+  "spots": [
+   [
+    0.49,
+    0.05,
+    "El sol",
+    "El sol brilla en el cénit.",
+    "The sun shines in the zenith"
+   ],
+   [
+    0.49,
+    0.28,
+    "La gran figura alada",
+    "Bajo el sol, una gran figura alada, con los brazos extendidos, derrama influencias.",
+    "a great winged figure with arms extended, pouring down influences"
+   ],
+   [
+    0.88,
+    0.38,
+    "El árbol de la vida",
+    "Detrás del hombre está el árbol de la vida, con doce frutos.",
+    "Behind the man is the Tree of Life, bearing twelve fruits"
+   ],
+   [
+    0.08,
+    0.6,
+    "El árbol y la serpiente",
+    "Detrás de la mujer, el árbol de la ciencia del bien y del mal, con la serpiente enroscada.",
+    "the serpent is twining round it"
+   ],
+   [
+    0.22,
+    0.71,
+    "La mujer",
+    "Hombre y mujer, sin velos uno ante el otro, como Adán y Eva en el paraíso: juventud, inocencia y amor.",
+    "as if Adam and Eve when they first occupied the paradise of the earthly body"
+   ],
+   [
+    0.78,
+    0.67,
+    "El hombre",
+    "Hombre y mujer, sin velos uno ante el otro, como Adán y Eva en el paraíso: juventud, inocencia y amor.",
+    "The figures suggest youth, virginity, innocence and love"
+   ]
+  ]
+ },
+ "the_chariot": {
+  "conjunto": [
+   "Para Waite es ante todo el triunfo en la mente: la conquista en todos los planos manifiestos.",
+   "He is above all things triumph in the mind."
+  ],
+  "spots": [
+   [
+    0.47,
+    0.1,
+    "El dosel de estrellas",
+    "Waite no comenta el dosel estrellado. Sin fuente, no le damos sentido.",
+    ""
+   ],
+   [
+    0.44,
+    0.19,
+    "El auriga",
+    "Una figura erguida y principesca: ha llevado cautiva a la cautividad; es la conquista en la mente, en la ciencia, en el progreso.",
+    "An erect and princely figure"
+   ],
+   [
+    0.33,
+    0.33,
+    "Los hombros",
+    "Sobre los hombros del héroe victorioso estarían el Urim y el Tumim.",
+    "On the shoulders of the victorious hero are supposed to be the Urim and Thummim."
+   ],
+   [
+    0.23,
+    0.76,
+    "La esfinge negra",
+    "Ha respondido a la esfinge; por eso, siguiendo a Lévi, dos esfinges tiran del carro.",
+    "two sphinxes thus draw his chariot"
+   ],
+   [
+    0.71,
+    0.76,
+    "La esfinge blanca",
+    "La pregunta de la esfinge es un misterio de la naturaleza, no del mundo de la gracia.",
+    "the question of the sphinx is concerned with a Mystery of Nature"
+   ]
+  ]
+ },
+ "strength": {
+  "conjunto": [
+   "Para Waite, la fortaleza en su aspecto más alto se une al misterio divino; el león son las pasiones y ella, la naturaleza superior liberada.",
+   "the lion signifies the passions, and she who is called Strength is the higher nature in its liberation"
+  ],
+  "spots": [
+   [
+    0.19,
+    0.21,
+    "El ocho tendido",
+    "Sobre su cabeza flota el signo de la vida, el mismo ocho del Mago (Waite escribe, por descuido, «del Hierofante»).",
+    "over whose head there broods the same symbol of life"
+   ],
+   [
+    0.28,
+    0.31,
+    "La mujer",
+    "Su fortaleza bondadosa ya ha sometido al león: esa es la diferencia con las versiones convencionales.",
+    "her beneficent fortitude has already subdued the lion"
+   ],
+   [
+    0.52,
+    0.4,
+    "La cadena de flores",
+    "El león va guiado por una cadena de flores: el yugo suave y la carga ligera de la Ley divina.",
+    "the sweet yoke and the light burden of Divine Law"
+   ],
+   [
+    0.34,
+    0.51,
+    "Las fauces",
+    "La mujer cierra las fauces del león.",
+    "is closing the jaws of a lion"
+   ],
+   [
+    0.68,
+    0.55,
+    "El león",
+    "En un aspecto, el león significa las pasiones.",
+    "the lion signifies the passions"
+   ]
+  ]
+ },
+ "the_hermit": {
+  "conjunto": [
+   "Para Waite es una carta de logro: el faro del ermitaño dice «donde yo estoy, tú también puedes estar».",
+   "where I am, you also may be."
+  ],
+  "spots": [
+   [
+    0.15,
+    0.23,
+    "La linterna",
+    "Lo que brilla en la linterna es una estrella. La lámpara no está medio envuelta en el manto, como en los modelos antiguos.",
+    "It is a star which shines in the lantern."
+   ],
+   [
+    0.4,
+    0.23,
+    "El anciano",
+    "Une la idea del Anciano de los Días con la de la Luz del Mundo.",
+    "who blends the idea of the Ancient of Days with the Light of the World"
+   ],
+   [
+    0.45,
+    0.58,
+    "El bastón",
+    "Waite no comenta el bastón. Sin fuente, no le damos sentido.",
+    ""
+   ],
+   [
+    0.5,
+    0.88,
+    "La cumbre",
+    "Sostiene su faro en lo alto de una eminencia: es una carta de logro.",
+    "the figure is seen holding up his beacon on an eminence"
+   ]
+  ]
+ },
+ "wheel_of_fortune": {
+  "conjunto": [
+   "Para Waite, la rueda es el movimiento perpetuo de un universo fluido y el flujo de la vida humana, con la esfinge como equilibrio.",
+   "the perpetual motion of a fluidic universe and for the flux of human life"
+  ],
+  "spots": [
+   [
+    0.2,
+    0.16,
+    "El ángel",
+    "Los cuatro seres vivientes de Ezequiel ocupan las esquinas de la carta.",
+    "the four Living Creatures of Ezekiel occupy the angles of the card"
+   ],
+   [
+    0.49,
+    0.23,
+    "La esfinge",
+    "La esfinge es el equilibrio dentro del movimiento.",
+    "The Sphinx is the equilibrium therein."
+   ],
+   [
+    0.76,
+    0.14,
+    "El águila",
+    "Los cuatro seres vivientes de Ezequiel: la intención divina, vista desde fuera.",
+    "the similar intention without is exemplified by the four Living Creatures"
+   ],
+   [
+    0.49,
+    0.49,
+    "La rueda y sus letras",
+    "TARO se lee también ROTA, alternado con las letras del Nombre divino: la Providencia está en todo.",
+    "to shew that Providence is implied through all"
+   ],
+   [
+    0.16,
+    0.53,
+    "La serpiente",
+    "Tifón, presentado en forma de serpiente.",
+    "I have, however, presented Typhon in his serpent form."
+   ],
+   [
+    0.22,
+    0.81,
+    "El toro",
+    "Los cuatro seres vivientes de Ezequiel ocupan las esquinas de la carta.",
+    "the four Living Creatures of Ezekiel occupy the angles of the card"
+   ],
+   [
+    0.78,
+    0.81,
+    "El león",
+    "Los cuatro seres vivientes de Ezequiel ocupan las esquinas de la carta.",
+    "the four Living Creatures of Ezekiel occupy the angles of the card"
+   ]
+  ]
+ },
+ "justice": {
+  "conjunto": [
+   "Para Waite, la carta sigue el simbolismo tradicional: el principio moral que da a cada uno según sus obras.",
+   "the moral principle which deals unto every man according to his works"
+  ],
+  "spots": [
+   [
+    0.14,
+    0.23,
+    "La espada",
+    "Waite no detalla la espada aquí: dice que la carta sigue el simbolismo tradicional y remite a la primera parte.",
+    ""
+   ],
+   [
+    0.48,
+    0.25,
+    "La figura coronada",
+    "El principio moral que da a cada uno según sus obras, distinto de la justicia espiritual de la elección.",
+    "deals unto every man according to his works"
+   ],
+   [
+    0.89,
+    0.58,
+    "La balanza",
+    "Waite no detalla la balanza aquí: remite al simbolismo tradicional.",
+    ""
+   ],
+   [
+    0.1,
+    0.7,
+    "Las columnas",
+    "Está sentada entre columnas, como la Sacerdotisa; pero estas abren a un mundo y aquellas a otro.",
+    "the pillars of Justice open into one world and the pillars of the High Priestess into another"
+   ]
+  ]
+ }
+}

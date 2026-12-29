@@ -1,0 +1,159 @@
+{
+ "page_of_swords": {
+  "conjunto": null,
+  "spots": [
+   [0.75, 0.14, "La espada", "Sostiene una espada en alto con las dos manos, mientras camina deprisa.", "holds a sword upright in both hands, while in the act of swift walking"],
+   [0.46, 0.40, "El paje", "Ágil y alerta, mira a un lado y a otro, como si un enemigo pudiera aparecer en cualquier momento.", "looking this way and that, as if an expected enemy might appear at any moment"],
+   [0.82, 0.40, "Las nubes", "A su paso, las nubes se amontonan desordenadas.", "about his way the clouds are collocated wildly"],
+   [0.25, 0.83, "La tierra áspera", "Pasa por una tierra escarpada.", "He is passing over rugged land"]
+  ]
+ },
+ "knight_of_swords": {
+  "conjunto": null,
+  "spots": [
+   [0.24, 0.10, "La espada", "Casi podría ser Galahad, cuya espada es rápida y certera porque tiene el corazón limpio.", "whose sword is swift and sure because he is clean of heart"],
+   [0.66, 0.12, "El viento", "Waite no comenta las nubes ni el viento. Sin fuente, no les damos sentido.", ""],
+   [0.45, 0.31, "El caballero", "Un héroe arquetípico de la caballería romántica.", "he is really a prototypical hero of romantic chivalry"],
+   [0.18, 0.54, "El caballo", "Cabalga a toda carrera, como dispersando a sus enemigos.", "He is riding in full course, as if scattering his enemies."]
+  ]
+ },
+ "queen_of_swords": {
+  "conjunto": null,
+  "spots": [
+   [0.61, 0.28, "La espada", "La mano derecha alza el arma en vertical. Pese a la espada, apenas es un símbolo de poder.", "Her right hand raises the weapon vertically"],
+   [0.67, 0.39, "La mano alzada", "La mano izquierda está extendida y el brazo en alto.", "the left hand is extended, the arm raised"],
+   [0.40, 0.33, "El rostro", "Su semblante es severo pero templado: sugiere familiaridad con el dolor.", "it suggests familiarity with sorrow"],
+   [0.60, 0.49, "El brazo del trono", "La empuñadura descansa en un brazo del trono.", "the hilt rests on an arm of her royal chair"]
+  ]
+ },
+ "king_of_swords": {
+  "conjunto": null,
+  "spots": [
+   [0.47, 0.10, "El respaldo", "Waite no comenta los adornos del trono. Sin fuente, no les damos sentido.", ""],
+   [0.29, 0.24, "La espada desnuda", "Sostiene desenvainado el signo de su palo. Recuerda a la Justicia de los arcanos mayores.", "holding the un­sheathed sign of his suit"],
+   [0.48, 0.49, "El rey", "Juzga sentado. Más que la justicia, es el poder de vida y muerte que le da su cargo.", "he is rather the power of life and death, in virtue of his office"]
+  ]
+ },
+ "ace_of_pentacles": {
+  "conjunto": null,
+  "spots": [
+   [0.60, 0.30, "El oro", "El signo de este palo lleva grabado el pentagrama: la correspondencia de los cuatro elementos en la naturaleza humana.", "typifying the correspondence of the four elements in human nature", "Waite (1910), parte III, Rey de Oros"],
+   [0.19, 0.46, "La nube", "La mano sale, como de costumbre, de una nube.", "issuing, as usual, from a cloud"],
+   [0.61, 0.49, "La mano", "La mano sostiene en alto un pentáculo.", "holds up a pentacle"],
+   [0.70, 0.72, "El arco del jardín", "Waite no comenta el jardín ni el arco. Sin fuente, no les damos sentido.", ""],
+   [0.25, 0.84, "Los lirios", "Waite no comenta las flores de este as. Sin fuente, no les damos sentido.", ""]
+  ]
+ },
+ "two_of_pentacles": {
+  "conjunto": null,
+  "spots": [
+   [0.13, 0.34, "El primer oro", "Tiene un pentáculo en cada mano.", "has a pentacle in either hand"],
+   [0.36, 0.44, "El cordón sin fin", "Los dos oros están unidos por el cordón sin fin, como un 8 tumbado: el mismo signo del Mago.", "joined by that endless cord which is like the number 8 reversed"],
+   [0.78, 0.53, "El segundo oro", "Tiene un pentáculo en cada mano.", "has a pentacle in either hand"],
+   [0.48, 0.67, "El joven que baila", "Un joven en actitud de bailar.", "A young man, in the act of dancing"],
+   [0.72, 0.70, "Los barcos", "Waite no comenta los barcos ni las olas. Sin fuente, no les damos sentido.", ""]
+  ]
+ },
+ "three_of_pentacles": {
+  "conjunto": null,
+  "spots": [
+   [0.51, 0.24, "El arco del monasterio", "Trabaja en un monasterio.", "A sculptor at his work in a monastery."],
+   [0.16, 0.54, "El escultor", "El aprendiz del Ocho de Oros ya recibió su recompensa y ahora trabaja en serio.", "The apprentice or amateur therein has received his reward and is now at work in earnest."],
+   [0.73, 0.63, "Las otras dos figuras", "Waite no describe a las dos figuras que miran. Sin fuente, no les damos sentido.", ""]
+  ]
+ },
+ "four_of_pentacles": {
+  "conjunto": null,
+  "spots": [
+   [0.44, 0.33, "El oro sobre la corona", "Una figura coronada, con un pentáculo sobre la corona.", "having a pentacle over his crown"],
+   [0.44, 0.54, "El oro abrazado", "Abraza otro con las manos y los brazos: se aferra a lo que tiene.", "He holds to that which he has."],
+   [0.83, 0.74, "La ciudad", "Waite no comenta la ciudad del fondo. Sin fuente, no le damos sentido.", ""],
+   [0.32, 0.86, "Los oros bajo los pies", "Dos pentáculos bajo sus pies.", "two pentacles are under his feet"]
+  ]
+ },
+ "five_of_pentacles": {
+  "conjunto": null,
+  "spots": [
+   [0.49, 0.21, "La ventana iluminada", "Pasan junto a una ventana iluminada.", "pass a lighted casement"],
+   [0.22, 0.67, "El primer mendigo", "Dos mendigos en una tormenta de nieve.", "Two mendicants in a snow-storm"],
+   [0.67, 0.58, "El segundo mendigo", "Dos mendigos en una tormenta de nieve.", "Two mendicants in a snow-storm"],
+   [0.49, 0.85, "La nieve", "Caminan bajo una tormenta de nieve.", "in a snow-storm"]
+  ]
+ },
+ "six_of_pentacles": {
+  "conjunto": null,
+  "spots": [
+   [0.54, 0.49, "El mercader", "Una persona con traza de mercader reparte dinero a los necesitados: prueba de su éxito y de su buen corazón.", "a testimony to his own success in life, as well as to his goodness of heart"],
+   [0.81, 0.46, "La balanza", "Pesa el dinero en una balanza.", "weighs money in a pair of scales"],
+   [0.18, 0.67, "El necesitado", "Lo reparte entre los necesitados y afligidos.", "distributes it to the needy and distressed"],
+   [0.78, 0.71, "El otro necesitado", "Lo reparte entre los necesitados y afligidos.", "distributes it to the needy and distressed"]
+  ]
+ },
+ "seven_of_pentacles": {
+  "conjunto": null,
+  "spots": [
+   [0.64, 0.40, "El joven", "Un joven, apoyado en su bastón, mira con atención los oros: dirías que son su tesoro y que allí está su corazón.", "one would say that these were his treasures and that his heart was there"],
+   [0.25, 0.63, "Los siete oros", "Siete pentáculos prendidos a una mata verde, a su derecha.", "seven pentacles attached to a clump of greenery on his right"]
+  ]
+ },
+ "eight_of_pentacles": {
+  "conjunto": null,
+  "spots": [
+   [0.80, 0.40, "Los trofeos", "Exhibe su obra en forma de trofeos.", "which he exhibits in the form of trophies"],
+   [0.41, 0.70, "El artesano", "Un artista de la piedra en su trabajo.", "An artist in stone at his work"]
+  ]
+ },
+ "nine_of_pentacles": {
+  "conjunto": null,
+  "spots": [
+   [0.72, 0.26, "El pájaro", "Una mujer con un pájaro en la muñeca.", "A woman, with a bird upon her wrist"],
+   [0.88, 0.31, "La casa señorial", "Está en el jardín de una casa señorial: un gran dominio, quizá suyo.", "in the garden of a manorial house"],
+   [0.46, 0.46, "La mujer", "Quizá el dominio es suyo y da fe de su bienestar material.", "Possibly it is her own possession and testifies to material well-being."],
+   [0.64, 0.54, "Las vides", "Gran abundancia de vides: el dominio sugiere abundancia en todo.", "a great abundance of grapevines"]
+  ]
+ },
+ "ten_of_pentacles": {
+  "conjunto": null,
+  "spots": [
+   [0.66, 0.19, "El arco", "Un arco que da entrada a una casa y a un dominio.", "an archway which gives entrance to a house and domain"],
+   [0.63, 0.54, "El hombre y la mujer", "Un hombre y una mujer bajo el arco.", "A man and woman beneath an archway"],
+   [0.21, 0.58, "El anciano", "Un anciano sentado en primer plano.", "an ancient personage seated in the foreground"],
+   [0.72, 0.73, "Los perros", "Dos perros se acercan al anciano.", "two dogs accosting an ancient personage"],
+   [0.91, 0.69, "El niño", "El niño mira con curiosidad a los perros y tiene la mano sobre uno.", "The child's hand is on one of them."]
+  ]
+ },
+ "page_of_pentacles": {
+  "conjunto": null,
+  "spots": [
+   [0.67, 0.17, "El oro", "El pentáculo flota sobre sus manos alzadas.", "the pentacle which hovers over his raised hands"],
+   [0.40, 0.46, "El joven", "Una figura joven mira con atención el oro. Avanza despacio, ajeno a lo que lo rodea.", "He moves slowly, insensible of that which is about him."]
+  ]
+ },
+ "knight_of_pentacles": {
+  "conjunto": null,
+  "spots": [
+   [0.63, 0.27, "El oro", "Exhibe su símbolo, pero no mira dentro de él.", "He exhibits his symbol, but does not look therein."],
+   [0.35, 0.37, "El caballero", "Su aspecto corresponde al de su caballo.", "to which his own aspect corresponds"],
+   [0.23, 0.54, "El caballo", "Monta un caballo lento, resistente y pesado.", "He rides a slow, enduring, heavy horse"]
+  ]
+ },
+ "queen_of_pentacles": {
+  "conjunto": null,
+  "spots": [
+   [0.52, 0.07, "Las rosas", "Waite no comenta las rosas. Sin fuente, no les damos sentido.", ""],
+   [0.31, 0.28, "El rostro", "Grandeza de alma y un aire serio de inteligencia.", "whose qualities might be summed up in the idea of greatness of soul"],
+   [0.31, 0.44, "El oro", "Contempla su símbolo y quizá ve mundos en él.", "she contemplates her symbol and may see worlds therein"],
+   [0.79, 0.79, "El conejo", "Waite no comenta el conejo. Sin fuente, no le damos sentido.", ""]
+  ]
+ },
+ "king_of_pentacles": {
+  "conjunto": null,
+  "spots": [
+   [0.27, 0.19, "La cabeza de toro", "La cabeza de toro es un símbolo que se repite en el trono.", "The bull's head should be noted as a recurrent symbol on the throne."],
+   [0.50, 0.26, "El rostro", "El rostro es más bien oscuro: sugiere valor, pero con tendencia al letargo.", "suggesting also courage, but somewhat lethargic in tendency"],
+   [0.90, 0.40, "El castillo", "Waite no comenta el castillo. Sin fuente, no le damos sentido.", ""],
+   [0.66, 0.49, "El oro", "El signo del palo lleva el pentagrama: la correspondencia de los cuatro elementos en la naturaleza humana.", "typifying the correspondence of the four elements in human nature"],
+   [0.18, 0.67, "El otro toro", "La cabeza de toro es un símbolo que se repite en el trono.", "a recurrent symbol on the throne"]
+  ]
+ }
+}

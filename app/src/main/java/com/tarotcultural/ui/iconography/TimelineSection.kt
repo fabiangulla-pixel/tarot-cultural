@@ -157,13 +157,19 @@ fun CardImage(entry: IconographyEntry, deck: DeckInfo, modifier: Modifier, cardI
     }
 }
 
-private suspend fun loadBitmap(context: Context, path: String): ImageBitmap? =
+internal suspend fun loadBitmap(context: Context, path: String): ImageBitmap? =
     withContext(Dispatchers.IO) { IconographyLoader.image(context, path)?.asImageBitmap() }
 
 /** Ficha de una versión: imagen grande, mazo, fecha, lugar, taller, variante y fuente. */
 @OptIn(ExperimentalMaterial3Api::class)
 @Composable
-fun TimelineSheet(cardName: String, item: TimelineItem, onDismiss: () -> Unit, cardId: String? = null) {
+fun TimelineSheet(
+    cardName: String,
+    item: TimelineItem,
+    onDismiss: () -> Unit,
+    cardId: String? = null,
+    onOpenLens: (() -> Unit)? = null
+) {
     val (deck, entry) = item
     val uri = LocalUriHandler.current
     ModalBottomSheet(
@@ -197,6 +203,10 @@ fun TimelineSheet(cardName: String, item: TimelineItem, onDismiss: () -> Unit, c
                     }
                     Text(deck.note, style = MaterialTheme.typography.bodyMedium, color = Arcan.InkSoft)
                 }
+            }
+            onOpenLens?.let { open ->
+                Spacer(Modifier.height(12.dp))
+                LensButton(onClick = open)
             }
             Spacer(Modifier.height(16.dp))
             Fact("Taller", deck.maker)

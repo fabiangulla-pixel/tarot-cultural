@@ -18,6 +18,7 @@ import androidx.compose.foundation.layout.Row
 import androidx.compose.foundation.layout.Spacer
 import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.height
+import androidx.compose.foundation.layout.heightIn
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.size
 import androidx.compose.foundation.layout.width
@@ -25,6 +26,7 @@ import androidx.compose.foundation.selection.selectable
 import androidx.compose.foundation.selection.selectableGroup
 import androidx.compose.foundation.shape.CircleShape
 import androidx.compose.foundation.shape.RoundedCornerShape
+import androidx.compose.material.icons.outlined.Search
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
@@ -58,7 +60,9 @@ fun PlateHero(
     items: List<TimelineItem>,
     selected: Int,
     onSelect: (Int) -> Unit,
-    modifier: Modifier = Modifier
+    modifier: Modifier = Modifier,
+    onOpenLens: (() -> Unit)? = null,
+    lensDeckName: String? = null
 ) {
     if (items.isEmpty()) return
     val current = items[selected.coerceIn(items.indices)]
@@ -107,6 +111,10 @@ fun PlateHero(
             textAlign = TextAlign.Center,
             modifier = Modifier.padding(top = 2.dp)
         )
+        onOpenLens?.let { open ->
+            Spacer(Modifier.height(12.dp))
+            LensButton(onClick = open, deckName = lensDeckName.takeIf { it != deck.name })
+        }
         scheme?.let {
             Text(
                 it.note,
@@ -221,3 +229,29 @@ private val STOP_WIDTH = 56.dp
 /** «c. 1450-1470» → «1450»; «1701-1715» → «1701»: lo que cabe bajo un punto. */
 internal fun shortYear(date: String): String =
     Regex("""\d{3,4}""").find(date)?.value ?: date
+
+/**
+ * Botón que abre la lupa de símbolos. Si la lupa es de otro mazo que el que se
+ * ve (hoy, solo el Rider-Waite tiene símbolos marcados), lo dice.
+ */
+@Composable
+fun LensButton(onClick: () -> Unit, deckName: String? = null) {
+    androidx.compose.material3.OutlinedButton(
+        onClick = onClick,
+        border = androidx.compose.foundation.BorderStroke(1.dp, Arcan.Vermilion),
+        modifier = Modifier.heightIn(min = 48.dp)
+    ) {
+        androidx.compose.material3.Icon(
+            androidx.compose.material.icons.Icons.Outlined.Search,
+            contentDescription = null,
+            tint = Arcan.Vermilion,
+            modifier = Modifier.size(18.dp)
+        )
+        Spacer(Modifier.width(8.dp))
+        Text(
+            if (deckName == null) "Ver los símbolos con lupa" else "Símbolos con lupa · $deckName",
+            style = MaterialTheme.typography.labelLarge,
+            color = Arcan.Vermilion
+        )
+    }
+}

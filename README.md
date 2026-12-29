@@ -20,6 +20,12 @@ está en español. APK instalable en
 
 Novedades desde la 0.1.0:
 
+- **Símbolos con lupa** (0.9.0): en las 78 cartas del Rider-Waite-Smith, la
+  carta se acerca al símbolo que se toca y una nube lo explica con la frase de
+  Waite (1910) y su fuente. 356 símbolos; glosas en
+  `corpus_pipeline/simbolos/lupa/`, comprobadas por `construir_lupa.py`.
+- **Modelo de visión** (0.8.0): reconoce la carta por la imagen, sin conexión,
+  aunque no tenga rótulo legible.
 - **La red** (0.3.0): grafo de conocimiento que relaciona cartas, ejes,
   símbolos, correspondencias esotéricas y obras, cada relación con su fuente,
   su tradición y su estado. Se consulta desde la ficha («Relaciones en la

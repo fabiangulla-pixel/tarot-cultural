@@ -26,6 +26,7 @@ import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.remember
 import androidx.compose.runtime.setValue
+import androidx.compose.ui.text.style.TextOverflow
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.semantics.Role
@@ -164,8 +165,8 @@ private fun ChapterHeader(title: String, subtitle: String, expanded: Boolean, on
     ) {
         Column(Modifier.weight(1f)) {
             Text(title, style = MaterialTheme.typography.headlineSmall)
-            Text(subtitle, style = MaterialTheme.typography.bodySmall, color = Arcan.InkMuted, maxLines = 2)
+            Text(subtitle, style = MaterialTheme.typography.bodySmall, color = Arcan.InkMuted, maxLines = 2, overflow = TextOverflow.Ellipsis)
         }
-        Text(if (expanded) "–" else "+", style = MaterialTheme.typography.headlineSmall, color = Arcan.Vermilion)
+        Text(if (expanded) "–" else "+", style = MaterialTheme.typography.headlineSmall, color = Arcan.Vermilion, modifier = Modifier.padding(start = 12.dp))
     }
 }

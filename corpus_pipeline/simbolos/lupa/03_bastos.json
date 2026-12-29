@@ -1,0 +1,106 @@
+{
+ "three_of_wands": {
+  "conjunto": null,
+  "spots": [
+   [0.43, 0.47, "El personaje", "Un personaje sereno y majestuoso, de espaldas, mira desde el borde de un acantilado.", "A calm, stately personage, with his back turned"],
+   [0.82, 0.47, "La vara en que se apoya", "Se apoya levemente en una de las tres varas.", "he leans slightly on one of them"],
+   [0.20, 0.49, "Las varas plantadas", "Tres varas están plantadas en el suelo.", "Three staves are planted in the ground"],
+   [0.80, 0.83, "Los barcos", "Mira los barcos que pasan por el mar.", "looking from a cliff's edge at ships passing over the sea"],
+   [0.31, 0.90, "El acantilado", "Está de pie al borde de un acantilado.", "looking from a cliff's edge"]
+  ]
+ },
+ "four_of_wands": {
+  "conjunto": null,
+  "spots": [
+   [0.50, 0.30, "La guirnalda", "De las cuatro grandes varas plantadas en primer plano cuelga una gran guirnalda.", "there is a great garland suspended"],
+   [0.18, 0.67, "Las cuatro varas", "Las cuatro grandes varas plantadas en primer plano.", "the four great staves planted in the foreground"],
+   [0.54, 0.49, "La casa señorial", "Un puente sobre un foso lleva a una vieja casa señorial.", "leading to an old manorial house"],
+   [0.48, 0.63, "Las dos mujeres", "Dos figuras femeninas alzan ramilletes de flores.", "two female figures uplift nose-gays"],
+   [0.25, 0.78, "El puente", "A su lado, un puente sobre un foso.", "at their side is a bridge over a moat"]
+  ]
+ },
+ "five_of_wands": {
+  "conjunto": null,
+  "spots": [
+   [0.67, 0.31, "Las varas cruzadas", "Blanden varas como en juego o en pelea: es una guerra fingida.", "It is mimic warfare"],
+   [0.49, 0.58, "Los jóvenes", "Una cuadrilla de jóvenes que blanden varas, como en juego o en pelea.", "A posse of youths, who are brandishing staves, as if in sport or strife."]
+  ]
+ },
+ "six_of_wands": {
+  "conjunto": null,
+  "spots": [
+   [0.59, 0.17, "La corona de laurel", "La vara que lleva está adornada con una corona de laurel.", "one staff adorned with a laurel crown"],
+   [0.32, 0.46, "El jinete laureado", "Un jinete coronado de laurel.", "A laurelled horseman"],
+   [0.11, 0.54, "Los de a pie", "A su lado van hombres a pie con varas.", "footmen with staves are at his side"],
+   [0.83, 0.60, "El caballo", "Waite no comenta el caballo. Sin fuente, no le damos sentido.", ""]
+  ]
+ },
+ "seven_of_wands": {
+  "conjunto": null,
+  "spots": [
+   [0.19, 0.17, "La vara que blande", "Blande una vara.", "brandishing a staff"],
+   [0.52, 0.39, "El joven", "Un joven sobre una altura escarpada.", "A young man on a craggy eminence"],
+   [0.37, 0.81, "Las seis varas", "Otras seis varas se alzan hacia él desde abajo.", "six other staves are raised towards him from below"],
+   [0.15, 0.90, "La altura", "Está sobre una eminencia rocosa.", "a craggy eminence"]
+  ]
+ },
+ "eight_of_wands": {
+  "conjunto": null,
+  "spots": [
+   [0.50, 0.31, "Las varas en vuelo", "Un vuelo de varas por campo abierto: movimiento a través de lo inmóvil. Llegan ya al término de su recorrido.", "they draw to the term of their course"],
+   [0.21, 0.88, "El campo abierto", "Vuelan sobre un campo abierto.", "a flight of wands through an open country"]
+  ]
+ },
+ "nine_of_wands": {
+  "conjunto": null,
+  "spots": [
+   [0.19, 0.40, "La empalizada", "Detrás de él, otras ocho varas erguidas, en orden, como una empalizada.", "like a palisade"],
+   [0.60, 0.32, "La mirada", "Tiene una mirada expectante, como si esperara a un enemigo.", "has an expectant look, as if awaiting an enemy"],
+   [0.67, 0.76, "La vara en que se apoya", "La figura se apoya en su vara.", "The figure leans upon his staff"]
+  ]
+ },
+ "ten_of_wands": {
+  "conjunto": null,
+  "spots": [
+   [0.56, 0.23, "Las diez varas", "Las diez varas que carga.", "the ten staves which he is carrying"],
+   [0.26, 0.67, "El hombre", "Un hombre oprimido por el peso de las varas.", "A man oppressed by the weight of the ten staves"]
+  ]
+ },
+ "page_of_wands": {
+  "conjunto": null,
+  "spots": [
+   [0.42, 0.33, "El joven", "Un joven en actitud de proclamar. Es desconocido pero fiel, y sus noticias son extrañas.", "He is unknown but faithful, and his tidings are strange."],
+   [0.72, 0.49, "La vara", "Las varas de este palo siempre tienen hojas: es el palo de la vida.", "always in leaf, as it is a suit of life and animation", "Waite (1910), parte III, Reina de Bastos"],
+   [0.85, 0.70, "El paisaje", "Una escena parecida a la del caballero, con montículos o pirámides.", "In a scene similar to the former"]
+  ]
+ },
+ "knight_of_wands": {
+  "conjunto": null,
+  "spots": [
+   [0.48, 0.12, "La vara corta", "Va armado con una vara corta.", "armed with a short wand"],
+   [0.60, 0.39, "El caballero", "Va como de viaje; aunque lleva cota de malla, no va a la guerra.", "although mailed is not on a warlike errand"],
+   [0.18, 0.59, "El caballo", "El movimiento del caballo es la clave del carácter de su jinete: sugiere el ánimo precipitado.", "The motion of the horse is a key to the character of its rider"],
+   [0.15, 0.83, "Las pirámides", "Pasa junto a montículos o pirámides.", "He is passing mounds or pyramids."]
+  ]
+ },
+ "queen_of_wands": {
+  "conjunto": null,
+  "spots": [
+   [0.28, 0.40, "La vara con hojas", "Las varas de este palo siempre tienen hojas, porque es el palo de la vida y la animación.", "The Wands throughout this suit are always in leaf"],
+   [0.49, 0.42, "La reina", "Su carácter corresponde al del rey, pero es más magnética.", "the Queen's personality corresponds to that of the King, but is more magnetic"],
+   [0.73, 0.31, "El girasol", "Waite no comenta el girasol. Sin fuente, no le damos sentido.", ""],
+   [0.16, 0.63, "Los leones del trono", "Waite asocia el león al rey de este palo; de los leones de la reina no dice nada.", ""],
+   [0.40, 0.79, "El gato negro", "Waite no comenta el gato negro. Sin fuente, no le damos sentido.", ""]
+  ]
+ },
+ "king_of_wands": {
+  "conjunto": null,
+  "spots": [
+   [0.14, 0.31, "La vara florecida", "El rey alza una vara florecida.", "The King uplifts a flowering wand"],
+   [0.42, 0.18, "La corona y el gorro", "Lleva bajo la corona un gorro de dignidad (cap of maintenance), como los otros tres reyes.", "what is called a cap of maintenance beneath his crown"],
+   [0.65, 0.21, "El león del trono", "Se relaciona con el símbolo del león, bordado en el respaldo del trono.", "He connects with the symbol of the lion"],
+   [0.44, 0.54, "El rey", "Su naturaleza es ardiente, ágil, animada, apasionada, noble.", "dark, ardent, lithe, animated, impassioned, noble"],
+   [0.65, 0.86, "La salamandra", "Waite no comenta la salamandra. Sin fuente, no le damos sentido.", ""]
+  ]
+ }
+}

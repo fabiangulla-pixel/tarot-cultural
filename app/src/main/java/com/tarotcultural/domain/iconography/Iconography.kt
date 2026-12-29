@@ -32,14 +32,30 @@ data class DailyPrint(val cardId: String, val deck: DeckInfo, val entry: Iconogr
 class Iconography(
     val decks: Map<String, DeckInfo>,
     private val cards: Map<String, List<IconographyEntry>>,
-    private val schemes: Map<String, Map<String, CardScheme>> = emptyMap()
+    private val schemes: Map<String, Map<String, CardScheme>> = emptyMap(),
+    private val lenses: Map<String, Map<String, CardLens>> = emptyMap()
 ) {
+    /** La lupa de símbolos de una carta en un mazo, si la hay. */
+    fun lens(deckId: String, cardId: String): CardLens? = lenses[deckId]?.get(cardId)
+
+    /** Copia con la lupa de símbolos de un mazo. */
+    fun withLenses(deckId: String, byCard: Map<String, CardLens>): Iconography =
+        Iconography(decks, cards, schemes, lenses + (deckId to byCard))
+
+    /**
+     * La versión de una carta que se puede mirar con lupa: la primera con
+     * imagen y con símbolos marcados. Sin imagen no hay lupa, porque las
+     * coordenadas son de la imagen.
+     */
+    fun lensVersion(cardId: String): Pair<DeckInfo, IconographyEntry>? =
+        timeline(cardId).firstOrNull { (deck, entry) -> entry.image != null && lens(deck.id, cardId) != null }
+
     /** La lámina esquemática de una carta en un mazo sin imagen, si la hay. */
     fun scheme(deckId: String, cardId: String): CardScheme? = schemes[deckId]?.get(cardId)
 
     /** Copia con las láminas esquemáticas de un mazo. */
     fun withSchemes(deckId: String, byCard: Map<String, CardScheme>): Iconography =
-        Iconography(decks, cards, schemes + (deckId to byCard))
+        Iconography(decks, cards, schemes + (deckId to byCard), lenses)
 
     /** Las versiones de una carta, de la más antigua a la más reciente. */
     fun timeline(cardId: String): List<Pair<DeckInfo, IconographyEntry>> =

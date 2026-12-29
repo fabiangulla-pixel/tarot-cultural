@@ -59,9 +59,11 @@ import com.tarotcultural.ui.jung.hasContent
 import com.tarotcultural.ui.iconography.TimelineItem
 import com.tarotcultural.ui.iconography.CenturiesBand
 import com.tarotcultural.ui.iconography.PlateHero
+import com.tarotcultural.ui.iconography.SymbolLensOverlay
 import com.tarotcultural.ui.iconography.TimelineSheet
 import com.tarotcultural.ui.graph.EvidenceSheet
 import com.tarotcultural.ui.graph.FilterBar
+import com.tarotcultural.ui.graph.NetworkPanel
 import com.tarotcultural.ui.graph.RelationsList
 import com.tarotcultural.ui.graph.Viewed
 import com.tarotcultural.domain.model.TarotCatalog
@@ -96,6 +98,8 @@ fun CardDetailScreen(
     LaunchedEffect(cardId) { viewModel.loadCardDetail(cardId) }
     var evidence by remember { mutableStateOf<Viewed?>(null) }
     var version by remember { mutableStateOf<TimelineItem?>(null) }
+    var lensOpen by rememberSaveable(cardId) { mutableStateOf(false) }
+    val lensVersion = remember(iconography, cardId) { iconography?.lensVersion(cardId) }
     val knowledge = viewModel.cardDetail.collectAsStateWithLifecycle().value
     val catalog = TarotCatalog.byId(cardId)
 
@@ -126,7 +130,11 @@ fun CardDetailScreen(
             ) {
                 if (timeline.any { it.second.image != null }) {
                     Box(Modifier.cardFlipIn(cardId)) {
-                        PlateHero(cardId, knowledge.canonicalName, timeline, plate, onSelect = { plate = it })
+                        PlateHero(
+                            cardId, knowledge.canonicalName, timeline, plate, onSelect = { plate = it },
+                            onOpenLens = lensVersion?.let { { lensOpen = true } },
+                            lensDeckName = lensVersion?.first?.name
+                        )
                     }
                 } else {
                     Box(Modifier.cardFlipIn(cardId)) { CardEmblem(cardId, width = 84.dp) }
@@ -261,8 +269,24 @@ fun CardDetailScreen(
             // editorial (de qué fragmento salió cada idea), no contenido para el usuario.
         }
     }
+    if (lensOpen && lensVersion != null) {
+        val lens = iconography?.lens(lensVersion.first.id, cardId)
+        if (lens != null) {
+            Box(Modifier.fillMaxSize()) {
+                SymbolLensOverlay(
+                    knowledge?.canonicalName ?: catalog?.canonicalName.orEmpty(),
+                    lensVersion.first, lensVersion.second, lens,
+                    onDismiss = { lensOpen = false }
+                )
+            }
+        }
+    }
     version?.let { v ->
-        TimelineSheet(knowledge?.canonicalName ?: catalog?.canonicalName.orEmpty(), v, onDismiss = { version = null }, cardId = cardId)
+        val conLupa = lensVersion != null && v.first.id == lensVersion.first.id
+        TimelineSheet(
+            knowledge?.canonicalName ?: catalog?.canonicalName.orEmpty(), v, onDismiss = { version = null }, cardId = cardId,
+            onOpenLens = if (conLupa) ({ version = null; lensOpen = true }) else null
+        )
     }
     if (graph != null) {
         evidence?.let { v ->
@@ -293,8 +317,11 @@ private fun GraphSection(
         ) {
             Column(Modifier.weight(1f)) {
                 Text("Relaciones en la red", style = MaterialTheme.typography.titleLarge)
+                val documented = graph.degree(nodeId)
+                val unsourced = graph.degree(nodeId, GraphFilter.WITH_SEED) - documented
                 Text(
-                    "${graph.degree(nodeId)} con fuente · ${graph.degree(nodeId, GraphFilter.WITH_SEED)} con la semilla",
+                    (if (documented == 1) "1 relación con fuente" else "$documented relaciones con fuente") +
+                        (if (unsourced > 0) " · $unsourced sin fuente" else ""),
                     style = MaterialTheme.typography.bodySmall,
                     color = Arcan.InkMuted
                 )
@@ -309,6 +336,8 @@ private fun GraphSection(
         AnimatedVisibility(visible = expanded, enter = ArcanMotion.expand, exit = ArcanMotion.collapse) {
             Column(modifier = Modifier.padding(bottom = 18.dp)) {
                 FilterBar(graph, filter) { filter = it }
+                Spacer(Modifier.height(8.dp))
+                NetworkPanel(graph, nodeId, filter, onShowEvidence, onExplore)
                 RelationsList(graph, nodeId, filter, onShowEvidence, onExplore)
                 Spacer(Modifier.height(10.dp))
                 Text(

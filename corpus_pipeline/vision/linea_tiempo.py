@@ -31,6 +31,10 @@ CATALOGOS = [
 ]
 LICENCIAS_LIBRES = {"Public domain", "CC0", "CC BY 3.0", "CC BY 4.0", "CC BY-SA 4.0"}
 ANCHO = 400
+# La lupa amplía 2,6 veces: para ella, el Rider-Waite va en su escaneo grande
+# (mismo encuadre que el de 720 px, así que los puntos de lupa_rws.json valen).
+ANCHO_LUPA = 900
+ORIGEN_LUPA = RAIZ / "TarotCards/tarot/rider-waite/full"
 
 # Beta privada (decisión del usuario, 27-dic-2026): se muestran las cartas
 # originales del Rider-Waite mientras un ilustrador hace las propias. Antes de
@@ -215,6 +219,26 @@ def miniatura(origen, destino):
     im.save(destino, "WEBP", quality=78, method=6)
 
 
+def lupas():
+    """img/rider-waite/lupa/<card_id>.webp para la lupa de símbolos."""
+    n = 0
+    for x in leer():
+        if x["mazo"] != "rider-waite" or not RWS_CON_IMAGEN:
+            continue
+        origen = ORIGEN_LUPA / x["archivo"]
+        if not origen.exists():
+            print(f"(sin escaneo grande: {origen.name})")
+            continue
+        im = Image.open(origen).convert("RGB")
+        ancho = min(ANCHO_LUPA, im.width)
+        im = im.resize((ancho, round(im.height * ancho / im.width)), Image.LANCZOS)
+        destino = SALIDA / "img/rider-waite/lupa" / f"{x['card_id']}.webp"
+        destino.parent.mkdir(parents=True, exist_ok=True)
+        im.save(destino, "WEBP", quality=65, method=6)
+        n += 1
+    print(f"[OK] {n} imágenes de lupa")
+
+
 def construir(con_imagenes=True):
     entradas = {}
     for x in leer():
@@ -274,3 +298,4 @@ if __name__ == "__main__":
     n = sum(len(v) for v in i["cards"].values())
     con = sum(1 for v in i["cards"].values() for e in v if e["image"])
     print(f"{len(i['cards'])} cartas, {n} entradas, {con} con imagen -> {SALIDA}")
+    lupas()

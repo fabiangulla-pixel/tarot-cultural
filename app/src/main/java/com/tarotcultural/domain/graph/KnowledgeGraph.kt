@@ -31,10 +31,15 @@ class KnowledgeGraph(nodes: Collection<GraphNode>, assertions: Collection<Assert
      * Evidencia verificable: cita al menos una obra del grafo y ninguna es
      * material privado. La semilla del catálogo no cita nada: no lo es.
      */
-    fun isVerifiable(a: Assertion): Boolean = a.evidence.isNotEmpty() && a.evidence.all { ev ->
+    fun isVerifiable(a: Assertion): Boolean = verifiable[a.id] ?: computeVerifiable(a)
+
+    private fun computeVerifiable(a: Assertion): Boolean = a.evidence.isNotEmpty() && a.evidence.all { ev ->
         val work = nodes[ev.workId]
         work != null && work.rights != "privado"
     }
+
+    // Se calcula una vez: los filtros lo consultan por cada afirmación y cada pantalla.
+    private val verifiable: Map<String, Boolean> = this.assertions.associate { it.id to computeVerifiable(it) }
 
     fun passes(a: Assertion, filter: GraphFilter): Boolean {
         if (!filter.includeSeed && !isVerifiable(a)) return false
@@ -50,8 +55,15 @@ class KnowledgeGraph(nodes: Collection<GraphNode>, assertions: Collection<Assert
      * Grado: cuántas relaciones tiene el nodo con los filtros actuales.
      * Depende de los datos cargados; no mide importancia.
      */
-    fun degree(nodeId: String, filter: GraphFilter = GraphFilter.DEFAULT): Int =
-        relationsOf(nodeId, filter).size
+    fun degree(nodeId: String, filter: GraphFilter = GraphFilter.DEFAULT): Int = degrees(filter)[nodeId] ?: 0
+
+    /** Grado de todos los nodos con un filtro; se calcula una vez por filtro. */
+    fun degrees(filter: GraphFilter = GraphFilter.DEFAULT): Map<String, Int> =
+        degreeCache.getOrPut(filter) {
+            buildMap { for ((id, list) in byNode) put(id, list.count { passes(it, filter) }) }
+        }
+
+    private val degreeCache = java.util.concurrent.ConcurrentHashMap<GraphFilter, Map<String, Int>>()
 
     /** Tradiciones presentes en el grafo, para los filtros. */
     val traditions: List<String> = this.assertions.mapNotNull { it.tradition }.distinct().sorted()
@@ -59,12 +71,17 @@ class KnowledgeGraph(nodes: Collection<GraphNode>, assertions: Collection<Assert
     /** Búsqueda por etiqueta, sin acentos ni mayúsculas. */
     fun search(query: String, types: Set<NodeType>? = null, limit: Int = 200): List<GraphNode> {
         val q = ArcanaNameNormalizer.fold(query)
-        return nodes.values
-            .filter { types == null || it.type in types }
-            .filter { q.isEmpty() || q in ArcanaNameNormalizer.fold(it.label) }
-            .sortedWith(compareBy({ it.type.ordinal }, { ArcanaNameNormalizer.fold(it.label) }))
+        return searchIndex.asSequence()
+            .filter { (node, folded) -> (types == null || node.type in types) && (q.isEmpty() || q in folded) }
+            .map { it.first }
             .take(limit)
+            .toList()
     }
+
+    // Etiquetas normalizadas y orden de la lista, una sola vez y no en cada tecla.
+    private val searchIndex: List<Pair<GraphNode, String>> = this.nodes.values
+        .map { it to ArcanaNameNormalizer.fold(it.label) }
+        .sortedWith(compareBy({ it.first.type.ordinal }, { it.second }))
 
     /**
      * Caminos más cortos entre dos nodos (búsqueda en anchura sobre la vista no

@@ -172,6 +172,6 @@ private fun Entry(numeral: String, title: String, subtitle: String, onClick: () 
             Text(title, style = MaterialTheme.typography.headlineSmall)
             Text(subtitle, style = MaterialTheme.typography.bodyMedium, color = Arcan.InkSoft)
         }
-        Text("›", style = MaterialTheme.typography.headlineSmall, color = Arcan.Vermilion, modifier = Modifier.align(Alignment.CenterVertically))
+        Text("›", style = MaterialTheme.typography.headlineSmall, color = Arcan.Vermilion, modifier = Modifier.align(Alignment.CenterVertically).padding(start = 12.dp))
     }
 }

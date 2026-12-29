@@ -2,6 +2,57 @@
 
 Formato basado en [Keep a Changelog](https://keepachangelog.com/es-ES/1.1.0/).
 
+## [0.9.0] - 2026-12-28
+
+### Añadido
+- **Símbolos con lupa** en las 78 cartas del Rider-Waite-Smith. Desde la ficha
+  (botón bajo la estampa, o en la versión RWS de «El paso de los siglos») se
+  abre la carta a pantalla completa con sus símbolos numerados: 356 en total.
+  Al tocar uno, la carta se acerca 2,6 veces hasta el detalle, un aro lo señala
+  y una nube explica qué es, con la frase de Waite en inglés y la fuente.
+  Flechas para recorrerlos en orden; «La carta en conjunto» da la lectura
+  general. La nube nunca tapa el detalle: va a la mitad contraria.
+  - Las glosas parafrasean a Waite, *The Pictorial Key to the Tarot* (1910):
+    parte II para los mayores; parte III, sin los «Divinatory Meanings», para
+    los menores. Donde Waite calla, la nube lo dice. No se inventa ningún
+    significado. `corpus_pipeline/simbolos/construir_lupa.py` comprueba que
+    cada cita esté literalmente en el texto de Waite, que ninguna coordenada se
+    salga de la carta y que ningún par de símbolos quede a menos de 40 dp.
+  - Imágenes de 900 px para el zoom (17 MB en el APK, fuera del repositorio;
+    las genera `corpus_pipeline/vision/linea_tiempo.py`).
+- **La red, dibujada en la ficha**: «Relaciones en la red» muestra ahora el
+  grafo de la carta antes de la lista.
+
+### Cambiado
+- **El grafo de relaciones, rehecho.**
+  - Los nodos van rellenos y las aristas acaban en su borde. El centro es una
+    píldora con el nombre entero, sin líneas encima.
+  - Los rótulos ocupan hasta dos líneas sobre fondo de papel, en vez de
+    cortarse a los 15 caracteres.
+  - El color dice la clase de relación (correspondencias, obras, ejes,
+    símbolos), igual en el dibujo, la leyenda y los títulos de la lista.
+  - Tocar un nodo lo resalta y muestra la frase que lo une al centro, con «Ver
+    la fuente» y «Explorar»; antes saltaba de pantalla sin decir por qué.
+  - Alto según el número de vecinos; como mucho 8 en el dibujo, primero los
+    que tienen fuente. La lista tiene todos.
+  - Los filtros caben en una fila deslizable. Las filas de relación dicen la
+    tradición y «ver la fuente» en texto llano, y una flecha lleva al nodo.
+- «Semilla» desaparece de la interfaz: ahora es «sin fuente» o «asociación del
+  catálogo».
+- Rendimiento del grafo:
+  - grados por filtro calculados una vez;
+  - etiquetas normalizadas para la búsqueda una sola vez, no en cada tecla;
+  - verificabilidad de cada afirmación precalculada;
+  - el dibujo ya no escribe estado mientras pinta.
+
+### Corregido (auditoría visual en emulador, pantalla por pantalla)
+- «Los mazos» y la portada: el título largo tocaba el «›».
+- Reconocimiento: el «%» de «segura (100 %)» quedaba solo en otra línea.
+- Jung: el «+» de cada capítulo quedaba pegado al subtítulo, y el subtítulo
+  se cortaba sin puntos suspensivos.
+- La lupa: la fuente y la cita de «La carta en conjunto» iban apretadas.
+- Mapa de relaciones: la cabecera repetía «La red» sobre el título «La red».
+
 ## [0.8.0] - 2026-12-28
 
 ### Añadido

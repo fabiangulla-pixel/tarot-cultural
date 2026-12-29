@@ -148,4 +148,23 @@ class KnowledgeGraphTest {
         assertTrue(graph.sentence(a).contains("Carta A lleva la letra hebrea X"))
         assertTrue(graph.sentence(a, "letter:demo_x").contains("X es la letra de Carta A"))
     }
+
+    @Test
+    fun losGradosPrecalculadosCoincidenConLasRelacionesDeCadaNodo() {
+        val filters = listOf(GraphFilter.DEFAULT, GraphFilter.WITH_SEED, GraphFilter(traditions = setOf("demo_b")))
+        for (f in filters) {
+            val degrees = graph.degrees(f)
+            for (id in graph.nodes.keys) {
+                assertEquals("$id con $f", graph.relationsOf(id, f).size, degrees[id] ?: 0)
+                assertEquals(graph.relationsOf(id, f).size, graph.degree(id, f))
+            }
+        }
+    }
+
+    @Test
+    fun laBusquedaIndexadaIgnoraAcentosYConservaElOrden() {
+        val all = graph.search("")
+        assertEquals(all.sortedWith(compareBy({ it.type.ordinal }, { it.label.lowercase() })).map { it.type }, all.map { it.type })
+        assertEquals(graph.search("DEMO").size, graph.search("demo").size)
+    }
 }

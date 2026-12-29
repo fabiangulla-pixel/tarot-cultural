@@ -26,7 +26,7 @@ import com.tarotcultural.ui.theme.reveal
 /**
  * «Lo que la documentación une»: para cada par de cartas de la lectura,
  * relaciones directas y caminos cortos SOLO con afirmaciones con fuente, paso a
- * paso; aparte, los ejes que comparten según la semilla del catálogo. Si no hay
+ * paso; aparte, los ejes que comparten según el catálogo (sin fuente). Si no hay
  * nada documentado, se dice, y la lectura de arriba queda como estaba.
  */
 @Composable
@@ -70,7 +70,7 @@ fun ConnectionsSection(
                 if (pair.seedThemes.isNotEmpty()) {
                     Spacer(Modifier.height(8.dp))
                     Text(
-                        "Según la semilla del catálogo (sin cita), comparten: " +
+                        "Según el catálogo de ArcanApp (sin fuente), comparten: " +
                             pair.seedThemes.joinToString(", ") { it.lowercase() } + ".",
                         style = MaterialTheme.typography.bodySmall,
                         color = Arcan.InkSoft

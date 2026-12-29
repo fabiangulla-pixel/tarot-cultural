@@ -1,0 +1,576 @@
+{
+ "the_hanged_man": {
+  "conjunto": [
+   "Para Waite expresa, en uno de sus aspectos, la relación entre lo divino y el universo: tras el misterio de la muerte, el de la resurrección.",
+   "it expresses the relation, in one of its aspects, between the Divine and the Universe"
+  ],
+  "spots": [
+   [
+    0.49,
+    0.085,
+    "La horca en Tau",
+    "La horca de la que cuelga forma una cruz en Tau.",
+    "The gallows from which he is suspended forms a Tau cross"
+   ],
+   [
+    0.93,
+    0.12,
+    "La madera viva",
+    "El árbol del sacrificio es madera viva, con hojas.",
+    "the tree of sacrifice is living wood, with leaves thereon"
+   ],
+   [
+    0.49,
+    0.39,
+    "Las piernas cruzadas",
+    "Por la posición de las piernas, la figura forma una cruz gamada (fylfot).",
+    "the figure—from the position of the legs—forms a fylfot cross"
+   ],
+   [
+    0.49,
+    0.74,
+    "El rostro y el nimbo",
+    "Un nimbo rodea la cabeza. El rostro expresa un trance profundo, no sufrimiento: vida en suspenso, no muerte.",
+    "the face expresses deep entrancement, not suffering"
+   ]
+  ]
+ },
+ "death": {
+  "conjunto": [
+   "Para Waite, la carta habla de cambio, transformación y paso de lo inferior a lo superior, más que de la muerte natural.",
+   "change, transformation and passage from lower to higher"
+  ],
+  "spots": [
+   [
+    0.6,
+    0.17,
+    "El estandarte de la rosa",
+    "El jinete lleva un estandarte negro con la Rosa mística, que significa la vida.",
+    "a black banner emblazoned with the Mystic Rose, which signifies life"
+   ],
+   [
+    0.18,
+    0.31,
+    "El jinete",
+    "El misterioso jinete avanza despacio y no lleva arma visible. Es una visión del Apocalipsis, no el esqueleto segador.",
+    "The horseman carries no visible weapon"
+   ],
+   [
+    0.84,
+    0.46,
+    "El sol entre columnas",
+    "Entre dos columnas, al borde del horizonte, brilla el sol de la inmortalidad.",
+    "there shines the sun of immortality"
+   ],
+   [
+    0.78,
+    0.7,
+    "El prelado",
+    "Un prelado, con las manos juntas, espera su fin.",
+    "a prelate with clasped hands awaits his end"
+   ],
+   [
+    0.66,
+    0.79,
+    "La doncella y el niño",
+    "Rey, niño y doncella caen ante él.",
+    "king and child and maiden fall before him"
+   ],
+   [
+    0.15,
+    0.79,
+    "El rey caído",
+    "Rey, niño y doncella caen ante él.",
+    "king and child and maiden fall before him"
+   ]
+  ]
+ },
+ "temperance": {
+  "conjunto": [
+   "Para Waite, templa, combina y armoniza las naturalezas psíquica y material; algo del secreto de la vida eterna.",
+   "it tempers, combines and harmonises the psychic and material natures"
+  ],
+  "spots": [
+   [
+    0.49,
+    0.13,
+    "El signo del sol",
+    "Un ángel alado con el signo del sol en la frente. La figura no es ni hombre ni mujer.",
+    "the figure is neither male nor female"
+   ],
+   [
+    0.49,
+    0.31,
+    "El cuadrado y el triángulo",
+    "Sobre el pecho, el cuadrado y el triángulo del septenario.",
+    "on his breast the square and triangle of the septenary"
+   ],
+   [
+    0.49,
+    0.44,
+    "Los cálices",
+    "Vierte las esencias de la vida de un cáliz a otro.",
+    "pouring the essences of life from chalice to chalice"
+   ],
+   [
+    0.16,
+    0.54,
+    "La luz y la corona",
+    "Un sendero sube hasta unas alturas en el horizonte; arriba, una gran luz a través de la cual se ve, vaga, una corona.",
+    "above there is a great light, through which a crown is seen vaguely"
+   ],
+   [
+    0.49,
+    0.8,
+    "Tierra y agua",
+    "Tiene un pie en la tierra y otro en el agua, y así muestra la naturaleza de las esencias.",
+    "It has one foot upon the earth and one upon waters"
+   ]
+  ]
+ },
+ "the_devil": {
+  "conjunto": [
+   "Para Waite es la cadena y la fatalidad de la vida material: el guardián del umbral fuera del jardín místico.",
+   "Hereof is the chain and fatality of the material life."
+  ],
+  "spots": [
+   [
+    0.48,
+    0.09,
+    "El pentagrama invertido",
+    "En la frente, un pentagrama invertido.",
+    "A reversed pentagram is on the forehead."
+   ],
+   [
+    0.14,
+    0.19,
+    "La mano alzada",
+    "La mano derecha alzada y extendida es lo contrario de la bendición del Hierofante.",
+    "being the reverse of that benediction which is given by the Hierophant"
+   ],
+   [
+    0.89,
+    0.14,
+    "Las alas de murciélago",
+    "El macho cabrío de Mendes, con alas como de murciélago, de pie sobre un altar.",
+    "The Horned Goat of Mendes, with wings like those of a bat"
+   ],
+   [
+    0.48,
+    0.44,
+    "El signo de Mercurio",
+    "En la boca del estómago está el signo de Mercurio.",
+    "At the pit of the stomach there is the sign of Mercury."
+   ],
+   [
+    0.81,
+    0.67,
+    "La antorcha",
+    "En la mano izquierda, una gran antorcha encendida, vuelta hacia la tierra.",
+    "a great flaming torch, inverted towards the earth"
+   ],
+   [
+    0.47,
+    0.74,
+    "El anillo y las cadenas",
+    "Del anillo frente al altar salen dos cadenas al cuello de las dos figuras.",
+    "There is a ring in front of the altar, from which two chains are carried to the necks"
+   ],
+   [
+    0.18,
+    0.67,
+    "La mujer",
+    "Como Adán y Eva después de la caída. Tienen cola, por la naturaleza animal, pero inteligencia humana en el rostro.",
+    "as if Adam and Eve after the Fall"
+   ],
+   [
+    0.66,
+    0.58,
+    "El hombre",
+    "Tienen cola, por la naturaleza animal; pero quien está sobre ellos no será su amo para siempre.",
+    "he who is exalted above them is not to be their master for ever"
+   ]
+  ]
+ },
+ "the_tower": {
+  "conjunto": [
+   "Para Waite es la ruina de la casa de la vida cuando el mal la domina y, sobre todo, la ruptura de una casa de doctrina falsa.",
+   "the rending of a House of Doctrine"
+  ],
+  "spots": [
+   [
+    0.34,
+    0.07,
+    "La corona",
+    "Waite no comenta la corona en esta carta. Sin fuente, no le damos sentido.",
+    ""
+   ],
+   [
+    0.83,
+    0.08,
+    "El rayo",
+    "Waite dice que la ruina está a la vista y no necesita explicarse.",
+    "it depicts ruin in all its aspects, because it bears this evidence on the surface"
+   ],
+   [
+    0.49,
+    0.4,
+    "La torre",
+    "No es más material que las columnas de las cartas anteriores: es una casa de falsedad que se derrumba.",
+    "the reference is, however, to a House of Falsehood"
+   ],
+   [
+    0.19,
+    0.53,
+    "La primera figura",
+    "Las dos personas que sufren: una es la palabra literal vaciada…",
+    "The one is the literal word made void"
+   ],
+   [
+    0.79,
+    0.54,
+    "La segunda figura",
+    "…y la otra, su falsa interpretación.",
+    "the other its false interpretation"
+   ]
+  ]
+ },
+ "the_star": {
+  "conjunto": [
+   "Para Waite, las divisas de la carta son «aguas de vida gratuitamente» y «dones del espíritu».",
+   "Waters of Life freely"
+  ],
+  "spots": [
+   [
+    0.15,
+    0.11,
+    "Las siete estrellas",
+    "Siete estrellas menores, también de ocho rayos, rodean a la grande.",
+    "surrounded by seven lesser stars—also of eight rays"
+   ],
+   [
+    0.5,
+    0.17,
+    "La gran estrella",
+    "Una gran estrella radiante de ocho rayos: la estrella flamígera del simbolismo masónico.",
+    "A great, radiant, star of eight rays"
+   ],
+   [
+    0.81,
+    0.31,
+    "El pájaro",
+    "Detrás de ella, a la derecha, un arbusto o árbol donde se posa un pájaro.",
+    "a shrub or tree, whereon a bird alights"
+   ],
+   [
+    0.42,
+    0.46,
+    "La figura desnuda",
+    "La figura está enteramente desnuda y expresa juventud y belleza eternas.",
+    "The figure expresses eternal youth and beauty."
+   ],
+   [
+    0.18,
+    0.59,
+    "Las dos jarras",
+    "Vierte el agua de vida de dos grandes jarras, y riega el mar y la tierra.",
+    "She pours Water of Life from two great ewers"
+   ],
+   [
+    0.72,
+    0.64,
+    "La rodilla en tierra",
+    "Tiene la rodilla izquierda en tierra y el pie derecho en el agua.",
+    "Her left knee is on the land and her right foot upon the water."
+   ],
+   [
+    0.9,
+    0.51,
+    "La otra jarra",
+    "Riega el mar y la tierra: comunica a la escena la sustancia de los cielos y de los elementos.",
+    "irrigating sea and land"
+   ]
+  ]
+ },
+ "the_moon": {
+  "conjunto": [
+   "Para Waite es la vida de la imaginación separada de la vida del espíritu.",
+   "The card represents life of the imagination apart from life of the spirit."
+  ],
+  "spots": [
+   [
+    0.49,
+    0.23,
+    "La luna",
+    "La luna crece del lado de la misericordia, a la derecha del observador; tiene dieciséis rayos mayores y dieciséis menores.",
+    "the moon is increasing on what is called the side of mercy"
+   ],
+   [
+    0.34,
+    0.42,
+    "El rocío",
+    "Cae el rocío del pensamiento; el mensaje es: paz, calma.",
+    "the dew of thought falls"
+   ],
+   [
+    0.15,
+    0.46,
+    "La torre izquierda",
+    "El sendero entre las torres es la salida hacia lo desconocido.",
+    "The path between the towers is the issue into the unknown."
+   ],
+   [
+    0.88,
+    0.42,
+    "La torre derecha",
+    "El sendero entre las torres es la salida hacia lo desconocido.",
+    "The path between the towers is the issue into the unknown."
+   ],
+   [
+    0.34,
+    0.6,
+    "El perro",
+    "El perro y el lobo son los miedos de la mente natural ante esa salida, cuando solo la guía una luz reflejada.",
+    "The dog and wolf are the fears of the natural mind"
+   ],
+   [
+    0.67,
+    0.61,
+    "El lobo",
+    "El perro y el lobo son los miedos de la mente natural ante esa salida, cuando solo la guía una luz reflejada.",
+    "The dog and wolf are the fears of the natural mind"
+   ],
+   [
+    0.4,
+    0.88,
+    "Lo que sale del agua",
+    "Lo que sube del abismo, más bajo que la bestia salvaje: intenta salir a tierra, pero casi siempre vuelve a hundirse.",
+    "as a rule it sinks back whence it came"
+   ]
+  ]
+ },
+ "the_sun": {
+  "conjunto": [
+   "Para Waite, el sol es el de la conciencia en el espíritu: la luz directa, opuesta a la luz reflejada de la Luna.",
+   "the direct as the antithesis of the reflected light"
+  ],
+  "spots": [
+   [
+    0.48,
+    0.19,
+    "El sol",
+    "El glorioso sol de la tierra: la luz manifiesta de este mundo, camino a la luz del mundo por venir.",
+    "the glorious sun of earth"
+   ],
+   [
+    0.71,
+    0.4,
+    "El estandarte rojo",
+    "El niño desnudo, montado en un caballo blanco, despliega un estandarte rojo.",
+    "displaying a red standard"
+   ],
+   [
+    0.29,
+    0.54,
+    "El niño",
+    "La humanidad se ha vuelto un niño: sencillez e inocencia en el sentido de la sabiduría.",
+    "a child in the sense of simplicity and innocence in the sense of wisdom"
+   ],
+   [
+    0.14,
+    0.7,
+    "El muro",
+    "Sale del jardín amurallado de la vida sensible y emprende el viaje a casa.",
+    "coming out from the walled garden of the sensitive life"
+   ],
+   [
+    0.5,
+    0.77,
+    "El caballo blanco",
+    "La mente renovada conduce a la naturaleza animal en perfecta conformidad.",
+    "leads forth the animal nature in a state of perfect conformity"
+   ]
+  ]
+ },
+ "judgement": {
+  "conjunto": [
+   "Para Waite registra la gran obra de transformación, en respuesta a una llamada que se oye y se responde desde dentro.",
+   "which summons is heard and answered from within"
+  ],
+  "spots": [
+   [
+    0.49,
+    0.14,
+    "El gran ángel",
+    "El gran ángel, rodeado de nubes, toca su trompeta.",
+    "The great angel is here encompassed by clouds"
+   ],
+   [
+    0.82,
+    0.33,
+    "Las nubes",
+    "El ángel aparece rodeado de nubes.",
+    "encompassed by clouds"
+   ],
+   [
+    0.34,
+    0.43,
+    "La trompeta y la cruz",
+    "La trompeta lleva un estandarte con la cruz, como de costumbre.",
+    "the cross as usual is displayed on the banner"
+   ],
+   [
+    0.16,
+    0.65,
+    "El hombre",
+    "Los muertos se levantan de sus tumbas: una mujer a la derecha y un hombre a la izquierda.",
+    "a man on the left hand"
+   ],
+   [
+    0.58,
+    0.62,
+    "Más resucitados",
+    "Aquí se levantan más de tres: Waite lo cambió para mostrar que las explicaciones corrientes no bastan.",
+    "in this card there are more than three who are restored"
+   ],
+   [
+    0.49,
+    0.74,
+    "El niño de espaldas",
+    "Entre ellos, su hijo, que está de espaldas.",
+    "between them their child, whose back is turned"
+   ],
+   [
+    0.82,
+    0.67,
+    "La mujer",
+    "Todas las figuras son una sola en el asombro, la adoración y el éxtasis.",
+    "all the figures are as one in the wonder, adoration and ecstacy"
+   ]
+  ]
+ },
+ "the_world": {
+  "conjunto": [
+   "Para Waite representa la perfección y el fin del cosmos: el arrobamiento del universo cuando se comprende a sí mismo en Dios.",
+   "the rapture of the universe when it understands itself in God"
+  ],
+  "spots": [
+   [
+    0.12,
+    0.08,
+    "El ángel",
+    "Las cuatro figuras de las esquinas repiten las de la Rueda de la Fortuna; Waite no las comenta en esta carta.",
+    ""
+   ],
+   [
+    0.87,
+    0.07,
+    "El águila",
+    "Las cuatro figuras de las esquinas repiten las de la Rueda de la Fortuna; Waite no las comenta en esta carta.",
+    ""
+   ],
+   [
+    0.5,
+    0.49,
+    "La figura",
+    "El estado del alma en la conciencia de la visión divina. Waite rechaza que sea el mago iniciado o «lo absoluto».",
+    "the state of the soul in the consciousness of Divine Vision"
+   ],
+   [
+    0.15,
+    0.58,
+    "La guirnalda",
+    "Waite no comenta la guirnalda en esta parte. Sin fuente, no le damos sentido.",
+    ""
+   ],
+   [
+    0.15,
+    0.79,
+    "El toro",
+    "Las cuatro figuras de las esquinas repiten las de la Rueda de la Fortuna; Waite no las comenta en esta carta.",
+    ""
+   ],
+   [
+    0.81,
+    0.79,
+    "El león",
+    "Las cuatro figuras de las esquinas repiten las de la Rueda de la Fortuna; Waite no las comenta en esta carta.",
+    ""
+   ]
+  ]
+ },
+ "ace_of_wands": {
+  "conjunto": null,
+  "spots": [
+   [
+    0.4,
+    0.12,
+    "La vara",
+    "Una vara recia, un garrote.",
+    "a stout wand or club"
+   ],
+   [
+    0.25,
+    0.37,
+    "Las hojas",
+    "Las varas de este palo siempre tienen hojas, porque es el palo de la vida y la animación.",
+    "The Wands throughout this suit are always in leaf, as it is a suit of life and animation.",
+    "Waite (1910), parte III, Reina de Bastos"
+   ],
+   [
+    0.73,
+    0.49,
+    "La nube",
+    "La mano sale de una nube, como en todos los ases.",
+    "A hand issuing from a cloud"
+   ],
+   [
+    0.43,
+    0.56,
+    "La mano",
+    "Una mano que sale de una nube empuña la vara.",
+    "grasps a stout wand or club"
+   ]
+  ]
+ },
+ "two_of_wands": {
+  "conjunto": null,
+  "spots": [
+   [
+    0.3,
+    0.39,
+    "El globo",
+    "Sostiene un globo en la mano derecha.",
+    "he holds a globe in his right hand"
+   ],
+   [
+    0.2,
+    0.49,
+    "La vara del anillo",
+    "Una de las varas está fija en un anillo.",
+    "another is fixed in a ring"
+   ],
+   [
+    0.5,
+    0.54,
+    "El hombre",
+    "Un hombre alto mira desde una azotea almenada hacia el mar y la costa.",
+    "A tall man looks from a battlemented roof over sea and shore"
+   ],
+   [
+    0.81,
+    0.53,
+    "La otra vara",
+    "La otra vara descansa sobre las almenas.",
+    "a staff in his left rests on the battlement"
+   ],
+   [
+    0.14,
+    0.78,
+    "Rosa, cruz y lirio",
+    "Waite pide fijarse en la rosa, la cruz y el lirio del lado izquierdo, pero no dice qué significan.",
+    "The Rose and Cross and Lily should be noticed on the left side."
+   ]
+  ]
+ }
+}

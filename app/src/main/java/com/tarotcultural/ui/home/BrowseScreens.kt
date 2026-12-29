@@ -121,7 +121,7 @@ private fun DeckRow(deck: DeckInfo, iconography: Iconography?, onClick: () -> Un
             Text(deck.name, style = MaterialTheme.typography.titleLarge)
             Text("${deck.place} · ${deck.tradition}", style = MaterialTheme.typography.bodySmall, color = Arcan.InkSoft)
         }
-        Text("›", style = MaterialTheme.typography.headlineSmall, color = Arcan.Vermilion)
+        Text("›", style = MaterialTheme.typography.headlineSmall, color = Arcan.Vermilion, modifier = Modifier.padding(start = 12.dp))
     }
 }
 

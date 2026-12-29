@@ -7,8 +7,6 @@ import androidx.compose.foundation.clickable
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.Column
-import androidx.compose.foundation.layout.ExperimentalLayoutApi
-import androidx.compose.foundation.layout.FlowRow
 import androidx.compose.foundation.layout.Row
 import androidx.compose.foundation.layout.Spacer
 import androidx.compose.foundation.layout.fillMaxWidth
@@ -17,6 +15,13 @@ import androidx.compose.foundation.layout.navigationBarsPadding
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.size
 import androidx.compose.foundation.layout.width
+import androidx.compose.foundation.lazy.LazyRow
+import androidx.compose.foundation.lazy.items
+import androidx.compose.foundation.shape.CircleShape
+import androidx.compose.material.icons.Icons
+import androidx.compose.material.icons.automirrored.filled.KeyboardArrowRight
+import androidx.compose.material3.Icon
+import androidx.compose.runtime.remember
 import androidx.compose.foundation.rememberScrollState
 import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.foundation.verticalScroll
@@ -129,28 +134,29 @@ fun ToggleChip(label: String, selected: Boolean, onClick: () -> Unit) {
 }
 
 /**
- * Filtros comunes: tradición (todas o una) y si se incluye la semilla del
- * catálogo sin cita. Devuelve el filtro nuevo por [onChange].
+ * Filtros comunes en una sola fila deslizable: tradición (todas o una) y si se
+ * incluyen las asociaciones del catálogo que no citan fuente.
  */
-@OptIn(ExperimentalLayoutApi::class)
 @Composable
 fun FilterBar(graph: KnowledgeGraph, filter: GraphFilter, onChange: (GraphFilter) -> Unit) {
-    FlowRow(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
-        ToggleChip("Todas las tradiciones", filter.traditions == null) { onChange(filter.copy(traditions = null)) }
-        for (t in graph.traditions) {
+    LazyRow(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
+        item { ToggleChip("Todas las tradiciones", filter.traditions == null) { onChange(filter.copy(traditions = null)) } }
+        items(graph.traditions) { t ->
             ToggleChip(Traditions.label(t) ?: t, filter.traditions == setOf(t)) {
                 onChange(filter.copy(traditions = setOf(t)))
             }
         }
-        ToggleChip("Incluir semilla sin cita", filter.includeSeed) {
-            onChange(filter.copy(includeSeed = !filter.includeSeed))
+        item {
+            ToggleChip("Incluir sin fuente", filter.includeSeed) {
+                onChange(filter.copy(includeSeed = !filter.includeSeed))
+            }
         }
     }
 }
 
 /**
- * Relaciones de un nodo agrupadas por clase. Tocar una fila abre su evidencia;
- * «abrir» lleva al otro nodo.
+ * Relaciones de un nodo agrupadas por clase, con el color de su clase en el
+ * dibujo. Tocar una fila abre su evidencia; la flecha lleva al otro nodo.
  */
 @Composable
 fun RelationsList(
@@ -160,20 +166,25 @@ fun RelationsList(
     onShowEvidence: (Viewed) -> Unit,
     onOpenNode: (String) -> Unit
 ) {
-    val relations = graph.relationsOf(nodeId, filter)
+    val relations = remember(graph, nodeId, filter) { graph.relationsOf(nodeId, filter) }
     if (relations.isEmpty()) {
         Text(
             if (filter.includeSeed) "No hay relaciones con estos filtros."
-            else "No hay relaciones documentadas con estos filtros. Prueba a incluir la semilla sin cita.",
+            else "No hay relaciones con fuente para estos filtros. Pruebe a incluir las que no la tienen.",
             style = MaterialTheme.typography.bodyMedium,
-            color = Arcan.InkMuted
+            color = Arcan.InkMuted,
+            modifier = Modifier.padding(top = 12.dp)
         )
         return
     }
     for ((group, items) in relations.groupBy { it.type.group }.toSortedMap(compareBy { it.ordinal })) {
-        Spacer(Modifier.height(14.dp))
-        Eyebrow("${group.label} · ${items.size}")
-        Spacer(Modifier.height(6.dp))
+        Spacer(Modifier.height(16.dp))
+        Row(verticalAlignment = Alignment.CenterVertically) {
+            Spacer(Modifier.size(8.dp).background(groupColor(group), CircleShape))
+            Spacer(Modifier.width(8.dp))
+            Eyebrow("${group.label} · ${items.size}")
+        }
+        Spacer(Modifier.height(4.dp))
         for (a in items.sortedWith(compareBy({ it.type.ordinal }, { graph.label(it.other(nodeId)) }))) {
             RelationRow(graph, Viewed(a, nodeId), onShowEvidence, onOpenNode)
         }
@@ -193,28 +204,27 @@ fun RelationRow(
     val verifiable = graph.isVerifiable(a)
     Row(
         modifier = Modifier.fillMaxWidth()
-            .clickable(role = Role.Button, onClickLabel = "Ver evidencia") { onShowEvidence(viewed) }
-            .padding(vertical = 8.dp),
+            .clickable(role = Role.Button, onClickLabel = "Ver la fuente") { onShowEvidence(viewed) }
+            .padding(vertical = 6.dp),
         verticalAlignment = Alignment.CenterVertically
     ) {
         Column(Modifier.weight(1f)) {
             Text(verb, style = MaterialTheme.typography.bodySmall, color = Arcan.InkSoft)
             Text(graph.label(other), style = MaterialTheme.typography.bodyLarge)
-            Spacer(Modifier.height(4.dp))
-            Row(horizontalArrangement = Arrangement.spacedBy(6.dp)) {
-                Traditions.label(a.tradition)?.let { Pill(it) }
-                if (verifiable) Pill("con fuente", Arcan.Vermilion, Arcan.RuleStrong)
-                else Pill("sin cita", Arcan.Alert, Arcan.Alert.copy(alpha = 0.4f))
-            }
+            val tradition = Traditions.label(a.tradition)
+            Text(
+                listOfNotNull(tradition, if (verifiable) "ver la fuente" else "sin fuente").joinToString(" · "),
+                style = MaterialTheme.typography.bodySmall,
+                color = if (verifiable) Arcan.InkMuted else Arcan.Alert
+            )
         }
-        Text(
-            "abrir ›",
-            style = MaterialTheme.typography.labelLarge,
-            color = Arcan.Vermilion,
-            modifier = Modifier.clickable(role = Role.Button) { onOpenNode(other) }
-                .padding(start = 12.dp, top = 8.dp, bottom = 8.dp)
-                .semantics { contentDescription = "Abrir ${graph.label(other)}" }
-        )
+        Box(
+            Modifier.size(48.dp).clickable(role = Role.Button) { onOpenNode(other) }
+                .semantics { contentDescription = "Explorar ${graph.label(other)}" },
+            contentAlignment = Alignment.Center
+        ) {
+            Icon(Icons.AutoMirrored.Filled.KeyboardArrowRight, contentDescription = null, tint = Arcan.Vermilion)
+        }
     }
 }
 
@@ -255,8 +265,8 @@ fun EvidenceSheet(
             Spacer(Modifier.height(8.dp))
             if (a.evidence.isEmpty()) {
                 Text(
-                    "Sin fuente citada. Es parte de la semilla curada del catálogo de ArcanApp: " +
-                        "una asociación editorial, no la afirmación de una obra.",
+                    "Sin fuente citada. Es una asociación editorial del catálogo de ArcanApp, " +
+                        "no la afirmación de una obra.",
                     style = MaterialTheme.typography.bodyMedium,
                     color = Arcan.Alert
                 )

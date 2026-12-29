@@ -231,8 +231,8 @@ private fun RecognizedRow(
                 Text(
                     when {
                         source == RecognitionSource.MANUAL -> sourceLabel(source)
-                        needsReview -> sourceLabel(source) + " · dudosa (${(confidence * 100).toInt()} %)"
-                        else -> sourceLabel(source) + " · segura (${(confidence * 100).toInt()} %)"
+                        needsReview -> sourceLabel(source) + " · dudosa (${(confidence * 100).toInt()}\u00A0%)"
+                        else -> sourceLabel(source) + " · segura (${(confidence * 100).toInt()}\u00A0%)"
                     },
                     style = MaterialTheme.typography.bodySmall,
                     color = if (needsReview) Arcan.Alert else Arcan.InkSoft

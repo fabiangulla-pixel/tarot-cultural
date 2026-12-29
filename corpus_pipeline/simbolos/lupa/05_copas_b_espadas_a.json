@@ -1,0 +1,112 @@
+{
+ "queen_of_cups": {
+  "conjunto": null,
+  "spots": [
+   [0.82, 0.16, "Los querubines del trono", "Waite no comenta los adornos del trono. Sin fuente, no les damos sentido.", ""],
+   [0.30, 0.39, "La copa", "Mira dentro de una copa, como quien ve visiones en ella.", "as one who sees visions in a cup"],
+   [0.55, 0.35, "La reina", "Hermosa, rubia, soñadora. Pero no solo ve: también actúa, y su actividad alimenta su sueño.", "she sees, but she also acts, and her activity feeds her dream"],
+   [0.46, 0.81, "El agua", "El signo de la copa remite al agua, que aparece en todas las figuras de este palo.", "the Sign of the Cup naturally refers to water, which appears in all the court cards", "Waite (1910), parte III, Rey de Copas"]
+  ]
+ },
+ "king_of_cups": {
+  "conjunto": null,
+  "spots": [
+   [0.50, 0.19, "La corona", "Los cuatro reyes llevan bajo la corona un gorro de dignidad.", "like his three correspondences in the remaining suits, what is called a cap of maintenance beneath his crown", "Waite (1910), parte III, Rey de Bastos"],
+   [0.36, 0.49, "La gran copa", "Sostiene una gran copa en la mano derecha.", "a great cup in his right"],
+   [0.82, 0.46, "El cetro corto", "Un cetro corto en la mano izquierda.", "He holds a short sceptre in his left hand"],
+   [0.15, 0.67, "El delfín", "A un lado salta un delfín.", "on the other a dolphin is leaping"],
+   [0.90, 0.63, "El barco", "Del otro lado navega un barco.", "on one side a ship is riding"],
+   [0.50, 0.84, "El trono sobre el mar", "Su trono está sobre el mar: el signo de la copa remite al agua.", "his throne is set upon the sea"]
+  ]
+ },
+ "ace_of_swords": {
+  "conjunto": null,
+  "spots": [
+   [0.51, 0.09, "La corona", "La punta de la espada está rodeada por una corona.", "the point of which is encircled by a crown"],
+   [0.31, 0.21, "Las ramas", "Waite no comenta las ramas que cuelgan de la corona. Sin fuente, no les damos sentido.", ""],
+   [0.51, 0.40, "La espada", "Una mano sale de una nube empuñando una espada.", "grasping a sword"],
+   [0.19, 0.49, "La nube", "La mano sale de una nube, como en todos los ases.", "A hand issues from a cloud"],
+   [0.37, 0.67, "La mano", "La mano empuña la espada.", "A hand issues from a cloud, grasping a sword"]
+  ]
+ },
+ "two_of_swords": {
+  "conjunto": null,
+  "spots": [
+   [0.17, 0.21, "Las espadas", "Equilibra dos espadas sobre los hombros.", "balances two swords upon her shoulders"],
+   [0.69, 0.14, "La luna", "Waite no comenta la luna. Sin fuente, no le damos sentido.", ""],
+   [0.48, 0.37, "Los ojos vendados", "Una figura femenina con los ojos vendados.", "A hoodwinked female figure"],
+   [0.80, 0.54, "El mar", "Waite no comenta el mar. Sin fuente, no le damos sentido.", ""]
+  ]
+ },
+ "three_of_swords": {
+  "conjunto": null,
+  "spots": [
+   [0.49, 0.21, "Las tres espadas", "Tres espadas atraviesan un corazón.", "Three swords piercing a heart"],
+   [0.18, 0.37, "La nube", "Detrás, nube y lluvia.", "cloud and rain behind"],
+   [0.49, 0.53, "El corazón", "Tres espadas atraviesan un corazón.", "Three swords piercing a heart"],
+   [0.19, 0.76, "La lluvia", "Detrás, nube y lluvia.", "cloud and rain behind"]
+  ]
+ },
+ "four_of_swords": {
+  "conjunto": null,
+  "spots": [
+   [0.18, 0.19, "El vitral", "Waite no comenta el vitral. Sin fuente, no le damos sentido.", ""],
+   [0.69, 0.31, "Las espadas", "Las espadas de la carta; Waite solo describe la efigie.", ""],
+   [0.50, 0.65, "La efigie", "La efigie de un caballero en actitud de oración.", "The effigy of a knight in the attitude of prayer"],
+   [0.50, 0.77, "La tumba", "Yace a lo largo sobre su tumba.", "at full length upon his tomb"]
+  ]
+ },
+ "five_of_swords": {
+  "conjunto": null,
+  "spots": [
+   [0.76, 0.31, "Las espadas al hombro", "Lleva otras dos espadas sobre el hombro izquierdo.", "He carries two others on his left shoulder"],
+   [0.67, 0.42, "El hombre desdeñoso", "Un hombre desdeñoso mira a los que se van. Es el dueño del campo.", "He is the master in possession of the field."],
+   [0.43, 0.70, "La espada hacia el suelo", "Una tercera espada en la mano derecha, con la punta hacia la tierra.", "a third sword is in his right hand, point to earth"],
+   [0.22, 0.70, "Los que se retiran", "Dos figuras abatidas que se retiran.", "two retreating and dejected figures"],
+   [0.22, 0.90, "Las espadas en el suelo", "Sus espadas yacen en el suelo.", "Their swords lie upon the ground."]
+  ]
+ },
+ "six_of_swords": {
+  "conjunto": null,
+  "spots": [
+   [0.62, 0.35, "La otra orilla", "Lleva a sus pasajeros hacia la otra orilla. El curso es tranquilo.", "to the further shore"],
+   [0.23, 0.49, "El barquero", "Un barquero lleva pasajeros en su batea. La carga es ligera: el trabajo no supera sus fuerzas.", "the work is not beyond his strength"],
+   [0.77, 0.46, "Las espadas", "Las espadas de la carta van en la barca; Waite solo describe la travesía.", ""],
+   [0.59, 0.71, "Los pasajeros", "Los pasajeros de la batea.", "carrying passengers in his punt"],
+   [0.29, 0.90, "La batea", "La batea avanza: el curso es tranquilo.", "The course is smooth"]
+  ]
+ },
+ "seven_of_swords": {
+  "conjunto": null,
+  "spots": [
+   [0.28, 0.49, "Las cinco espadas", "Un hombre se lleva rápidamente cinco espadas.", "A man in the act of carrying away five swords rapidly"],
+   [0.52, 0.40, "El hombre", "Se aleja deprisa con las espadas.", "carrying away five swords rapidly"],
+   [0.78, 0.53, "Las dos espadas clavadas", "Las otras dos espadas de la carta quedan clavadas en el suelo.", "the two others of the card remain stuck in the ground"],
+   [0.88, 0.66, "El campamento", "Muy cerca hay un campamento.", "A camp is close at hand."]
+  ]
+ },
+ "eight_of_swords": {
+  "conjunto": ["Para Waite es una prisión pasajera, más que una servidumbre sin remedio.", "it is rather a card of temporary durance than of irretrievable bondage"],
+  "spots": [
+   [0.39, 0.30, "La venda", "Una mujer atada y con los ojos vendados.", "A woman, bound and hoodwinked"],
+   [0.39, 0.53, "Las ataduras", "Está atada; pero Waite dice que es una prisión pasajera.", "temporary durance"],
+   [0.12, 0.67, "Las espadas", "Las espadas de la carta la rodean.", "with the swords of the card about her"],
+   [0.81, 0.58, "Las otras espadas", "Las espadas de la carta la rodean.", "with the swords of the card about her"]
+  ]
+ },
+ "nine_of_swords": {
+  "conjunto": ["Para Waite es una carta de desolación absoluta.", "It is a card of utter desolation."],
+  "spots": [
+   [0.49, 0.23, "Las espadas", "Las espadas están sobre ella.", "with the swords over her"],
+   [0.58, 0.58, "La mujer", "Sentada en su lecho, se lamenta: como quien no conoce dolor igual al suyo.", "One seated on her couch in lamentation"],
+   [0.70, 0.81, "La colcha", "Waite no comenta la colcha. Sin fuente, no le damos sentido.", ""]
+  ]
+ },
+ "ten_of_swords": {
+  "conjunto": null,
+  "spots": [
+   [0.48, 0.40, "Las diez espadas", "Todas las espadas de la carta lo atraviesan.", "pierced by all the swords belonging to the card"],
+   [0.62, 0.84, "La figura tendida", "Una figura tendida en el suelo.", "A prostrate figure"]
+  ]
+ }
+}
