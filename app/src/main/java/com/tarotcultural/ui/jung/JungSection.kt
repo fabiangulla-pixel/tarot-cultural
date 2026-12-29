@@ -16,6 +16,8 @@ import androidx.compose.foundation.verticalScroll
 import androidx.compose.material3.ExperimentalMaterial3Api
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.ModalBottomSheet
+import androidx.compose.foundation.layout.navigationBarsPadding
+import androidx.compose.material3.rememberModalBottomSheetState
 import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.getValue
@@ -31,6 +33,7 @@ import androidx.compose.ui.unit.dp
 import com.tarotcultural.domain.jung.Archetype
 import com.tarotcultural.domain.jung.JungLayer
 import com.tarotcultural.ui.theme.Arcan
+import com.tarotcultural.ui.theme.sheetMaxHeight
 
 /** Capa junguiana; null mientras carga o si no hay. */
 val LocalJung = staticCompositionLocalOf<JungLayer?> { null }
@@ -93,8 +96,16 @@ fun JungContent(layer: JungLayer, cardId: String, onOpenJung: () -> Unit) {
 @OptIn(ExperimentalMaterial3Api::class)
 @Composable
 internal fun ArchetypeSheet(a: Archetype, onDismiss: () -> Unit) {
-    ModalBottomSheet(onDismissRequest = onDismiss, containerColor = Arcan.Card) {
-        Column(Modifier.padding(horizontal = 24.dp).padding(bottom = 32.dp).verticalScroll(rememberScrollState())) {
+    // Un solo «Atrás» la cierra: sin estado intermedio a media altura.
+    ModalBottomSheet(
+        onDismissRequest = onDismiss,
+        sheetState = rememberModalBottomSheetState(skipPartiallyExpanded = true),
+        containerColor = Arcan.Card
+    ) {
+        Column(
+            Modifier.sheetMaxHeight().verticalScroll(rememberScrollState())
+                .padding(horizontal = 24.dp).padding(bottom = 32.dp).navigationBarsPadding()
+        ) {
             Text("CONCEPTO DE LA PSICOLOGÍA ANALÍTICA", style = MaterialTheme.typography.labelSmall, color = Arcan.Vermilion)
             Spacer(Modifier.height(6.dp))
             Text(a.name, style = MaterialTheme.typography.headlineSmall)

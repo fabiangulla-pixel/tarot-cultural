@@ -23,6 +23,7 @@ import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
+import androidx.compose.ui.platform.LocalDensity
 import androidx.compose.ui.semantics.Role
 import androidx.compose.ui.text.style.TextAlign
 import androidx.compose.ui.text.style.TextOverflow
@@ -43,7 +44,7 @@ private val catalogOrder: List<String> = TarotCatalog.cards.map { it.cardId }
 @Composable
 fun AllCardsScreen(onOpenCard: (String) -> Unit, onBack: () -> Unit) {
     LazyVerticalGrid(
-        columns = GridCells.Adaptive(minSize = 78.dp),
+        columns = GridCells.Adaptive(minSize = scaledCell(78f)),
         modifier = Modifier.fillMaxSize().background(Arcan.Paper).statusBarsPadding(),
         contentPadding = PaddingValues(start = 16.dp, end = 16.dp, bottom = 32.dp)
     ) {
@@ -132,7 +133,7 @@ fun DeckScreen(deckId: String, onOpenCard: (String) -> Unit, onBack: () -> Unit)
     val deck = iconography?.decks?.get(deckId)
     val cards = iconography?.deckCards(deckId, catalogOrder).orEmpty()
     LazyVerticalGrid(
-        columns = GridCells.Adaptive(minSize = 96.dp),
+        columns = GridCells.Adaptive(minSize = scaledCell(96f, max = 104f)),
         modifier = Modifier.fillMaxSize().background(Arcan.Paper).statusBarsPadding(),
         contentPadding = PaddingValues(start = 16.dp, end = 16.dp, bottom = 32.dp)
     ) {
@@ -177,7 +178,15 @@ fun DeckScreen(deckId: String, onOpenCard: (String) -> Unit, onBack: () -> Unit)
 private fun Fact(label: String, value: String) {
     if (value.isBlank()) return
     Row(Modifier.padding(vertical = 2.dp)) {
-        Text(label.uppercase(), style = MaterialTheme.typography.labelSmall, color = Arcan.InkMuted, modifier = Modifier.width(96.dp).padding(top = 3.dp))
+        Text(label.uppercase(), style = MaterialTheme.typography.labelSmall, color = Arcan.InkMuted, modifier = Modifier.width(scaledCell(96f)).padding(top = 3.dp, end = 8.dp))
         Text(value, style = MaterialTheme.typography.bodyMedium, color = Arcan.Ink)
     }
 }
+
+/**
+ * Ancho mínimo de una celda de la cuadrícula, que crece con la letra del
+ * sistema: con letra grande caben menos columnas y los nombres no se cortan.
+ */
+@Composable
+private fun scaledCell(base: Float, max: Float = Float.MAX_VALUE) =
+    (base * LocalDensity.current.fontScale.coerceIn(1f, 1.6f)).coerceAtMost(max).dp

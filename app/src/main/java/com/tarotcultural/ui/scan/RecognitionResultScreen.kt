@@ -7,6 +7,8 @@ import androidx.compose.foundation.clickable
 import androidx.compose.foundation.horizontalScroll
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Column
+import androidx.compose.foundation.layout.ExperimentalLayoutApi
+import androidx.compose.foundation.layout.FlowRow
 import androidx.compose.foundation.layout.Row
 import androidx.compose.foundation.layout.Spacer
 import androidx.compose.foundation.layout.fillMaxSize
@@ -193,6 +195,7 @@ fun RecognitionResultScreen(
     }
 }
 
+@OptIn(ExperimentalLayoutApi::class)
 @Composable
 private fun RecognizedRow(
     cardId: String,
@@ -245,13 +248,17 @@ private fun RecognizedRow(
         // Las otras hipótesis del modelo: corregir de un toque sin abrir las 78.
         val options = alternatives.mapNotNull { id -> TarotCatalog.byId(id)?.let { id to it.canonicalName } }
         if (options.isNotEmpty()) {
-            Row(
-                modifier = Modifier.fillMaxWidth().horizontalScroll(rememberScrollState())
-                    .padding(start = 14.dp, end = 14.dp, bottom = 12.dp),
-                horizontalArrangement = Arrangement.spacedBy(8.dp),
-                verticalAlignment = Alignment.CenterVertically
+            // Salta de línea en vez de deslizarse: las alternativas se ven enteras.
+            FlowRow(
+                modifier = Modifier.fillMaxWidth().padding(start = 14.dp, end = 14.dp, bottom = 12.dp),
+                horizontalArrangement = Arrangement.spacedBy(8.dp)
             ) {
-                Text("¿O es…?", style = MaterialTheme.typography.labelMedium, color = Arcan.InkMuted)
+                Text(
+                    "¿O es…?",
+                    style = MaterialTheme.typography.labelMedium,
+                    color = Arcan.InkMuted,
+                    modifier = Modifier.align(Alignment.CenterVertically)
+                )
                 for ((id, label) in options) {
                     AssistChip(onClick = { onPickAlternative(id) }, label = { Text(label) })
                 }

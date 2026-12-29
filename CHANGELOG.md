@@ -2,6 +2,41 @@
 
 Formato basado en [Keep a Changelog](https://keepachangelog.com/es-ES/1.1.0/).
 
+## [0.9.1] - 2026-12-28
+
+Segunda auditoría visual. Se revisaron a ojo los 356 símbolos de la lupa y se
+recorrió toda la app en un teléfono angosto (360 dp) con la letra del sistema al
+130 %.
+
+### Corregido
+- **Lupa**: cinco símbolos no caían sobre su detalle:
+  - La Muerte, el sol entre las columnas;
+  - Reina de Copas, el agua;
+  - Nueve de Oros, la casa señorial;
+  - Reina de Oros, el rostro;
+  - El Sol, el niño.
+- **Lectura de varias cartas**: si un camino mezclaba dos tradiciones, la
+  segunda etiqueta se aplastaba a una letra por renglón y abría un hueco en
+  blanco enorme que ocultaba los pasos.
+- **Hojas inferiores** (fuente de una relación, detalles de una versión,
+  arquetipo de Jung):
+  - el texto ya no sube por detrás del reloj;
+  - la de Jung se cierra con un solo «Atrás».
+- **Con letra grande**:
+  - la estampa del día cede ancho al texto (ya no parte «Nicolas / Conver»,
+    ni deja solo el «19»);
+  - el «III» de la portada ya no toca el título;
+  - las 78 cartas pasan a tres columnas, para que los nombres no se corten;
+  - «Galería» ya no se parte en dos líneas;
+  - las alternativas «¿O es…?» saltan de línea en vez de cortarse;
+  - la red crece con los rótulos;
+  - las etiquetas de las fichas técnicas ya no tocan su valor.
+- La licencia «Public domain» se muestra como «Dominio público».
+- «Ver la fuente» de la hoja de versión va en bermellón, como los demás
+  enlaces, con área de toque de 48 dp.
+- Los mensajes nuevos de la lupa y la red tuteaban a medias: ahora todos usan
+  el tú del resto de la app.
+
 ## [0.9.0] - 2026-12-28
 
 ### Añadido

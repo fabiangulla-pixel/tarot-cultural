@@ -107,7 +107,7 @@
   "conjunto": null,
   "spots": [
    [0.72, 0.26, "El pájaro", "Una mujer con un pájaro en la muñeca.", "A woman, with a bird upon her wrist"],
-   [0.88, 0.31, "La casa señorial", "Está en el jardín de una casa señorial: un gran dominio, quizá suyo.", "in the garden of a manorial house"],
+   [0.92, 0.32, "La casa señorial", "Está en el jardín de una casa señorial: un gran dominio, quizá suyo.", "in the garden of a manorial house"],
    [0.46, 0.46, "La mujer", "Quizá el dominio es suyo y da fe de su bienestar material.", "Possibly it is her own possession and testifies to material well-being."],
    [0.64, 0.54, "Las vides", "Gran abundancia de vides: el dominio sugiere abundancia en todo.", "a great abundance of grapevines"]
   ]
@@ -141,7 +141,7 @@
   "conjunto": null,
   "spots": [
    [0.52, 0.07, "Las rosas", "Waite no comenta las rosas. Sin fuente, no les damos sentido.", ""],
-   [0.31, 0.28, "El rostro", "Grandeza de alma y un aire serio de inteligencia.", "whose qualities might be summed up in the idea of greatness of soul"],
+   [0.42, 0.27, "El rostro", "Grandeza de alma y un aire serio de inteligencia.", "whose qualities might be summed up in the idea of greatness of soul"],
    [0.31, 0.44, "El oro", "Contempla su símbolo y quizá ve mundos en él.", "she contemplates her symbol and may see worlds therein"],
    [0.79, 0.79, "El conejo", "Waite no comenta el conejo. Sin fuente, no le damos sentido.", ""]
   ]

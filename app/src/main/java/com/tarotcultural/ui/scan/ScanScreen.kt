@@ -47,6 +47,7 @@ import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.size
 import androidx.compose.foundation.layout.statusBarsPadding
 import androidx.compose.foundation.layout.width
+import androidx.compose.foundation.layout.widthIn
 import androidx.compose.foundation.shape.CircleShape
 import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.material.icons.Icons
@@ -353,7 +354,8 @@ private fun ShutterButton(enabled: Boolean, onClick: () -> Unit) {
 @Composable
 private fun RoundAction(icon: ImageVector, label: String, enabled: Boolean, onClick: () -> Unit) {
     Column(
-        modifier = Modifier.width(64.dp).clickable(enabled = enabled, role = Role.Button, onClick = onClick),
+        // widthIn y no width: con letra grande «Galería» no se parte en dos líneas.
+        modifier = Modifier.widthIn(min = 64.dp).clickable(enabled = enabled, role = Role.Button, onClick = onClick),
         horizontalAlignment = Alignment.CenterHorizontally
     ) {
         Box(
@@ -364,7 +366,7 @@ private fun RoundAction(icon: ImageVector, label: String, enabled: Boolean, onCl
             Icon(icon, contentDescription = null, tint = Arcan.OnDark)
         }
         Spacer(Modifier.height(6.dp))
-        Text(label, style = MaterialTheme.typography.labelSmall, color = Arcan.OnDark)
+        Text(label, style = MaterialTheme.typography.labelSmall, color = Arcan.OnDark, maxLines = 1, softWrap = false)
     }
 }
 

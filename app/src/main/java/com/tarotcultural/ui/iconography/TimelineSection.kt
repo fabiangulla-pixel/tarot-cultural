@@ -14,6 +14,7 @@ import androidx.compose.foundation.layout.aspectRatio
 import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.height
+import androidx.compose.foundation.layout.heightIn
 import androidx.compose.foundation.layout.navigationBarsPadding
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.width
@@ -35,6 +36,7 @@ import androidx.compose.runtime.remember
 import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
+import androidx.compose.ui.semantics.Role
 import androidx.compose.ui.draw.clip
 import androidx.compose.ui.graphics.ImageBitmap
 import androidx.compose.ui.graphics.asImageBitmap
@@ -51,6 +53,7 @@ import com.tarotcultural.data.iconography.IconographyLoader
 import com.tarotcultural.domain.iconography.DeckInfo
 import com.tarotcultural.domain.iconography.IconographyEntry
 import com.tarotcultural.ui.theme.Arcan
+import com.tarotcultural.ui.theme.sheetMaxHeight
 import com.tarotcultural.ui.theme.Cormorant
 import com.tarotcultural.ui.theme.Eyebrow
 import com.tarotcultural.ui.theme.reveal
@@ -178,7 +181,7 @@ fun TimelineSheet(
         containerColor = Arcan.Card
     ) {
         Column(
-            Modifier.fillMaxWidth().verticalScroll(rememberScrollState())
+            Modifier.fillMaxWidth().sheetMaxHeight().verticalScroll(rememberScrollState())
                 .padding(horizontal = 24.dp).padding(bottom = 24.dp).navigationBarsPadding()
         ) {
             Eyebrow("$cardName · ${deck.tradition}")
@@ -211,14 +214,15 @@ fun TimelineSheet(
             Spacer(Modifier.height(16.dp))
             Fact("Taller", deck.maker)
             Fact("Colección", deck.holding)
-            Fact("Licencia de la imagen", if (entry.image == null) "No se muestra" else entry.license)
+            Fact("Licencia de la imagen", if (entry.image == null) "No se muestra" else licenseLabel(entry.license))
             entry.sourceUrl?.let { url ->
                 Spacer(Modifier.height(8.dp))
                 Text(
                     "Ver la fuente ›",
                     style = MaterialTheme.typography.labelLarge,
-                    color = Arcan.Ink,
-                    modifier = Modifier.clickable { runCatching { uri.openUri(url) } }.padding(vertical = 6.dp)
+                    color = Arcan.Vermilion,
+                    modifier = Modifier.clickable(role = Role.Button) { runCatching { uri.openUri(url) } }
+                        .heightIn(min = 48.dp).padding(vertical = 12.dp)
                 )
             }
         }
@@ -231,4 +235,10 @@ private fun Fact(label: String, value: String) {
         Text(label, style = MaterialTheme.typography.labelSmall, color = Arcan.InkMuted)
         Text(value, style = MaterialTheme.typography.bodyMedium)
     }
+}
+
+/** Las licencias vienen de los catálogos en inglés; la interfaz es en español. */
+internal fun licenseLabel(license: String): String = when (license.trim().lowercase()) {
+    "public domain" -> "Dominio público"
+    else -> license
 }

@@ -28,6 +28,7 @@ import androidx.compose.runtime.Composable
 import androidx.compose.runtime.remember
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
+import androidx.compose.ui.platform.LocalDensity
 import androidx.compose.ui.draw.clip
 import androidx.compose.ui.semantics.Role
 import androidx.compose.ui.text.font.FontStyle
@@ -122,12 +123,14 @@ private fun DailyPrintCard(onOpenCard: (String) -> Unit) {
             return@Column
         }
         val card = TarotCatalog.byId(print.cardId)
+        // Con letra grande la estampa cede ancho al texto, que si no se parte palabra a palabra.
+        val plateWidth = (132f / LocalDensity.current.fontScale.coerceAtLeast(1f)).dp
         Row(verticalAlignment = Alignment.CenterVertically) {
-            CardImage(print.entry, print.deck, Modifier.width(132.dp), cardId = print.cardId, cardName = card?.canonicalName.orEmpty())
+            CardImage(print.entry, print.deck, Modifier.width(plateWidth), cardId = print.cardId, cardName = card?.canonicalName.orEmpty())
             Spacer(Modifier.width(18.dp))
             Column(Modifier.weight(1f)) {
                 TarotCatalog.subtitle(print.cardId)?.let {
-                    Text(it.uppercase(), style = MaterialTheme.typography.labelSmall, color = Arcan.InkMuted)
+                    Text(noOrphanNumber(it.uppercase()), style = MaterialTheme.typography.labelSmall, color = Arcan.InkMuted)
                 }
                 Text(card?.canonicalName.orEmpty(), style = MaterialTheme.typography.headlineMedium)
                 Spacer(Modifier.height(10.dp))
@@ -167,7 +170,9 @@ private fun Entry(numeral: String, title: String, subtitle: String, onClick: () 
         Modifier.fillMaxWidth().clickable(role = Role.Button, onClick = onClick).padding(vertical = 12.dp),
         verticalAlignment = Alignment.Top
     ) {
-        Text(numeral, style = MaterialTheme.typography.labelMedium, color = Arcan.Vermilion, modifier = Modifier.width(36.dp).padding(top = 9.dp))
+        // La columna del número crece con la letra del sistema: «III» no debe tocar el título.
+        val numeralWidth = (36f * LocalDensity.current.fontScale.coerceIn(1f, 1.6f)).dp
+        Text(numeral, style = MaterialTheme.typography.labelMedium, color = Arcan.Vermilion, modifier = Modifier.width(numeralWidth).padding(top = 9.dp))
         Column(Modifier.weight(1f)) {
             Text(title, style = MaterialTheme.typography.headlineSmall)
             Text(subtitle, style = MaterialTheme.typography.bodyMedium, color = Arcan.InkSoft)
@@ -175,3 +180,6 @@ private fun Entry(numeral: String, title: String, subtitle: String, onClick: () 
         Text("›", style = MaterialTheme.typography.headlineSmall, color = Arcan.Vermilion, modifier = Modifier.align(Alignment.CenterVertically).padding(start = 12.dp))
     }
 }
+
+/** «ARCANO MAYOR 19»: el número no se queda solo en otra línea. */
+internal fun noOrphanNumber(s: String): String = s.replace(Regex(" (\\S{1,4})$"), "\u00A0$1")

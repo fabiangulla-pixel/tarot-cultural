@@ -18,8 +18,8 @@ android {
         applicationId = "app.arcanapp"
         minSdk = 26
         targetSdk = 36
-        versionCode = 12
-        versionName = "0.9.0"
+        versionCode = 13
+        versionName = "0.9.1"
         testInstrumentationRunner = "androidx.test.runner.AndroidJUnitRunner"
     }
     // Sin comprimir: el modelo apenas gana con la compresión y así la

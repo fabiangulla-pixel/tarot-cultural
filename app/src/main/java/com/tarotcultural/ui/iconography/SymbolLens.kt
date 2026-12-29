@@ -182,7 +182,7 @@ fun SymbolLensOverlay(
             horizontalArrangement = Arrangement.spacedBy(12.dp)
         ) {
             Text(
-                if (selected == NONE) "Toque un número para verlo de cerca · $n símbolos" else "Atrás o la X: carta entera",
+                if (selected == NONE) "Toca un número · $n símbolos" else "Atrás o ✕: carta entera",
                 style = MaterialTheme.typography.bodySmall,
                 color = Arcan.OnDarkMuted,
                 modifier = Modifier.weight(1f)

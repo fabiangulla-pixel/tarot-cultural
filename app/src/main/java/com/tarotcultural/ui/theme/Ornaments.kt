@@ -1,5 +1,11 @@
 package com.tarotcultural.ui.theme
 
+import androidx.compose.ui.platform.LocalView
+import androidx.compose.ui.platform.LocalDensity
+import androidx.compose.foundation.layout.heightIn
+import androidx.compose.foundation.layout.statusBars
+import androidx.compose.foundation.layout.asPaddingValues
+import androidx.compose.foundation.layout.WindowInsets
 import androidx.compose.foundation.BorderStroke
 import androidx.compose.foundation.Canvas
 import androidx.compose.foundation.background
@@ -247,4 +253,21 @@ fun DrawScope.drawCornerMarks(topLeft: Offset, frame: Size, color: Color, length
     l(Offset(r, y), Offset(r - length, y)); l(Offset(r, y), Offset(r, y + length))
     l(Offset(x, b), Offset(x + length, b)); l(Offset(x, b), Offset(x, b - length))
     l(Offset(r, b), Offset(r - length, b)); l(Offset(r, b), Offset(r, b - length))
+}
+
+/**
+ * Alto máximo del contenido de una hoja inferior: la hoja crece hasta quedar
+ * justo debajo de la barra de estado, nunca detrás del reloj. Cuando es corta
+ * no añade ningún margen.
+ */
+@Composable
+fun Modifier.sheetMaxHeight(): Modifier {
+    val density = LocalDensity.current
+    val rootHeightPx = LocalView.current.rootView.height
+    val windowHeight: Dp = with(density) { rootHeightPx.toDp() }
+    val statusBar: Dp = WindowInsets.statusBars.asPaddingValues().calculateTopPadding()
+    // 72 dp: el asa de arrastre que la hoja dibuja encima del contenido, más aire bajo el reloj.
+    // Antes del primer dibujo la raíz mide 0: entonces no se limita nada.
+    if (rootHeightPx <= 0) return this
+    return heightIn(max = maxOf(windowHeight - statusBar - 72.dp, 200.dp))
 }

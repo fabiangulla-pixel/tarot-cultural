@@ -1,17 +1,20 @@
 package com.tarotcultural.ui.graph
 
 import androidx.compose.foundation.clickable
+import androidx.compose.foundation.layout.Arrangement
+import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.Column
-import androidx.compose.foundation.layout.Row
+import androidx.compose.foundation.layout.ExperimentalLayoutApi
+import androidx.compose.foundation.layout.FlowRow
 import androidx.compose.foundation.layout.Spacer
 import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.height
 import androidx.compose.foundation.layout.padding
-import androidx.compose.foundation.layout.width
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.remember
+import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.semantics.Role
 import androidx.compose.ui.unit.dp
@@ -89,6 +92,7 @@ fun ConnectionsSection(
     }
 }
 
+@OptIn(ExperimentalLayoutApi::class)
 @Composable
 private fun PathBlock(
     graph: KnowledgeGraph,
@@ -98,14 +102,19 @@ private fun PathBlock(
     onExplore: (String) -> Unit
 ) {
     Column(Modifier.padding(top = 10.dp)) {
-        Row {
+        // FlowRow: con dos tradiciones, la segunda etiqueta baja de línea en vez de
+        // aplastarse a una letra por renglón.
+        FlowRow(
+            horizontalArrangement = Arrangement.spacedBy(8.dp),
+            verticalArrangement = Arrangement.spacedBy(4.dp)
+        ) {
             Text(
                 "Camino $number · ${path.length} pasos, inferido",
                 style = MaterialTheme.typography.labelLarge,
-                color = Arcan.Vermilion
+                color = Arcan.Vermilion,
+                modifier = Modifier.align(Alignment.CenterVertically)
             )
-            Spacer(Modifier.width(8.dp))
-            path.traditions.forEach { Pill(Traditions.label(it) ?: it); Spacer(Modifier.width(4.dp)) }
+            path.traditions.forEach { Box(Modifier.align(Alignment.CenterVertically)) { Pill(Traditions.label(it) ?: it) } }
         }
         if (path.mixesTraditions) {
             Text(

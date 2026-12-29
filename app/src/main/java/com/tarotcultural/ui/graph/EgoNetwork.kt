@@ -155,7 +155,7 @@ fun NetworkPanel(
         val total = relations.map { it.other(nodeId) }.distinct().size
         Text(
             (if (total > neighbors.size) "El dibujo muestra ${neighbors.size} de $total vecinos; la lista los tiene todos. " else "") +
-                "Toque un nodo para ver qué lo une.",
+                "Toca un nodo para ver qué lo une.",
             style = MaterialTheme.typography.bodySmall,
             color = Arcan.InkMuted,
             modifier = Modifier.padding(top = 6.dp)
@@ -208,13 +208,15 @@ private fun EgoNetwork(
 
     BoxWithConstraints(Modifier.fillMaxWidth()) {
         val density = LocalDensity.current
-        val heightDp = when (neighbors.size) { 1, 2 -> 190.dp; 3, 4 -> 290.dp; else -> 340.dp }
+        // Con letra grande los rótulos ocupan más: el dibujo crece con ellos.
+        val fs = density.fontScale.coerceIn(1f, 1.5f)
+        val heightDp = (fs * when (neighbors.size) { 1, 2 -> 190f; 3, 4 -> 290f; else -> 340f }).dp
         val w = with(density) { maxWidth.toPx() }
         val h = with(density) { heightDp.toPx() }
         // Elipse: aprovecha el alto del teléfono y deja sitio a los rótulos de los lados.
-        val positions = remember(neighbors, w, h) {
-            val rx = w / 2 - with(density) { 52.dp.toPx() }
-            val ry = h / 2 - with(density) { 50.dp.toPx() }
+        val positions = remember(neighbors, w, h, fs) {
+            val rx = w / 2 - with(density) { (52f * fs).dp.toPx() }
+            val ry = h / 2 - with(density) { (50f * fs).dp.toPx() }
             neighbors.mapIndexed { i, n ->
                 // Con dos vecinos, a los lados: arriba y abajo dejarían el dibujo vacío.
                 val start = if (neighbors.size == 2) Math.PI else -Math.PI / 2
@@ -261,7 +263,7 @@ private fun EgoNetwork(
             }
             // 3. Rótulos de hasta dos líneas sobre papel, hacia fuera del centro.
             if (t > 0.6f) {
-                val labelWidth = minOf(112.dp.toPx(), size.width * 0.32f).toInt()
+                val labelWidth = minOf((112f * fs).dp.toPx(), size.width * 0.34f).toInt()
                 val pad = 3.dp.toPx()
                 for (n in neighbors) {
                     val p = at.getValue(n.id)

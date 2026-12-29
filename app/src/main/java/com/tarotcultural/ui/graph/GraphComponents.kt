@@ -40,6 +40,7 @@ import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.graphics.Path
 import androidx.compose.ui.graphics.drawscope.DrawScope
 import androidx.compose.ui.graphics.drawscope.Stroke
+import androidx.compose.ui.platform.LocalDensity
 import androidx.compose.ui.platform.LocalUriHandler
 import androidx.compose.ui.semantics.Role
 import androidx.compose.ui.semantics.contentDescription
@@ -52,6 +53,7 @@ import com.tarotcultural.domain.graph.KnowledgeGraph
 import com.tarotcultural.domain.graph.NodeType
 import com.tarotcultural.domain.graph.Traditions
 import com.tarotcultural.ui.theme.Arcan
+import com.tarotcultural.ui.theme.sheetMaxHeight
 import com.tarotcultural.ui.theme.Cormorant
 import com.tarotcultural.ui.theme.Eyebrow
 
@@ -114,6 +116,8 @@ fun Pill(text: String, color: Color = Arcan.InkSoft, outline: Color = Arcan.Rule
         text,
         style = MaterialTheme.typography.labelSmall,
         color = color,
+        maxLines = 1,
+        softWrap = false,
         modifier = Modifier.border(1.dp, outline, RoundedCornerShape(50)).padding(horizontal = 8.dp, vertical = 2.dp)
     )
 }
@@ -170,7 +174,7 @@ fun RelationsList(
     if (relations.isEmpty()) {
         Text(
             if (filter.includeSeed) "No hay relaciones con estos filtros."
-            else "No hay relaciones con fuente para estos filtros. Pruebe a incluir las que no la tienen.",
+            else "No hay relaciones con fuente para estos filtros. Prueba a incluir las que no la tienen.",
             style = MaterialTheme.typography.bodyMedium,
             color = Arcan.InkMuted,
             modifier = Modifier.padding(top = 12.dp)
@@ -245,7 +249,7 @@ fun EvidenceSheet(
         containerColor = Arcan.Card
     ) {
         Column(
-            Modifier.fillMaxWidth().verticalScroll(rememberScrollState())
+            Modifier.fillMaxWidth().sheetMaxHeight().verticalScroll(rememberScrollState())
                 .padding(horizontal = 24.dp).padding(bottom = 24.dp).navigationBarsPadding()
         ) {
             Eyebrow("Evidencia de la relación")
@@ -299,7 +303,7 @@ fun EvidenceSheet(
                 }
             }
             Spacer(Modifier.height(16.dp))
-            Row(horizontalArrangement = Arrangement.spacedBy(16.dp)) {
+            Column {
                 for (id in listOf(a.from, a.to).distinct()) {
                     Text(
                         "Abrir ${graph.label(id)} ›",
@@ -324,7 +328,8 @@ fun rightsLabel(rights: String): String = when (rights) {
 @Composable
 private fun Fact(label: String, value: String) {
     Row(Modifier.padding(bottom = 6.dp)) {
-        Text(label, style = MaterialTheme.typography.labelLarge, color = Arcan.InkMuted, modifier = Modifier.width(92.dp))
+        val labelWidth = (92f * LocalDensity.current.fontScale.coerceIn(1f, 1.6f)).dp
+        Text(label, style = MaterialTheme.typography.labelLarge, color = Arcan.InkMuted, modifier = Modifier.width(labelWidth).padding(end = 8.dp))
         Text(value, style = MaterialTheme.typography.bodyMedium)
     }
 }
