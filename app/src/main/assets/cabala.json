@@ -1,0 +1,3283 @@
+{
+ "schemaVersion": 1,
+ "intro": [
+  "La cábala es una tradición mística judía de la Edad Media. El tarot es un juego de cartas italiano del siglo XV. Durante más de trescientos años no tuvieron nada que ver.",
+  "Alguien los unió en París en 1781, y desde entonces resulta difícil abrir un libro de tarot sin encontrar letras hebreas. Este capítulo cuenta cómo ocurrió, quién decidió cada correspondencia y en qué no se pusieron de acuerdo."
+ ],
+ "sefirot": [
+  {
+   "id": "keter",
+   "number": 1,
+   "name": "Kéter",
+   "hebrew": "כתר",
+   "meaning": "la corona",
+   "pillar": "Pilar del Equilibrio",
+   "column": 0,
+   "planet": null,
+   "sections": [
+    {
+     "title": "Cábala",
+     "text": "La corona: el primer paso entre lo que no puede nombrarse, el Ein Sof, y todo lo demás. Una corona no es parte de la cabeza; se posa encima. Por eso los cabalistas la describen casi siempre por lo que no se alcanza a decir de ella. Mathers recoge algunos de sus nombres: el Punto Primordial, la Cabeza Blanca, el Anciano de los Días."
+    },
+    {
+     "title": "Tarot",
+     "text": "La Golden Dawn puso aquí los cuatro ases. El Libro T los llama raíces: la fuerza del espíritu que reúne las cuatro escalas de cada elemento, antes de que se reparta en cartas concretas. Lévi, por su cuenta, había visto la corona cabalística en otra parte: en la guirnalda del Mundo."
+    }
+   ],
+   "cards": [
+    "ace_of_wands",
+    "ace_of_cups",
+    "ace_of_swords",
+    "ace_of_pentacles"
+   ]
+  },
+  {
+   "id": "jojma",
+   "number": 2,
+   "name": "Jojmá",
+   "hebrew": "חכמה",
+   "meaning": "la sabiduría",
+   "pillar": "Pilar de la Misericordia",
+   "column": 1,
+   "planet": null,
+   "sections": [
+    {
+     "title": "Cábala",
+     "text": "La sabiduría: el primer destello de una idea, cuando todavía no tiene forma. En el Árbol se lo llama Padre. Mathers señala una rareza que los comentaristas discutieron mucho: la palabra hebrea es femenina, pero la séfira se describe como potencia masculina."
+    },
+    {
+     "title": "Tarot",
+     "text": "Aquí van los cuatro doses. Según el Libro T, en ellos la fuerza del Rey y de la Reina acaba de unirse: algo empieza y queda fecundado, pero aún no actúa. De ahí que sus títulos hablen de dominio, amor, paz y cambio."
+    }
+   ],
+   "cards": [
+    "two_of_wands",
+    "two_of_cups",
+    "two_of_swords",
+    "two_of_pentacles"
+   ]
+  },
+  {
+   "id": "bina",
+   "number": 3,
+   "name": "Biná",
+   "hebrew": "בינה",
+   "meaning": "el entendimiento",
+   "pillar": "Pilar del Rigor",
+   "column": -1,
+   "planet": "Saturno",
+   "sections": [
+    {
+     "title": "Cábala",
+     "text": "El entendimiento, que recibe el destello de Jojmá y le da forma. Es la Madre, y también «el gran mar». Mathers compara el dos con un par de rectas que nunca encierran un espacio: solo con la tercera aparece una figura."
+    },
+    {
+     "title": "Tarot",
+     "text": "La Golden Dawn puso aquí los cuatro treses, en los que la acción empieza de verdad. Waite tomó otro camino. En 1910 escribió que la mujer de la Estrella es en realidad la Gran Madre de la séfira Biná, y puso en Biná el rostro superior de la Sacerdotisa."
+    }
+   ],
+   "cards": [
+    "three_of_wands",
+    "three_of_cups",
+    "three_of_swords",
+    "three_of_pentacles"
+   ]
+  },
+  {
+   "id": "jesed",
+   "number": 4,
+   "name": "Jésed",
+   "hebrew": "חסד",
+   "meaning": "la misericordia",
+   "pillar": "Pilar de la Misericordia",
+   "column": 1,
+   "planet": "Júpiter",
+   "sections": [
+    {
+     "title": "Cábala",
+     "text": "La misericordia o el amor que da sin medida; otro de sus nombres es Guedulá, la grandeza. Es la primera séfira por debajo de la tríada superior y abre lo que Mathers llama el mundo moral."
+    },
+    {
+     "title": "Tarot",
+     "text": "Aquí van los cuatro cuatros: perfección, realización, un asunto que queda asentado y fijo, dice el Libro T. La estabilidad del cuadrado se lee en sus títulos: la obra perfeccionada, el descanso de la lucha, el poder terrenal."
+    }
+   ],
+   "cards": [
+    "four_of_wands",
+    "four_of_cups",
+    "four_of_swords",
+    "four_of_pentacles"
+   ]
+  },
+  {
+   "id": "guevura",
+   "number": 5,
+   "name": "Guevurá",
+   "hebrew": "גבורה",
+   "meaning": "el rigor",
+   "pillar": "Pilar del Rigor",
+   "column": -1,
+   "planet": "Marte",
+   "sections": [
+    {
+     "title": "Cábala",
+     "text": "La fuerza que pone límites. También se llama Din, el juicio, y Pájad, el temor. Es la contraparte de Jésed: sin rigor, la misericordia se desborda; sin misericordia, el rigor destruye. Buena parte del pensamiento cabalístico gira alrededor de ese equilibrio."
+    },
+    {
+     "title": "Tarot",
+     "text": "Aquí van los cuatro cincos, y se nota: contienda, pérdida, derrota, penuria. El Libro T resume el número como oposición, lucha y obstáculo. Es uno de los lugares donde el esquema cabalístico y las escenas de Pamela Colman Smith coinciden con más claridad."
+    }
+   ],
+   "cards": [
+    "five_of_wands",
+    "five_of_cups",
+    "five_of_swords",
+    "five_of_pentacles"
+   ]
+  },
+  {
+   "id": "tiferet",
+   "number": 6,
+   "name": "Tiféret",
+   "hebrew": "תפארת",
+   "meaning": "la belleza",
+   "pillar": "Pilar del Equilibrio",
+   "column": 0,
+   "planet": "Sol",
+   "sections": [
+    {
+     "title": "Cábala",
+     "text": "La belleza, en el centro del Árbol: nace de la unión de la misericordia y el rigor. Se la llama Rey, y con las cinco séfiras que la rodean forma el Rostro Menor, frente al Rostro Mayor de Kéter. Le corresponde el Sol."
+    },
+    {
+     "title": "Tarot",
+     "text": "Aquí van los cuatro seises, los del logro cumplido: victoria, placer, éxito merecido. Ocho senderos llegan a esta séfira, más que a ninguna otra. Antes de la Golden Dawn, Lévi ya la había usado: por ser el seis, relacionó con ella a los Enamorados."
+    }
+   ],
+   "cards": [
+    "six_of_wands",
+    "six_of_cups",
+    "six_of_swords",
+    "six_of_pentacles"
+   ]
+  },
+  {
+   "id": "netsaj",
+   "number": 7,
+   "name": "Nétsaj",
+   "hebrew": "נצח",
+   "meaning": "la victoria",
+   "pillar": "Pilar de la Misericordia",
+   "column": 1,
+   "planet": "Venus",
+   "sections": [
+    {
+     "title": "Cábala",
+     "text": "La victoria, o la firmeza que perdura. Abre la tríada inferior, junto a Hod. Le corresponde Venus en la lista de astros que Mathers publicó en 1887."
+    },
+    {
+     "title": "Tarot",
+     "text": "Aquí van los cuatro sietes. El Libro T los describe como una fuerza que sobrepasa el plano material y los compara con una corona: poderosa, pero que exige a alguien capaz de llevarla. Señalan un resultado posible, no uno asegurado; el Siete de Copas lleva por título el Éxito Ilusorio."
+    }
+   ],
+   "cards": [
+    "seven_of_wands",
+    "seven_of_cups",
+    "seven_of_swords",
+    "seven_of_pentacles"
+   ]
+  },
+  {
+   "id": "hod",
+   "number": 8,
+   "name": "Hod",
+   "hebrew": "הוד",
+   "meaning": "el esplendor",
+   "pillar": "Pilar del Rigor",
+   "column": -1,
+   "planet": "Mercurio",
+   "sections": [
+    {
+     "title": "Cábala",
+     "text": "El esplendor, la gloria que se reconoce y se nombra. Hace pareja con Nétsaj, y le corresponde Mercurio."
+    },
+    {
+     "title": "Tarot",
+     "text": "Aquí van los cuatro ochos: un éxito solitario, según el Libro T, bueno por el momento pero que no lleva mucho más allá de sí mismo. El Ocho de Copas, titulado el Éxito Abandonado, muestra a alguien que deja atrás lo que ya había reunido."
+    }
+   ],
+   "cards": [
+    "eight_of_wands",
+    "eight_of_cups",
+    "eight_of_swords",
+    "eight_of_pentacles"
+   ]
+  },
+  {
+   "id": "yesod",
+   "number": 9,
+   "name": "Yesod",
+   "hebrew": "יסוד",
+   "meaning": "el fundamento",
+   "pillar": "Pilar del Equilibrio",
+   "column": 0,
+   "planet": "Luna",
+   "sections": [
+    {
+     "title": "Cábala",
+     "text": "El fundamento. Reúne lo que baja de las séfiras superiores y lo entrega a la última. Le corresponde la Luna, que no tiene luz propia y transmite la que recibe."
+    },
+    {
+     "title": "Tarot",
+     "text": "Aquí van los cuatro nueves: una fuerza fundamental muy grande, que se apoya en una base firme y es poderosa para bien o para mal. El Nueve de Copas y el Nueve de Espadas muestran los dos extremos."
+    }
+   ],
+   "cards": [
+    "nine_of_wands",
+    "nine_of_cups",
+    "nine_of_swords",
+    "nine_of_pentacles"
+   ]
+  },
+  {
+   "id": "maljut",
+   "number": 10,
+   "name": "Maljut",
+   "hebrew": "מלכות",
+   "meaning": "el reino",
+   "pillar": "Pilar del Equilibrio",
+   "column": 0,
+   "planet": null,
+   "sections": [
+    {
+     "title": "Cábala",
+     "text": "El reino: la séfira que recibe todo y no tiene otra debajo. Es la Reina, la Novia y la Shejiná, la presencia de Dios en el mundo. Aquí se toca lo que las demás solo preparan."
+    },
+    {
+     "title": "Tarot",
+     "text": "Aquí van los cuatro dieces, donde la fuerza queda fija, culminada y completa, para bien o para mal: la riqueza de los Oros, la ruina de las Espadas. Waite situó en Maljut el rostro inferior de la Sacerdotisa, a la que llama Shejiná."
+    }
+   ],
+   "cards": [
+    "ten_of_wands",
+    "ten_of_cups",
+    "ten_of_swords",
+    "ten_of_pentacles"
+   ]
+  }
+ ],
+ "letters": [
+  {
+   "id": "alef",
+   "name": "Álef",
+   "hebrew": "א",
+   "value": 1,
+   "meaning": "buey",
+   "kind": "madre",
+   "yetzira": "element:aire",
+   "text": "Es una letra muda: solo prepara la garganta para la vocal que sigue. El Séfer Yetzirá la llama aire, la lengua de la balanza que media entre el agua y el fuego. Lévi vio su forma en el cuerpo del Mago, con un brazo arriba y otro abajo; la Golden Dawn prefirió dársela al Loco, que no tiene número y puede ir antes de todos.",
+   "leviGloss": "El ser, el espíritu, el hombre o Dios; la unidad madre de los números.",
+   "leviPage": 345,
+   "leviCard": "the_magician",
+   "goldenDawnCard": "the_fool",
+   "goldenDawnAstro": "el elemento aire",
+   "path": 11
+  },
+  {
+   "id": "bet",
+   "name": "Bet",
+   "hebrew": "ב",
+   "value": 2,
+   "meaning": "casa",
+   "kind": "doble",
+   "yetzira": "planet:luna",
+   "text": "Es la primera letra de la Torá, que empieza con Bereshit, «en el principio». Para Lévi era la Papisa, guardiana del santuario. Al correr toda la serie un lugar, la Golden Dawn la pasó al Mago y le dio Mercurio.",
+   "leviGloss": "La casa de Dios y del hombre, el santuario, la ley, la gnosis, la cábala.",
+   "leviPage": 345,
+   "leviCard": "the_high_priestess",
+   "goldenDawnCard": "the_magician",
+   "goldenDawnAstro": "el planeta Mercurio",
+   "path": 12
+  },
+  {
+   "id": "guimel",
+   "name": "Guímel",
+   "hebrew": "ג",
+   "value": 3,
+   "meaning": "camello",
+   "kind": "doble",
+   "yetzira": "planet:marte",
+   "text": "Lévi la unió a la Emperatriz por la fecundidad del tres. La Golden Dawn se la dio a la Sacerdotisa. Su sendero es el más largo de los que tocan la corona: baja de Kéter a Tiféret por el centro del Árbol, y los comentaristas suelen recordar al camello, el animal que cruza el desierto.",
+   "leviGloss": "El verbo, la plenitud, la fecundidad, la naturaleza.",
+   "leviPage": 346,
+   "leviCard": "the_empress",
+   "goldenDawnCard": "the_high_priestess",
+   "goldenDawnAstro": "la Luna",
+   "path": 13
+  },
+  {
+   "id": "dalet",
+   "name": "Dálet",
+   "hebrew": "ד",
+   "value": 4,
+   "meaning": "puerta",
+   "kind": "doble",
+   "yetzira": "planet:sol",
+   "text": "La puerta sirvió para dos ideas distintas. En Lévi es el gobierno, y por eso el Emperador. En la Golden Dawn es la Emperatriz, con Venus, en el sendero que une al Padre y a la Madre.",
+   "leviGloss": "La puerta o el gobierno, la iniciación, el poder, el tetragrama, la piedra cúbica.",
+   "leviPage": 347,
+   "leviCard": "the_emperor",
+   "goldenDawnCard": "the_empress",
+   "goldenDawnAstro": "el planeta Venus",
+   "path": 14
+  },
+  {
+   "id": "he",
+   "name": "He",
+   "hebrew": "ה",
+   "value": 5,
+   "meaning": "ventana",
+   "kind": "simple",
+   "yetzira": "sign:aries",
+   "text": "Aparece dos veces en el nombre de Dios, YHVH. Lévi la asignó al Papa, por la enseñanza; la Golden Dawn, al Emperador, con Aries. Crowley la movió otra vez en 1944: se la dio a la Estrella.",
+   "leviGloss": "Indicación, demostración, enseñanza, ley, simbolismo, filosofía, religión.",
+   "leviPage": 347,
+   "leviCard": "the_hierophant",
+   "goldenDawnCard": "the_emperor",
+   "goldenDawnAstro": "el signo de Aries",
+   "path": 15
+  },
+  {
+   "id": "vav",
+   "name": "Vav",
+   "hebrew": "ו",
+   "value": 6,
+   "meaning": "clavo o gancho",
+   "kind": "simple",
+   "yetzira": "sign:tauro",
+   "text": "En hebreo, vav es también la conjunción «y»: lo que engancha una cosa con otra. Lévi vio en ella la unión y la lucha de los Enamorados. La Golden Dawn la dio al Papa, con Tauro.",
+   "leviGloss": "Encadenamiento, unión, abrazo, lucha, equilibrio.",
+   "leviPage": 348,
+   "leviCard": "the_lovers",
+   "goldenDawnCard": "the_hierophant",
+   "goldenDawnAstro": "el signo de Tauro",
+   "path": 16
+  },
+  {
+   "id": "zayin",
+   "name": "Zayin",
+   "hebrew": "ז",
+   "value": 7,
+   "meaning": "arma",
+   "kind": "simple",
+   "yetzira": "sign:geminis",
+   "text": "El arma conviene al guerrero del Carro, y ahí la puso Lévi. En la Golden Dawn quedó en los Enamorados, con Géminis, los gemelos: lo que corta también distingue a dos que estaban juntos.",
+   "leviGloss": "Arma, espada, la espada llameante del querubín, triunfo, realeza.",
+   "leviPage": 349,
+   "leviCard": "the_chariot",
+   "goldenDawnCard": "the_lovers",
+   "goldenDawnAstro": "el signo de Géminis",
+   "path": 17
+  },
+  {
+   "id": "jet",
+   "name": "Jet",
+   "hebrew": "ח",
+   "value": 8,
+   "meaning": "cerca",
+   "kind": "simple",
+   "yetzira": "sign:cancer",
+   "text": "Lévi la leyó como una balanza y la dio a la Justicia, que en su mazo lleva el VIII. La Golden Dawn la dio al Carro, con Cáncer. El recinto cercado y el caparazón del cangrejo son imágenes cercanas.",
+   "leviGloss": "Balanza, atracción y repulsión, vida, temor, promesa y amenaza.",
+   "leviPage": 350,
+   "leviCard": "justice",
+   "goldenDawnCard": "the_chariot",
+   "goldenDawnAstro": "el signo de Cáncer",
+   "path": 18
+  },
+  {
+   "id": "tet",
+   "name": "Tet",
+   "hebrew": "ט",
+   "value": 9,
+   "meaning": "serpiente, según la lectura ocultista",
+   "kind": "simple",
+   "yetzira": "sign:leo",
+   "text": "En Lévi es la sabiduría del Ermitaño. En la Golden Dawn es la Fuerza, con el signo de Leo, que está a la vista en la carta: el león. Para que esa pareja funcionara, la orden tuvo que cambiar de lugar la Fuerza y la Justicia.",
+   "leviGloss": "El bien, el horror del mal, la moralidad, la sabiduría.",
+   "leviPage": 350,
+   "leviCard": "the_hermit",
+   "goldenDawnCard": "strength",
+   "goldenDawnAstro": "el signo de Leo",
+   "path": 19
+  },
+  {
+   "id": "yod",
+   "name": "Yod",
+   "hebrew": "י",
+   "value": 10,
+   "meaning": "mano",
+   "kind": "simple",
+   "yetzira": "sign:virgo",
+   "text": "Es la letra más pequeña, poco más que un punto de tinta, y con ella empieza el Nombre. Lévi la dio a la Rueda de la Fortuna; la Golden Dawn, al Ermitaño. Los ocultistas creyeron ver yods en las gotas y llamas que caen en varias cartas; Waite lo menciona con ironía al hablar de la Luna.",
+   "leviGloss": "Principio, manifestación, alabanza, cetro paternal.",
+   "leviPage": 350,
+   "leviCard": "wheel_of_fortune",
+   "goldenDawnCard": "the_hermit",
+   "goldenDawnAstro": "el signo de Virgo",
+   "path": 20
+  },
+  {
+   "id": "kaf",
+   "name": "Kaf",
+   "hebrew": "כ",
+   "value": 20,
+   "meaning": "palma de la mano",
+   "kind": "doble",
+   "yetzira": "planet:venus",
+   "text": "Lévi pensó en la mano que sujeta las fauces del león y la dio a la Fuerza. La Golden Dawn la dio a la Rueda, con Júpiter, el planeta que la astrología llama la gran fortuna.",
+   "leviGloss": "La mano en el acto de tomar y de sostener.",
+   "leviPage": 351,
+   "leviCard": "strength",
+   "goldenDawnCard": "wheel_of_fortune",
+   "goldenDawnAstro": "el planeta Júpiter",
+   "path": 21
+  },
+  {
+   "id": "lamed",
+   "name": "Lámed",
+   "hebrew": "ל",
+   "value": 30,
+   "meaning": "aguijada para bueyes",
+   "kind": "simple",
+   "yetzira": "sign:libra",
+   "text": "Su trazo es el único que sobresale por encima del renglón. Lévi la dio al Colgado, ejemplo expuesto ante todos. La Golden Dawn la dio a la Justicia, con Libra, la balanza que la figura lleva en la mano.",
+   "leviGloss": "Ejemplo, enseñanza, lección pública.",
+   "leviPage": 351,
+   "leviCard": "the_hanged_man",
+   "goldenDawnCard": "justice",
+   "goldenDawnAstro": "el signo de Libra",
+   "path": 22
+  },
+  {
+   "id": "mem",
+   "name": "Mem",
+   "hebrew": "מ",
+   "value": 40,
+   "meaning": "agua",
+   "kind": "madre",
+   "yetzira": "element:agua",
+   "text": "El Séfer Yetzirá la llama agua, y muda. Lévi la dio a la Muerte. La Golden Dawn siguió la letra al pie y la dio al Colgado: el que se deja estar cabeza abajo, suspendido, como en el agua.",
+   "leviGloss": "Dominación y fuerza, renacimiento, creación y destrucción.",
+   "leviPage": 351,
+   "leviCard": "death",
+   "goldenDawnCard": "the_hanged_man",
+   "goldenDawnAstro": "el elemento agua",
+   "path": 23
+  },
+  {
+   "id": "nun",
+   "name": "Nun",
+   "hebrew": "נ",
+   "value": 50,
+   "meaning": "pez",
+   "kind": "simple",
+   "yetzira": "sign:escorpio",
+   "text": "Lévi la dio a la Templanza, por el paso de las estaciones. La Golden Dawn la dio a la Muerte, con Escorpio, signo que la astrología asocia a lo que se descompone y se renueva.",
+   "leviGloss": "Temperaturas, estaciones, movimiento, cambios de la vida siempre nueva y siempre la misma.",
+   "leviPage": 352,
+   "leviCard": "temperance",
+   "goldenDawnCard": "death",
+   "goldenDawnAstro": "el signo de Escorpio",
+   "path": 24
+  },
+  {
+   "id": "samej",
+   "name": "Sámej",
+   "hebrew": "ס",
+   "value": 60,
+   "meaning": "apoyo",
+   "kind": "simple",
+   "yetzira": "sign:sagitario",
+   "text": "Lévi la dio al Diablo, que él dibujó como el Bafomet. La Golden Dawn la dio a la Templanza, con Sagitario. Su sendero sube recto desde Yesod hasta Tiféret, del reflejo de la Luna a la luz del Sol.",
+   "leviGloss": "Ciencia oculta, magia, comercio, elocuencia, misterio, fuerza moral.",
+   "leviPage": 352,
+   "leviCard": "the_devil",
+   "goldenDawnCard": "temperance",
+   "goldenDawnAstro": "el signo de Sagitario",
+   "path": 25
+  },
+  {
+   "id": "ayin",
+   "name": "Ayin",
+   "hebrew": "ע",
+   "value": 70,
+   "meaning": "ojo",
+   "kind": "simple",
+   "yetzira": "sign:capricornio",
+   "text": "Lévi la vio dibujada en la Torre: uno de los dos personajes que caen, dice, «representa perfectamente» la letra. La Golden Dawn la dio al Diablo, con Capricornio, la cabra. El ojo se leyó como la mirada que se queda en la apariencia.",
+   "leviGloss": "Alteraciones, subversiones, cambios, flaquezas.",
+   "leviPage": 352,
+   "leviCard": "the_tower",
+   "goldenDawnCard": "the_devil",
+   "goldenDawnAstro": "el signo de Capricornio",
+   "path": 26
+  },
+  {
+   "id": "pe",
+   "name": "Pe",
+   "hebrew": "פ",
+   "value": 80,
+   "meaning": "boca",
+   "kind": "doble",
+   "yetzira": "planet:mercurio",
+   "text": "Lévi la dio a la Estrella. La Golden Dawn la dio a la Torre, con Marte, en el único sendero que cruza el Árbol por abajo de lado a lado. La boca y la torre se encuentran en Babel, donde las lenguas se confundieron.",
+   "leviGloss": "Efusiones del pensamiento, influencia de la idea sobre las formas, inmortalidad.",
+   "leviPage": 353,
+   "leviCard": "the_star",
+   "goldenDawnCard": "the_tower",
+   "goldenDawnAstro": "el planeta Marte",
+   "path": 27
+  },
+  {
+   "id": "tsadi",
+   "name": "Tsadi",
+   "hebrew": "צ",
+   "value": 90,
+   "meaning": "anzuelo",
+   "kind": "simple",
+   "yetzira": "sign:acuario",
+   "text": "Para Lévi era la luz reflejada de la Luna. En la Golden Dawn es la Estrella, con Acuario, el aguador: la figura vierte agua de dos jarras. En 1944 Crowley la quitó de ahí y se la dio al Emperador.",
+   "leviGloss": "Los elementos, el mundo visible, la luz reflejada, el simbolismo.",
+   "leviPage": 353,
+   "leviCard": "the_moon",
+   "goldenDawnCard": "the_star",
+   "goldenDawnAstro": "el signo de Acuario",
+   "path": 28
+  },
+  {
+   "id": "qof",
+   "name": "Qof",
+   "hebrew": "ק",
+   "value": 100,
+   "meaning": "nuca",
+   "kind": "simple",
+   "yetzira": "sign:piscis",
+   "text": "Lévi pensó en la cumbre y la dio al Sol. La Golden Dawn pensó en la parte de atrás de la cabeza, la que no ve, y la dio a la Luna, con Piscis. La misma letra quedó así en las dos cartas más opuestas del cielo.",
+   "leviGloss": "Los mixtos, la cabeza, la cumbre, el príncipe del cielo.",
+   "leviPage": 353,
+   "leviCard": "the_sun",
+   "goldenDawnCard": "the_moon",
+   "goldenDawnAstro": "el signo de Piscis",
+   "path": 29
+  },
+  {
+   "id": "resh",
+   "name": "Resh",
+   "hebrew": "ר",
+   "value": 200,
+   "meaning": "cabeza",
+   "kind": "doble",
+   "yetzira": "planet:saturno",
+   "text": "Lévi la dio al Juicio, donde los cuerpos brotan de la tierra. La Golden Dawn, al Sol. El suplemento de Westcott, en cambio, le asigna Saturno: un buen ejemplo de que las tablas nunca coincidieron.",
+   "leviGloss": "Lo vegetativo, la virtud generadora de la tierra, la vida eterna.",
+   "leviPage": 353,
+   "leviCard": "judgement",
+   "goldenDawnCard": "the_sun",
+   "goldenDawnAstro": "el Sol",
+   "path": 30
+  },
+  {
+   "id": "shin",
+   "name": "Shin",
+   "hebrew": "ש",
+   "value": 300,
+   "meaning": "diente",
+   "kind": "madre",
+   "yetzira": "element:fuego",
+   "text": "Tres trazos que suben: el Séfer Yetzirá la llama fuego, y sibilante. Lévi puso aquí al Loco, entre el Juicio y el Mundo. La Golden Dawn la dio al Juicio, el fuego que despierta a los muertos.",
+   "leviGloss": "Lo sensitivo, la carne, la vida.",
+   "leviPage": 354,
+   "leviCard": "the_fool",
+   "goldenDawnCard": "judgement",
+   "goldenDawnAstro": "el elemento fuego",
+   "path": 31
+  },
+  {
+   "id": "tav",
+   "name": "Tav",
+   "hebrew": "ת",
+   "value": 400,
+   "meaning": "marca",
+   "kind": "doble",
+   "yetzira": "planet:jupiter",
+   "text": "Es la última letra, la que cierra. Lévi y la Golden Dawn coinciden en darla al Mundo, y es la única en la que están de acuerdo. En 1781, el primer autor que unió cartas y letras la había dado al Loco.",
+   "leviGloss": "El microcosmos, el resumen de todo en todo.",
+   "leviPage": 354,
+   "leviCard": "the_world",
+   "goldenDawnCard": "the_world",
+   "goldenDawnAstro": "el planeta Saturno",
+   "path": 32
+  }
+ ],
+ "paths": [
+  {
+   "number": 11,
+   "from": "keter",
+   "to": "jojma",
+   "letter": "alef",
+   "card": "the_fool",
+   "intelligence": "la Inteligencia Centelleante"
+  },
+  {
+   "number": 12,
+   "from": "keter",
+   "to": "bina",
+   "letter": "bet",
+   "card": "the_magician",
+   "intelligence": "la Inteligencia de la Transparencia"
+  },
+  {
+   "number": 13,
+   "from": "keter",
+   "to": "tiferet",
+   "letter": "guimel",
+   "card": "the_high_priestess",
+   "intelligence": "la Inteligencia Unificadora"
+  },
+  {
+   "number": 14,
+   "from": "jojma",
+   "to": "bina",
+   "letter": "dalet",
+   "card": "the_empress",
+   "intelligence": "la Inteligencia Iluminadora"
+  },
+  {
+   "number": 15,
+   "from": "jojma",
+   "to": "tiferet",
+   "letter": "he",
+   "card": "the_emperor",
+   "intelligence": "la Inteligencia Constituyente"
+  },
+  {
+   "number": 16,
+   "from": "jojma",
+   "to": "jesed",
+   "letter": "vav",
+   "card": "the_hierophant",
+   "intelligence": "la Inteligencia Triunfal o Eterna"
+  },
+  {
+   "number": 17,
+   "from": "bina",
+   "to": "tiferet",
+   "letter": "zayin",
+   "card": "the_lovers",
+   "intelligence": "la Inteligencia que Dispone"
+  },
+  {
+   "number": 18,
+   "from": "bina",
+   "to": "guevura",
+   "letter": "jet",
+   "card": "the_chariot",
+   "intelligence": "la Casa de la Influencia"
+  },
+  {
+   "number": 19,
+   "from": "jesed",
+   "to": "guevura",
+   "letter": "tet",
+   "card": "strength",
+   "intelligence": "la Inteligencia de las actividades de los seres espirituales"
+  },
+  {
+   "number": 20,
+   "from": "jesed",
+   "to": "tiferet",
+   "letter": "yod",
+   "card": "the_hermit",
+   "intelligence": "la Inteligencia de la Voluntad"
+  },
+  {
+   "number": 21,
+   "from": "jesed",
+   "to": "netsaj",
+   "letter": "kaf",
+   "card": "wheel_of_fortune",
+   "intelligence": "la Inteligencia de la Conciliación"
+  },
+  {
+   "number": 22,
+   "from": "guevura",
+   "to": "tiferet",
+   "letter": "lamed",
+   "card": "justice",
+   "intelligence": "la Inteligencia Fiel"
+  },
+  {
+   "number": 23,
+   "from": "guevura",
+   "to": "hod",
+   "letter": "mem",
+   "card": "the_hanged_man",
+   "intelligence": "la Inteligencia Estable"
+  },
+  {
+   "number": 24,
+   "from": "tiferet",
+   "to": "netsaj",
+   "letter": "nun",
+   "card": "death",
+   "intelligence": "la Inteligencia Imaginativa"
+  },
+  {
+   "number": 25,
+   "from": "tiferet",
+   "to": "yesod",
+   "letter": "samej",
+   "card": "temperance",
+   "intelligence": "la Inteligencia de la Prueba"
+  },
+  {
+   "number": 26,
+   "from": "tiferet",
+   "to": "hod",
+   "letter": "ayin",
+   "card": "the_devil",
+   "intelligence": "la Inteligencia Renovadora"
+  },
+  {
+   "number": 27,
+   "from": "netsaj",
+   "to": "hod",
+   "letter": "pe",
+   "card": "the_tower",
+   "intelligence": "la Inteligencia que Excita"
+  },
+  {
+   "number": 28,
+   "from": "netsaj",
+   "to": "yesod",
+   "letter": "tsadi",
+   "card": "the_star",
+   "intelligence": null
+  },
+  {
+   "number": 29,
+   "from": "netsaj",
+   "to": "maljut",
+   "letter": "qof",
+   "card": "the_moon",
+   "intelligence": "la Inteligencia Corpórea"
+  },
+  {
+   "number": 30,
+   "from": "hod",
+   "to": "yesod",
+   "letter": "resh",
+   "card": "the_sun",
+   "intelligence": "la Inteligencia que Reúne"
+  },
+  {
+   "number": 31,
+   "from": "hod",
+   "to": "maljut",
+   "letter": "shin",
+   "card": "judgement",
+   "intelligence": "la Inteligencia Perpetua"
+  },
+  {
+   "number": 32,
+   "from": "yesod",
+   "to": "maljut",
+   "letter": "tav",
+   "card": "the_world",
+   "intelligence": "la Inteligencia Administradora"
+  }
+ ],
+ "cards": {
+  "the_fool": {
+   "focus": "path:p11",
+   "facts": [
+    {
+     "label": "Letra (Golden Dawn)",
+     "value": "Álef",
+     "node": "letter:alef"
+    },
+    {
+     "label": "Letra (Lévi)",
+     "value": "Shin",
+     "node": "letter:shin"
+    },
+    {
+     "label": "Sendero",
+     "value": "11, de Kéter a Jojmá",
+     "node": "path:p11"
+    }
+   ],
+   "sections": [
+    {
+     "title": "Lo que se ve y lo que se discute",
+     "text": "Es la carta que descuadra todos los sistemas, porque hay veintidós letras y solo veintiún números. En 1781, el conde de Mellet la dejó para el final y la hizo corresponder con la Tav. Lévi la metió entre el Juicio y el Mundo. La Golden Dawn la puso al principio, y con ese gesto corrió un lugar casi todas las demás letras. Waite, en 1910, reconoció el problema y no lo resolvió: escribió que el verdadero orden de las cartas nunca se ha revelado."
+    },
+    {
+     "title": "Según Lévi (1856)",
+     "text": "Lleva la letra Shin. Su glosa dice: «Lo sensitivo, la carne, la vida» (Rituel, p. 354)."
+    },
+    {
+     "title": "En el Árbol de la Golden Dawn (1888)",
+     "text": "La orden le dio al Loco la letra Álef, el elemento aire y el sendero 11, que une Kéter (la corona) con Jojmá (la sabiduría). En la lista antigua de los treinta y dos senderos, el 11 se llama la Inteligencia Centelleante."
+    }
+   ]
+  },
+  "the_magician": {
+   "focus": "path:p12",
+   "facts": [
+    {
+     "label": "Letra (Golden Dawn)",
+     "value": "Bet",
+     "node": "letter:bet"
+    },
+    {
+     "label": "Letra (Lévi)",
+     "value": "Álef",
+     "node": "letter:alef"
+    },
+    {
+     "label": "Sendero",
+     "value": "12, de Kéter a Biná",
+     "node": "path:p12"
+    }
+   ],
+   "sections": [
+    {
+     "title": "Lo que se ve y lo que se discute",
+     "text": "Lévi miró el cuerpo del Mago y vio una letra: un brazo arriba, otro abajo, como los trazos de la Álef. También describió un ocho tendido alrededor de la cabeza. Waite y Smith conservaron las dos cosas, el gesto y el ocho, aunque la orden a la que pertenecían ya le había dado otra letra a la carta."
+    },
+    {
+     "title": "Según Lévi (1856)",
+     "text": "Lleva la letra Álef. Su glosa dice: «El ser, el espíritu, el hombre o Dios; la unidad madre de los números» (Rituel, p. 345)."
+    },
+    {
+     "title": "En el Árbol de la Golden Dawn (1888)",
+     "text": "La orden le dio al Mago la letra Bet, el planeta Mercurio y el sendero 12, que une Kéter (la corona) con Biná (el entendimiento). En la lista antigua de los treinta y dos senderos, el 12 se llama la Inteligencia de la Transparencia."
+    }
+   ]
+  },
+  "the_high_priestess": {
+   "focus": "path:p13",
+   "facts": [
+    {
+     "label": "Letra (Golden Dawn)",
+     "value": "Guímel",
+     "node": "letter:guimel"
+    },
+    {
+     "label": "Letra (Lévi)",
+     "value": "Bet",
+     "node": "letter:bet"
+    },
+    {
+     "label": "Sendero",
+     "value": "13, de Kéter a Tiféret",
+     "node": "path:p13"
+    }
+   ],
+   "sections": [
+    {
+     "title": "Lo que se ve y lo que se discute",
+     "text": "Es la carta más cabalística del Rider-Waite. El rollo dice «Tora», y las columnas B y J son las del templo de Salomón, Boaz y Jaquín. Waite explica que la figura es la Shejiná, la gloria que habita entre los hombres. Según él, hay una arriba, que es Biná, y otra abajo, que es Maljut. Nada de eso depende del sendero que le dio la Golden Dawn."
+    },
+    {
+     "title": "Según Lévi (1856)",
+     "text": "Lleva la letra Bet. Su glosa dice: «La casa de Dios y del hombre, el santuario, la ley, la gnosis, la cábala» (Rituel, p. 345)."
+    },
+    {
+     "title": "En el Árbol de la Golden Dawn (1888)",
+     "text": "La orden le dio a la Sacerdotisa la letra Guímel, la Luna y el sendero 13, que une Kéter (la corona) con Tiféret (la belleza). En la lista antigua de los treinta y dos senderos, el 13 se llama la Inteligencia Unificadora."
+    }
+   ]
+  },
+  "the_empress": {
+   "focus": "path:p14",
+   "facts": [
+    {
+     "label": "Letra (Golden Dawn)",
+     "value": "Dálet",
+     "node": "letter:dalet"
+    },
+    {
+     "label": "Letra (Lévi)",
+     "value": "Guímel",
+     "node": "letter:guimel"
+    },
+    {
+     "label": "Sendero",
+     "value": "14, de Jojmá a Biná",
+     "node": "path:p14"
+    }
+   ],
+   "sections": [
+    {
+     "title": "Lo que se ve y lo que se discute",
+     "text": "Su sendero une a Jojmá, el Padre, con Biná, la Madre: es el travesaño más alto del Árbol. La Golden Dawn le dio Venus, y Smith dibujó el signo de ese planeta en el escudo. Es uno de los casos en que la correspondencia de la orden pasó al dibujo."
+    },
+    {
+     "title": "Según Lévi (1856)",
+     "text": "Lleva la letra Guímel. Su glosa dice: «El verbo, la plenitud, la fecundidad, la naturaleza» (Rituel, p. 346)."
+    },
+    {
+     "title": "En el Árbol de la Golden Dawn (1888)",
+     "text": "La orden le dio a la Emperatriz la letra Dálet, el planeta Venus y el sendero 14, que une Jojmá (la sabiduría) con Biná (el entendimiento). En la lista antigua de los treinta y dos senderos, el 14 se llama la Inteligencia Iluminadora."
+    }
+   ]
+  },
+  "the_emperor": {
+   "focus": "path:p15",
+   "facts": [
+    {
+     "label": "Letra (Golden Dawn)",
+     "value": "He",
+     "node": "letter:he"
+    },
+    {
+     "label": "Letra (Lévi)",
+     "value": "Dálet",
+     "node": "letter:dalet"
+    },
+    {
+     "label": "Sendero",
+     "value": "15, de Jojmá a Tiféret",
+     "node": "path:p15"
+    }
+   ],
+   "sections": [
+    {
+     "title": "Lo que se ve y lo que se discute",
+     "text": "Los carneros del trono señalan a Aries, el signo que la Golden Dawn le dio a esta carta. En 1944, Crowley intercambió su letra con la de la Estrella, apoyado en un verso de su propio Libro de la Ley. El Emperador del mazo Thoth lleva la Tsadi."
+    },
+    {
+     "title": "Según Lévi (1856)",
+     "text": "Lleva la letra Dálet. Su glosa dice: «La puerta o el gobierno, la iniciación, el poder, el tetragrama, la piedra cúbica» (Rituel, p. 347)."
+    },
+    {
+     "title": "En el Árbol de la Golden Dawn (1888)",
+     "text": "La orden le dio al Emperador la letra He, el signo de Aries y el sendero 15, que une Jojmá (la sabiduría) con Tiféret (la belleza). En la lista antigua de los treinta y dos senderos, el 15 se llama la Inteligencia Constituyente."
+    }
+   ]
+  },
+  "the_hierophant": {
+   "focus": "path:p16",
+   "facts": [
+    {
+     "label": "Letra (Golden Dawn)",
+     "value": "Vav",
+     "node": "letter:vav"
+    },
+    {
+     "label": "Letra (Lévi)",
+     "value": "He",
+     "node": "letter:he"
+    },
+    {
+     "label": "Sendero",
+     "value": "16, de Jojmá a Jésed",
+     "node": "path:p16"
+    }
+   ],
+   "sections": [
+    {
+     "title": "Lo que se ve y lo que se discute",
+     "text": "Vav es un gancho, y en hebreo también la conjunción «y». Quienes siguieron a la Golden Dawn vieron ahí su oficio: unir lo de arriba con lo de abajo. Lévi le había dado la He, por la enseñanza. Waite aclara que las columnas de esta carta no son las del templo que guarda la Sacerdotisa."
+    },
+    {
+     "title": "Según Lévi (1856)",
+     "text": "Lleva la letra He. Su glosa dice: «Indicación, demostración, enseñanza, ley, simbolismo, filosofía, religión» (Rituel, p. 347)."
+    },
+    {
+     "title": "En el Árbol de la Golden Dawn (1888)",
+     "text": "La orden le dio al Papa la letra Vav, el signo de Tauro y el sendero 16, que une Jojmá (la sabiduría) con Jésed (la misericordia). En la lista antigua de los treinta y dos senderos, el 16 se llama la Inteligencia Triunfal o Eterna."
+    }
+   ]
+  },
+  "the_lovers": {
+   "focus": "path:p17",
+   "facts": [
+    {
+     "label": "Letra (Golden Dawn)",
+     "value": "Zayin",
+     "node": "letter:zayin"
+    },
+    {
+     "label": "Letra (Lévi)",
+     "value": "Vav",
+     "node": "letter:vav"
+    },
+    {
+     "label": "Sendero",
+     "value": "17, de Biná a Tiféret",
+     "node": "path:p17"
+    }
+   ],
+   "sections": [
+    {
+     "title": "Lo que se ve y lo que se discute",
+     "text": "Lévi relacionó esta carta con Tiféret, la belleza, por ser la sexta. En su descripción, el sol de la verdad brilla sobre un hombre situado entre el vicio y la virtud. Waite cambió la escena por la del Edén, con el árbol de la vida detrás de Adán. Ese árbol es el del Génesis; el diagrama de los cabalistas tomó de él su nombre."
+    },
+    {
+     "title": "Según Lévi (1856)",
+     "text": "Lleva la letra Vav. Su glosa dice: «Encadenamiento, unión, abrazo, lucha, equilibrio» (Rituel, p. 348)."
+    },
+    {
+     "title": "En el Árbol de la Golden Dawn (1888)",
+     "text": "La orden le dio a los Enamorados la letra Zayin, el signo de Géminis y el sendero 17, que une Biná (el entendimiento) con Tiféret (la belleza). En la lista antigua de los treinta y dos senderos, el 17 se llama la Inteligencia que Dispone."
+    }
+   ]
+  },
+  "the_chariot": {
+   "focus": "path:p18",
+   "facts": [
+    {
+     "label": "Letra (Golden Dawn)",
+     "value": "Jet",
+     "node": "letter:jet"
+    },
+    {
+     "label": "Letra (Lévi)",
+     "value": "Zayin",
+     "node": "letter:zayin"
+    },
+    {
+     "label": "Sendero",
+     "value": "18, de Biná a Guevurá",
+     "node": "path:p18"
+    }
+   ],
+   "sections": [
+    {
+     "title": "Lo que se ve y lo que se discute",
+     "text": "Lévi dibujó este carro con todo detalle: cuatro columnas, dosel de estrellas y dos esfinges, una negra y otra blanca. Puso en los hombros del triunfador dos lunas, situadas «en Guedulá y en Guevurá», es decir, en la misericordia y en el rigor. El Rider-Waite conserva las lunas y las esfinges."
+    },
+    {
+     "title": "Según Lévi (1856)",
+     "text": "Lleva la letra Zayin. Su glosa dice: «Arma, espada, la espada llameante del querubín, triunfo, realeza» (Rituel, p. 349)."
+    },
+    {
+     "title": "En el Árbol de la Golden Dawn (1888)",
+     "text": "La orden le dio al Carro la letra Jet, el signo de Cáncer y el sendero 18, que une Biná (el entendimiento) con Guevurá (el rigor). En la lista antigua de los treinta y dos senderos, el 18 se llama la Casa de la Influencia."
+    }
+   ]
+  },
+  "strength": {
+   "focus": "path:p19",
+   "facts": [
+    {
+     "label": "Letra (Golden Dawn)",
+     "value": "Tet",
+     "node": "letter:tet"
+    },
+    {
+     "label": "Letra (Lévi)",
+     "value": "Kaf",
+     "node": "letter:kaf"
+    },
+    {
+     "label": "Sendero",
+     "value": "19, de Jésed a Guevurá",
+     "node": "path:p19"
+    }
+   ],
+   "sections": [
+    {
+     "title": "Lo que se ve y lo que se discute",
+     "text": "Su sendero es el travesaño que une la misericordia con el rigor, Jésed con Guevurá. La carta muestra justo eso: una fuerza que se impone sin violencia. La letra es Tet y el signo, Leo, que en la escena es el león."
+    },
+    {
+     "title": "Según Lévi (1856)",
+     "text": "Lleva la letra Kaf. Su glosa dice: «La mano en el acto de tomar y de sostener» (Rituel, p. 351)."
+    },
+    {
+     "title": "En el Árbol de la Golden Dawn (1888)",
+     "text": "La orden le dio a la Fuerza la letra Tet, el signo de Leo y el sendero 19, que une Jésed (la misericordia) con Guevurá (el rigor). En la lista antigua de los treinta y dos senderos, el 19 se llama la Inteligencia de las actividades de los seres espirituales."
+    }
+   ]
+  },
+  "the_hermit": {
+   "focus": "path:p20",
+   "facts": [
+    {
+     "label": "Letra (Golden Dawn)",
+     "value": "Yod",
+     "node": "letter:yod"
+    },
+    {
+     "label": "Letra (Lévi)",
+     "value": "Tet",
+     "node": "letter:tet"
+    },
+    {
+     "label": "Sendero",
+     "value": "20, de Jésed a Tiféret",
+     "node": "path:p20"
+    }
+   ],
+   "sections": [
+    {
+     "title": "Lo que se ve y lo que se discute",
+     "text": "Lleva la Yod, la letra más pequeña y la primera del Nombre. Es fácil ver el parecido con lo que muestra la carta: un punto de luz en una linterna. Es una lectura de los comentaristas; Waite no menciona la letra y prefiere hablar del Anciano de los Días, que en la cábala es uno de los nombres de Kéter."
+    },
+    {
+     "title": "Según Lévi (1856)",
+     "text": "Lleva la letra Tet. Su glosa dice: «El bien, el horror del mal, la moralidad, la sabiduría» (Rituel, p. 350)."
+    },
+    {
+     "title": "En el Árbol de la Golden Dawn (1888)",
+     "text": "La orden le dio al Ermitaño la letra Yod, el signo de Virgo y el sendero 20, que une Jésed (la misericordia) con Tiféret (la belleza). En la lista antigua de los treinta y dos senderos, el 20 se llama la Inteligencia de la Voluntad."
+    }
+   ]
+  },
+  "wheel_of_fortune": {
+   "focus": "path:p21",
+   "facts": [
+    {
+     "label": "Letra (Golden Dawn)",
+     "value": "Kaf",
+     "node": "letter:kaf"
+    },
+    {
+     "label": "Letra (Lévi)",
+     "value": "Yod",
+     "node": "letter:yod"
+    },
+    {
+     "label": "Sendero",
+     "value": "21, de Jésed a Nétsaj",
+     "node": "path:p21"
+    }
+   ],
+   "sections": [
+    {
+     "title": "Lo que se ve y lo que se discute",
+     "text": "Aquí las letras están a la vista. En el aro se leen las latinas T, A, R y O, que según por dónde se empiece dicen TARO o ROTA. Entre ellas van las cuatro hebreas del Nombre divino, Yod, He, Vav y He. Waite lo explica: la Providencia está en todo. La idea venía de Lévi, que ya había unido la rueda con la visión de Ezequiel."
+    },
+    {
+     "title": "Según Lévi (1856)",
+     "text": "Lleva la letra Yod. Su glosa dice: «Principio, manifestación, alabanza, cetro paternal» (Rituel, p. 350)."
+    },
+    {
+     "title": "En el Árbol de la Golden Dawn (1888)",
+     "text": "La orden le dio a la Rueda de la Fortuna la letra Kaf, el planeta Júpiter y el sendero 21, que une Jésed (la misericordia) con Nétsaj (la victoria). En la lista antigua de los treinta y dos senderos, el 21 se llama la Inteligencia de la Conciliación."
+    }
+   ]
+  },
+  "justice": {
+   "focus": "path:p22",
+   "facts": [
+    {
+     "label": "Letra (Golden Dawn)",
+     "value": "Lámed",
+     "node": "letter:lamed"
+    },
+    {
+     "label": "Letra (Lévi)",
+     "value": "Jet",
+     "node": "letter:jet"
+    },
+    {
+     "label": "Sendero",
+     "value": "22, de Guevurá a Tiféret",
+     "node": "path:p22"
+    }
+   ],
+   "sections": [
+    {
+     "title": "Lo que se ve y lo que se discute",
+     "text": "En Marsella lleva el VIII. La Golden Dawn la intercambió con la Fuerza para que Libra, la balanza, cayera en su lugar del zodiaco. Waite hizo el mismo cambio, pero no dio explicaciones: escribió que tenía razones que le bastaban a él."
+    },
+    {
+     "title": "Según Lévi (1856)",
+     "text": "Lleva la letra Jet. Su glosa dice: «Balanza, atracción y repulsión, vida, temor, promesa y amenaza» (Rituel, p. 350)."
+    },
+    {
+     "title": "En el Árbol de la Golden Dawn (1888)",
+     "text": "La orden le dio a la Justicia la letra Lámed, el signo de Libra y el sendero 22, que une Guevurá (el rigor) con Tiféret (la belleza). En la lista antigua de los treinta y dos senderos, el 22 se llama la Inteligencia Fiel."
+    }
+   ]
+  },
+  "the_hanged_man": {
+   "focus": "path:p23",
+   "facts": [
+    {
+     "label": "Letra (Golden Dawn)",
+     "value": "Mem",
+     "node": "letter:mem"
+    },
+    {
+     "label": "Letra (Lévi)",
+     "value": "Lámed",
+     "node": "letter:lamed"
+    },
+    {
+     "label": "Sendero",
+     "value": "23, de Guevurá a Hod",
+     "node": "path:p23"
+    }
+   ],
+   "sections": [
+    {
+     "title": "Lo que se ve y lo que se discute",
+     "text": "Mem es el agua, una de las tres letras madre, y es muda. La carta no muestra agua, pero sí alguien que se deja estar sin resistencia. Lévi vio otra letra en el patíbulo: dice que tiene la forma de una tav hebrea."
+    },
+    {
+     "title": "Según Lévi (1856)",
+     "text": "Lleva la letra Lámed. Su glosa dice: «Ejemplo, enseñanza, lección pública» (Rituel, p. 351)."
+    },
+    {
+     "title": "En el Árbol de la Golden Dawn (1888)",
+     "text": "La orden le dio al Colgado la letra Mem, el elemento agua y el sendero 23, que une Guevurá (el rigor) con Hod (el esplendor). En la lista antigua de los treinta y dos senderos, el 23 se llama la Inteligencia Estable."
+    }
+   ]
+  },
+  "death": {
+   "focus": "path:p24",
+   "facts": [
+    {
+     "label": "Letra (Golden Dawn)",
+     "value": "Nun",
+     "node": "letter:nun"
+    },
+    {
+     "label": "Letra (Lévi)",
+     "value": "Mem",
+     "node": "letter:mem"
+    },
+    {
+     "label": "Sendero",
+     "value": "24, de Tiféret a Nétsaj",
+     "node": "path:p24"
+    }
+   ],
+   "sections": [
+    {
+     "title": "Lo que se ve y lo que se discute",
+     "text": "Baja de Tiféret a Nétsaj, del centro del Árbol hacia uno de sus lados. Nun significa pez, y Escorpio es también un signo de agua. Lévi le había dado la Mem, con otra idea: destrucción y renacimiento a la vez."
+    },
+    {
+     "title": "Según Lévi (1856)",
+     "text": "Lleva la letra Mem. Su glosa dice: «Dominación y fuerza, renacimiento, creación y destrucción» (Rituel, p. 351)."
+    },
+    {
+     "title": "En el Árbol de la Golden Dawn (1888)",
+     "text": "La orden le dio a la Muerte la letra Nun, el signo de Escorpio y el sendero 24, que une Tiféret (la belleza) con Nétsaj (la victoria). En la lista antigua de los treinta y dos senderos, el 24 se llama la Inteligencia Imaginativa."
+    }
+   ]
+  },
+  "temperance": {
+   "focus": "path:p25",
+   "facts": [
+    {
+     "label": "Letra (Golden Dawn)",
+     "value": "Sámej",
+     "node": "letter:samej"
+    },
+    {
+     "label": "Letra (Lévi)",
+     "value": "Nun",
+     "node": "letter:nun"
+    },
+    {
+     "label": "Sendero",
+     "value": "25, de Tiféret a Yesod",
+     "node": "path:p25"
+    }
+   ],
+   "sections": [
+    {
+     "title": "Lo que se ve y lo que se discute",
+     "text": "Su sendero es parte del pilar central y sube de la Luna de Yesod al Sol de Tiféret. En la carta, un camino asciende hacia una luz donde se adivina una corona, y corona es lo que significa Kéter. Waite describe esa luz sin nombrar la séfira."
+    },
+    {
+     "title": "Según Lévi (1856)",
+     "text": "Lleva la letra Nun. Su glosa dice: «Temperaturas, estaciones, movimiento, cambios de la vida siempre nueva y siempre la misma» (Rituel, p. 352)."
+    },
+    {
+     "title": "En el Árbol de la Golden Dawn (1888)",
+     "text": "La orden le dio a la Templanza la letra Sámej, el signo de Sagitario y el sendero 25, que une Tiféret (la belleza) con Yesod (el fundamento). En la lista antigua de los treinta y dos senderos, el 25 se llama la Inteligencia de la Prueba."
+    }
+   ]
+  },
+  "the_devil": {
+   "focus": "path:p26",
+   "facts": [
+    {
+     "label": "Letra (Golden Dawn)",
+     "value": "Ayin",
+     "node": "letter:ayin"
+    },
+    {
+     "label": "Letra (Lévi)",
+     "value": "Sámej",
+     "node": "letter:samej"
+    },
+    {
+     "label": "Sendero",
+     "value": "26, de Tiféret a Hod",
+     "node": "path:p26"
+    }
+   ],
+   "sections": [
+    {
+     "title": "Lo que se ve y lo que se discute",
+     "text": "Ayin significa ojo. La Golden Dawn lo unió a Capricornio, la cabra, y la figura tiene cuernos de macho cabrío. Lévi, autor del Bafomet en que se inspira la imagen, le dio otra letra, la Sámej, y otro cielo, el de Mercurio."
+    },
+    {
+     "title": "Según Lévi (1856)",
+     "text": "Lleva la letra Sámej. Su glosa dice: «Ciencia oculta, magia, comercio, elocuencia, misterio, fuerza moral» (Rituel, p. 352)."
+    },
+    {
+     "title": "En el Árbol de la Golden Dawn (1888)",
+     "text": "La orden le dio al Diablo la letra Ayin, el signo de Capricornio y el sendero 26, que une Tiféret (la belleza) con Hod (el esplendor). En la lista antigua de los treinta y dos senderos, el 26 se llama la Inteligencia Renovadora."
+    }
+   ]
+  },
+  "the_tower": {
+   "focus": "path:p27",
+   "facts": [
+    {
+     "label": "Letra (Golden Dawn)",
+     "value": "Pe",
+     "node": "letter:pe"
+    },
+    {
+     "label": "Letra (Lévi)",
+     "value": "Ayin",
+     "node": "letter:ayin"
+    },
+    {
+     "label": "Sendero",
+     "value": "27, de Nétsaj a Hod",
+     "node": "path:p27"
+    }
+   ],
+   "sections": [
+    {
+     "title": "Lo que se ve y lo que se discute",
+     "text": "Lévi creía que la torre era probablemente la de Babel, y que uno de los que caen dibuja con su cuerpo la letra Ayin. La Golden Dawn le dio la Pe, la boca, y Marte. Los ocultistas contaron las llamas que rodean la torre y leyeron en ellas letras yod; Waite no las comenta."
+    },
+    {
+     "title": "Según Lévi (1856)",
+     "text": "Lleva la letra Ayin. Su glosa dice: «Alteraciones, subversiones, cambios, flaquezas» (Rituel, p. 352)."
+    },
+    {
+     "title": "En el Árbol de la Golden Dawn (1888)",
+     "text": "La orden le dio a la Torre la letra Pe, el planeta Marte y el sendero 27, que une Nétsaj (la victoria) con Hod (el esplendor). En la lista antigua de los treinta y dos senderos, el 27 se llama la Inteligencia que Excita."
+    }
+   ]
+  },
+  "the_star": {
+   "focus": "path:p28",
+   "facts": [
+    {
+     "label": "Letra (Golden Dawn)",
+     "value": "Tsadi",
+     "node": "letter:tsadi"
+    },
+    {
+     "label": "Letra (Lévi)",
+     "value": "Pe",
+     "node": "letter:pe"
+    },
+    {
+     "label": "Sendero",
+     "value": "28, de Nétsaj a Yesod",
+     "node": "path:p28"
+    }
+   ],
+   "sections": [
+    {
+     "title": "Lo que se ve y lo que se discute",
+     "text": "Aquí Waite contradice a su orden. Para la Golden Dawn, la Estrella está en un sendero de la parte baja del Árbol, entre Nétsaj y Yesod. Él escribe que la figura es «en realidad la Gran Madre de la séfira cabalística Biná», el entendimiento superior, que se comunica a las séfiras de abajo en la medida en que pueden recibirla."
+    },
+    {
+     "title": "Según Lévi (1856)",
+     "text": "Lleva la letra Pe. Su glosa dice: «Efusiones del pensamiento, influencia de la idea sobre las formas, inmortalidad» (Rituel, p. 353)."
+    },
+    {
+     "title": "En el Árbol de la Golden Dawn (1888)",
+     "text": "La orden le dio a la Estrella la letra Tsadi, el signo de Acuario y el sendero 28, que une Nétsaj (la victoria) con Yesod (el fundamento). En la edición de Westcott, la lista antigua de los treinta y dos senderos se salta justo este número."
+    }
+   ]
+  },
+  "the_moon": {
+   "focus": "path:p29",
+   "facts": [
+    {
+     "label": "Letra (Golden Dawn)",
+     "value": "Qof",
+     "node": "letter:qof"
+    },
+    {
+     "label": "Letra (Lévi)",
+     "value": "Tsadi",
+     "node": "letter:tsadi"
+    },
+    {
+     "label": "Sendero",
+     "value": "29, de Nétsaj a Maljut",
+     "node": "path:p29"
+    }
+   ],
+   "sections": [
+    {
+     "title": "Lo que se ve y lo que se discute",
+     "text": "Waite dice que la luna crece «del lado que se llama de la misericordia, a la derecha del observador». Es una alusión clara al pilar derecho del Árbol. En otra página se burla de quienes ven yods hebreas en las gotas que caen de ella."
+    },
+    {
+     "title": "Según Lévi (1856)",
+     "text": "Lleva la letra Tsadi. Su glosa dice: «Los elementos, el mundo visible, la luz reflejada, el simbolismo» (Rituel, p. 353)."
+    },
+    {
+     "title": "En el Árbol de la Golden Dawn (1888)",
+     "text": "La orden le dio a la Luna la letra Qof, el signo de Piscis y el sendero 29, que une Nétsaj (la victoria) con Maljut (el reino). En la lista antigua de los treinta y dos senderos, el 29 se llama la Inteligencia Corpórea."
+    }
+   ]
+  },
+  "the_sun": {
+   "focus": "path:p30",
+   "facts": [
+    {
+     "label": "Letra (Golden Dawn)",
+     "value": "Resh",
+     "node": "letter:resh"
+    },
+    {
+     "label": "Letra (Lévi)",
+     "value": "Qof",
+     "node": "letter:qof"
+    },
+    {
+     "label": "Sendero",
+     "value": "30, de Hod a Yesod",
+     "node": "path:p30"
+    }
+   ],
+   "sections": [
+    {
+     "title": "Lo que se ve y lo que se discute",
+     "text": "Resh es la cabeza y el Sol es el Sol: la Golden Dawn hizo coincidir el astro con su propia carta. Lo mismo no ocurre con la Luna, que en su sistema corresponde a la Sacerdotisa, mientras que la carta de la Luna lleva Piscis."
+    },
+    {
+     "title": "Según Lévi (1856)",
+     "text": "Lleva la letra Qof. Su glosa dice: «Los mixtos, la cabeza, la cumbre, el príncipe del cielo» (Rituel, p. 353)."
+    },
+    {
+     "title": "En el Árbol de la Golden Dawn (1888)",
+     "text": "La orden le dio al Sol la letra Resh, el Sol y el sendero 30, que une Hod (el esplendor) con Yesod (el fundamento). En la lista antigua de los treinta y dos senderos, el 30 se llama la Inteligencia que Reúne."
+    }
+   ]
+  },
+  "judgement": {
+   "focus": "path:p31",
+   "facts": [
+    {
+     "label": "Letra (Golden Dawn)",
+     "value": "Shin",
+     "node": "letter:shin"
+    },
+    {
+     "label": "Letra (Lévi)",
+     "value": "Resh",
+     "node": "letter:resh"
+    },
+    {
+     "label": "Sendero",
+     "value": "31, de Hod a Maljut",
+     "node": "path:p31"
+    }
+   ],
+   "sections": [
+    {
+     "title": "Lo que se ve y lo que se discute",
+     "text": "Shin es el fuego, y su sendero llega a Maljut, el mundo de la materia. En la carta el llamado baja del cielo hasta las tumbas. Lévi vio en los tres resucitados «el ternario de la vida humana»: un hombre, una mujer y un niño."
+    },
+    {
+     "title": "Según Lévi (1856)",
+     "text": "Lleva la letra Resh. Su glosa dice: «Lo vegetativo, la virtud generadora de la tierra, la vida eterna» (Rituel, p. 353)."
+    },
+    {
+     "title": "En el Árbol de la Golden Dawn (1888)",
+     "text": "La orden le dio al Juicio la letra Shin, el elemento fuego y el sendero 31, que une Hod (el esplendor) con Maljut (el reino). En la lista antigua de los treinta y dos senderos, el 31 se llama la Inteligencia Perpetua."
+    }
+   ]
+  },
+  "the_world": {
+   "focus": "path:p32",
+   "facts": [
+    {
+     "label": "Letra (Golden Dawn)",
+     "value": "Tav",
+     "node": "letter:tav"
+    },
+    {
+     "label": "Letra (Lévi)",
+     "value": "Tav",
+     "node": "letter:tav"
+    },
+    {
+     "label": "Sendero",
+     "value": "32, de Yesod a Maljut",
+     "node": "path:p32"
+    }
+   ],
+   "sections": [
+    {
+     "title": "Lo que se ve y lo que se discute",
+     "text": "Es la única carta en la que Lévi y la Golden Dawn coinciden: ambos le dan la Tav, la última letra. Pero la sitúan en extremos opuestos. Para Lévi, la guirnalda es Kéter, la corona. Para la Golden Dawn, el sendero de esta carta es el último, el que llega a Maljut, el reino."
+    },
+    {
+     "title": "Según Lévi (1856)",
+     "text": "Lleva la letra Tav. Su glosa dice: «El microcosmos, el resumen de todo en todo» (Rituel, p. 354)."
+    },
+    {
+     "title": "En el Árbol de la Golden Dawn (1888)",
+     "text": "La orden le dio al Mundo la letra Tav, el planeta Saturno y el sendero 32, que une Yesod (el fundamento) con Maljut (el reino). En la lista antigua de los treinta y dos senderos, el 32 se llama la Inteligencia Administradora."
+    }
+   ]
+  },
+  "ace_of_wands": {
+   "focus": "sefira:keter",
+   "facts": [
+    {
+     "label": "Séfira",
+     "value": "Kéter",
+     "node": "sefira:keter"
+    },
+    {
+     "label": "Letra del palo",
+     "value": "Yod",
+     "node": "suit:wands"
+    }
+   ],
+   "sections": [
+    {
+     "title": "Su lugar en el Árbol",
+     "text": "El número la sitúa en Kéter (la corona), como a los otros ases. Para el Libro T, ese número significa la fuerza del espíritu que reúne las cuatro escalas de su elemento. Se titula «La Raíz de los Poderes del Fuego»."
+    },
+    {
+     "title": "La letra de su palo",
+     "text": "Los bastos llevan la Yod del Nombre divino, YHVH. La idea es de Lévi; la Golden Dawn le añadió el elemento fuego."
+    }
+   ]
+  },
+  "two_of_wands": {
+   "focus": "sefira:jojma",
+   "facts": [
+    {
+     "label": "Séfira",
+     "value": "Jojmá",
+     "node": "sefira:jojma"
+    },
+    {
+     "label": "Letra del palo",
+     "value": "Yod",
+     "node": "suit:wands"
+    }
+   ],
+   "sections": [
+    {
+     "title": "Su lugar en el Árbol",
+     "text": "El número la sitúa en Jojmá (la sabiduría), como a los otros doses. Para el Libro T, ese número significa una fuerza que se inicia y queda fecundada, pero todavía no actúa. Se titula «Señor del Dominio» y ocupa el decanato de Marte en Aries."
+    },
+    {
+     "title": "La letra de su palo",
+     "text": "Los bastos llevan la Yod del Nombre divino, YHVH. La idea es de Lévi; la Golden Dawn le añadió el elemento fuego."
+    }
+   ]
+  },
+  "three_of_wands": {
+   "focus": "sefira:bina",
+   "facts": [
+    {
+     "label": "Séfira",
+     "value": "Biná",
+     "node": "sefira:bina"
+    },
+    {
+     "label": "Letra del palo",
+     "value": "Yod",
+     "node": "suit:wands"
+    }
+   ],
+   "sections": [
+    {
+     "title": "Su lugar en el Árbol",
+     "text": "El número la sitúa en Biná (el entendimiento), como a los otros treses. Para el Libro T, ese número significa la acción que empieza de manera definitiva, para bien o para mal. Se titula «Señor de la Fuerza Establecida» y ocupa el decanato de el Sol en Aries."
+    },
+    {
+     "title": "La letra de su palo",
+     "text": "Los bastos llevan la Yod del Nombre divino, YHVH. La idea es de Lévi; la Golden Dawn le añadió el elemento fuego."
+    }
+   ]
+  },
+  "four_of_wands": {
+   "focus": "sefira:jesed",
+   "facts": [
+    {
+     "label": "Séfira",
+     "value": "Jésed",
+     "node": "sefira:jesed"
+    },
+    {
+     "label": "Letra del palo",
+     "value": "Yod",
+     "node": "suit:wands"
+    }
+   ],
+   "sections": [
+    {
+     "title": "Su lugar en el Árbol",
+     "text": "El número la sitúa en Jésed (la misericordia), como a los otros cuatros. Para el Libro T, ese número significa perfección y realización: un asunto que queda asentado y fijo. Se titula «Señor de la Obra Perfeccionada» y ocupa el decanato de Venus en Aries."
+    },
+    {
+     "title": "La letra de su palo",
+     "text": "Los bastos llevan la Yod del Nombre divino, YHVH. La idea es de Lévi; la Golden Dawn le añadió el elemento fuego."
+    }
+   ]
+  },
+  "five_of_wands": {
+   "focus": "sefira:guevura",
+   "facts": [
+    {
+     "label": "Séfira",
+     "value": "Guevurá",
+     "node": "sefira:guevura"
+    },
+    {
+     "label": "Letra del palo",
+     "value": "Yod",
+     "node": "suit:wands"
+    }
+   ],
+   "sections": [
+    {
+     "title": "Su lugar en el Árbol",
+     "text": "El número la sitúa en Guevurá (el rigor), como a los otros cincos. Para el Libro T, ese número significa oposición, lucha y obstáculo. Se titula «Señor de la Contienda» y ocupa el decanato de Saturno en Leo."
+    },
+    {
+     "title": "La letra de su palo",
+     "text": "Los bastos llevan la Yod del Nombre divino, YHVH. La idea es de Lévi; la Golden Dawn le añadió el elemento fuego."
+    }
+   ]
+  },
+  "six_of_wands": {
+   "focus": "sefira:tiferet",
+   "facts": [
+    {
+     "label": "Séfira",
+     "value": "Tiféret",
+     "node": "sefira:tiferet"
+    },
+    {
+     "label": "Letra del palo",
+     "value": "Yod",
+     "node": "suit:wands"
+    }
+   ],
+   "sections": [
+    {
+     "title": "Su lugar en el Árbol",
+     "text": "El número la sitúa en Tiféret (la belleza), como a los otros seises. Para el Libro T, ese número significa un logro definido, algo llevado a cabo. Se titula «Señor de la Victoria» y ocupa el decanato de Júpiter en Leo."
+    },
+    {
+     "title": "La letra de su palo",
+     "text": "Los bastos llevan la Yod del Nombre divino, YHVH. La idea es de Lévi; la Golden Dawn le añadió el elemento fuego."
+    }
+   ]
+  },
+  "seven_of_wands": {
+   "focus": "sefira:netsaj",
+   "facts": [
+    {
+     "label": "Séfira",
+     "value": "Nétsaj",
+     "node": "sefira:netsaj"
+    },
+    {
+     "label": "Letra del palo",
+     "value": "Yod",
+     "node": "suit:wands"
+    }
+   ],
+   "sections": [
+    {
+     "title": "Su lugar en el Árbol",
+     "text": "El número la sitúa en Nétsaj (la victoria), como a los otros sietes. Para el Libro T, ese número significa una fuerza que sobrepasa el plano material y exige a alguien capaz de llevarla. Se titula «Señor del Valor» y ocupa el decanato de Marte en Leo."
+    },
+    {
+     "title": "La letra de su palo",
+     "text": "Los bastos llevan la Yod del Nombre divino, YHVH. La idea es de Lévi; la Golden Dawn le añadió el elemento fuego."
+    }
+   ]
+  },
+  "eight_of_wands": {
+   "focus": "sefira:hod",
+   "facts": [
+    {
+     "label": "Séfira",
+     "value": "Hod",
+     "node": "sefira:hod"
+    },
+    {
+     "label": "Letra del palo",
+     "value": "Yod",
+     "node": "suit:wands"
+    }
+   ],
+   "sections": [
+    {
+     "title": "Su lugar en el Árbol",
+     "text": "El número la sitúa en Hod (el esplendor), como a los otros ochos. Para el Libro T, ese número significa un éxito solitario, que no lleva mucho más allá de sí mismo. Se titula «Señor de la Rapidez» y ocupa el decanato de Mercurio en Sagitario."
+    },
+    {
+     "title": "La letra de su palo",
+     "text": "Los bastos llevan la Yod del Nombre divino, YHVH. La idea es de Lévi; la Golden Dawn le añadió el elemento fuego."
+    }
+   ]
+  },
+  "nine_of_wands": {
+   "focus": "sefira:yesod",
+   "facts": [
+    {
+     "label": "Séfira",
+     "value": "Yesod",
+     "node": "sefira:yesod"
+    },
+    {
+     "label": "Letra del palo",
+     "value": "Yod",
+     "node": "suit:wands"
+    }
+   ],
+   "sections": [
+    {
+     "title": "Su lugar en el Árbol",
+     "text": "El número la sitúa en Yesod (el fundamento), como a los otros nueves. Para el Libro T, ese número significa una fuerza fundamental muy grande, apoyada en una base firme. Se titula «Señor de la Gran Fuerza» y ocupa el decanato de la Luna en Sagitario."
+    },
+    {
+     "title": "La letra de su palo",
+     "text": "Los bastos llevan la Yod del Nombre divino, YHVH. La idea es de Lévi; la Golden Dawn le añadió el elemento fuego."
+    }
+   ]
+  },
+  "ten_of_wands": {
+   "focus": "sefira:maljut",
+   "facts": [
+    {
+     "label": "Séfira",
+     "value": "Maljut",
+     "node": "sefira:maljut"
+    },
+    {
+     "label": "Letra del palo",
+     "value": "Yod",
+     "node": "suit:wands"
+    }
+   ],
+   "sections": [
+    {
+     "title": "Su lugar en el Árbol",
+     "text": "El número la sitúa en Maljut (el reino), como a los otros dieces. Para el Libro T, ese número significa una fuerza fija, culminada y completa, para bien o para mal. Se titula «Señor de la Opresión» y ocupa el decanato de Saturno en Sagitario."
+    },
+    {
+     "title": "La letra de su palo",
+     "text": "Los bastos llevan la Yod del Nombre divino, YHVH. La idea es de Lévi; la Golden Dawn le añadió el elemento fuego."
+    }
+   ]
+  },
+  "page_of_wands": {
+   "focus": "sefira:maljut",
+   "facts": [
+    {
+     "label": "Letra del Nombre",
+     "value": "He final",
+     "node": "letter:he"
+    },
+    {
+     "label": "Séfira",
+     "value": "Maljut",
+     "node": "sefira:maljut"
+    }
+   ],
+   "sections": [
+    {
+     "title": "Su lugar en la familia",
+     "text": "El Libro T ve en las cuatro figuras de cada palo a una familia que repite el Nombre divino. Aquí le toca ser la hija, la segunda He: la figura que está de pie. Su título es «Princesa de la Llama Resplandeciente, Rosa del Palacio del Fuego»."
+    },
+    {
+     "title": "Su lugar en el Árbol",
+     "text": "Mathers reparte las letras del Nombre entre las séfiras, y a la segunda He le corresponde Maljut (el reino). Es una deducción a partir de dos textos de la orden, no una frase del Libro T."
+    },
+    {
+     "title": "Una equivalencia discutida",
+     "text": "En el Libro T impreso en 1912, el jinete se llama Caballero y el príncipe del carro, Rey. ArcanApp sigue esa nota; otros autores dan la Yod al rey y la Vav al caballero."
+    },
+    {
+     "title": "La letra de su palo",
+     "text": "Los bastos llevan la Yod del Nombre divino, YHVH. La idea es de Lévi; la Golden Dawn le añadió el elemento fuego."
+    }
+   ]
+  },
+  "knight_of_wands": {
+   "focus": "sefira:jojma",
+   "facts": [
+    {
+     "label": "Letra del Nombre",
+     "value": "Yod",
+     "node": "letter:yod"
+    },
+    {
+     "label": "Séfira",
+     "value": "Jojmá",
+     "node": "sefira:jojma"
+    }
+   ],
+   "sections": [
+    {
+     "title": "Su lugar en la familia",
+     "text": "El Libro T ve en las cuatro figuras de cada palo a una familia que repite el Nombre divino. Aquí le toca ser el padre, la Yod: la figura que va a caballo. Su título es «Señor de la Llama y del Relámpago, Rey de los Espíritus del Fuego»."
+    },
+    {
+     "title": "Su lugar en el Árbol",
+     "text": "Mathers reparte las letras del Nombre entre las séfiras, y a la Yod le corresponde Jojmá (la sabiduría). Es una deducción a partir de dos textos de la orden, no una frase del Libro T."
+    },
+    {
+     "title": "Una equivalencia discutida",
+     "text": "En el Libro T impreso en 1912, el jinete se llama Caballero y el príncipe del carro, Rey. ArcanApp sigue esa nota; otros autores dan la Yod al rey y la Vav al caballero."
+    },
+    {
+     "title": "La letra de su palo",
+     "text": "Los bastos llevan la Yod del Nombre divino, YHVH. La idea es de Lévi; la Golden Dawn le añadió el elemento fuego."
+    }
+   ]
+  },
+  "queen_of_wands": {
+   "focus": "sefira:bina",
+   "facts": [
+    {
+     "label": "Letra del Nombre",
+     "value": "He",
+     "node": "letter:he"
+    },
+    {
+     "label": "Séfira",
+     "value": "Biná",
+     "node": "sefira:bina"
+    }
+   ],
+   "sections": [
+    {
+     "title": "Su lugar en la familia",
+     "text": "El Libro T ve en las cuatro figuras de cada palo a una familia que repite el Nombre divino. Aquí le toca ser la madre, la He: la figura que está en su trono. Su título es «Reina de los Tronos de la Llama»."
+    },
+    {
+     "title": "Su lugar en el Árbol",
+     "text": "Mathers reparte las letras del Nombre entre las séfiras, y a la He le corresponde Biná (el entendimiento). Es una deducción a partir de dos textos de la orden, no una frase del Libro T."
+    },
+    {
+     "title": "Una equivalencia discutida",
+     "text": "En el Libro T impreso en 1912, el jinete se llama Caballero y el príncipe del carro, Rey. ArcanApp sigue esa nota; otros autores dan la Yod al rey y la Vav al caballero."
+    },
+    {
+     "title": "La letra de su palo",
+     "text": "Los bastos llevan la Yod del Nombre divino, YHVH. La idea es de Lévi; la Golden Dawn le añadió el elemento fuego."
+    }
+   ]
+  },
+  "king_of_wands": {
+   "focus": "sefira:tiferet",
+   "facts": [
+    {
+     "label": "Letra del Nombre",
+     "value": "Vav",
+     "node": "letter:vav"
+    },
+    {
+     "label": "Séfira",
+     "value": "Tiféret",
+     "node": "sefira:tiferet"
+    }
+   ],
+   "sections": [
+    {
+     "title": "Su lugar en la familia",
+     "text": "El Libro T ve en las cuatro figuras de cada palo a una familia que repite el Nombre divino. Aquí le toca ser el hijo, la Vav: la figura que va en un carro. Su título es «Príncipe del Carro de Fuego»."
+    },
+    {
+     "title": "Su lugar en el Árbol",
+     "text": "Mathers reparte las letras del Nombre entre las séfiras, y a la Vav le corresponden las seis del centro, con Tiféret (la belleza) en medio. Es una deducción a partir de dos textos de la orden, no una frase del Libro T."
+    },
+    {
+     "title": "Una equivalencia discutida",
+     "text": "En el Libro T impreso en 1912, el jinete se llama Caballero y el príncipe del carro, Rey. ArcanApp sigue esa nota; otros autores dan la Yod al rey y la Vav al caballero."
+    },
+    {
+     "title": "La letra de su palo",
+     "text": "Los bastos llevan la Yod del Nombre divino, YHVH. La idea es de Lévi; la Golden Dawn le añadió el elemento fuego."
+    }
+   ]
+  },
+  "ace_of_cups": {
+   "focus": "sefira:keter",
+   "facts": [
+    {
+     "label": "Séfira",
+     "value": "Kéter",
+     "node": "sefira:keter"
+    },
+    {
+     "label": "Letra del palo",
+     "value": "He",
+     "node": "suit:cups"
+    }
+   ],
+   "sections": [
+    {
+     "title": "Su lugar en el Árbol",
+     "text": "El número la sitúa en Kéter (la corona), como a los otros ases. Para el Libro T, ese número significa la fuerza del espíritu que reúne las cuatro escalas de su elemento. Se titula «La Raíz de los Poderes del Agua»."
+    },
+    {
+     "title": "La letra de su palo",
+     "text": "Las copas llevan la He del Nombre divino, YHVH. La idea es de Lévi; la Golden Dawn le añadió el elemento agua."
+    }
+   ]
+  },
+  "two_of_cups": {
+   "focus": "sefira:jojma",
+   "facts": [
+    {
+     "label": "Séfira",
+     "value": "Jojmá",
+     "node": "sefira:jojma"
+    },
+    {
+     "label": "Letra del palo",
+     "value": "He",
+     "node": "suit:cups"
+    }
+   ],
+   "sections": [
+    {
+     "title": "Su lugar en el Árbol",
+     "text": "El número la sitúa en Jojmá (la sabiduría), como a los otros doses. Para el Libro T, ese número significa una fuerza que se inicia y queda fecundada, pero todavía no actúa. Se titula «Señor del Amor» y ocupa el decanato de Venus en Cáncer."
+    },
+    {
+     "title": "La letra de su palo",
+     "text": "Las copas llevan la He del Nombre divino, YHVH. La idea es de Lévi; la Golden Dawn le añadió el elemento agua."
+    }
+   ]
+  },
+  "three_of_cups": {
+   "focus": "sefira:bina",
+   "facts": [
+    {
+     "label": "Séfira",
+     "value": "Biná",
+     "node": "sefira:bina"
+    },
+    {
+     "label": "Letra del palo",
+     "value": "He",
+     "node": "suit:cups"
+    }
+   ],
+   "sections": [
+    {
+     "title": "Su lugar en el Árbol",
+     "text": "El número la sitúa en Biná (el entendimiento), como a los otros treses. Para el Libro T, ese número significa la acción que empieza de manera definitiva, para bien o para mal. Se titula «Señor de la Abundancia» y ocupa el decanato de Mercurio en Cáncer."
+    },
+    {
+     "title": "La letra de su palo",
+     "text": "Las copas llevan la He del Nombre divino, YHVH. La idea es de Lévi; la Golden Dawn le añadió el elemento agua."
+    }
+   ]
+  },
+  "four_of_cups": {
+   "focus": "sefira:jesed",
+   "facts": [
+    {
+     "label": "Séfira",
+     "value": "Jésed",
+     "node": "sefira:jesed"
+    },
+    {
+     "label": "Letra del palo",
+     "value": "He",
+     "node": "suit:cups"
+    }
+   ],
+   "sections": [
+    {
+     "title": "Su lugar en el Árbol",
+     "text": "El número la sitúa en Jésed (la misericordia), como a los otros cuatros. Para el Libro T, ese número significa perfección y realización: un asunto que queda asentado y fijo. Se titula «Señor del Placer Mezclado» y ocupa el decanato de la Luna en Cáncer."
+    },
+    {
+     "title": "La letra de su palo",
+     "text": "Las copas llevan la He del Nombre divino, YHVH. La idea es de Lévi; la Golden Dawn le añadió el elemento agua."
+    }
+   ]
+  },
+  "five_of_cups": {
+   "focus": "sefira:guevura",
+   "facts": [
+    {
+     "label": "Séfira",
+     "value": "Guevurá",
+     "node": "sefira:guevura"
+    },
+    {
+     "label": "Letra del palo",
+     "value": "He",
+     "node": "suit:cups"
+    }
+   ],
+   "sections": [
+    {
+     "title": "Su lugar en el Árbol",
+     "text": "El número la sitúa en Guevurá (el rigor), como a los otros cincos. Para el Libro T, ese número significa oposición, lucha y obstáculo. Se titula «Señor de la Pérdida en el Placer» y ocupa el decanato de Marte en Escorpio."
+    },
+    {
+     "title": "La letra de su palo",
+     "text": "Las copas llevan la He del Nombre divino, YHVH. La idea es de Lévi; la Golden Dawn le añadió el elemento agua."
+    }
+   ]
+  },
+  "six_of_cups": {
+   "focus": "sefira:tiferet",
+   "facts": [
+    {
+     "label": "Séfira",
+     "value": "Tiféret",
+     "node": "sefira:tiferet"
+    },
+    {
+     "label": "Letra del palo",
+     "value": "He",
+     "node": "suit:cups"
+    }
+   ],
+   "sections": [
+    {
+     "title": "Su lugar en el Árbol",
+     "text": "El número la sitúa en Tiféret (la belleza), como a los otros seises. Para el Libro T, ese número significa un logro definido, algo llevado a cabo. Se titula «Señor del Placer» y ocupa el decanato de el Sol en Escorpio."
+    },
+    {
+     "title": "La letra de su palo",
+     "text": "Las copas llevan la He del Nombre divino, YHVH. La idea es de Lévi; la Golden Dawn le añadió el elemento agua."
+    }
+   ]
+  },
+  "seven_of_cups": {
+   "focus": "sefira:netsaj",
+   "facts": [
+    {
+     "label": "Séfira",
+     "value": "Nétsaj",
+     "node": "sefira:netsaj"
+    },
+    {
+     "label": "Letra del palo",
+     "value": "He",
+     "node": "suit:cups"
+    }
+   ],
+   "sections": [
+    {
+     "title": "Su lugar en el Árbol",
+     "text": "El número la sitúa en Nétsaj (la victoria), como a los otros sietes. Para el Libro T, ese número significa una fuerza que sobrepasa el plano material y exige a alguien capaz de llevarla. Se titula «Señor del Éxito Ilusorio» y ocupa el decanato de Venus en Escorpio."
+    },
+    {
+     "title": "La letra de su palo",
+     "text": "Las copas llevan la He del Nombre divino, YHVH. La idea es de Lévi; la Golden Dawn le añadió el elemento agua."
+    }
+   ]
+  },
+  "eight_of_cups": {
+   "focus": "sefira:hod",
+   "facts": [
+    {
+     "label": "Séfira",
+     "value": "Hod",
+     "node": "sefira:hod"
+    },
+    {
+     "label": "Letra del palo",
+     "value": "He",
+     "node": "suit:cups"
+    }
+   ],
+   "sections": [
+    {
+     "title": "Su lugar en el Árbol",
+     "text": "El número la sitúa en Hod (el esplendor), como a los otros ochos. Para el Libro T, ese número significa un éxito solitario, que no lleva mucho más allá de sí mismo. Se titula «Señor del Éxito Abandonado» y ocupa el decanato de Saturno en Piscis."
+    },
+    {
+     "title": "La letra de su palo",
+     "text": "Las copas llevan la He del Nombre divino, YHVH. La idea es de Lévi; la Golden Dawn le añadió el elemento agua."
+    }
+   ]
+  },
+  "nine_of_cups": {
+   "focus": "sefira:yesod",
+   "facts": [
+    {
+     "label": "Séfira",
+     "value": "Yesod",
+     "node": "sefira:yesod"
+    },
+    {
+     "label": "Letra del palo",
+     "value": "He",
+     "node": "suit:cups"
+    }
+   ],
+   "sections": [
+    {
+     "title": "Su lugar en el Árbol",
+     "text": "El número la sitúa en Yesod (el fundamento), como a los otros nueves. Para el Libro T, ese número significa una fuerza fundamental muy grande, apoyada en una base firme. Se titula «Señor de la Felicidad Material» y ocupa el decanato de Júpiter en Piscis."
+    },
+    {
+     "title": "La letra de su palo",
+     "text": "Las copas llevan la He del Nombre divino, YHVH. La idea es de Lévi; la Golden Dawn le añadió el elemento agua."
+    }
+   ]
+  },
+  "ten_of_cups": {
+   "focus": "sefira:maljut",
+   "facts": [
+    {
+     "label": "Séfira",
+     "value": "Maljut",
+     "node": "sefira:maljut"
+    },
+    {
+     "label": "Letra del palo",
+     "value": "He",
+     "node": "suit:cups"
+    }
+   ],
+   "sections": [
+    {
+     "title": "Su lugar en el Árbol",
+     "text": "El número la sitúa en Maljut (el reino), como a los otros dieces. Para el Libro T, ese número significa una fuerza fija, culminada y completa, para bien o para mal. Se titula «Señor del Éxito Perfeccionado» y ocupa el decanato de Marte en Piscis."
+    },
+    {
+     "title": "La letra de su palo",
+     "text": "Las copas llevan la He del Nombre divino, YHVH. La idea es de Lévi; la Golden Dawn le añadió el elemento agua."
+    }
+   ]
+  },
+  "page_of_cups": {
+   "focus": "sefira:maljut",
+   "facts": [
+    {
+     "label": "Letra del Nombre",
+     "value": "He final",
+     "node": "letter:he"
+    },
+    {
+     "label": "Séfira",
+     "value": "Maljut",
+     "node": "sefira:maljut"
+    }
+   ],
+   "sections": [
+    {
+     "title": "Su lugar en la familia",
+     "text": "El Libro T ve en las cuatro figuras de cada palo a una familia que repite el Nombre divino. Aquí le toca ser la hija, la segunda He: la figura que está de pie. Su título es «Princesa de las Aguas, Loto del Palacio de las Corrientes»."
+    },
+    {
+     "title": "Su lugar en el Árbol",
+     "text": "Mathers reparte las letras del Nombre entre las séfiras, y a la segunda He le corresponde Maljut (el reino). Es una deducción a partir de dos textos de la orden, no una frase del Libro T."
+    },
+    {
+     "title": "Una equivalencia discutida",
+     "text": "En el Libro T impreso en 1912, el jinete se llama Caballero y el príncipe del carro, Rey. ArcanApp sigue esa nota; otros autores dan la Yod al rey y la Vav al caballero."
+    },
+    {
+     "title": "La letra de su palo",
+     "text": "Las copas llevan la He del Nombre divino, YHVH. La idea es de Lévi; la Golden Dawn le añadió el elemento agua."
+    }
+   ]
+  },
+  "knight_of_cups": {
+   "focus": "sefira:jojma",
+   "facts": [
+    {
+     "label": "Letra del Nombre",
+     "value": "Yod",
+     "node": "letter:yod"
+    },
+    {
+     "label": "Séfira",
+     "value": "Jojmá",
+     "node": "sefira:jojma"
+    }
+   ],
+   "sections": [
+    {
+     "title": "Su lugar en la familia",
+     "text": "El Libro T ve en las cuatro figuras de cada palo a una familia que repite el Nombre divino. Aquí le toca ser el padre, la Yod: la figura que va a caballo. Su título es «Señor de las Olas y de las Aguas, Rey de las Huestes del Mar»."
+    },
+    {
+     "title": "Su lugar en el Árbol",
+     "text": "Mathers reparte las letras del Nombre entre las séfiras, y a la Yod le corresponde Jojmá (la sabiduría). Es una deducción a partir de dos textos de la orden, no una frase del Libro T."
+    },
+    {
+     "title": "Una equivalencia discutida",
+     "text": "En el Libro T impreso en 1912, el jinete se llama Caballero y el príncipe del carro, Rey. ArcanApp sigue esa nota; otros autores dan la Yod al rey y la Vav al caballero."
+    },
+    {
+     "title": "La letra de su palo",
+     "text": "Las copas llevan la He del Nombre divino, YHVH. La idea es de Lévi; la Golden Dawn le añadió el elemento agua."
+    }
+   ]
+  },
+  "queen_of_cups": {
+   "focus": "sefira:bina",
+   "facts": [
+    {
+     "label": "Letra del Nombre",
+     "value": "He",
+     "node": "letter:he"
+    },
+    {
+     "label": "Séfira",
+     "value": "Biná",
+     "node": "sefira:bina"
+    }
+   ],
+   "sections": [
+    {
+     "title": "Su lugar en la familia",
+     "text": "El Libro T ve en las cuatro figuras de cada palo a una familia que repite el Nombre divino. Aquí le toca ser la madre, la He: la figura que está en su trono. Su título es «Reina de los Tronos de las Aguas»."
+    },
+    {
+     "title": "Su lugar en el Árbol",
+     "text": "Mathers reparte las letras del Nombre entre las séfiras, y a la He le corresponde Biná (el entendimiento). Es una deducción a partir de dos textos de la orden, no una frase del Libro T."
+    },
+    {
+     "title": "Una equivalencia discutida",
+     "text": "En el Libro T impreso en 1912, el jinete se llama Caballero y el príncipe del carro, Rey. ArcanApp sigue esa nota; otros autores dan la Yod al rey y la Vav al caballero."
+    },
+    {
+     "title": "La letra de su palo",
+     "text": "Las copas llevan la He del Nombre divino, YHVH. La idea es de Lévi; la Golden Dawn le añadió el elemento agua."
+    }
+   ]
+  },
+  "king_of_cups": {
+   "focus": "sefira:tiferet",
+   "facts": [
+    {
+     "label": "Letra del Nombre",
+     "value": "Vav",
+     "node": "letter:vav"
+    },
+    {
+     "label": "Séfira",
+     "value": "Tiféret",
+     "node": "sefira:tiferet"
+    }
+   ],
+   "sections": [
+    {
+     "title": "Su lugar en la familia",
+     "text": "El Libro T ve en las cuatro figuras de cada palo a una familia que repite el Nombre divino. Aquí le toca ser el hijo, la Vav: la figura que va en un carro. Su título es «Príncipe del Carro de las Aguas»."
+    },
+    {
+     "title": "Su lugar en el Árbol",
+     "text": "Mathers reparte las letras del Nombre entre las séfiras, y a la Vav le corresponden las seis del centro, con Tiféret (la belleza) en medio. Es una deducción a partir de dos textos de la orden, no una frase del Libro T."
+    },
+    {
+     "title": "Una equivalencia discutida",
+     "text": "En el Libro T impreso en 1912, el jinete se llama Caballero y el príncipe del carro, Rey. ArcanApp sigue esa nota; otros autores dan la Yod al rey y la Vav al caballero."
+    },
+    {
+     "title": "La letra de su palo",
+     "text": "Las copas llevan la He del Nombre divino, YHVH. La idea es de Lévi; la Golden Dawn le añadió el elemento agua."
+    }
+   ]
+  },
+  "ace_of_swords": {
+   "focus": "sefira:keter",
+   "facts": [
+    {
+     "label": "Séfira",
+     "value": "Kéter",
+     "node": "sefira:keter"
+    },
+    {
+     "label": "Letra del palo",
+     "value": "Vav",
+     "node": "suit:swords"
+    }
+   ],
+   "sections": [
+    {
+     "title": "Su lugar en el Árbol",
+     "text": "El número la sitúa en Kéter (la corona), como a los otros ases. Para el Libro T, ese número significa la fuerza del espíritu que reúne las cuatro escalas de su elemento. Se titula «La Raíz de los Poderes del Aire»."
+    },
+    {
+     "title": "La letra de su palo",
+     "text": "Las espadas llevan la Vav del Nombre divino, YHVH. La idea es de Lévi; la Golden Dawn le añadió el elemento aire."
+    }
+   ]
+  },
+  "two_of_swords": {
+   "focus": "sefira:jojma",
+   "facts": [
+    {
+     "label": "Séfira",
+     "value": "Jojmá",
+     "node": "sefira:jojma"
+    },
+    {
+     "label": "Letra del palo",
+     "value": "Vav",
+     "node": "suit:swords"
+    }
+   ],
+   "sections": [
+    {
+     "title": "Su lugar en el Árbol",
+     "text": "El número la sitúa en Jojmá (la sabiduría), como a los otros doses. Para el Libro T, ese número significa una fuerza que se inicia y queda fecundada, pero todavía no actúa. Se titula «Señor de la Paz Restaurada» y ocupa el decanato de la Luna en Libra."
+    },
+    {
+     "title": "La letra de su palo",
+     "text": "Las espadas llevan la Vav del Nombre divino, YHVH. La idea es de Lévi; la Golden Dawn le añadió el elemento aire."
+    }
+   ]
+  },
+  "three_of_swords": {
+   "focus": "sefira:bina",
+   "facts": [
+    {
+     "label": "Séfira",
+     "value": "Biná",
+     "node": "sefira:bina"
+    },
+    {
+     "label": "Letra del palo",
+     "value": "Vav",
+     "node": "suit:swords"
+    }
+   ],
+   "sections": [
+    {
+     "title": "Su lugar en el Árbol",
+     "text": "El número la sitúa en Biná (el entendimiento), como a los otros treses. Para el Libro T, ese número significa la acción que empieza de manera definitiva, para bien o para mal. Se titula «Señor del Pesar» y ocupa el decanato de Saturno en Libra."
+    },
+    {
+     "title": "La letra de su palo",
+     "text": "Las espadas llevan la Vav del Nombre divino, YHVH. La idea es de Lévi; la Golden Dawn le añadió el elemento aire."
+    }
+   ]
+  },
+  "four_of_swords": {
+   "focus": "sefira:jesed",
+   "facts": [
+    {
+     "label": "Séfira",
+     "value": "Jésed",
+     "node": "sefira:jesed"
+    },
+    {
+     "label": "Letra del palo",
+     "value": "Vav",
+     "node": "suit:swords"
+    }
+   ],
+   "sections": [
+    {
+     "title": "Su lugar en el Árbol",
+     "text": "El número la sitúa en Jésed (la misericordia), como a los otros cuatros. Para el Libro T, ese número significa perfección y realización: un asunto que queda asentado y fijo. Se titula «Señor del Descanso de la Lucha» y ocupa el decanato de Júpiter en Libra."
+    },
+    {
+     "title": "La letra de su palo",
+     "text": "Las espadas llevan la Vav del Nombre divino, YHVH. La idea es de Lévi; la Golden Dawn le añadió el elemento aire."
+    }
+   ]
+  },
+  "five_of_swords": {
+   "focus": "sefira:guevura",
+   "facts": [
+    {
+     "label": "Séfira",
+     "value": "Guevurá",
+     "node": "sefira:guevura"
+    },
+    {
+     "label": "Letra del palo",
+     "value": "Vav",
+     "node": "suit:swords"
+    }
+   ],
+   "sections": [
+    {
+     "title": "Su lugar en el Árbol",
+     "text": "El número la sitúa en Guevurá (el rigor), como a los otros cincos. Para el Libro T, ese número significa oposición, lucha y obstáculo. Se titula «Señor de la Derrota» y ocupa el decanato de Venus en Acuario."
+    },
+    {
+     "title": "La letra de su palo",
+     "text": "Las espadas llevan la Vav del Nombre divino, YHVH. La idea es de Lévi; la Golden Dawn le añadió el elemento aire."
+    }
+   ]
+  },
+  "six_of_swords": {
+   "focus": "sefira:tiferet",
+   "facts": [
+    {
+     "label": "Séfira",
+     "value": "Tiféret",
+     "node": "sefira:tiferet"
+    },
+    {
+     "label": "Letra del palo",
+     "value": "Vav",
+     "node": "suit:swords"
+    }
+   ],
+   "sections": [
+    {
+     "title": "Su lugar en el Árbol",
+     "text": "El número la sitúa en Tiféret (la belleza), como a los otros seises. Para el Libro T, ese número significa un logro definido, algo llevado a cabo. Se titula «Señor del Éxito Merecido» y ocupa el decanato de Mercurio en Acuario."
+    },
+    {
+     "title": "La letra de su palo",
+     "text": "Las espadas llevan la Vav del Nombre divino, YHVH. La idea es de Lévi; la Golden Dawn le añadió el elemento aire."
+    }
+   ]
+  },
+  "seven_of_swords": {
+   "focus": "sefira:netsaj",
+   "facts": [
+    {
+     "label": "Séfira",
+     "value": "Nétsaj",
+     "node": "sefira:netsaj"
+    },
+    {
+     "label": "Letra del palo",
+     "value": "Vav",
+     "node": "suit:swords"
+    }
+   ],
+   "sections": [
+    {
+     "title": "Su lugar en el Árbol",
+     "text": "El número la sitúa en Nétsaj (la victoria), como a los otros sietes. Para el Libro T, ese número significa una fuerza que sobrepasa el plano material y exige a alguien capaz de llevarla. Se titula «Señor del Esfuerzo Inestable» y ocupa el decanato de la Luna en Acuario."
+    },
+    {
+     "title": "La letra de su palo",
+     "text": "Las espadas llevan la Vav del Nombre divino, YHVH. La idea es de Lévi; la Golden Dawn le añadió el elemento aire."
+    }
+   ]
+  },
+  "eight_of_swords": {
+   "focus": "sefira:hod",
+   "facts": [
+    {
+     "label": "Séfira",
+     "value": "Hod",
+     "node": "sefira:hod"
+    },
+    {
+     "label": "Letra del palo",
+     "value": "Vav",
+     "node": "suit:swords"
+    }
+   ],
+   "sections": [
+    {
+     "title": "Su lugar en el Árbol",
+     "text": "El número la sitúa en Hod (el esplendor), como a los otros ochos. Para el Libro T, ese número significa un éxito solitario, que no lleva mucho más allá de sí mismo. Se titula «Señor de la Fuerza Acortada» y ocupa el decanato de Júpiter en Géminis."
+    },
+    {
+     "title": "La letra de su palo",
+     "text": "Las espadas llevan la Vav del Nombre divino, YHVH. La idea es de Lévi; la Golden Dawn le añadió el elemento aire."
+    }
+   ]
+  },
+  "nine_of_swords": {
+   "focus": "sefira:yesod",
+   "facts": [
+    {
+     "label": "Séfira",
+     "value": "Yesod",
+     "node": "sefira:yesod"
+    },
+    {
+     "label": "Letra del palo",
+     "value": "Vav",
+     "node": "suit:swords"
+    }
+   ],
+   "sections": [
+    {
+     "title": "Su lugar en el Árbol",
+     "text": "El número la sitúa en Yesod (el fundamento), como a los otros nueves. Para el Libro T, ese número significa una fuerza fundamental muy grande, apoyada en una base firme. Se titula «Señor de la Desesperación y la Crueldad» y ocupa el decanato de Marte en Géminis."
+    },
+    {
+     "title": "La letra de su palo",
+     "text": "Las espadas llevan la Vav del Nombre divino, YHVH. La idea es de Lévi; la Golden Dawn le añadió el elemento aire."
+    }
+   ]
+  },
+  "ten_of_swords": {
+   "focus": "sefira:maljut",
+   "facts": [
+    {
+     "label": "Séfira",
+     "value": "Maljut",
+     "node": "sefira:maljut"
+    },
+    {
+     "label": "Letra del palo",
+     "value": "Vav",
+     "node": "suit:swords"
+    }
+   ],
+   "sections": [
+    {
+     "title": "Su lugar en el Árbol",
+     "text": "El número la sitúa en Maljut (el reino), como a los otros dieces. Para el Libro T, ese número significa una fuerza fija, culminada y completa, para bien o para mal. Se titula «Señor de la Ruina» y ocupa el decanato de el Sol en Géminis."
+    },
+    {
+     "title": "La letra de su palo",
+     "text": "Las espadas llevan la Vav del Nombre divino, YHVH. La idea es de Lévi; la Golden Dawn le añadió el elemento aire."
+    }
+   ]
+  },
+  "page_of_swords": {
+   "focus": "sefira:maljut",
+   "facts": [
+    {
+     "label": "Letra del Nombre",
+     "value": "He final",
+     "node": "letter:he"
+    },
+    {
+     "label": "Séfira",
+     "value": "Maljut",
+     "node": "sefira:maljut"
+    }
+   ],
+   "sections": [
+    {
+     "title": "Su lugar en la familia",
+     "text": "El Libro T ve en las cuatro figuras de cada palo a una familia que repite el Nombre divino. Aquí le toca ser la hija, la segunda He: la figura que está de pie. Su título es «Princesa de los Vientos Impetuosos, Loto del Palacio del Aire»."
+    },
+    {
+     "title": "Su lugar en el Árbol",
+     "text": "Mathers reparte las letras del Nombre entre las séfiras, y a la segunda He le corresponde Maljut (el reino). Es una deducción a partir de dos textos de la orden, no una frase del Libro T."
+    },
+    {
+     "title": "Una equivalencia discutida",
+     "text": "En el Libro T impreso en 1912, el jinete se llama Caballero y el príncipe del carro, Rey. ArcanApp sigue esa nota; otros autores dan la Yod al rey y la Vav al caballero."
+    },
+    {
+     "title": "La letra de su palo",
+     "text": "Las espadas llevan la Vav del Nombre divino, YHVH. La idea es de Lévi; la Golden Dawn le añadió el elemento aire."
+    }
+   ]
+  },
+  "knight_of_swords": {
+   "focus": "sefira:jojma",
+   "facts": [
+    {
+     "label": "Letra del Nombre",
+     "value": "Yod",
+     "node": "letter:yod"
+    },
+    {
+     "label": "Séfira",
+     "value": "Jojmá",
+     "node": "sefira:jojma"
+    }
+   ],
+   "sections": [
+    {
+     "title": "Su lugar en la familia",
+     "text": "El Libro T ve en las cuatro figuras de cada palo a una familia que repite el Nombre divino. Aquí le toca ser el padre, la Yod: la figura que va a caballo. Su título es «Señor del Viento y de las Brisas, Rey de los Espíritus del Aire»."
+    },
+    {
+     "title": "Su lugar en el Árbol",
+     "text": "Mathers reparte las letras del Nombre entre las séfiras, y a la Yod le corresponde Jojmá (la sabiduría). Es una deducción a partir de dos textos de la orden, no una frase del Libro T."
+    },
+    {
+     "title": "Una equivalencia discutida",
+     "text": "En el Libro T impreso en 1912, el jinete se llama Caballero y el príncipe del carro, Rey. ArcanApp sigue esa nota; otros autores dan la Yod al rey y la Vav al caballero."
+    },
+    {
+     "title": "La letra de su palo",
+     "text": "Las espadas llevan la Vav del Nombre divino, YHVH. La idea es de Lévi; la Golden Dawn le añadió el elemento aire."
+    }
+   ]
+  },
+  "queen_of_swords": {
+   "focus": "sefira:bina",
+   "facts": [
+    {
+     "label": "Letra del Nombre",
+     "value": "He",
+     "node": "letter:he"
+    },
+    {
+     "label": "Séfira",
+     "value": "Biná",
+     "node": "sefira:bina"
+    }
+   ],
+   "sections": [
+    {
+     "title": "Su lugar en la familia",
+     "text": "El Libro T ve en las cuatro figuras de cada palo a una familia que repite el Nombre divino. Aquí le toca ser la madre, la He: la figura que está en su trono. Su título es «Reina de los Tronos del Aire»."
+    },
+    {
+     "title": "Su lugar en el Árbol",
+     "text": "Mathers reparte las letras del Nombre entre las séfiras, y a la He le corresponde Biná (el entendimiento). Es una deducción a partir de dos textos de la orden, no una frase del Libro T."
+    },
+    {
+     "title": "Una equivalencia discutida",
+     "text": "En el Libro T impreso en 1912, el jinete se llama Caballero y el príncipe del carro, Rey. ArcanApp sigue esa nota; otros autores dan la Yod al rey y la Vav al caballero."
+    },
+    {
+     "title": "La letra de su palo",
+     "text": "Las espadas llevan la Vav del Nombre divino, YHVH. La idea es de Lévi; la Golden Dawn le añadió el elemento aire."
+    }
+   ]
+  },
+  "king_of_swords": {
+   "focus": "sefira:tiferet",
+   "facts": [
+    {
+     "label": "Letra del Nombre",
+     "value": "Vav",
+     "node": "letter:vav"
+    },
+    {
+     "label": "Séfira",
+     "value": "Tiféret",
+     "node": "sefira:tiferet"
+    }
+   ],
+   "sections": [
+    {
+     "title": "Su lugar en la familia",
+     "text": "El Libro T ve en las cuatro figuras de cada palo a una familia que repite el Nombre divino. Aquí le toca ser el hijo, la Vav: la figura que va en un carro. Su título es «Príncipe del Carro de los Vientos»."
+    },
+    {
+     "title": "Su lugar en el Árbol",
+     "text": "Mathers reparte las letras del Nombre entre las séfiras, y a la Vav le corresponden las seis del centro, con Tiféret (la belleza) en medio. Es una deducción a partir de dos textos de la orden, no una frase del Libro T."
+    },
+    {
+     "title": "Una equivalencia discutida",
+     "text": "En el Libro T impreso en 1912, el jinete se llama Caballero y el príncipe del carro, Rey. ArcanApp sigue esa nota; otros autores dan la Yod al rey y la Vav al caballero."
+    },
+    {
+     "title": "La letra de su palo",
+     "text": "Las espadas llevan la Vav del Nombre divino, YHVH. La idea es de Lévi; la Golden Dawn le añadió el elemento aire."
+    }
+   ]
+  },
+  "ace_of_pentacles": {
+   "focus": "sefira:keter",
+   "facts": [
+    {
+     "label": "Séfira",
+     "value": "Kéter",
+     "node": "sefira:keter"
+    },
+    {
+     "label": "Letra del palo",
+     "value": "He final",
+     "node": "suit:pentacles"
+    }
+   ],
+   "sections": [
+    {
+     "title": "Su lugar en el Árbol",
+     "text": "El número la sitúa en Kéter (la corona), como a los otros ases. Para el Libro T, ese número significa la fuerza del espíritu que reúne las cuatro escalas de su elemento. Se titula «La Raíz de los Poderes de la Tierra»."
+    },
+    {
+     "title": "La letra de su palo",
+     "text": "Los oros llevan la segunda He del Nombre divino, YHVH. La idea es de Lévi; la Golden Dawn le añadió el elemento tierra."
+    }
+   ]
+  },
+  "two_of_pentacles": {
+   "focus": "sefira:jojma",
+   "facts": [
+    {
+     "label": "Séfira",
+     "value": "Jojmá",
+     "node": "sefira:jojma"
+    },
+    {
+     "label": "Letra del palo",
+     "value": "He final",
+     "node": "suit:pentacles"
+    }
+   ],
+   "sections": [
+    {
+     "title": "Su lugar en el Árbol",
+     "text": "El número la sitúa en Jojmá (la sabiduría), como a los otros doses. Para el Libro T, ese número significa una fuerza que se inicia y queda fecundada, pero todavía no actúa. Se titula «Señor del Cambio Armonioso» y ocupa el decanato de Júpiter en Capricornio."
+    },
+    {
+     "title": "La letra de su palo",
+     "text": "Los oros llevan la segunda He del Nombre divino, YHVH. La idea es de Lévi; la Golden Dawn le añadió el elemento tierra."
+    }
+   ]
+  },
+  "three_of_pentacles": {
+   "focus": "sefira:bina",
+   "facts": [
+    {
+     "label": "Séfira",
+     "value": "Biná",
+     "node": "sefira:bina"
+    },
+    {
+     "label": "Letra del palo",
+     "value": "He final",
+     "node": "suit:pentacles"
+    }
+   ],
+   "sections": [
+    {
+     "title": "Su lugar en el Árbol",
+     "text": "El número la sitúa en Biná (el entendimiento), como a los otros treses. Para el Libro T, ese número significa la acción que empieza de manera definitiva, para bien o para mal. Se titula «Señor de las Obras Materiales» y ocupa el decanato de Marte en Capricornio."
+    },
+    {
+     "title": "La letra de su palo",
+     "text": "Los oros llevan la segunda He del Nombre divino, YHVH. La idea es de Lévi; la Golden Dawn le añadió el elemento tierra."
+    }
+   ]
+  },
+  "four_of_pentacles": {
+   "focus": "sefira:jesed",
+   "facts": [
+    {
+     "label": "Séfira",
+     "value": "Jésed",
+     "node": "sefira:jesed"
+    },
+    {
+     "label": "Letra del palo",
+     "value": "He final",
+     "node": "suit:pentacles"
+    }
+   ],
+   "sections": [
+    {
+     "title": "Su lugar en el Árbol",
+     "text": "El número la sitúa en Jésed (la misericordia), como a los otros cuatros. Para el Libro T, ese número significa perfección y realización: un asunto que queda asentado y fijo. Se titula «Señor del Poder Terrenal» y ocupa el decanato de el Sol en Capricornio."
+    },
+    {
+     "title": "La letra de su palo",
+     "text": "Los oros llevan la segunda He del Nombre divino, YHVH. La idea es de Lévi; la Golden Dawn le añadió el elemento tierra."
+    }
+   ]
+  },
+  "five_of_pentacles": {
+   "focus": "sefira:guevura",
+   "facts": [
+    {
+     "label": "Séfira",
+     "value": "Guevurá",
+     "node": "sefira:guevura"
+    },
+    {
+     "label": "Letra del palo",
+     "value": "He final",
+     "node": "suit:pentacles"
+    }
+   ],
+   "sections": [
+    {
+     "title": "Su lugar en el Árbol",
+     "text": "El número la sitúa en Guevurá (el rigor), como a los otros cincos. Para el Libro T, ese número significa oposición, lucha y obstáculo. Se titula «Señor de la Penuria Material» y ocupa el decanato de Mercurio en Tauro."
+    },
+    {
+     "title": "La letra de su palo",
+     "text": "Los oros llevan la segunda He del Nombre divino, YHVH. La idea es de Lévi; la Golden Dawn le añadió el elemento tierra."
+    }
+   ]
+  },
+  "six_of_pentacles": {
+   "focus": "sefira:tiferet",
+   "facts": [
+    {
+     "label": "Séfira",
+     "value": "Tiféret",
+     "node": "sefira:tiferet"
+    },
+    {
+     "label": "Letra del palo",
+     "value": "He final",
+     "node": "suit:pentacles"
+    }
+   ],
+   "sections": [
+    {
+     "title": "Su lugar en el Árbol",
+     "text": "El número la sitúa en Tiféret (la belleza), como a los otros seises. Para el Libro T, ese número significa un logro definido, algo llevado a cabo. Se titula «Señor del Éxito Material» y ocupa el decanato de la Luna en Tauro."
+    },
+    {
+     "title": "La letra de su palo",
+     "text": "Los oros llevan la segunda He del Nombre divino, YHVH. La idea es de Lévi; la Golden Dawn le añadió el elemento tierra."
+    }
+   ]
+  },
+  "seven_of_pentacles": {
+   "focus": "sefira:netsaj",
+   "facts": [
+    {
+     "label": "Séfira",
+     "value": "Nétsaj",
+     "node": "sefira:netsaj"
+    },
+    {
+     "label": "Letra del palo",
+     "value": "He final",
+     "node": "suit:pentacles"
+    }
+   ],
+   "sections": [
+    {
+     "title": "Su lugar en el Árbol",
+     "text": "El número la sitúa en Nétsaj (la victoria), como a los otros sietes. Para el Libro T, ese número significa una fuerza que sobrepasa el plano material y exige a alguien capaz de llevarla. Se titula «Señor del Éxito No Cumplido» y ocupa el decanato de Saturno en Tauro."
+    },
+    {
+     "title": "La letra de su palo",
+     "text": "Los oros llevan la segunda He del Nombre divino, YHVH. La idea es de Lévi; la Golden Dawn le añadió el elemento tierra."
+    }
+   ]
+  },
+  "eight_of_pentacles": {
+   "focus": "sefira:hod",
+   "facts": [
+    {
+     "label": "Séfira",
+     "value": "Hod",
+     "node": "sefira:hod"
+    },
+    {
+     "label": "Letra del palo",
+     "value": "He final",
+     "node": "suit:pentacles"
+    }
+   ],
+   "sections": [
+    {
+     "title": "Su lugar en el Árbol",
+     "text": "El número la sitúa en Hod (el esplendor), como a los otros ochos. Para el Libro T, ese número significa un éxito solitario, que no lleva mucho más allá de sí mismo. Se titula «Señor de la Prudencia» y ocupa el decanato de el Sol en Virgo."
+    },
+    {
+     "title": "La letra de su palo",
+     "text": "Los oros llevan la segunda He del Nombre divino, YHVH. La idea es de Lévi; la Golden Dawn le añadió el elemento tierra."
+    }
+   ]
+  },
+  "nine_of_pentacles": {
+   "focus": "sefira:yesod",
+   "facts": [
+    {
+     "label": "Séfira",
+     "value": "Yesod",
+     "node": "sefira:yesod"
+    },
+    {
+     "label": "Letra del palo",
+     "value": "He final",
+     "node": "suit:pentacles"
+    }
+   ],
+   "sections": [
+    {
+     "title": "Su lugar en el Árbol",
+     "text": "El número la sitúa en Yesod (el fundamento), como a los otros nueves. Para el Libro T, ese número significa una fuerza fundamental muy grande, apoyada en una base firme. Se titula «Señor de la Ganancia Material» y ocupa el decanato de Venus en Virgo."
+    },
+    {
+     "title": "La letra de su palo",
+     "text": "Los oros llevan la segunda He del Nombre divino, YHVH. La idea es de Lévi; la Golden Dawn le añadió el elemento tierra."
+    }
+   ]
+  },
+  "ten_of_pentacles": {
+   "focus": "sefira:maljut",
+   "facts": [
+    {
+     "label": "Séfira",
+     "value": "Maljut",
+     "node": "sefira:maljut"
+    },
+    {
+     "label": "Letra del palo",
+     "value": "He final",
+     "node": "suit:pentacles"
+    }
+   ],
+   "sections": [
+    {
+     "title": "Lo que se ve en la lámina",
+     "text": "Los diez oros no están repartidos al azar: siguen la figura del Árbol de la Vida, con uno arriba, uno abajo y los demás en sus tres columnas. Waite no lo dice en su texto, donde describe la escena familiar. Se ve en la lámina, y es la única carta del mazo donde aparece el Árbol completo."
+    },
+    {
+     "title": "Su lugar en el Árbol",
+     "text": "El número la sitúa en Maljut (el reino), como a los otros dieces. Para el Libro T, ese número significa una fuerza fija, culminada y completa, para bien o para mal. Se titula «Señor de la Riqueza» y ocupa el decanato de Mercurio en Virgo."
+    },
+    {
+     "title": "La letra de su palo",
+     "text": "Los oros llevan la segunda He del Nombre divino, YHVH. La idea es de Lévi; la Golden Dawn le añadió el elemento tierra."
+    }
+   ]
+  },
+  "page_of_pentacles": {
+   "focus": "sefira:maljut",
+   "facts": [
+    {
+     "label": "Letra del Nombre",
+     "value": "He final",
+     "node": "letter:he"
+    },
+    {
+     "label": "Séfira",
+     "value": "Maljut",
+     "node": "sefira:maljut"
+    }
+   ],
+   "sections": [
+    {
+     "title": "Su lugar en la familia",
+     "text": "El Libro T ve en las cuatro figuras de cada palo a una familia que repite el Nombre divino. Aquí le toca ser la hija, la segunda He: la figura que está de pie. Su título es «Princesa de las Colinas Resonantes, Rosa del Palacio de la Tierra»."
+    },
+    {
+     "title": "Su lugar en el Árbol",
+     "text": "Mathers reparte las letras del Nombre entre las séfiras, y a la segunda He le corresponde Maljut (el reino). Es una deducción a partir de dos textos de la orden, no una frase del Libro T."
+    },
+    {
+     "title": "Una equivalencia discutida",
+     "text": "En el Libro T impreso en 1912, el jinete se llama Caballero y el príncipe del carro, Rey. ArcanApp sigue esa nota; otros autores dan la Yod al rey y la Vav al caballero."
+    },
+    {
+     "title": "La letra de su palo",
+     "text": "Los oros llevan la segunda He del Nombre divino, YHVH. La idea es de Lévi; la Golden Dawn le añadió el elemento tierra."
+    }
+   ]
+  },
+  "knight_of_pentacles": {
+   "focus": "sefira:jojma",
+   "facts": [
+    {
+     "label": "Letra del Nombre",
+     "value": "Yod",
+     "node": "letter:yod"
+    },
+    {
+     "label": "Séfira",
+     "value": "Jojmá",
+     "node": "sefira:jojma"
+    }
+   ],
+   "sections": [
+    {
+     "title": "Su lugar en la familia",
+     "text": "El Libro T ve en las cuatro figuras de cada palo a una familia que repite el Nombre divino. Aquí le toca ser el padre, la Yod: la figura que va a caballo. Su título es «Señor de la Tierra Ancha y Fértil, Rey de los Espíritus de la Tierra»."
+    },
+    {
+     "title": "Su lugar en el Árbol",
+     "text": "Mathers reparte las letras del Nombre entre las séfiras, y a la Yod le corresponde Jojmá (la sabiduría). Es una deducción a partir de dos textos de la orden, no una frase del Libro T."
+    },
+    {
+     "title": "Una equivalencia discutida",
+     "text": "En el Libro T impreso en 1912, el jinete se llama Caballero y el príncipe del carro, Rey. ArcanApp sigue esa nota; otros autores dan la Yod al rey y la Vav al caballero."
+    },
+    {
+     "title": "La letra de su palo",
+     "text": "Los oros llevan la segunda He del Nombre divino, YHVH. La idea es de Lévi; la Golden Dawn le añadió el elemento tierra."
+    }
+   ]
+  },
+  "queen_of_pentacles": {
+   "focus": "sefira:bina",
+   "facts": [
+    {
+     "label": "Letra del Nombre",
+     "value": "He",
+     "node": "letter:he"
+    },
+    {
+     "label": "Séfira",
+     "value": "Biná",
+     "node": "sefira:bina"
+    }
+   ],
+   "sections": [
+    {
+     "title": "Su lugar en la familia",
+     "text": "El Libro T ve en las cuatro figuras de cada palo a una familia que repite el Nombre divino. Aquí le toca ser la madre, la He: la figura que está en su trono. Su título es «Reina de los Tronos de la Tierra»."
+    },
+    {
+     "title": "Su lugar en el Árbol",
+     "text": "Mathers reparte las letras del Nombre entre las séfiras, y a la He le corresponde Biná (el entendimiento). Es una deducción a partir de dos textos de la orden, no una frase del Libro T."
+    },
+    {
+     "title": "Una equivalencia discutida",
+     "text": "En el Libro T impreso en 1912, el jinete se llama Caballero y el príncipe del carro, Rey. ArcanApp sigue esa nota; otros autores dan la Yod al rey y la Vav al caballero."
+    },
+    {
+     "title": "La letra de su palo",
+     "text": "Los oros llevan la segunda He del Nombre divino, YHVH. La idea es de Lévi; la Golden Dawn le añadió el elemento tierra."
+    }
+   ]
+  },
+  "king_of_pentacles": {
+   "focus": "sefira:tiferet",
+   "facts": [
+    {
+     "label": "Letra del Nombre",
+     "value": "Vav",
+     "node": "letter:vav"
+    },
+    {
+     "label": "Séfira",
+     "value": "Tiféret",
+     "node": "sefira:tiferet"
+    }
+   ],
+   "sections": [
+    {
+     "title": "Su lugar en la familia",
+     "text": "El Libro T ve en las cuatro figuras de cada palo a una familia que repite el Nombre divino. Aquí le toca ser el hijo, la Vav: la figura que va en un carro. Su título es «Príncipe del Carro de la Tierra»."
+    },
+    {
+     "title": "Su lugar en el Árbol",
+     "text": "Mathers reparte las letras del Nombre entre las séfiras, y a la Vav le corresponden las seis del centro, con Tiféret (la belleza) en medio. Es una deducción a partir de dos textos de la orden, no una frase del Libro T."
+    },
+    {
+     "title": "Una equivalencia discutida",
+     "text": "En el Libro T impreso en 1912, el jinete se llama Caballero y el príncipe del carro, Rey. ArcanApp sigue esa nota; otros autores dan la Yod al rey y la Vav al caballero."
+    },
+    {
+     "title": "La letra de su palo",
+     "text": "Los oros llevan la segunda He del Nombre divino, YHVH. La idea es de Lévi; la Golden Dawn le añadió el elemento tierra."
+    }
+   ]
+  }
+ },
+ "essays": [
+  {
+   "id": "origen",
+   "title": "Qué es la cábala",
+   "sections": [
+    {
+     "title": "Una tradición recibida",
+     "text": "En hebreo, cabalá significa «recepción»: lo que se recibe de un maestro. Nació entre los siglos XII y XIII en comunidades judías del sur de Francia y del norte de España. Sus preguntas son religiosas: cómo un Dios infinito pudo crear un mundo finito, qué lugar tiene en él el ser humano y qué esconde cada letra de la Torá.",
+     "cards": []
+    },
+    {
+     "title": "Tres libros",
+     "text": "El Séfer Yetzirá, o Libro de la Formación, es muy anterior a la cábala y los estudiosos discuten su fecha. Cuenta que Dios creó el mundo con diez séfiras y veintidós letras. El Bahir circuló en Provenza en el siglo XII. El Zóhar, el gran clásico, apareció en Castilla a finales del XIII; los historiadores lo atribuyen sobre todo a Moisés de León.",
+     "cards": []
+    },
+    {
+     "title": "Diez séfiras",
+     "text": "Las séfiras son las maneras en que lo infinito, el Ein Sof, se da a conocer. No son diez dioses ni diez lugares, sino aspectos de una sola realidad. El dibujo que las ordena en tres columnas se conoce como Árbol de la Vida. Ha tenido muchas versiones: las líneas que unen las séfiras cambian de un manuscrito a otro.",
+     "cards": []
+    },
+    {
+     "title": "Una tradición viva",
+     "text": "En el siglo XVI, en Safed, Isaac Luria le dio una forma nueva, que después influyó en el jasidismo. Sigue siendo parte de la vida religiosa judía. Lo que hicieron con ella los ocultistas europeos es otra historia, y conviene no confundirlas.",
+     "cards": []
+    }
+   ]
+  },
+  {
+   "id": "camino",
+   "title": "De la sinagoga al naipe",
+   "sections": [
+    {
+     "title": "Los cristianos aprenden hebreo",
+     "text": "A finales del siglo XV, Giovanni Pico della Mirandola quiso demostrar verdades cristianas con argumentos cabalísticos. Johannes Reuchlin siguió su camino. Así nació una cábala cristiana, traducida al latín y separada de las comunidades que la habían creado. En 1677, Christian Knorr von Rosenroth empezó a publicar la Kabbala denudata, la antología en la que la leyeron los ocultistas posteriores.",
+     "cards": []
+    },
+    {
+     "title": "1781: la primera correspondencia",
+     "text": "Antoine Court de Gébelin publicó en París que el tarot era un libro egipcio. No aportó pruebas; la escritura egipcia ni siquiera se había descifrado. En el mismo volumen, un ensayo firmado por «el C. de M.», el conde de Mellet, afirmó que los veintidós triunfos eran otras tantas letras. Al Loco le dio la Tav, que cerraba el alfabeto.",
+     "cards": [
+      "the_fool"
+     ]
+    },
+    {
+     "title": "1856: Lévi arma el sistema",
+     "text": "Éliphas Lévi escribió que las veintidós claves del tarot son las veintidós letras del alfabeto cabalístico y describió cada carta como un jeroglífico. Empezó con la Álef en el Mago y puso al Loco en el penúltimo lugar. Papus y Oswald Wirth siguieron ese orden, que aún domina en los libros franceses.",
+     "cards": [
+      "the_magician",
+      "wheel_of_fortune",
+      "the_chariot"
+     ]
+    },
+    {
+     "title": "1888: la Golden Dawn lo rehace",
+     "text": "En Londres, una orden secreta movió al Loco al principio. Con eso cambió la letra de todas las cartas menos una. A cada triunfo le dio además un astro y uno de los veintidós senderos del Árbol; a cada carta menor, una séfira. El sistema circuló en manuscritos hasta que The Equinox lo publicó en 1912.",
+     "cards": [
+      "the_fool",
+      "strength",
+      "justice"
+     ]
+    },
+    {
+     "title": "1910: Waite se aparta",
+     "text": "Suele decirse que el Rider-Waite sigue el sistema de la Golden Dawn. Es cierto solo a medias. Waite tomó de ella el orden de la Fuerza y la Justicia y varios detalles de las escenas, pero en su libro escribió que no adoptaba la correspondencia con el alfabeto hebreo, en parte porque «casi todas las atribuciones son erróneas». Cuando habla de cábala, propone relaciones suyas.",
+     "cards": [
+      "the_high_priestess",
+      "the_star",
+      "the_moon"
+     ]
+    },
+    {
+     "title": "1944: Crowley mueve dos letras",
+     "text": "En El libro de Thoth, Aleister Crowley conservó el esquema de la orden, pero intercambió las letras del Emperador y de la Estrella. Su mazo, pintado por Frieda Harris, lleva las correspondencias escritas en las cartas.",
+     "cards": [
+      "the_emperor",
+      "the_star"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "yetzira",
+   "title": "Tres madres, siete dobles, doce simples",
+   "sections": [
+    {
+     "title": "Un alfabeto que crea",
+     "text": "El Séfer Yetzirá reparte las veintidós letras en tres grupos. Las madres, Álef, Mem y Shin, son el aire, el agua y el fuego. Las siete dobles, que se pronunciaban de dos maneras, son los planetas y los días de la semana. Las doce simples son los signos del zodiaco y los meses.",
+     "cards": []
+    },
+    {
+     "title": "Por qué encajó con el tarot",
+     "text": "Tres, siete y doce suman veintidós, igual que los triunfos con el Loco. Esa coincidencia numérica es la base de todo lo demás. No prueba un origen común: veintidós es el número que quedó fijado en el tarot de Milán entre varios posibles, y el minchiate florentino tiene cuarenta y un triunfos numerados o con nombre, incluido el Loco.",
+     "cards": []
+    },
+    {
+     "title": "El problema de los planetas",
+     "text": "Con las madres y las simples hay acuerdo. Con las dobles, no: los manuscritos del Séfer Yetzirá y sus comentaristas dan listas distintas de planetas. La Golden Dawn usó la suya. El suplemento que William Wynn Westcott, uno de sus fundadores, añadió a su traducción trae otra, en la que no coincide ninguno de los siete.",
+     "cards": [
+      "the_magician",
+      "the_high_priestess",
+      "the_empress",
+      "the_sun"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "menores",
+   "title": "Las cincuenta y seis cartas menores",
+   "sections": [
+    {
+     "title": "El Nombre en los palos",
+     "text": "Lévi repartió los cuatro palos entre las letras del Nombre divino, YHVH. La Golden Dawn mantuvo la idea y le añadió los elementos: Bastos es Yod y fuego; Copas, He y agua; Espadas, Vav y aire; Oros, la segunda He y tierra.",
+     "cards": []
+    },
+    {
+     "title": "Del as al diez",
+     "text": "El número de cada carta la sitúa en una séfira, de Kéter para los ases a Maljut para los dieces. Por eso, en este sistema, las cuatro cartas de un mismo número son parientes: los cincos traen conflicto porque están en Guevurá, el rigor.",
+     "cards": [
+      "ace_of_cups",
+      "five_of_swords",
+      "ten_of_pentacles"
+     ]
+    },
+    {
+     "title": "Una familia de dieciséis",
+     "text": "También las figuras repiten el Nombre. La que va a caballo es la Yod, el padre; la reina en su trono, la He, la madre; la que va en carro, la Vav, el hijo; la que está de pie, la He final, la hija. En los mazos corrientes nadie va en carro, así que hay que decidir quién es quién. Una nota del Libro T impreso en 1912 dice que el jinete pasó a llamarse Caballero y el príncipe del carro, Rey. ArcanApp sigue esa nota; otros autores hacen lo contrario.",
+     "cards": [
+      "knight_of_wands",
+      "queen_of_wands",
+      "king_of_wands",
+      "page_of_wands"
+     ]
+    },
+    {
+     "title": "Los cuatro mundos",
+     "text": "La cábala habla de cuatro mundos escalonados: Atzilut, el de la emanación; Briá, el de la creación; Yetzirá, el de la formación; y Asiá, el de la acción, que es el nuestro. Los libros de tarot del siglo XX suelen repartirlos entre los cuatro palos. Es una ampliación tardía de la misma lógica.",
+     "cards": []
+    }
+   ]
+  },
+  {
+   "id": "critica",
+   "title": "Lo que dicen los historiadores",
+   "sections": [
+    {
+     "title": "No hay prueba de un origen cabalístico",
+     "text": "Los primeros documentos del tarot, en Italia hacia 1440, hablan de un juego de naipes. Ninguno menciona letras hebreas ni séfiras. Michael Dummett, Ronald Decker y Thierry Depaulis reconstruyeron con detalle cómo se inventó la versión ocultista entre 1781 y el siglo XX.",
+     "cards": []
+    },
+    {
+     "title": "Lo que las discrepancias enseñan",
+     "text": "Si las cartas escondieran un alfabeto, sus lectores deberían llegar al mismo resultado. Lévi y la Golden Dawn solo coinciden en una carta de veintidós. Las correspondencias no se descubrieron: se construyeron.",
+     "cards": [
+      "the_fool",
+      "the_world"
+     ]
+    },
+    {
+     "title": "Por qué importan de todos modos",
+     "text": "Desde 1909 los dibujantes las conocen y las usan. El rollo de la Sacerdotisa, las letras de la Rueda o los diez oros en forma de Árbol están ahí porque alguien leyó cábala antes de dibujar. No explican el tarot de 1450, pero sin ellas no se entiende el de los siglos XX y XXI.",
+     "cards": []
+    }
+   ]
+  }
+ ],
+ "bibliography": [
+  {
+   "reference": "Gershom Scholem, Las grandes tendencias de la mística judía (Madrid: Siruela)",
+   "note": "El estudio que fundó la investigación académica de la cábala. Para saber qué era antes de los ocultistas."
+  },
+  {
+   "reference": "Sepher Yetzirah, trad. de W. Wynn Westcott, 2.ª ed. (Londres, 1893)",
+   "note": "La traducción que manejó la Golden Dawn. Incluye los treinta y dos senderos de la sabiduría y el suplemento con los astros de cada letra. Dominio público, en archive.org."
+  },
+  {
+   "reference": "S. L. MacGregor Mathers, The Kabbalah Unveiled (Londres, 1887)",
+   "note": "Traduce al inglés parte de la Kabbala denudata. Su introducción resume las séfiras, los pilares y los cuatro mundos tal como los entendían los ocultistas ingleses. Dominio público."
+  },
+  {
+   "reference": "Conde de Mellet, «Recherches sur les Tarots», en Court de Gébelin, Monde primitif, t. VIII (París, 1781), pp. 395-410",
+   "note": "El primer texto conocido que une triunfos y letras. Dominio público, en archive.org."
+  },
+  {
+   "reference": "Éliphas Lévi, Dogme et rituel de la haute magie, t. II, cap. XXII (París, 1856; aquí, ed. de 1861)",
+   "note": "La tabla de las veintidós claves, carta por carta. Dominio público, en archive.org."
+  },
+  {
+   "reference": "«A Description of the Cards of the Tarot», The Equinox, vol. I, n.º 8 (Londres, 1912)",
+   "note": "La primera impresión del Libro T de la Golden Dawn. Dominio público, en archive.org."
+  },
+  {
+   "reference": "A. E. Waite, The Pictorial Key to the Tarot (Londres, 1910)",
+   "note": "Donde el autor del mazo más famoso explica por qué no adopta las letras hebreas. Dominio público, en Project Gutenberg."
+  },
+  {
+   "reference": "Ronald Decker, Thierry Depaulis y Michael Dummett, A Wicked Pack of Cards (1996)",
+   "note": "La historia documentada del tarot ocultista en Francia, desde Court de Gébelin hasta los discípulos de Lévi."
+  }
+ ]
+}

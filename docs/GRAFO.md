@@ -34,7 +34,7 @@ grafo/curaduria.json ◄──── revisión humana ────────�
 El grafo está **en memoria**, armado una vez desde el asset y el catálogo; no hay
 servidor, motor de grafos ni tablas nuevas en Room. Los motivos:
 
-- es pequeño (383 nodos, 843 afirmaciones contando la semilla) y se carga en
+- es pequeño (471 nodos, 1403 afirmaciones contando la semilla) y se carga en
   milisegundos, fuera del hilo principal;
 - es de solo lectura y no contiene datos del usuario, así que no hay nada que migrar:
   la base de datos (v2) queda intacta;
@@ -69,7 +69,7 @@ ir a Room, en tablas propias y con su migración.
 
 - **Identificadores estables y tipados** (`tipo:slug`): `card`, `concept`, `symbol`,
   `tradition`, `deck`, `author`, `work`, `fragment`, `letter`, `path`, `sefira`,
-  `planet`, `sign`, `element`, `suit`, `decan`.
+  `planet`, `sign`, `element`, `suit`, `decan`, `pillar`, `archetype`.
 - **Carta abstracta ≠ su dibujo en un mazo.** `card:the_tower` es la carta. Los
   mazos son nodos `deck:` y una afirmación puede limitarse a un mazo con `deck`.
 - **Nodos de carta.** No van en el archivo: la app los crea desde su catálogo, que
@@ -85,8 +85,8 @@ ir a Room, en tablas propias y con su migración.
   - `fuente`: lo formula la obra citada.
   - `curaduria`: lo decidió el equipo editorial.
   - `inferencia`: lo dedujeron los datos.
-- **Derechos de cada obra:** `dominio_publico`, `derechos_vigentes`, `enciclopedia`
-  o `privado`. El validador rechaza publicar una afirmación que cite material
+- **Derechos de cada obra:** `dominio_publico`, `derechos_vigentes`, `enciclopedia`,
+  `imagen` (se ve en la lámina), `obra_de_creacion` (novela, disco, película…) o `privado`. El validador rechaza publicar una afirmación que cite material
   `privado`.
 
 Los tipos de relación y sus frases en ambos sentidos están en
@@ -106,6 +106,13 @@ Los tipos de relación y sus frases en ambos sentidos están en
 - **Las inferencias se presentan como inferencias.** Un camino entre dos cartas se
   muestra como «camino en la red, inferido», nunca como interpretación. Si mezcla
   tradiciones, la app lo advierte.
+
+- **Los arquetipos van sin cita.** Jung no escribió sobre cada carta: es una lectura
+  posterior y solo aparece con «Incluir semilla sin cita».
+- **Las cartas afines son una deducción** (`KnowledgeGraph.kindred`). Dos cartas se
+  acercan si comparten vecinos dentro de la misma tradición; el decanato aporta su
+  planeta y su signo, y el sendero, sus dos séfiras. Cada vecino pesa menos cuantas más
+  cartas lo comparten. Obras, palos y mazos no cuentan. La app dice qué comparten.
 
 ## Comandos
 
@@ -151,14 +158,14 @@ los autores y los mazos tampoco sirven de puente: «ambas se estudian en Waite»
 nada, porque Waite trata todas las cartas. Los caminos de una sola tradición salen
 primero.
 
-## Cobertura real (26-dic-2026)
+## Cobertura real (30-dic-2026)
 
 | | |
 |---|---|
-| Nodos | 383 (78 cartas, 43 ejes, 93 símbolos, 169 del asset) |
-| Afirmaciones con fuente | 442: 367 de origen `fuente`, 75 de `curaduria` con obra; 266 Golden Dawn, 26 Lévi, 150 sin tradición |
-| Con localizador | 266, todas «Libro T», es decir, sección y no página |
-| Sin localizador | 176 |
+| Nodos | 471 (78 cartas, 43 ejes, 93 símbolos de la semilla, 257 del asset) |
+| Afirmaciones del asset | 1002: 858 con evidencia y 144 arquetipos sin cita |
+| Con evidencia, por origen | 783 de `fuente`, 75 de `curaduria` |
+| Con localizador | 515 de 858 |
 | Semilla sin cita | 401 |
 | Cartas con al menos una relación documentada | 78 de 78 (22 mayores y 56 menores) |
 | Propuestas del corpus sin publicar | 92 pares de cartas comentadas juntas |
@@ -173,8 +180,6 @@ cartas según el catálogo. Ahora:
   sendero 16. Hay otro, del sistema de Lévi, por la letra He.
 - **El Loco y el Juicio.** Solo se unen por la letra Shin mezclando sistemas: Lévi da
   Shin al Loco y la Golden Dawn al Juicio. La app lo marca.
-- **Siete de Copas y los Enamorados.** No tienen ningún vínculo documentado. La app lo
-  dice y muestra aparte los ejes de la semilla: el deseo y la unión.
 
 ## Límites y riesgos
 
@@ -182,8 +187,8 @@ cartas según el catálogo. Ahora:
   porque traducen tablas que ya se publican en las fichas y que tienen sus pruebas.
   Pero ninguna persona las ha revisado una por una en este formato. Conviene decidir
   quién revisa y, si hace falta, bajar el estado a `propuesta` hasta entonces.
-- **Localizadores de sección, no de página.** «Libro T» es una sección, y para Lévi no
-  hay localizador: no se inventan páginas.
+- **Localizadores desiguales.** Las letras de Lévi llevan la página; parte de la Golden
+  Dawn sigue citando «Libro T», que es una sección. No se inventan páginas.
 - **Mazos con poca representación.** No hay afirmaciones del tipo «la carta X aparece
   así en el mazo Y». Por ejemplo, no existe la Torre del Visconti-Sforza. Se dejó
   fuera para no afirmar lo que no se ha comprobado.

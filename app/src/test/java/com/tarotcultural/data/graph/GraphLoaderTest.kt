@@ -71,11 +71,11 @@ class GraphLoaderTest {
     }
 
     @Test
-    fun elLocoConservaLasDosLetras() {
+    fun elLocoConservaSusTresLetras() {
         val letters = graph.relationsOf("card:the_fool")
             .filter { it.type.id == "letra_hebrea" }
             .associate { it.tradition to graph.label(it.to) }
-        assertEquals(mapOf(Traditions.GOLDEN_DAWN to "Álef", Traditions.LEVI to "Shin"), letters)
+        assertEquals(mapOf(Traditions.GOLDEN_DAWN to "Álef", Traditions.LEVI to "Shin", "mellet" to "Tav"), letters)
     }
 
     @Test
@@ -98,5 +98,31 @@ class GraphLoaderTest {
         val firstMixed = pair.paths.indexOfFirst { it.mixesTraditions }
         val lastSingle = pair.paths.indexOfLast { !it.mixesTraditions }
         assertTrue(firstMixed == -1 || lastSingle < firstMixed)
+    }
+
+    @Test
+    fun todaCartaTieneAfinesYNingunaEsEllaMisma() {
+        for (card in TarotCatalog.cards) {
+            val id = "card:${card.cardId}"
+            val kindred = graph.kindred(id)
+            assertTrue("${card.cardId} sin cartas afines", kindred.isNotEmpty())
+            assertTrue(kindred.none { it.cardId == id })
+            assertTrue(card.cardId, kindred.all { it.direct.isNotEmpty() || it.shared.isNotEmpty() })
+        }
+    }
+
+    @Test
+    fun elDecanatoAcercaUnMenorASusMayores() {
+        // Cinco de Copas: Marte en Escorpio, la Torre y la Muerte en la Golden Dawn.
+        val kindred = graph.kindred("card:five_of_cups", limit = 78).associate { it.cardId to it.shared }
+        assertTrue("planet:marte" in kindred.getValue("card:the_tower"))
+        assertTrue("sign:escorpio" in kindred.getValue("card:death"))
+    }
+
+    @Test
+    fun laAfinidadNoMezclaTradiciones() {
+        // Shin es del Loco en Lévi y del Juicio en la Golden Dawn: no los emparienta.
+        val judgement = graph.kindred("card:the_fool", limit = 78).firstOrNull { it.cardId == "card:judgement" }
+        assertTrue(judgement == null || "letter:shin" !in judgement.shared)
     }
 }

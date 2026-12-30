@@ -2,6 +2,9 @@ package com.tarotcultural.domain.graph
 
 import com.tarotcultural.domain.normalization.ArcanaNameNormalizer
 
+/** Una carta afín: relaciones directas y nodos que comparte con la carta de partida. */
+data class Kindred(val cardId: String, val direct: List<Assertion>, val shared: List<String>)
+
 /**
  * Grafo en memoria. Es pequeño (cientos de nodos, cientos de afirmaciones), se
  * construye una vez desde el asset y el catálogo, y responde sin red ni base
@@ -69,7 +72,7 @@ class KnowledgeGraph(nodes: Collection<GraphNode>, assertions: Collection<Assert
     val traditions: List<String> = this.assertions.mapNotNull { it.tradition }.distinct().sorted()
 
     /** Búsqueda por etiqueta, sin acentos ni mayúsculas. */
-    fun search(query: String, types: Set<NodeType>? = null, limit: Int = 200): List<GraphNode> {
+    fun search(query: String, types: Set<NodeType>? = null, limit: Int = 1000): List<GraphNode> {
         val q = ArcanaNameNormalizer.fold(query)
         return searchIndex.asSequence()
             .filter { (node, folded) -> (types == null || node.type in types) && (q.isEmpty() || q in folded) }
@@ -145,6 +148,71 @@ class KnowledgeGraph(nodes: Collection<GraphNode>, assertions: Collection<Assert
         val common = perCard.map { it.keys }.reduce { acc, keys -> acc intersect keys }
             .filter { NodeType.ofNode(it) != NodeType.CARD }
         return common.associateWith { n -> perCard.flatMap { it[n].orEmpty() } }
+    }
+
+    /**
+     * Cartas afines: las que más comparten con [cardId], con la razón de cada una.
+     * Es una INFERENCIA del grafo, no la afirmación de una obra. Reglas:
+     *
+     * - Un nodo une dos cartas solo dentro de la misma tradición: que Lévi dé Shin al
+     *   Loco y la Golden Dawn al Juicio no las emparienta.
+     * - Los decanatos aportan su planeta y su signo: el Cinco de Copas (Marte en
+     *   Escorpio) se toca así con la Torre (Marte) y con la Muerte (Escorpio). Los
+     *   senderos aportan las dos séfiras que unen.
+     * - Lo que comparten muchas cartas pesa menos; el palo y la bibliografía general,
+     *   nada. Una relación directa pesa más que cualquier nodo común.
+     */
+    fun kindred(cardId: String, filter: GraphFilter = GraphFilter.DEFAULT, limit: Int = 6): List<Kindred> {
+        val index = bridgeCache.getOrPut(filter) { bridgeIndex(filter) }
+        val reasons = mutableMapOf<String, MutableSet<String>>()
+        val score = mutableMapOf<String, Double>()
+        for (bridge in index.byCard[cardId].orEmpty()) {
+            val others = index.byBridge.getValue(bridge).filter { it != cardId }
+            for (other in others) {
+                if (reasons.getOrPut(other) { linkedSetOf() }.add(bridge.nodeId)) {
+                    score.merge(other, 1.0 / (1.0 + others.size), Double::plus)
+                }
+            }
+        }
+        val direct = relationsOf(cardId, filter)
+            .filter { NodeType.ofNode(it.other(cardId)) == NodeType.CARD }
+            .groupBy { it.other(cardId) }
+        for (other in direct.keys) score.merge(other, 1.0, Double::plus)
+        return score.entries
+            .sortedWith(compareByDescending<Map.Entry<String, Double>> { it.value }.thenBy { label(it.key) })
+            .take(limit)
+            .map { (id, _) -> Kindred(id, direct[id].orEmpty(), reasons[id].orEmpty().toList()) }
+    }
+
+    /** Un nodo que une cartas, dentro de una tradición (null: no depende de ninguna). */
+    private data class Bridge(val nodeId: String, val tradition: String?)
+    private class BridgeIndex(val byCard: Map<String, Set<Bridge>>, val byBridge: Map<Bridge, Set<String>>)
+
+    private val bridgeCache = java.util.concurrent.ConcurrentHashMap<GraphFilter, BridgeIndex>()
+
+    private fun bridgeIndex(filter: GraphFilter): BridgeIndex {
+        val byCard = mutableMapOf<String, Set<Bridge>>()
+        for (card in nodes.keys.filter { NodeType.ofNode(it) == NodeType.CARD }) {
+            byCard[card] = buildSet {
+                for (a in relationsOf(card, filter)) {
+                    val n = a.other(card)
+                    when (NodeType.ofNode(n)) {
+                        NodeType.CARD, NodeType.WORK, NodeType.SUIT, NodeType.DECK -> Unit
+                        NodeType.DECAN -> relationsOf(n, filter)
+                            .filter { it.type == RelationType.DECAN_PLANET || it.type == RelationType.DECAN_SIGN }
+                            .forEach { add(Bridge(it.to, it.tradition)) }
+                        // Un sendero es de una sola carta: lo que comparte son sus dos séfiras.
+                        NodeType.PATH -> relationsOf(n, filter)
+                            .filter { NodeType.ofNode(it.other(n)) == NodeType.SEFIRA }
+                            .forEach { add(Bridge(it.other(n), it.tradition)) }
+                        else -> add(Bridge(n, a.tradition))
+                    }
+                }
+            }
+        }
+        val byBridge = mutableMapOf<Bridge, MutableSet<String>>()
+        for ((card, bridges) in byCard) for (b in bridges) byBridge.getOrPut(b) { mutableSetOf() } += card
+        return BridgeIndex(byCard, byBridge)
     }
 
     /** Afirmaciones que unen dos cartas directamente. */

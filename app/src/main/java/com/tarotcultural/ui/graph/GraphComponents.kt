@@ -46,12 +46,14 @@ import androidx.compose.ui.semantics.Role
 import androidx.compose.ui.semantics.contentDescription
 import androidx.compose.ui.semantics.semantics
 import androidx.compose.ui.text.font.FontStyle
+import androidx.compose.ui.text.style.TextOverflow
 import androidx.compose.ui.unit.dp
 import com.tarotcultural.domain.graph.Assertion
 import com.tarotcultural.domain.graph.GraphFilter
 import com.tarotcultural.domain.graph.KnowledgeGraph
 import com.tarotcultural.domain.graph.NodeType
 import com.tarotcultural.domain.graph.Traditions
+import com.tarotcultural.ui.iconography.CardPlate
 import com.tarotcultural.ui.theme.Arcan
 import com.tarotcultural.ui.theme.sheetMaxHeight
 import com.tarotcultural.ui.theme.Cormorant
@@ -215,6 +217,13 @@ fun RelationRow(
         Column(Modifier.weight(1f)) {
             Text(verb, style = MaterialTheme.typography.bodySmall, color = Arcan.InkSoft)
             Text(graph.label(other), style = MaterialTheme.typography.bodyLarge)
+            // El porqué, sin tener que abrir la hoja: una relación sin razón no enseña nada.
+            a.note?.let {
+                Text(
+                    it, style = MaterialTheme.typography.bodyMedium, color = Arcan.InkSoft,
+                    maxLines = 3, overflow = TextOverflow.Ellipsis, modifier = Modifier.padding(vertical = 2.dp)
+                )
+            }
             val tradition = Traditions.label(a.tradition)
             Text(
                 listOfNotNull(tradition, if (verifiable) "ver la fuente" else "sin fuente").joinToString(" · "),
@@ -228,6 +237,50 @@ fun RelationRow(
             contentAlignment = Alignment.Center
         ) {
             Icon(Icons.AutoMirrored.Filled.KeyboardArrowRight, contentDescription = null, tint = Arcan.Vermilion)
+        }
+    }
+}
+
+/**
+ * Cartas afines: hasta seis, con lo que las une. Es una inferencia de la red y se
+ * dice; lo que comparten sí tiene fuente en la lista de relaciones.
+ */
+@Composable
+fun KindredCards(graph: KnowledgeGraph, cardNode: String, filter: GraphFilter, onOpenNode: (String) -> Unit) {
+    val kindred = remember(graph, cardNode, filter) { graph.kindred(cardNode, filter) }
+    if (kindred.isEmpty()) return
+    Column(Modifier.fillMaxWidth()) {
+        Spacer(Modifier.height(20.dp))
+        Eyebrow("Cartas afines")
+        Text(
+            "Las que más comparten con esta en la red. Es una deducción de la app, no lo que dice una obra. " +
+                "Los símbolos son los del mazo de Waite y Smith.",
+            style = MaterialTheme.typography.bodySmall,
+            color = Arcan.InkMuted,
+            modifier = Modifier.padding(top = 4.dp, bottom = 4.dp)
+        )
+        for (k in kindred) {
+            Row(
+                Modifier.fillMaxWidth().clickable(role = Role.Button) { onOpenNode(k.cardId) }.padding(vertical = 8.dp),
+                verticalAlignment = Alignment.CenterVertically
+            ) {
+                CardPlate(k.cardId.substringAfter(':'), width = 44.dp)
+                Spacer(Modifier.width(14.dp))
+                Column(Modifier.weight(1f)) {
+                    Text(graph.label(k.cardId), style = MaterialTheme.typography.titleMedium)
+                    k.direct.firstOrNull()?.let {
+                        Text(graph.sentence(it, cardNode), style = MaterialTheme.typography.bodyMedium, color = Arcan.InkSoft)
+                    }
+                    if (k.shared.isNotEmpty()) {
+                        Text(
+                            "Comparten: " + k.shared.joinToString(" · ") { graph.label(it) },
+                            style = MaterialTheme.typography.bodyMedium,
+                            color = Arcan.InkSoft
+                        )
+                    }
+                }
+                Icon(Icons.AutoMirrored.Filled.KeyboardArrowRight, contentDescription = null, tint = Arcan.Vermilion)
+            }
         }
     }
 }
@@ -322,6 +375,8 @@ fun rightsLabel(rights: String): String = when (rights) {
     "derechos_vigentes" -> "Libro con derechos vigentes: consultar en biblioteca"
     "enciclopedia" -> "Enciclopedia de consulta general"
     "privado" -> "Material privado"
+    "imagen" -> "Se ve en la lámina"
+    "obra_de_creacion" -> "Obra de creación: consultar la edición citada"
     else -> rights
 }
 

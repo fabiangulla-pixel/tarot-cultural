@@ -60,6 +60,20 @@ REFERENCIAS: dict[str, tuple[str, str | None]] = {
         "Trad. inglesa",
         "https://www.gutenberg.org/ebooks/14328",
     ),
+    "westcott": (
+        "Sepher Yetzirah, trad. de W. Wynn Westcott (Londres, 1893), con los treinta y dos "
+        "senderos de la sabiduría. Facsímil",
+        "https://archive.org/details/sepheryetzirahb00rittgoog",
+    ),
+    "kabbalah_unveiled": (
+        "S. L. MacGregor Mathers, The Kabbalah Unveiled (Londres, 1887), introducción",
+        "https://archive.org/details/KabbalahUnveiled",
+    ),
+    "equinox": (
+        "«A Description of the Cards of the Tarot» (Libro T), en The Equinox, vol. I, n.º 8 "
+        "(Londres, 1912)",
+        "https://archive.org/details/oto-equinox-vol-1-no-01-10",
+    ),
     # Estudios (sin enlace: libros con derechos vigentes)
     "dummett": (
         "Michael Dummett, The Game of Tarot (Londres: Duckworth, 1980): el estudio que "
@@ -271,7 +285,9 @@ def esoterico_mayor(card_id: str) -> list[str]:
         "La Golden Dawn (Londres, 1888) rehízo esa correspondencia empezando por el Loco. "
         f"A {_minuscula(nombre)} le asignó la letra {letra_gd}, {atribucion} y "
         f"el sendero {sendero} del Árbol de la Vida, que une {s1} ({SEFIROT[s1]}) con "
-        f"{s2} ({SEFIROT[s2]}). Es el sistema que siguieron Waite y Smith en 1909."
+        f"{s2} ({SEFIROT[s2]}). Waite conocía "
+        "ese sistema, pero en 1910 escribió que no adoptaba las letras hebreas porque «casi todas "
+        "las atribuciones son erróneas»."
     )
     return [levi, gd]
 

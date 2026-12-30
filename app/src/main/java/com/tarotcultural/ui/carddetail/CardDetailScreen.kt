@@ -51,6 +51,8 @@ import androidx.lifecycle.compose.collectAsStateWithLifecycle
 import com.tarotcultural.domain.graph.GraphFilter
 import com.tarotcultural.domain.graph.KnowledgeGraph
 import com.tarotcultural.domain.iconography.Iconography
+import com.tarotcultural.ui.cabala.CabalaContent
+import com.tarotcultural.ui.cabala.LocalCabala
 import com.tarotcultural.ui.jung.JungContent
 import com.tarotcultural.ui.jung.LocalJung
 import com.tarotcultural.ui.literatura.AppearancesContent
@@ -63,6 +65,7 @@ import com.tarotcultural.ui.iconography.SymbolLensOverlay
 import com.tarotcultural.ui.iconography.TimelineSheet
 import com.tarotcultural.ui.graph.EvidenceSheet
 import com.tarotcultural.ui.graph.FilterBar
+import com.tarotcultural.ui.graph.KindredCards
 import com.tarotcultural.ui.graph.NetworkPanel
 import com.tarotcultural.ui.graph.RelationsList
 import com.tarotcultural.ui.graph.Viewed
@@ -93,7 +96,8 @@ fun CardDetailScreen(
     graph: KnowledgeGraph? = null,
     iconography: Iconography? = null,
     onExplore: (String) -> Unit = {},
-    onOpenJung: () -> Unit = {}
+    onOpenJung: () -> Unit = {},
+    onOpenTree: (String) -> Unit = {}
 ) {
     LaunchedEffect(cardId) { viewModel.loadCardDetail(cardId) }
     var evidence by remember { mutableStateOf<Viewed?>(null) }
@@ -199,6 +203,7 @@ fun CardDetailScreen(
             // Capítulos: un índice que abre y lleva a cada sección, en vez de
             // una pared de títulos plegados que obliga a adivinar dónde está qué.
             val jung = LocalJung.current
+            val cabala = LocalCabala.current
             val letters = LocalLiteratura.current?.letters(cardId).orEmpty()
             val popular = LocalLiteratura.current?.popular(cardId).orEmpty()
             val chapters = buildList {
@@ -209,6 +214,7 @@ fun CardDetailScreen(
                 add("Contexto social" to knowledge.socialContexts)
                 if (knowledge.mythologicalContexts.isNotEmpty()) add("Mitología" to knowledge.mythologicalContexts)
                 if (knowledge.esotericContexts.isNotEmpty()) add("Tradición esotérica" to knowledge.esotericContexts)
+                if (cabala?.reading(cardId) != null) add(CABALA to emptyList())
                 if (knowledge.classNotes.isNotEmpty()) add("Según la academia" to knowledge.classNotes)
                 if (jung?.hasContent(cardId) == true) add(JUNG to emptyList())
                 if (knowledge.academicSummary.isNotBlank()) add("En síntesis" to listOf(knowledge.academicSummary))
@@ -245,6 +251,9 @@ fun CardDetailScreen(
                         bullets = title != "Según la academia" && title != "En síntesis",
                         modifier = Modifier.bringIntoViewRequester(requesters.getValue(title)),
                         content = when {
+                            title == CABALA && cabala != null -> {
+                                { CabalaContent(cabala, cardId, onOpenTree, onExplore) }
+                            }
                             title == JUNG && jung != null -> {
                                 { JungContent(jung, cardId, onOpenJung) }
                             }
@@ -331,6 +340,7 @@ private fun GraphSection(
                 FilterBar(graph, filter) { filter = it }
                 Spacer(Modifier.height(8.dp))
                 NetworkPanel(graph, nodeId, filter, onShowEvidence, onExplore)
+                KindredCards(graph, nodeId, filter, onExplore)
                 RelationsList(graph, nodeId, filter, onShowEvidence, onExplore)
                 Spacer(Modifier.height(10.dp))
                 Text(
@@ -433,6 +443,7 @@ private fun Section(
 
 
 private const val JUNG = "Lectura junguiana"
+private const val CABALA = "Cábala"
 private const val LETRAS = "Ecos literarios y filosóficos"
 private const val POP = "Cultura popular"
 

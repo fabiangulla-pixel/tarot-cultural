@@ -27,7 +27,9 @@ enum class NodeType(val id: String, val label: String, val plural: String) {
     SIGN("sign", "Signo", "Signos"),
     ELEMENT("element", "Elemento", "Elementos"),
     SUIT("suit", "Palo", "Palos"),
-    DECAN("decan", "Decanato", "Decanatos");
+    DECAN("decan", "Decanato", "Decanatos"),
+    PILLAR("pillar", "Pilar del Árbol", "Pilares del Árbol"),
+    ARCHETYPE("archetype", "Arquetipo", "Arquetipos");
 
     companion object {
         fun of(id: String): NodeType? = entries.firstOrNull { it.id == id }
@@ -89,7 +91,13 @@ object Traditions {
 
     private val labels = mapOf(
         GOLDEN_DAWN to "Golden Dawn",
-        LEVI to "Sistema francés (Lévi)"
+        LEVI to "Sistema francés (Lévi)",
+        "waite" to "Waite",
+        "yetzira" to "Séfer Yetzirá (Westcott)",
+        "mathers" to "Cábala de Mathers",
+        "mellet" to "Mellet (1781)",
+        "crowley" to "Crowley",
+        "posjunguiana" to "Lectura posjunguiana"
     )
 
     fun label(id: String?): String? = id?.let { labels[it] ?: it.replace('_', ' ') }
@@ -99,6 +107,12 @@ object Traditions {
         null -> null
         GOLDEN_DAWN -> "Según la Golden Dawn"
         LEVI -> "Según el sistema francés de Lévi"
+        "waite" -> "Según Waite"
+        "yetzira" -> "Según el Séfer Yetzirá de Westcott"
+        "mathers" -> "Según la cábala que resume Mathers"
+        "mellet" -> "Según el conde de Mellet"
+        "crowley" -> "Según Crowley"
+        "posjunguiana" -> "En la lectura posjunguiana"
         else -> "Según la tradición ${label(id)}"
     }
 }
@@ -151,7 +165,18 @@ enum class RelationType(
     WRITTEN_BY("escrita_por", "fue escrita por", "escribió", RelationGroup.WORKS),
     CREATED_BY("creado_por", "fue creado por", "creó", RelationGroup.WORKS),
     FOLLOWS("sigue_sistema", "sigue el sistema de la", "es el sistema que sigue", RelationGroup.WORKS),
-    COMMENTED_WITH("comentadas_juntas", "se comentó junto a", "se comentó junto a", RelationGroup.CARDS);
+    COMMENTED_WITH("comentadas_juntas", "se comentó junto a", "se comentó junto a", RelationGroup.CARDS),
+    LETTER_ASTRO("letra_astro", "corresponde a", "corresponde a la letra", RelationGroup.CORRESPONDENCES),
+    LETTER_SEFIRA("letra_en_sefira", "está en la séfira", "recibe la letra", RelationGroup.CORRESPONDENCES),
+    SEFIRA_ASTRO("sefira_astro", "tiene como astro a", "es el astro de la séfira", RelationGroup.CORRESPONDENCES),
+    PILLAR("pilar", "está en el", "sostiene a", RelationGroup.CORRESPONDENCES),
+    NAME_FORCE("fuerza_del_nombre", "representa la letra", "está representada por", RelationGroup.CORRESPONDENCES),
+    CHILD_OF("hijo_de", "nace de", "engendra a", RelationGroup.CARDS),
+    THRONE_OF("trono_de", "es el trono de", "tiene por trono a", RelationGroup.CARDS),
+    SWAPPED("intercambio", "cambió su lugar con", "cambió su lugar con", RelationGroup.CARDS),
+    SHOWS("muestra", "muestra, en el mazo de Waite y Smith,", "aparece, en el mazo de Waite y Smith, en", RelationGroup.SYMBOLS),
+    ARCHETYPE("arquetipo", "se lee como", "se reconoce en", RelationGroup.PSYCHOLOGY),
+    APPEARS_IN("aparece_en", "aparece en", "usa la carta", RelationGroup.CULTURE);
 
     companion object {
         fun of(id: String): RelationType? = entries.firstOrNull { it.id == id }
@@ -163,7 +188,9 @@ enum class RelationGroup(val label: String) {
     SYMBOLS("Símbolos"),
     CORRESPONDENCES("Correspondencias"),
     WORKS("Obras y autores"),
-    CARDS("Cartas")
+    CARDS("Cartas"),
+    CULTURE("Literatura y cultura"),
+    PSYCHOLOGY("Arquetipos")
 }
 
 /**

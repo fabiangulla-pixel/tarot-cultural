@@ -12,6 +12,9 @@ import androidx.compose.runtime.getValue
 import androidx.compose.runtime.produceState
 import com.tarotcultural.domain.iconography.Iconography
 import com.tarotcultural.ui.iconography.LocalIconography
+import com.tarotcultural.domain.cabala.CabalaLayer
+import com.tarotcultural.ui.cabala.CabalaScreen
+import com.tarotcultural.ui.cabala.LocalCabala
 import com.tarotcultural.ui.jung.LocalJung
 import com.tarotcultural.domain.jung.JungLayer
 import com.tarotcultural.domain.literatura.LiteraturaLayer
@@ -52,6 +55,7 @@ object Routes {
     const val DECKS = "decks"
     const val DECK = "deck/{deckId}"
     const val JUNG = "jung"
+    const val CABALA = "cabala?node={node}"
     const val SCAN = "scan"
     const val RESULTS = "results"
     const val CARD_DETAIL = "card/{cardId}"
@@ -60,6 +64,8 @@ object Routes {
     const val EXPLORE = "explore?node={node}"
 
     fun cardDetail(cardId: String) = "card/$cardId"
+    fun cabala(nodeId: String? = null) =
+        if (nodeId == null) "cabala" else "cabala?node=${android.net.Uri.encode(nodeId)}"
     fun deck(deckId: String) = "deck/$deckId"
     fun explore(nodeId: String? = null) =
         if (nodeId == null) "explore" else "explore?node=${android.net.Uri.encode(nodeId)}"
@@ -106,7 +112,11 @@ fun TarotNavHost(container: AppContainer) {
         value = withContext(Dispatchers.Default) { container.literatura }
     }
 
-    CompositionLocalProvider(LocalIconography provides iconography, LocalJung provides jung, LocalLiteratura provides literatura) {
+    val cabala by produceState<CabalaLayer?>(null) {
+        value = withContext(Dispatchers.Default) { container.cabala }
+    }
+
+    CompositionLocalProvider(LocalCabala provides cabala, LocalIconography provides iconography, LocalJung provides jung, LocalLiteratura provides literatura) {
     NavHost(
         navController = navController,
         startDestination = Routes.HOME,
@@ -123,6 +133,7 @@ fun TarotNavHost(container: AppContainer) {
                     onCards = { navController.navigate(Routes.CARDS) },
                     onDecks = { navController.navigate(Routes.DECKS) },
                     onGraph = { navController.navigate(Routes.explore()) },
+                    onCabala = { navController.navigate(Routes.cabala()) },
                     onJung = { navController.navigate(Routes.JUNG) },
                     onNotes = { navController.navigate(Routes.CORPUS) }
                 )
@@ -162,6 +173,18 @@ fun TarotNavHost(container: AppContainer) {
                 onBack = { navController.popBackStack() }
             )
         }
+        composable(
+            Routes.CABALA,
+            arguments = listOf(navArgument("node") { type = NavType.StringType; nullable = true; defaultValue = null })
+        ) { entry ->
+            CabalaScreen(
+                layer = cabala,
+                startNode = entry.arguments?.getString("node"),
+                onOpenCard = { navController.navigate(Routes.cardDetail(it)) },
+                onExplore = { navController.navigate(Routes.explore(it)) },
+                onBack = { navController.popBackStack() }
+            )
+        }
         composable(Routes.RESULTS) {
             RecognitionResultScreen(
                 viewModel = readingViewModel,
@@ -181,6 +204,7 @@ fun TarotNavHost(container: AppContainer) {
                 iconography = iconography,
                 onExplore = { nodeId -> navController.navigate(Routes.explore(nodeId)) },
                 onOpenJung = { navController.navigate(Routes.JUNG) },
+                onOpenTree = { navController.navigate(Routes.cabala(it)) },
                 onBack = { navController.popBackStack() }
             )
         }
@@ -200,6 +224,7 @@ fun TarotNavHost(container: AppContainer) {
             ExplorerScreen(
                 graph = graph,
                 startNode = entry.arguments?.getString("node"),
+                onOpenTree = { navController.navigate(Routes.cabala(it)) },
                 onOpenCard = { cardId -> navController.navigate(Routes.cardDetail(cardId)) },
                 onBack = { navController.popBackStack() }
             )

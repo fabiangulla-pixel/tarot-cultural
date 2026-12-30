@@ -36,6 +36,8 @@ TIPOS_NODO = {
     "element",
     "suit",
     "decan",
+    "pillar",
+    "archetype",
 }
 
 # tipo de relación -> (tipo de origen, tipo de destino, dirigida)
@@ -60,11 +62,32 @@ TIPOS_RELACION: dict[str, tuple[str, str, bool]] = {
     "creado_por": ("deck", "author", True),
     "sigue_sistema": ("deck", "tradition", True),
     "comentadas_juntas": ("card", "card", False),
+    # Cábala
+    "letra_astro": ("letter", "*", True),
+    "letra_en_sefira": ("letter", "sefira", True),
+    "sefira_astro": ("sefira", "planet", True),
+    "pilar": ("sefira", "pillar", True),
+    "fuerza_del_nombre": ("card", "letter", True),
+    # Entre cartas
+    "hijo_de": ("card", "card", True),
+    "trono_de": ("card", "card", True),
+    "intercambio": ("card", "card", False),
+    # Imagen, psicología y obras de creación
+    "muestra": ("card", "symbol", True),
+    "arquetipo": ("card", "archetype", True),
+    "aparece_en": ("card", "work", True),
 }
 
 ESTADOS = {"propuesta", "revisada", "rechazada"}
 ORIGENES = {"fuente", "curaduria", "inferencia"}
-DERECHOS = {"dominio_publico", "derechos_vigentes", "enciclopedia", "privado"}
+DERECHOS = {
+    "dominio_publico",
+    "derechos_vigentes",
+    "enciclopedia",
+    "privado",
+    "imagen",
+    "obra_de_creacion",
+}
 
 _ID = re.compile(r"^[a-z_]+:[a-z0-9_]+$")
 

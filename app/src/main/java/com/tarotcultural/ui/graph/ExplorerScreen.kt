@@ -51,10 +51,14 @@ private val TYPE_GROUPS: List<Pair<String, Set<NodeType>?>> = listOf(
     "Símbolos" to setOf(NodeType.SYMBOL),
     "Correspondencias" to setOf(
         NodeType.LETTER, NodeType.PATH, NodeType.SEFIRA, NodeType.PLANET,
-        NodeType.SIGN, NodeType.ELEMENT, NodeType.SUIT, NodeType.DECAN
+        NodeType.SIGN, NodeType.ELEMENT, NodeType.SUIT, NodeType.DECAN, NodeType.PILLAR
     ),
+    "Arquetipos" to setOf(NodeType.ARCHETYPE),
     "Obras y mazos" to setOf(NodeType.WORK, NodeType.AUTHOR, NodeType.DECK, NodeType.TRADITION)
 )
+
+/** Nodos que tienen un sitio en el Árbol. */
+private val ON_TREE = setOf(NodeType.SEFIRA, NodeType.PATH, NodeType.LETTER)
 
 /**
  * «La red»: buscar y recorrer el grafo. Sin nodo abierto muestra la lista
@@ -66,6 +70,7 @@ fun ExplorerScreen(
     graph: KnowledgeGraph?,
     startNode: String?,
     onOpenCard: (String) -> Unit,
+    onOpenTree: (String) -> Unit,
     onBack: () -> Unit
 ) {
     val history = remember { mutableStateListOf<String>().apply { startNode?.let { add(it) } } }
@@ -94,7 +99,8 @@ fun ExplorerScreen(
                 onFilter = { filter = it },
                 onOpenNode = { history.add(it) },
                 onShowEvidence = { evidence = it },
-                onOpenCard = onOpenCard
+                onOpenCard = onOpenCard,
+                onOpenTree = onOpenTree
             )
         }
     }
@@ -203,7 +209,8 @@ private fun NodePage(
     onFilter: (GraphFilter) -> Unit,
     onOpenNode: (String) -> Unit,
     onShowEvidence: (Viewed) -> Unit,
-    onOpenCard: (String) -> Unit
+    onOpenCard: (String) -> Unit,
+    onOpenTree: (String) -> Unit
 ) {
     val node = graph.node(nodeId) ?: return
     Column(
@@ -227,12 +234,21 @@ private fun NodePage(
                     modifier = Modifier.clickable { onOpenCard(nodeId.substringAfter(':')) }.padding(vertical = 6.dp)
                 )
             }
+            if (node.type in ON_TREE) {
+                Text(
+                    "Ver en el Árbol de la Vida ›",
+                    color = Arcan.Vermilion,
+                    style = MaterialTheme.typography.labelLarge,
+                    modifier = Modifier.clickable { onOpenTree(nodeId) }.padding(vertical = 8.dp)
+                )
+            }
         }
         Ornament()
         FilterBar(graph, filter, onFilter)
         Spacer(Modifier.height(8.dp))
         NetworkPanel(graph, nodeId, filter, onShowEvidence, onOpenNode, Modifier.reveal(1, nodeId))
         Column(Modifier.reveal(2, nodeId)) {
+            if (node.type == NodeType.CARD) KindredCards(graph, nodeId, filter, onOpenNode)
             RelationsList(graph, nodeId, filter, onShowEvidence, onOpenNode)
         }
         Spacer(Modifier.height(16.dp))

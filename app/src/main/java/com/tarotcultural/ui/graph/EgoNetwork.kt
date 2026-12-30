@@ -76,21 +76,28 @@ fun groupColor(group: RelationGroup): Color = when (group) {
     RelationGroup.CORRESPONDENCES -> Arcan.Vermilion
     RelationGroup.WORKS -> Arcan.Ink
     RelationGroup.CARDS -> Arcan.InkSoft
+    RelationGroup.CULTURE -> Arcan.LensGoldenInk
+    RelationGroup.PSYCHOLOGY -> Arcan.LensSourceInk
 }
 
 /** Un vecino del dibujo: sus afirmaciones con el centro, ya ordenadas. */
 private class Neighbor(val id: String, val links: List<Assertion>, val group: RelationGroup, val documented: Boolean)
 
 /**
- * Vecinos que se dibujan: primero los que tienen fuente, agrupados por clase
- * para que queden juntos en el círculo. La lista de debajo tiene todos.
+ * Vecinos que se dibujan: primero los que tienen fuente y por turnos entre
+ * clases (una correspondencia, un símbolo, una carta…), para que ninguna clase
+ * llene el dibujo ella sola. Luego se agrupan para que queden juntos en el
+ * círculo. La lista de debajo tiene todos.
  */
 private fun drawnNeighbors(graph: KnowledgeGraph, nodeId: String, relations: List<Assertion>): List<Neighbor> =
     relations.groupBy { it.other(nodeId) }
         .map { (id, links) ->
             Neighbor(id, links, links.minOf { it.type.group.ordinal }.let { RelationGroup.entries[it] }, links.any { graph.isVerifiable(it) })
         }
-        .sortedWith(compareBy({ !it.documented }, { it.group.ordinal }, { graph.label(it.id) }))
+        .groupBy { it.documented to it.group }
+        .flatMap { (_, list) -> list.sortedBy { graph.label(it.id) }.withIndex() }
+        .sortedWith(compareBy({ !it.value.documented }, { it.index }, { it.value.group.ordinal }))
+        .map { it.value }
         .take(MAX_DRAWN_NEIGHBORS)
         .sortedWith(compareBy({ it.group.ordinal }, { graph.label(it.id) }))
 
@@ -127,6 +134,7 @@ fun NetworkPanel(
             ) {
                 for (a in n.links.take(3)) {
                     Text(graph.sentence(a, nodeId), style = MaterialTheme.typography.bodyMedium)
+                    a.note?.let { Text(it, style = MaterialTheme.typography.bodyMedium, color = Arcan.InkSoft) }
                     Text(
                         if (graph.isVerifiable(a)) "Ver la fuente ›" else "Sin fuente: asociación del catálogo ›",
                         style = MaterialTheme.typography.labelLarge,

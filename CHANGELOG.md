@@ -2,6 +2,32 @@
 
 Formato basado en [Keep a Changelog](https://keepachangelog.com/es-ES/1.1.0/).
 
+## [0.11.0] - 2026-12-30
+
+La cábala, explicada, y una red con más relaciones y con sus razones.
+
+### Añadido
+- **La cábala y el tarot** (entrada IV de la portada): Árbol de la Vida que se
+  toca, con las diez séfiras y los veintidós senderos; ensayos sobre el origen
+  de la correspondencia, el Séfer Yetzirá, las cartas menores y lo que objetan
+  los historiadores; tabla de las letras con Lévi frente a la Golden Dawn, y
+  bibliografía comentada.
+- **Capítulo «Cábala» en las 78 fichas**, con enlace a su lugar en el Árbol.
+- **Cartas afines**: en la red y en cada ficha, las cartas que más comparten
+  con la elegida y qué comparten. Se rotula como deducción de la app.
+- **La red pasa de 442 a 1002 afirmaciones**: motivos que comparten las láminas,
+  obras donde aparece cada carta, familia de la corte según el Libro T, astros
+  de las letras y las séfiras, pilares y arquetipos (estos, sin cita).
+- Cada relación muestra **su porqué** sin abrir la fuente.
+
+### Corregido
+- La app decía que Waite siguió el reparto de letras de la Golden Dawn. Es
+  falso: en 1910 escribió que no lo adoptaba.
+- Las letras de Lévi citan ahora la página del *Rituel*.
+- El dibujo de la red reparte sus vecinos entre clases de relación.
+- El buscador de la red cortaba en 200 resultados.
+- El CI fallaba porque una prueba pedía imágenes que no están en el repositorio.
+
 ## [0.10.0] - 2026-12-29
 
 La lupa pasa a funcionar como la cartela de un museo digital.

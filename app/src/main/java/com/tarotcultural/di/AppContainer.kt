@@ -16,6 +16,7 @@ import com.tarotcultural.domain.usecase.BuildReadingUseCase
 import com.tarotcultural.domain.usecase.GetCardKnowledgeUseCase
 import com.tarotcultural.domain.usecase.IngestTranscriptUseCase
 import com.tarotcultural.domain.usecase.RecognizeCardsUseCase
+import com.tarotcultural.data.cabala.CabalaLoader
 import com.tarotcultural.data.iconography.IconographyLoader
 import com.tarotcultural.data.jung.JungLoader
 import com.tarotcultural.data.literatura.LiteraturaLoader
@@ -54,6 +55,9 @@ class AppContainer(context: Context) {
 
     /** Lectura junguiana y posjunguiana: un JSON pequeño con texto propio. */
     val jung by lazy { JungLoader.load(appContext) }
+
+    /** La cábala y el tarot: el Árbol, las letras y la lectura por carta. */
+    val cabala by lazy { CabalaLoader.load(appContext) }
 
     /** Las cartas en la literatura, la filosofía y la cultura popular: escena y papel. */
     val literatura by lazy { LiteraturaLoader.load(appContext) }

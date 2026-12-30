@@ -43,7 +43,14 @@ class TestGrafoPublicado(unittest.TestCase):
             for a in self.g["assertions"]
             if a["from"] == "card:the_fool" and a["type"] == "letra_hebrea"
         }
-        self.assertEqual(loco, {("golden_dawn", "letter:alef"), ("levi", "letter:shin")})
+        self.assertEqual(
+            loco,
+            {
+                ("golden_dawn", "letter:alef"),
+                ("levi", "letter:shin"),
+                ("mellet", "letter:tav"),
+            },
+        )
 
     def test_toda_afirmacion_de_fuente_cita_una_obra_publica(self):
         obras = {n["id"]: n for n in self.g["nodes"] if n["type"] == "work"}
@@ -53,10 +60,31 @@ class TestGrafoPublicado(unittest.TestCase):
                 for ev in a["evidence"]:
                     self.assertNotEqual(obras[ev["work"]]["rights"], "privado")
 
-    def test_localizador_desconocido_queda_explicito(self):
-        levi = [a for a in self.g["assertions"] if a["tradition"] == "levi"]
-        self.assertTrue(levi)
-        self.assertTrue(all(ev["locator"] is None for a in levi for ev in a["evidence"]))
+    def test_las_letras_de_levi_dicen_la_pagina(self):
+        levi = [
+            a
+            for a in self.g["assertions"]
+            if a["tradition"] == "levi" and a["type"] == "letra_hebrea"
+        ]
+        self.assertEqual(22, len(levi))
+        for a in levi:
+            self.assertRegex(a["evidence"][0]["locator"], r"p\. \d+", a["id"])
+
+    def test_el_arquetipo_nunca_pasa_por_documentado(self):
+        """Jung no escribió sobre cada carta: la lectura es posterior y va sin cita."""
+        arquetipos = [a for a in self.g["assertions"] if a["type"] == "arquetipo"]
+        self.assertTrue(arquetipos)
+        for a in arquetipos:
+            self.assertEqual(([], "curaduria"), (a["evidence"], a["origin"]), a["id"])
+
+    def test_cada_corte_tiene_su_familia(self):
+        hijos = [a for a in self.g["assertions"] if a["type"] == "hijo_de"]
+        tronos = [a for a in self.g["assertions"] if a["type"] == "trono_de"]
+        self.assertEqual(4, len(tronos))
+        self.assertTrue(hijos)
+        for a in hijos + tronos:
+            palos = {a[lado].rsplit("_", 1)[1] for lado in ("from", "to")}
+            self.assertEqual(1, len(palos), a["id"])
 
     def test_obras_generales_no_crean_relaciones(self):
         destinos = {a["to"] for a in self.g["assertions"] if a["type"] == "estudiada_en"}

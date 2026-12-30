@@ -178,10 +178,13 @@ def validar_extras(lotes: dict, libro_t: dict) -> list[str]:
     if set(libro_t) != numeradas:
         errores.append(f"Libro T: no coincide con las 36 numeradas ({len(libro_t)})")
     raiz_img = IMG.parent
+    # Las láminas no se versionan (ver .gitignore): en una copia limpia, como la CI, no
+    # hay carpeta que revisar. Si la carpeta existe, la comprobación es estricta.
+    hay_imagenes = raiz_img.is_dir()
     for cid in lotes:
         mayor = "_of_" not in cid or cid == "wheel_of_fortune"
         mazo = (COMPARAR_MAYORES if mayor else COMPARAR_MENORES)[0]
-        if not (raiz_img / mazo / f"{cid}.webp").exists():
+        if hay_imagenes and not (raiz_img / mazo / f"{cid}.webp").exists():
             errores.append(f"{cid}: sin imagen de {mazo} para comparar")
         for p in lotes[cid]["spots"]:
             if not p[4] and len(p) > 5 and not p[5].startswith(COMPARACION):

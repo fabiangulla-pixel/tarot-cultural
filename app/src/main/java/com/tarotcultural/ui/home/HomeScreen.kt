@@ -48,6 +48,7 @@ class HomeActions(
     val onCards: () -> Unit,
     val onDecks: () -> Unit,
     val onGraph: () -> Unit,
+    val onCabala: () -> Unit,
     val onJung: () -> Unit,
     val onNotes: () -> Unit
 )
@@ -78,8 +79,9 @@ fun HomeScreen(actions: HomeActions) {
         Entry("I", "Las 78 cartas", "Mayores y menores, cada una con su estampa y su ficha", actions.onCards)
         Entry("II", "Los mazos", span, actions.onDecks)
         Entry("III", "La red", "Cartas, símbolos y tradiciones, unidos por sus fuentes", actions.onGraph)
-        Entry("IV", "Jung y el tarot", "Arquetipos, el viaje del Loco y lo que discuten los historiadores", actions.onJung)
-        Entry("V", "Notas de clase", "Lo que se dijo en el curso, carta por carta", actions.onNotes)
+        Entry("IV", "La cábala y el tarot", "El Árbol de la Vida, las letras y cómo llegaron a las cartas", actions.onCabala)
+        Entry("V", "Jung y el tarot", "Arquetipos, el viaje del Loco y lo que discuten los historiadores", actions.onJung)
+        Entry("VI", "Notas de clase", "Lo que se dijo en el curso, carta por carta", actions.onNotes)
         Spacer(Modifier.height(24.dp))
         Text(
             "ArcanApp no lee la suerte: cuenta la historia de las cartas.",
