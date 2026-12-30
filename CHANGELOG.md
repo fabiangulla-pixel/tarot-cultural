@@ -42,6 +42,13 @@ La lupa pasa a funcionar como la cartela de un museo digital.
 - Con letra grande, «Rider-Waite-Smith» se partía letra a letra («Smit / h»)
   en la estampa del día.
 
+### Pendiente
+- Probar `ArcanApp-0.10.0.apk` en un teléfono real: lupa, recorrido,
+  comparación y saltos por motivo.
+- Más símbolos «se ve» en los mayores que tienen cuatro o cinco. Comprobar
+  cada punto con recortes a la escala del zoom: el aro cubre un 5 % del ancho
+  de la carta.
+
 ## [0.9.1] - 2026-12-28
 
 Segunda auditoría visual. Se revisaron a ojo los 356 símbolos de la lupa y se
