@@ -269,16 +269,9 @@ fun CardDetailScreen(
             // editorial (de qué fragmento salió cada idea), no contenido para el usuario.
         }
     }
-    if (lensOpen && lensVersion != null) {
-        val lens = iconography?.lens(lensVersion.first.id, cardId)
-        if (lens != null) {
-            Box(Modifier.fillMaxSize()) {
-                SymbolLensOverlay(
-                    knowledge?.canonicalName ?: catalog?.canonicalName.orEmpty(),
-                    lensVersion.first, lensVersion.second, lens,
-                    onDismiss = { lensOpen = false }
-                )
-            }
+    if (lensOpen && lensVersion != null && iconography != null) {
+        Box(Modifier.fillMaxSize()) {
+            SymbolLensOverlay(cardId, lensVersion.first.id, iconography, onDismiss = { lensOpen = false })
         }
     }
     version?.let { v ->

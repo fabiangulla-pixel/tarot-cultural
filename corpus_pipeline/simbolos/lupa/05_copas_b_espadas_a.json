@@ -2,7 +2,7 @@
  "queen_of_cups": {
   "conjunto": null,
   "spots": [
-   [0.82, 0.16, "Los querubines del trono", "Waite no comenta los adornos del trono. Sin fuente, no les damos sentido.", ""],
+   [0.82, 0.16, "Los querubines del trono", "El trono está decorado con figuras de niños, como querubines.", ""],
    [0.30, 0.39, "La copa", "Mira dentro de una copa, como quien ve visiones en ella.", "as one who sees visions in a cup"],
    [0.55, 0.35, "La reina", "Hermosa, rubia, soñadora. Pero no solo ve: también actúa, y su actividad alimenta su sueño.", "she sees, but she also acts, and her activity feeds her dream"],
    [0.12, 0.72, "El agua", "El signo de la copa remite al agua, que aparece en todas las figuras de este palo.", "the Sign of the Cup naturally refers to water, which appears in all the court cards", "Waite (1910), parte III, Rey de Copas"]
@@ -23,7 +23,7 @@
   "conjunto": null,
   "spots": [
    [0.51, 0.09, "La corona", "La punta de la espada está rodeada por una corona.", "the point of which is encircled by a crown"],
-   [0.31, 0.21, "Las ramas", "Waite no comenta las ramas que cuelgan de la corona. Sin fuente, no les damos sentido.", ""],
+   [0.31, 0.21, "Las ramas", "De la corona cuelgan dos ramas de hojas.", ""],
    [0.51, 0.40, "La espada", "Una mano sale de una nube empuñando una espada.", "grasping a sword"],
    [0.19, 0.49, "La nube", "La mano sale de una nube, como en todos los ases.", "A hand issues from a cloud"],
    [0.37, 0.67, "La mano", "La mano empuña la espada.", "A hand issues from a cloud, grasping a sword"]
@@ -33,9 +33,9 @@
   "conjunto": null,
   "spots": [
    [0.17, 0.21, "Las espadas", "Equilibra dos espadas sobre los hombros.", "balances two swords upon her shoulders"],
-   [0.69, 0.14, "La luna", "Waite no comenta la luna. Sin fuente, no le damos sentido.", ""],
+   [0.69, 0.14, "La luna", "Una luna creciente en el cielo.", ""],
    [0.48, 0.37, "Los ojos vendados", "Una figura femenina con los ojos vendados.", "A hoodwinked female figure"],
-   [0.80, 0.54, "El mar", "Waite no comenta el mar. Sin fuente, no le damos sentido.", ""]
+   [0.80, 0.54, "El mar", "Detrás, el mar, con rocas que asoman.", ""]
   ]
  },
  "three_of_swords": {
@@ -44,13 +44,14 @@
    [0.49, 0.21, "Las tres espadas", "Tres espadas atraviesan un corazón.", "Three swords piercing a heart"],
    [0.18, 0.37, "La nube", "Detrás, nube y lluvia.", "cloud and rain behind"],
    [0.49, 0.53, "El corazón", "Tres espadas atraviesan un corazón.", "Three swords piercing a heart"],
-   [0.19, 0.76, "La lluvia", "Detrás, nube y lluvia.", "cloud and rain behind"]
+   [0.19, 0.76, "La lluvia", "Detrás, nube y lluvia.", "cloud and rain behind"],
+   [0.68, 0.48, "El precedente", "Pamela Colman Smith tomó este emblema casi literalmente del tres de espadas del Sola Busca: allí ya hay un corazón atravesado por tres espadas.", "", "Comparación con el Sola Busca (c. 1491)"]
   ]
  },
  "four_of_swords": {
   "conjunto": null,
   "spots": [
-   [0.18, 0.19, "El vitral", "Waite no comenta el vitral. Sin fuente, no le damos sentido.", ""],
+   [0.18, 0.19, "El vitral", "Un vitral con figuras, sobre la efigie.", ""],
    [0.69, 0.31, "Las espadas", "Las espadas de la carta; Waite solo describe la efigie.", ""],
    [0.50, 0.65, "La efigie", "La efigie de un caballero en actitud de oración.", "The effigy of a knight in the attitude of prayer"],
    [0.50, 0.77, "La tumba", "Yace a lo largo sobre su tumba.", "at full length upon his tomb"]
@@ -99,14 +100,21 @@
   "spots": [
    [0.49, 0.23, "Las espadas", "Las espadas están sobre ella.", "with the swords over her"],
    [0.58, 0.58, "La mujer", "Sentada en su lecho, se lamenta: como quien no conoce dolor igual al suyo.", "One seated on her couch in lamentation"],
-   [0.70, 0.81, "La colcha", "Waite no comenta la colcha. Sin fuente, no le damos sentido.", ""]
+   [0.70, 0.81, "La colcha", "Una colcha de cuadros con rosas rojas y pequeños signos.", ""],
+   [0.86, 0.62, "El fondo negro", "El fondo es negro, como una noche cerrada.", ""],
+   [0.22, 0.87, "El relieve", "En el costado de la cama hay un relieve tallado con figuras: una parece derribar a otra.", ""],
+   [0.42, 0.87, "El monograma", "El monograma de Pamela Colman Smith, la ilustradora del mazo. Lo dejó en muchas de sus cartas.", ""]
   ]
  },
  "ten_of_swords": {
   "conjunto": null,
   "spots": [
    [0.48, 0.40, "Las diez espadas", "Todas las espadas de la carta lo atraviesan.", "pierced by all the swords belonging to the card"],
-   [0.62, 0.84, "La figura tendida", "Una figura tendida en el suelo.", "A prostrate figure"]
+   [0.62, 0.84, "La figura tendida", "Una figura tendida en el suelo.", "A prostrate figure"],
+   [0.90, 0.52, "La franja amarilla", "Bajo el cielo negro asoma una franja amarilla en el horizonte.", ""],
+   [0.10, 0.63, "El agua", "Al fondo, un agua quieta.", ""],
+   [0.20, 0.80, "El manto rojo", "Un manto rojo cubre en parte el cuerpo.", ""],
+   [0.38, 0.89, "La mano", "La mano asoma bajo el manto, con los dedos doblados.", ""]
   ]
  }
 }

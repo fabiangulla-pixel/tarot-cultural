@@ -22,6 +22,7 @@ from __future__ import annotations
 import argparse
 import json
 import math
+import re
 from pathlib import Path
 
 AQUI = Path(__file__).parent
@@ -30,7 +31,70 @@ ASSET = RAIZ / "app/src/main/assets/iconografia/lupa_rws.json"
 IMG = RAIZ / "app/src/main/assets/iconografia/img/rider-waite"
 FUENTE_MAYOR = "Waite, The Pictorial Key to the Tarot (1910), parte II"
 FUENTE_MENOR = "Waite, The Pictorial Key to the Tarot (1910), parte III"
-SIN_GLOSA = "Sin glosa en Waite (1910)"
+SIN_GLOSA = "Observación sobre la imagen"
+COMPARACION = "Comparación con "
+LIBRO_T = "«Book T» de la Golden Dawn, en The Equinox, vol. I, n.º 8 (Londres, 1912)"
+
+# Con qué mazo compara la lupa cada carta, y por qué ese.
+COMPARAR_MENORES = (
+    "sola-busca",
+    "El Sola Busca (c. 1491) es el primer mazo conocido con escenas en todas las cartas "
+    "numeradas: el gran precedente de los menores ilustrados de Pamela Colman Smith.",
+)
+COMPARAR_MAYORES = (
+    "conver-1760",
+    "El Tarot de Marsella de Nicolas Conver (1760) llegó a ser el modelo de referencia: "
+    "compara qué conservó y qué cambió el Rider-Waite.",
+)
+COMPARAR_PROPIO = {
+    "three_of_swords": "Pamela Colman Smith tomó este emblema casi literalmente del tres de "
+    "espadas del Sola Busca (c. 1491), uno de los préstamos más claros entre ambos mazos.",
+}
+
+# Motivos que se repiten entre cartas: (id, nombre para mostrar, patrón sobre el título).
+MOTIVOS = [
+    ("sol", "el sol", r"\bsol\b"),
+    ("luna", "la luna", r"\blunas?\b"),
+    ("estrellas", "las estrellas", r"\bestrellas?\b"),
+    ("nubes", "las nubes", r"\bnubes?\b"),
+    ("agua", "el agua", r"\b(agua|mar|r[ií]o|lago|estanque|arroyo|cascada)\b"),
+    ("montanas", "las montañas", r"\b(monta[ñn]as?|pe[ñn]ascos?|colinas?|cumbres?|picos?)\b"),
+    ("corona", "la corona", r"\bcoronas?\b"),
+    ("rosas", "las rosas", r"\brosas?\b"),
+    ("lirios", "los lirios", r"\blirios?\b"),
+    ("angel", "el ángel", r"\b[áa]ngel(es)?\b"),
+    ("serpiente", "la serpiente", r"\bserpientes?\b"),
+    ("columnas", "las columnas", r"\b(columnas?|pilares?)\b"),
+    ("aves", "las aves", r"\b(p[áa]jaros?|[áa]guilas?|aves?|halc[óo]n|paloma|ibis)\b"),
+    ("leon", "el león", r"\bleo(n|nes)|le[óo]n\b"),
+    ("perro", "el perro y el lobo", r"\b(perros?|lobos?)\b"),
+    ("toro", "el toro", r"\btoros?\b"),
+    ("caballo", "el caballo", r"\bcaballos?\b"),
+    ("nino", "el niño", r"\bni[ñn]os?\b"),
+    (
+        "edificios",
+        "torres, casas y ciudades",
+        r"\b(torres?|castillos?|casa|ciudad|casa se[ñn]orial)\b",
+    ),
+    ("barcos", "los barcos", r"\bbarcos?\b"),
+    ("balanza", "la balanza", r"\bbalanza\b"),
+    ("globo", "el globo", r"\bglobo\b"),
+    ("lemniscata", "el ocho tendido", r"ocho tendido|lemniscata"),
+    ("guirnalda", "las guirnaldas", r"\bguirnaldas?\b"),
+    ("brotes", "las varas que brotan", r"\bbrotes?\b"),
+    ("monograma", "el monograma de Pamela Colman Smith", r"\bmonograma\b"),
+    ("rotulo", "el rótulo", r"\br[óo]tulo\b"),
+]
+
+
+def motivo(titulo: str) -> str | None:
+    t = titulo.lower()
+    for mid, _, patron in MOTIVOS:
+        if re.search(patron, t):
+            return mid
+    return None
+
+
 # Tamaño de la carta en un teléfono típico (ancho útil 360 dp) y separación mínima.
 ANCHO_DP, ALTO_DP, MIN_DP = 360.0, 617.0, 40.0
 
@@ -85,14 +149,69 @@ def validar(waite: dict, lotes: dict) -> list[str]:
     return errores
 
 
-def construir(lotes: dict) -> dict:
+def _de(planeta: str) -> str:
+    """«de» + planeta, con la contracción: «del Sol», «de la Luna», «de Marte»."""
+    return "del " + planeta[3:] if planeta.startswith("el ") else "de " + planeta
+
+
+def _tipo(p: list) -> str:
+    if p[4]:
+        return "waite"
+    if len(p) > 5 and p[5].startswith(COMPARACION):
+        return "comparacion"
+    return "visto"
+
+
+def _fuente(p: list, base: str) -> str:
+    tipo = _tipo(p)
+    if tipo == "waite":
+        return p[5] if len(p) > 5 else base
+    return p[5] if tipo == "comparacion" else SIN_GLOSA
+
+
+def validar_extras(lotes: dict, libro_t: dict) -> list[str]:
+    """Libro T: las 36 numeradas y nada más. Comparación: el mazo tiene imagen de la carta."""
+    errores = []
+    numeradas = {
+        c for c in lotes if re.match(r"(two|three|four|five|six|seven|eight|nine|ten)_of_", c)
+    }
+    if set(libro_t) != numeradas:
+        errores.append(f"Libro T: no coincide con las 36 numeradas ({len(libro_t)})")
+    raiz_img = IMG.parent
+    for cid in lotes:
+        mayor = "_of_" not in cid or cid == "wheel_of_fortune"
+        mazo = (COMPARAR_MAYORES if mayor else COMPARAR_MENORES)[0]
+        if not (raiz_img / mazo / f"{cid}.webp").exists():
+            errores.append(f"{cid}: sin imagen de {mazo} para comparar")
+        for p in lotes[cid]["spots"]:
+            if not p[4] and len(p) > 5 and not p[5].startswith(COMPARACION):
+                errores.append(f"{cid} «{p[2]}»: fuente sin cita ni comparación")
+    for cid in COMPARAR_PROPIO:
+        if cid not in lotes:
+            errores.append(f"comparación propia de carta inexistente: {cid}")
+    return errores
+
+
+def construir(lotes: dict, libro_t: dict | None = None) -> dict:
+    libro_t = libro_t or {}
     cartas = {}
     for cid, carta in lotes.items():
         mayor = "_of_" not in cid or cid == "wheel_of_fortune"
         base = FUENTE_MAYOR if mayor else FUENTE_MENOR
         conj = carta.get("conjunto")
+        mazo, nota = COMPARAR_MAYORES if mayor else COMPARAR_MENORES
+        gd = libro_t.get(cid)
         cartas[cid] = {
             "overall": {"text": conj[0], "quote": conj[1], "source": base} if conj else None,
+            "goldenDawn": {
+                "text": f"En el Libro T de la Golden Dawn, esta carta es el «{gd['titulo_es']}» "
+                f"y corresponde al decanato {_de(gd['planeta'])} en {gd['signo']}.",
+                "quote": gd["titulo_en"],
+                "source": LIBRO_T,
+            }
+            if gd
+            else None,
+            "compare": {"deckId": mazo, "note": COMPARAR_PROPIO.get(cid, nota)},
             "spots": [
                 {
                     "x": p[0],
@@ -100,7 +219,9 @@ def construir(lotes: dict) -> dict:
                     "title": p[2],
                     "text": p[3],
                     "quote": p[4],
-                    "source": (p[5] if len(p) > 5 else base) if p[4] else SIN_GLOSA,
+                    "source": _fuente(p, base),
+                    "kind": _tipo(p),
+                    "motif": motivo(p[2]),
                 }
                 for p in carta["spots"]
             ],
@@ -109,7 +230,9 @@ def construir(lotes: dict) -> dict:
         "schemaVersion": 1,
         "deckId": "rider-waite",
         "about": "Lupa de símbolos: dónde está cada elemento en la carta y qué dice de él "
-        "A. E. Waite (1910). Las glosas resumen a Waite; donde él calla, se dice.",
+        "A. E. Waite (1910). Las glosas resumen a Waite; donde él calla, se dice qué se ve. "
+        "Títulos de la Golden Dawn según el Libro T (1912).",
+        "motifs": {mid: nombre for mid, nombre, _ in MOTIVOS},
         "cards": cartas,
     }
 
@@ -146,7 +269,13 @@ def main() -> None:
     if errores:
         print("\n".join(errores))
         raise SystemExit(f"[FALLO] {len(errores)} problemas")
-    ASSET.write_text(json.dumps(construir(lotes), ensure_ascii=False, indent=1), encoding="utf-8")
+    libro_t = json.loads((AQUI / "libro_t.json").read_text(encoding="utf-8"))
+    errores = validar_extras(lotes, libro_t)
+    if errores:
+        print("\n".join(errores))
+        raise SystemExit(f"[FALLO] {len(errores)} problemas")
+    datos = construir(lotes, libro_t)
+    ASSET.write_text(json.dumps(datos, ensure_ascii=False, indent=1), encoding="utf-8")
     n = sum(len(c["spots"]) for c in lotes.values())
     print(f"[OK] {len(lotes)} cartas, {n} símbolos -> {ASSET.relative_to(RAIZ)}")
     if args.hojas:

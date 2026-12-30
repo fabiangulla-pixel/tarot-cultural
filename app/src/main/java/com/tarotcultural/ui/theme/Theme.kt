@@ -52,6 +52,14 @@ object Arcan {
     val OnDarkFaint = Color(0xFFA89C8C)
     val OchreDim = Color(0xFF8C7440)
     val AlertOnDark = Color(0xFFE58B72)
+
+    // Lupa: de dónde sale cada símbolo. Claros sobre el cuarto oscuro (marcas)
+    // y oscuros sobre la nube de papel (etiquetas), ambos con 4.5:1 o más.
+    val LensSourceInk = Color(0xFF7A5C14)
+    val LensCompare = Color(0xFF8FB3E8)
+    val LensCompareInk = Blue
+    val LensGolden = Color(0xFFC2A8F0)
+    val LensGoldenInk = Color(0xFF5E3F96)
 }
 
 @OptIn(ExperimentalTextApi::class)

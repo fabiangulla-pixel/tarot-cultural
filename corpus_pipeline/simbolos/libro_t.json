@@ -1,0 +1,218 @@
+{
+ "eight_of_cups": {
+  "titulo_en": "The Lord of Abandoned Success",
+  "titulo_es": "Señor del Éxito Abandonado",
+  "planeta": "Saturno",
+  "signo": "Piscis"
+ },
+ "eight_of_pentacles": {
+  "titulo_en": "The Lord of Prudence",
+  "titulo_es": "Señor de la Prudencia",
+  "planeta": "el Sol",
+  "signo": "Virgo"
+ },
+ "eight_of_swords": {
+  "titulo_en": "The Lord of Shortened Force",
+  "titulo_es": "Señor de la Fuerza Acortada",
+  "planeta": "Júpiter",
+  "signo": "Géminis"
+ },
+ "eight_of_wands": {
+  "titulo_en": "The Lord of Swiftness",
+  "titulo_es": "Señor de la Rapidez",
+  "planeta": "Mercurio",
+  "signo": "Sagitario"
+ },
+ "five_of_cups": {
+  "titulo_en": "The Lord of Loss in Pleasure",
+  "titulo_es": "Señor de la Pérdida en el Placer",
+  "planeta": "Marte",
+  "signo": "Escorpio"
+ },
+ "five_of_pentacles": {
+  "titulo_en": "The Lord of Material Trouble",
+  "titulo_es": "Señor de la Aflicción Material",
+  "planeta": "Mercurio",
+  "signo": "Tauro"
+ },
+ "five_of_swords": {
+  "titulo_en": "The Lord of Defeat",
+  "titulo_es": "Señor de la Derrota",
+  "planeta": "Venus",
+  "signo": "Acuario"
+ },
+ "five_of_wands": {
+  "titulo_en": "The Lord of Strife",
+  "titulo_es": "Señor de la Contienda",
+  "planeta": "Saturno",
+  "signo": "Leo"
+ },
+ "four_of_cups": {
+  "titulo_en": "The Lord of Blended Pleasure",
+  "titulo_es": "Señor del Placer Mezclado",
+  "planeta": "la Luna",
+  "signo": "Cáncer"
+ },
+ "four_of_pentacles": {
+  "titulo_en": "The Lord of Earthly Power",
+  "titulo_es": "Señor del Poder Terrenal",
+  "planeta": "el Sol",
+  "signo": "Capricornio"
+ },
+ "four_of_swords": {
+  "titulo_en": "The Lord of Rest from Strife",
+  "titulo_es": "Señor del Descanso de la Contienda",
+  "planeta": "Júpiter",
+  "signo": "Libra"
+ },
+ "four_of_wands": {
+  "titulo_en": "The Lord of Perfected Work",
+  "titulo_es": "Señor de la Obra Perfecta",
+  "planeta": "Venus",
+  "signo": "Aries"
+ },
+ "nine_of_cups": {
+  "titulo_en": "The Lord of Material Happiness",
+  "titulo_es": "Señor de la Dicha Material",
+  "planeta": "Júpiter",
+  "signo": "Piscis"
+ },
+ "nine_of_pentacles": {
+  "titulo_en": "The Lord of Material Gain",
+  "titulo_es": "Señor de la Ganancia Material",
+  "planeta": "Venus",
+  "signo": "Virgo"
+ },
+ "nine_of_swords": {
+  "titulo_en": "The Lord of Despair and Cruelty",
+  "titulo_es": "Señor de la Desesperación y la Crueldad",
+  "planeta": "Marte",
+  "signo": "Géminis"
+ },
+ "nine_of_wands": {
+  "titulo_en": "The Lord of Great Strength",
+  "titulo_es": "Señor de la Gran Fuerza",
+  "planeta": "la Luna",
+  "signo": "Sagitario"
+ },
+ "seven_of_cups": {
+  "titulo_en": "The Lord of Illusionary Success",
+  "titulo_es": "Señor del Éxito Ilusorio",
+  "planeta": "Venus",
+  "signo": "Escorpio"
+ },
+ "seven_of_pentacles": {
+  "titulo_en": "The Lord of Success Unfulfilled",
+  "titulo_es": "Señor del Éxito Incumplido",
+  "planeta": "Saturno",
+  "signo": "Tauro"
+ },
+ "seven_of_swords": {
+  "titulo_en": "The Lord of Unstable Effort",
+  "titulo_es": "Señor del Esfuerzo Inestable",
+  "planeta": "la Luna",
+  "signo": "Acuario"
+ },
+ "seven_of_wands": {
+  "titulo_en": "The Lord of Valour",
+  "titulo_es": "Señor del Valor",
+  "planeta": "Marte",
+  "signo": "Leo"
+ },
+ "six_of_cups": {
+  "titulo_en": "The Lord of Pleasure",
+  "titulo_es": "Señor del Placer",
+  "planeta": "el Sol",
+  "signo": "Escorpio"
+ },
+ "six_of_pentacles": {
+  "titulo_en": "The Lord of Material Success",
+  "titulo_es": "Señor del Éxito Material",
+  "planeta": "la Luna",
+  "signo": "Tauro"
+ },
+ "six_of_swords": {
+  "titulo_en": "The Lord of Earned Success",
+  "titulo_es": "Señor del Éxito Merecido",
+  "planeta": "Mercurio",
+  "signo": "Acuario"
+ },
+ "six_of_wands": {
+  "titulo_en": "The Lord of Victory",
+  "titulo_es": "Señor de la Victoria",
+  "planeta": "Júpiter",
+  "signo": "Leo"
+ },
+ "ten_of_cups": {
+  "titulo_en": "The Lord of Perfected Success",
+  "titulo_es": "Señor del Éxito Perfecto",
+  "planeta": "Marte",
+  "signo": "Piscis"
+ },
+ "ten_of_pentacles": {
+  "titulo_en": "The Lord of Wealth",
+  "titulo_es": "Señor de la Riqueza",
+  "planeta": "Mercurio",
+  "signo": "Virgo"
+ },
+ "ten_of_swords": {
+  "titulo_en": "The Lord of Ruin",
+  "titulo_es": "Señor de la Ruina",
+  "planeta": "el Sol",
+  "signo": "Géminis"
+ },
+ "ten_of_wands": {
+  "titulo_en": "The Lord of Oppression",
+  "titulo_es": "Señor de la Opresión",
+  "planeta": "Saturno",
+  "signo": "Sagitario"
+ },
+ "three_of_cups": {
+  "titulo_en": "The Lord of Abundance",
+  "titulo_es": "Señor de la Abundancia",
+  "planeta": "Mercurio",
+  "signo": "Cáncer"
+ },
+ "three_of_pentacles": {
+  "titulo_en": "The Lord of Material Works",
+  "titulo_es": "Señor de las Obras Materiales",
+  "planeta": "Marte",
+  "signo": "Capricornio"
+ },
+ "three_of_swords": {
+  "titulo_en": "The Lord of Sorrow",
+  "titulo_es": "Señor del Dolor",
+  "planeta": "Saturno",
+  "signo": "Libra"
+ },
+ "three_of_wands": {
+  "titulo_en": "The Lord of Established Strength",
+  "titulo_es": "Señor de la Fuerza Establecida",
+  "planeta": "el Sol",
+  "signo": "Aries"
+ },
+ "two_of_cups": {
+  "titulo_en": "The Lord of Love",
+  "titulo_es": "Señor del Amor",
+  "planeta": "Venus",
+  "signo": "Cáncer"
+ },
+ "two_of_pentacles": {
+  "titulo_en": "The Lord of Harmonious Change",
+  "titulo_es": "Señor del Cambio Armonioso",
+  "planeta": "Júpiter",
+  "signo": "Capricornio"
+ },
+ "two_of_swords": {
+  "titulo_en": "The Lord of Peace Restored",
+  "titulo_es": "Señor de la Paz Restaurada",
+  "planeta": "la Luna",
+  "signo": "Libra"
+ },
+ "two_of_wands": {
+  "titulo_en": "The Lord of Dominion",
+  "titulo_es": "Señor del Dominio",
+  "planeta": "Marte",
+  "signo": "Aries"
+ }
+}

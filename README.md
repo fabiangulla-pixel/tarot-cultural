@@ -20,10 +20,18 @@ está en español. APK instalable en
 
 Novedades desde la 0.1.0:
 
+- **Lupa de museo** (0.10.0): cada símbolo lleva el color de su fuente (Waite,
+  lo que se ve, otro mazo); cartela con autoría; recorrido guiado; título de
+  cada carta numerada en el *Libro T* de la Golden Dawn (1912); comparación
+  con el Sola Busca (menores) o el Marsella de Conver (mayores) con una
+  cortina deslizable; y saltos entre cartas que comparten un motivo (el sol,
+  el perro, el monograma de Pamela Colman Smith…). 415 símbolos, ninguna
+  carta con menos de 4.
 - **Símbolos con lupa** (0.9.0): en las 78 cartas del Rider-Waite-Smith, la
   carta se acerca al símbolo que se toca y una nube lo explica con la frase de
-  Waite (1910) y su fuente. 356 símbolos; glosas en
-  `corpus_pipeline/simbolos/lupa/`, comprobadas por `construir_lupa.py`.
+  Waite (1910) y su fuente. Glosas en `corpus_pipeline/simbolos/lupa/`,
+  comprobadas por `construir_lupa.py`; títulos del Libro T en
+  `simbolos/libro_t.json` (`extraer_libro_t.py`).
 - **Modelo de visión** (0.8.0): reconoce la carta por la imagen, sin conexión,
   aunque no tenga rótulo legible.
 - **La red** (0.3.0): grafo de conocimiento que relaciona cartas, ejes,

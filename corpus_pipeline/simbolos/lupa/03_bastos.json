@@ -23,7 +23,11 @@
   "conjunto": null,
   "spots": [
    [0.67, 0.31, "Las varas cruzadas", "Blanden varas como en juego o en pelea: es una guerra fingida.", "It is mimic warfare"],
-   [0.49, 0.58, "Los jóvenes", "Una cuadrilla de jóvenes que blanden varas, como en juego o en pelea.", "A posse of youths, who are brandishing staves, as if in sport or strife."]
+   [0.49, 0.58, "Los jóvenes", "Una cuadrilla de jóvenes que blanden varas, como en juego o en pelea.", "A posse of youths, who are brandishing staves, as if in sport or strife."],
+   [0.15, 0.10, "Los brotes", "Las varas tienen hojas que brotan de la madera, como en todo el palo de bastos.", ""],
+   [0.68, 0.64, "Las ropas", "Los cinco visten ropas distintas, de colores y estampados diferentes.", ""],
+   [0.30, 0.84, "El suelo", "Pelean sobre un terreno irregular, de montículos.", ""],
+   [0.88, 0.91, "El monograma", "El monograma de Pamela Colman Smith, la ilustradora del mazo. Lo dejó en muchas de sus cartas.", ""]
   ]
  },
  "six_of_wands": {
@@ -32,7 +36,7 @@
    [0.59, 0.17, "La corona de laurel", "La vara que lleva está adornada con una corona de laurel.", "one staff adorned with a laurel crown"],
    [0.32, 0.46, "El jinete laureado", "Un jinete coronado de laurel.", "A laurelled horseman"],
    [0.11, 0.54, "Los de a pie", "A su lado van hombres a pie con varas.", "footmen with staves are at his side"],
-   [0.83, 0.60, "El caballo", "Waite no comenta el caballo. Sin fuente, no le damos sentido.", ""]
+   [0.83, 0.60, "El caballo", "Monta un caballo blanco cubierto con una gualdrapa verde.", ""]
   ]
  },
  "seven_of_wands": {
@@ -48,7 +52,10 @@
   "conjunto": null,
   "spots": [
    [0.50, 0.31, "Las varas en vuelo", "Un vuelo de varas por campo abierto: movimiento a través de lo inmóvil. Llegan ya al término de su recorrido.", "they draw to the term of their course"],
-   [0.21, 0.88, "El campo abierto", "Vuelan sobre un campo abierto.", "a flight of wands through an open country"]
+   [0.21, 0.88, "El campo abierto", "Vuelan sobre un campo abierto.", "a flight of wands through an open country"],
+   [0.75, 0.12, "Ninguna figura", "No hay personas en la escena: solo las varas, el cielo y el paisaje.", ""],
+   [0.74, 0.83, "Las puntas", "Las varas bajan en diagonal y sus extremos ya se acercan al suelo.", ""],
+   [0.92, 0.95, "El monograma", "El monograma de Pamela Colman Smith, la ilustradora del mazo. Lo dejó en muchas de sus cartas.", ""]
   ]
  },
  "nine_of_wands": {
@@ -56,14 +63,21 @@
   "spots": [
    [0.19, 0.40, "La empalizada", "Detrás de él, otras ocho varas erguidas, en orden, como una empalizada.", "like a palisade"],
    [0.60, 0.32, "La mirada", "Tiene una mirada expectante, como si esperara a un enemigo.", "has an expectant look, as if awaiting an enemy"],
-   [0.67, 0.76, "La vara en que se apoya", "La figura se apoya en su vara.", "The figure leans upon his staff"]
+   [0.67, 0.76, "La vara en que se apoya", "La figura se apoya en su vara.", "The figure leans upon his staff"],
+   [0.40, 0.89, "La franja gris", "Está de pie sobre una franja gris y lisa, como una plataforma de piedra.", ""],
+   [0.25, 0.75, "Las colinas", "Detrás de las varas asoman colinas verdes.", ""],
+   [0.89, 0.87, "El monograma", "El monograma de Pamela Colman Smith, la ilustradora del mazo. Lo dejó en muchas de sus cartas.", ""]
   ]
  },
  "ten_of_wands": {
   "conjunto": null,
   "spots": [
    [0.56, 0.23, "Las diez varas", "Las diez varas que carga.", "the ten staves which he is carrying"],
-   [0.26, 0.67, "El hombre", "Un hombre oprimido por el peso de las varas.", "A man oppressed by the weight of the ten staves"]
+   [0.26, 0.67, "El hombre", "Un hombre oprimido por el peso de las varas.", "A man oppressed by the weight of the ten staves"],
+   [0.18, 0.13, "Los brotes", "Las varas conservan sus hojas, como en todo el palo de bastos.", ""],
+   [0.55, 0.38, "La cabeza oculta", "Las varas le tapan la cabeza: no se le ve el rostro.", ""],
+   [0.85, 0.78, "La casa", "Al fondo, entre árboles, una casa de tejado rojo, en la dirección en que camina.", ""],
+   [0.89, 0.90, "El monograma", "El monograma de Pamela Colman Smith, la ilustradora del mazo. Lo dejó en muchas de sus cartas.", ""]
   ]
  },
  "page_of_wands": {
@@ -71,7 +85,9 @@
   "spots": [
    [0.42, 0.33, "El joven", "Un joven en actitud de proclamar. Es desconocido pero fiel, y sus noticias son extrañas.", "He is unknown but faithful, and his tidings are strange."],
    [0.72, 0.49, "La vara", "Las varas de este palo siempre tienen hojas: es el palo de la vida.", "always in leaf, as it is a suit of life and animation", "Waite (1910), parte III, Reina de Bastos"],
-   [0.85, 0.70, "El paisaje", "Una escena parecida a la del caballero, con montículos o pirámides.", "In a scene similar to the former"]
+   [0.85, 0.70, "El paisaje", "Una escena parecida a la del caballero, con montículos o pirámides.", "In a scene similar to the former"],
+   [0.43, 0.18, "El sombrero", "Lleva un sombrero con una pluma roja.", ""],
+   [0.50, 0.94, "El rótulo", "Las figuras de la corte llevan su nombre en inglés al pie; las cartas numeradas, solo el número romano arriba.", ""]
   ]
  },
  "knight_of_wands": {
@@ -88,9 +104,9 @@
   "spots": [
    [0.28, 0.40, "La vara con hojas", "Las varas de este palo siempre tienen hojas, porque es el palo de la vida y la animación.", "The Wands throughout this suit are always in leaf"],
    [0.49, 0.42, "La reina", "Su carácter corresponde al del rey, pero es más magnética.", "the Queen's personality corresponds to that of the King, but is more magnetic"],
-   [0.73, 0.31, "El girasol", "Waite no comenta el girasol. Sin fuente, no le damos sentido.", ""],
+   [0.73, 0.31, "El girasol", "Sostiene un girasol en la mano izquierda.", ""],
    [0.16, 0.63, "Los leones del trono", "Waite asocia el león al rey de este palo; de los leones de la reina no dice nada.", ""],
-   [0.40, 0.79, "El gato negro", "Waite no comenta el gato negro. Sin fuente, no le damos sentido.", ""]
+   [0.40, 0.79, "El gato negro", "A sus pies, un gato negro sentado de frente.", ""]
   ]
  },
  "king_of_wands": {
@@ -100,7 +116,7 @@
    [0.42, 0.18, "La corona y el gorro", "Lleva bajo la corona un gorro de dignidad (cap of maintenance), como los otros tres reyes.", "what is called a cap of maintenance beneath his crown"],
    [0.65, 0.21, "El león del trono", "Se relaciona con el símbolo del león, bordado en el respaldo del trono.", "He connects with the symbol of the lion"],
    [0.44, 0.54, "El rey", "Su naturaleza es ardiente, ágil, animada, apasionada, noble.", "dark, ardent, lithe, animated, impassioned, noble"],
-   [0.65, 0.86, "La salamandra", "Waite no comenta la salamandra. Sin fuente, no le damos sentido.", ""]
+   [0.65, 0.86, "La salamandra", "Junto al trono, una pequeña salamandra.", ""]
   ]
  }
 }

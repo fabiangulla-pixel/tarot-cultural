@@ -10,6 +10,8 @@ import com.tarotcultural.domain.iconography.DeckInfo
 import com.tarotcultural.domain.iconography.Glyph
 import com.tarotcultural.domain.iconography.Iconography
 import com.tarotcultural.domain.iconography.IconographyEntry
+import com.tarotcultural.domain.iconography.LensCompare
+import com.tarotcultural.domain.iconography.LensKind
 import com.tarotcultural.domain.iconography.LensNote
 import com.tarotcultural.domain.iconography.LensSpot
 import com.tarotcultural.domain.iconography.SchemeElement
@@ -44,7 +46,7 @@ object IconographyLoader {
         }
         return try {
             val text = context.assets.open("$DIR/$LENSES").bufferedReader().use { it.readText() }
-            buildLenses(text, warn)?.let { (deck, byCard) -> withSchemes.withLenses(deck, byCard) } ?: withSchemes
+            buildLensFile(text, warn)?.let { withSchemes.withLenses(it.deckId, it.cards, it.motifs) } ?: withSchemes
         } catch (e: java.io.IOException) {
             warn("sin lupa de símbolos: ${e.message}")
             withSchemes
@@ -58,7 +60,13 @@ object IconographyLoader {
      * corpus_pipeline/simbolos/construir_lupa.py. Un símbolo fuera de la carta
      * se salta con aviso; una carta sin símbolos no entra.
      */
-    fun buildLenses(text: String, warn: (String) -> Unit = {}): Pair<String, Map<String, CardLens>>? {
+    fun buildLenses(text: String, warn: (String) -> Unit = {}): Pair<String, Map<String, CardLens>>? =
+        buildLensFile(text, warn)?.let { it.deckId to it.cards }
+
+    /** La lupa de un mazo con los nombres de sus motivos. */
+    data class LensSet(val deckId: String, val cards: Map<String, CardLens>, val motifs: Map<String, String>)
+
+    fun buildLensFile(text: String, warn: (String) -> Unit = {}): LensSet? {
         val file = try {
             json.decodeFromString<LensFile>(text)
         } catch (e: kotlinx.serialization.SerializationException) {
@@ -75,13 +83,29 @@ object IconographyLoader {
                     warn("$cardId: «${s.title}» fuera de la carta")
                     null
                 } else {
-                    LensSpot(s.x, s.y, s.title, s.text, s.quote, s.source)
+                    LensSpot(
+                        s.x, s.y, s.title, s.text, s.quote, s.source,
+                        kind = if (s.kind == null) {
+                            if (s.quote.isBlank()) LensKind.SEEN else LensKind.SOURCE
+                        } else {
+                            LensKind.parse(s.kind)
+                        },
+                        motif = s.motif?.takeIf { it in file.motifs }
+                    )
                 }
             }
-            if (spots.isEmpty()) null
-            else cardId to CardLens(dto.overall?.let { LensNote(it.text, it.quote, it.source) }, spots)
+            if (spots.isEmpty()) {
+                null
+            } else {
+                cardId to CardLens(
+                    dto.overall?.let { LensNote(it.text, it.quote, it.source) },
+                    spots,
+                    goldenDawn = dto.goldenDawn?.let { LensNote(it.text, it.quote, it.source) },
+                    compare = dto.compare?.let { LensCompare(it.deckId, it.note) }
+                )
+            }
         }.toMap()
-        return file.deckId to byCard
+        return LensSet(file.deckId, byCard, file.motifs)
     }
 
     const val SCHEMES = "esquemas_rws.json"
@@ -178,10 +202,23 @@ object IconographyLoader {
     internal data class SchemeElementDto(val glyph: String, val label: String, val zone: String)
 
     @Serializable
-    internal data class LensFile(val schemaVersion: Int, val deckId: String, val cards: Map<String, LensDto>)
+    internal data class LensFile(
+        val schemaVersion: Int,
+        val deckId: String,
+        val cards: Map<String, LensDto>,
+        val motifs: Map<String, String> = emptyMap()
+    )
 
     @Serializable
-    internal data class LensDto(val overall: LensNoteDto? = null, val spots: List<LensSpotDto>)
+    internal data class LensDto(
+        val overall: LensNoteDto? = null,
+        val spots: List<LensSpotDto>,
+        val goldenDawn: LensNoteDto? = null,
+        val compare: LensCompareDto? = null
+    )
+
+    @Serializable
+    internal data class LensCompareDto(val deckId: String, val note: String)
 
     @Serializable
     internal data class LensNoteDto(val text: String, val quote: String, val source: String)
@@ -193,7 +230,9 @@ object IconographyLoader {
         val title: String,
         val text: String,
         val quote: String = "",
-        val source: String
+        val source: String,
+        val kind: String? = null,
+        val motif: String? = null
     )
 
     @Serializable

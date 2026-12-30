@@ -1,5 +1,7 @@
 package com.tarotcultural.domain.iconography
 
+import com.tarotcultural.domain.model.TarotCatalog
+
 /** Un mazo histórico, con lo que sus fuentes dicen de él. */
 data class DeckInfo(
     val id: String,
@@ -33,14 +35,31 @@ class Iconography(
     val decks: Map<String, DeckInfo>,
     private val cards: Map<String, List<IconographyEntry>>,
     private val schemes: Map<String, Map<String, CardScheme>> = emptyMap(),
-    private val lenses: Map<String, Map<String, CardLens>> = emptyMap()
+    private val lenses: Map<String, Map<String, CardLens>> = emptyMap(),
+    private val motifNames: Map<String, String> = emptyMap()
 ) {
     /** La lupa de símbolos de una carta en un mazo, si la hay. */
     fun lens(deckId: String, cardId: String): CardLens? = lenses[deckId]?.get(cardId)
 
-    /** Copia con la lupa de símbolos de un mazo. */
-    fun withLenses(deckId: String, byCard: Map<String, CardLens>): Iconography =
-        Iconography(decks, cards, schemes, lenses + (deckId to byCard))
+    /** Copia con la lupa de símbolos de un mazo y los nombres de sus motivos. */
+    fun withLenses(deckId: String, byCard: Map<String, CardLens>, motifs: Map<String, String> = emptyMap()): Iconography =
+        Iconography(decks, cards, schemes, lenses + (deckId to byCard), motifNames + motifs)
+
+    private val motifs: Map<String, Map<String, List<MotifHit>>> by lazy {
+        val order = TarotCatalog.cards.map { it.cardId }
+        lenses.mapValues { (_, byCard) -> motifIndex(byCard, order) }
+    }
+
+    /** Nombre para mostrar de un motivo («el sol»); null si no se conoce. */
+    fun motifName(motif: String): String? = motifNames[motif]
+
+    /** Las otras cartas del mazo donde aparece el motivo, en el orden del catálogo. */
+    fun motifHits(deckId: String, motif: String, exceptCard: String): List<MotifHit> =
+        motifs[deckId]?.get(motif).orEmpty().filter { it.cardId != exceptCard }
+
+    /** La imagen de una carta en un mazo, si se puede mostrar. */
+    fun entry(deckId: String, cardId: String): IconographyEntry? =
+        cards[cardId]?.firstOrNull { it.deckId == deckId && it.image != null }
 
     /**
      * La versión de una carta que se puede mirar con lupa: la primera con
@@ -55,7 +74,7 @@ class Iconography(
 
     /** Copia con las láminas esquemáticas de un mazo. */
     fun withSchemes(deckId: String, byCard: Map<String, CardScheme>): Iconography =
-        Iconography(decks, cards, schemes + (deckId to byCard), lenses)
+        Iconography(decks, cards, schemes + (deckId to byCard), lenses, motifNames)
 
     /** Las versiones de una carta, de la más antigua a la más reciente. */
     fun timeline(cardId: String): List<Pair<DeckInfo, IconographyEntry>> =

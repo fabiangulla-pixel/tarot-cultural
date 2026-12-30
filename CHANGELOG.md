@@ -2,6 +2,45 @@
 
 Formato basado en [Keep a Changelog](https://keepachangelog.com/es-ES/1.1.0/).
 
+## [0.10.0] - 2026-12-29
+
+La lupa pasa a funcionar como la cartela de un museo digital.
+
+### Añadido
+- **Color según la fuente**: cada número de la lupa dice de dónde sale lo que
+  explica: aro ocre para la glosa de Waite, discontinuo para lo que solo se ve
+  y azul para la comparación con otro mazo. Una leyenda lo recuerda y la nube
+  lo rotula («Según Waite», «Se ve · Waite no lo comenta», «Comparación»).
+- **Cartela**: título, mazo, lugar y fecha, y autoría (Pamela Colman Smith,
+  bajo la dirección de A. E. Waite).
+- **Recorrido guiado**: la lupa pasa sola de símbolo en símbolo, el tiempo de
+  leer cada uno; se pausa con un toque.
+- **Golden Dawn**: las 36 cartas numeradas (del dos al diez) muestran su
+  título en el *Libro T* («Señor de la Ruina», «Señor de la Opresión»…) y su
+  decanato. Fuente: *The Equinox*, vol. I, n.º 8 (Londres, 1912), dominio
+  público; extraído por `extraer_libro_t.py`.
+- **Comparar**: una cortina deslizable pone la carta sobre su precedente: el
+  Sola Busca (c. 1491) para los menores y el Marsella de Nicolas Conver (1760)
+  para los mayores. En el Tres de Espadas, la nota recuerda que el corazón
+  atravesado viene casi literalmente del Sola Busca.
+- **También en otras cartas**: 27 motivos (el sol, la luna, el agua, el
+  perro, las coronas, el monograma de la ilustradora…) enlazan los símbolos;
+  al tocar una carta, la lupa salta a ese detalle y «‹ Volver a…» regresa.
+
+### Cambiado
+- **Menores completados**: 59 símbolos nuevos en las 17 cartas que tenían dos
+  o tres (Diez de Espadas, Diez de Bastos, Ocho de Oros…). Solo lo que se ve
+  en la imagen, sin atribuirle significados. Ninguna carta baja ya de cuatro
+  símbolos (415 en total).
+- Los 28 símbolos que solo decían «Waite no lo comenta» describen ahora lo que
+  se ve; la etiqueta ya avisa que no hay glosa.
+- La nube aprovecha todo el alto libre hasta el aro del zoom, y un
+  desvanecido avisa cuando queda texto por leer.
+
+### Corregido
+- Con letra grande, «Rider-Waite-Smith» se partía letra a letra («Smit / h»)
+  en la estampa del día.
+
 ## [0.9.1] - 2026-12-28
 
 Segunda auditoría visual. Se revisaron a ojo los 356 símbolos de la lupa y se

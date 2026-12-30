@@ -134,7 +134,7 @@ private fun DailyPrintCard(onOpenCard: (String) -> Unit) {
                 }
                 Text(card?.canonicalName.orEmpty(), style = MaterialTheme.typography.headlineMedium)
                 Spacer(Modifier.height(10.dp))
-                Text(print.deck.name, style = MaterialTheme.typography.bodyLarge, color = Arcan.Ink)
+                Text(breakAfterHyphens(print.deck.name), style = MaterialTheme.typography.bodyLarge, color = Arcan.Ink)
                 Text("${print.deck.place} · ${print.deck.date}", style = MaterialTheme.typography.bodyMedium, color = Arcan.InkSoft)
                 print.entry.variant?.let {
                     Text(it, style = MaterialTheme.typography.bodySmall.copy(fontStyle = FontStyle.Italic), color = Arcan.InkMuted)
@@ -180,6 +180,12 @@ private fun Entry(numeral: String, title: String, subtitle: String, onClick: () 
         Text("›", style = MaterialTheme.typography.headlineSmall, color = Arcan.Vermilion, modifier = Modifier.align(Alignment.CenterVertically).padding(start = 12.dp))
     }
 }
+
+/**
+ * Permite cortar la línea tras cada guion: «Rider-Waite-Smith» se partía letra a
+ * letra («Smit / h») con letra grande, porque Android no corta ahí por su cuenta.
+ */
+internal fun breakAfterHyphens(s: String): String = s.replace("-", "-\u200B")
 
 /** «ARCANO MAYOR 19»: el número no se queda solo en otra línea. */
 internal fun noOrphanNumber(s: String): String = s.replace(Regex(" (\\S{1,4})$"), "\u00A0$1")

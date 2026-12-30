@@ -27,7 +27,10 @@
   "spots": [
    [0.51, 0.12, "Las copas alzadas", "Alzan las copas como si brindaran unas por otras.", "with cups uplifted, as if pledging one another"],
    [0.49, 0.54, "Las doncellas", "Doncellas en un jardín.", "Maidens in a garden-ground"],
-   [0.16, 0.77, "Los frutos", "Waite solo dice que están en un jardín; no comenta los frutos.", ""]
+   [0.16, 0.77, "Los frutos", "A sus pies, frutos y flores del jardín.", ""],
+   [0.47, 0.32, "De espaldas", "La del centro está de espaldas: no se le ve el rostro.", ""],
+   [0.88, 0.91, "La calabaza", "A los pies, una calabaza y racimos de uvas.", ""],
+   [0.89, 0.68, "El monograma", "El monograma de Pamela Colman Smith, la ilustradora del mazo. Lo dejó en muchas de sus cartas.", ""]
   ]
  },
  "four_of_cups": {
@@ -74,16 +77,24 @@
  "eight_of_cups": {
   "conjunto": null,
   "spots": [
-   [0.23, 0.24, "La luna", "Waite no comenta la luna. Sin fuente, no le damos sentido.", ""],
+   [0.23, 0.24, "La luna", "En el cielo, una luna con rostro.", ""],
    [0.62, 0.58, "El hombre", "Un hombre abatido abandona las copas de su felicidad, de su empresa o de lo que antes le importaba.", "A man of dejected aspect is deserting the cups of his felicity"],
-   [0.41, 0.72, "Las copas", "Las copas que deja atrás.", "deserting the cups of his felicity, enterprise, under-taking or previous concern"]
+   [0.41, 0.72, "Las copas", "Las copas que deja atrás.", "deserting the cups of his felicity, enterprise, under-taking or previous concern"],
+   [0.88, 0.40, "Los peñascos", "Camina hacia montañas oscuras y escarpadas.", ""],
+   [0.79, 0.60, "El bastón", "Lleva un bastón de caminante.", ""],
+   [0.12, 0.63, "El agua", "Una franja de agua separa las copas de las montañas.", ""],
+   [0.90, 0.92, "El monograma", "El monograma de Pamela Colman Smith, la ilustradora del mazo. Lo dejó en muchas de sus cartas.", ""]
   ]
  },
  "nine_of_cups": {
   "conjunto": null,
   "spots": [
    [0.49, 0.30, "Las copas en el mostrador", "Sobre el mostrador arqueado hay abundante vino, como si el futuro también estuviera asegurado.", "abundant refreshment of wine is on the arched counter behind him"],
-   [0.49, 0.58, "El personaje", "Un personaje de buen aspecto que ha comido a gusto. Waite advierte que la imagen solo muestra el lado material.", "A goodly personage has feasted to his heart's content"]
+   [0.49, 0.58, "El personaje", "Un personaje de buen aspecto que ha comido a gusto. Waite advierte que la imagen solo muestra el lado material.", "A goodly personage has feasted to his heart's content"],
+   [0.50, 0.42, "El gorro rojo", "Lleva un gorro rojo.", ""],
+   [0.24, 0.74, "El banco", "Está sentado en un banco de madera.", ""],
+   [0.86, 0.52, "La tela azul", "Una tela azul cubre el mostrador y cae hasta el suelo, a sus espaldas.", ""],
+   [0.87, 0.90, "El monograma", "El monograma de Pamela Colman Smith, la ilustradora del mazo. Lo dejó en muchas de sus cartas.", ""]
   ]
  },
  "ten_of_cups": {
@@ -99,14 +110,18 @@
   "conjunto": null,
   "spots": [
    [0.22, 0.30, "El pez en la copa", "Un pez sale de una copa para mirarlo: las imágenes de la mente que toman forma.", "It is the pictures of the mind taking form."],
-   [0.49, 0.44, "El paje", "Un paje agradable, de aire estudioso y atento, contempla el pez.", "of studious and intent aspect"]
+   [0.49, 0.44, "El paje", "Un paje agradable, de aire estudioso y atento, contempla el pez.", "of studious and intent aspect"],
+   [0.62, 0.20, "El tocado", "Lleva un tocado azul con una larga tela que cae sobre el hombro.", ""],
+   [0.64, 0.51, "La túnica", "La túnica está estampada con flores rosadas.", ""],
+   [0.20, 0.74, "El mar", "Detrás, el mar con olas.", ""],
+   [0.50, 0.94, "El rótulo", "Las figuras de la corte llevan su nombre en inglés al pie; las cartas numeradas, solo el número romano arriba.", ""]
   ]
  },
  "knight_of_cups": {
   "conjunto": null,
   "spots": [
    [0.35, 0.16, "El yelmo alado", "Lleva un yelmo alado, que alude a las gracias superiores de la imaginación.", "wearing a winged helmet, referring to those higher graces of the imagination"],
-   [0.62, 0.31, "La copa", "Waite no comenta la copa del caballero. Sin fuente, no le damos sentido.", ""],
+   [0.62, 0.31, "La copa", "Lleva la copa en alto, delante de sí.", ""],
    [0.29, 0.46, "El caballero", "Elegante, pero no guerrero. También es un soñador.", "He too is a dreamer"],
    [0.71, 0.63, "El caballo", "Cabalga tranquilo.", "riding quietly"]
   ]

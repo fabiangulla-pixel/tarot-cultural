@@ -14,4 +14,10 @@ class NoOrphanNumberTest {
     fun lasPalabrasLargasNoSeTocan() {
         assertEquals("ARCANO MENOR · BASTOS", noOrphanNumber("ARCANO MENOR · BASTOS"))
     }
+
+    @Test
+    fun losNombresConGuionPuedenCortarseTrasElGuion() {
+        assertEquals("Rider-\u200BWaite-\u200BSmith", breakAfterHyphens("Rider-Waite-Smith"))
+        assertEquals("Sola Busca", breakAfterHyphens("Sola Busca"))
+    }
 }
