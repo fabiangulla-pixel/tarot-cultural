@@ -132,7 +132,9 @@ MAZOS = {
     "minchiate-florence": {
         "nombre": "Minchiate florentina",
         "fecha": "1860-1890",
-        "orden": 1875,
+        # El primer año, como los demás intervalos: la regla de la ficha
+        # muestra «1860» y debe ir antes del Solesio (1865).
+        "orden": 1860,
         "lugar": "Florencia",
         "taller": "A. Baragioli, editor",
         "coleccion": "Bibliothèque nationale de France",

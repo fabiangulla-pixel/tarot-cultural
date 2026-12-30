@@ -226,9 +226,14 @@ fun CenturiesBand(
 /** Ancho de una parada de la regla: el punto (44 dp de toque) y su año. */
 private val STOP_WIDTH = 56.dp
 
-/** «c. 1450-1470» → «1450»; «1701-1715» → «1701»: lo que cabe bajo un punto. */
+/**
+ * «c. 1450-1470» → «1450»; «1701-1715» → «1701»; «mediados del siglo XV» →
+ * «s. XV»: lo que cabe bajo un punto.
+ */
 internal fun shortYear(date: String): String =
-    Regex("""\d{3,4}""").find(date)?.value ?: date
+    Regex("""\d{3,4}""").find(date)?.value
+        ?: Regex("""siglo ([IVXL]+)""").find(date)?.let { "s. ${it.groupValues[1]}" }
+        ?: date
 
 /**
  * Botón que abre la lupa de símbolos. Si la lupa es de otro mazo que el que se
