@@ -228,6 +228,14 @@ en una sola línea de OCR → matching por n-gramas en ambos motores.
 - `gradlew lintDebug`: sin errores; solo avisos de versiones nuevas de dependencias.
 - Deuda consciente: sin ktlint/detekt; APK de depuración (sin firma de publicación).
 
+## Licencia
+
+- **Código:** MIT ([LICENSE](LICENSE)).
+- **Textos, fichas y descripciones de símbolos, nombre e ícono:** todos los derechos
+  reservados ([LICENSE-CONTENIDOS.md](LICENSE-CONTENIDOS.md)).
+- **Obras de dominio público y materiales de terceros:** conservan su condición o su
+  propia licencia.
+
 ## Próximos pasos
 
 1. Probar en un teléfono con el mazo físico; calibrar el umbral 0.65.
