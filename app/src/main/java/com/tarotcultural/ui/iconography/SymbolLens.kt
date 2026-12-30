@@ -20,7 +20,6 @@ import androidx.compose.foundation.border
 import androidx.compose.foundation.clickable
 import androidx.compose.foundation.gestures.detectHorizontalDragGestures
 import androidx.compose.foundation.gestures.detectTapGestures
-import androidx.compose.foundation.horizontalScroll
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.BoxWithConstraints
@@ -627,7 +626,8 @@ private fun LensBubble(
     }
 }
 
-/** «El sol también en:» y las cartas, que se tocan para saltar a ese símbolo. */
+/** «También en otras cartas:» y las cartas, que se tocan para saltar a ese símbolo. */
+@OptIn(ExperimentalLayoutApi::class)
 @Composable
 private fun MotifStrip(motif: String, hits: List<MotifHit>, onJump: (MotifHit) -> Unit) {
     Text(
@@ -636,9 +636,11 @@ private fun MotifStrip(motif: String, hits: List<MotifHit>, onJump: (MotifHit) -
         color = Arcan.InkSoft,
         modifier = Modifier.semantics { contentDescription = "${motif.replaceFirstChar { it.uppercase() }}, también en otras cartas" }
     )
-    Row(
-        Modifier.horizontalScroll(rememberScrollState()).padding(top = 2.dp),
-        horizontalArrangement = Arrangement.spacedBy(6.dp)
+    // Todas a la vista, en renglones: una tira que se desliza de lado escondía las últimas.
+    FlowRow(
+        Modifier.padding(top = 2.dp),
+        horizontalArrangement = Arrangement.spacedBy(6.dp),
+        verticalArrangement = Arrangement.spacedBy(2.dp)
     ) {
         hits.forEach { hit ->
             val name = TarotCatalog.byId(hit.cardId)?.canonicalName ?: hit.cardId

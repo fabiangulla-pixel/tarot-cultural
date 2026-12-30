@@ -26,6 +26,7 @@ La lupa pasa a funcionar como la cartela de un museo digital.
 - **También en otras cartas**: 27 motivos (el sol, la luna, el agua, el
   perro, las coronas, el monograma de la ilustradora…) enlazan los símbolos;
   al tocar una carta, la lupa salta a ese detalle y «‹ Volver a…» regresa.
+  Las cartas se muestran todas, en renglones.
 
 ### Cambiado
 - **Menores completados**: 59 símbolos nuevos en las 17 cartas que tenían dos
