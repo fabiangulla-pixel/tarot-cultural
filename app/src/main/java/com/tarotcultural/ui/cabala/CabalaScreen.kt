@@ -333,7 +333,7 @@ private fun SectionText(s: CabalaSection, onOpenCard: (String) -> Unit) {
 }
 
 @Composable
-private fun CardStrip(cards: List<String>, onOpenCard: (String) -> Unit) {
+internal fun CardStrip(cards: List<String>, onOpenCard: (String) -> Unit) {
     Row(
         Modifier.padding(top = 12.dp, bottom = 4.dp).horizontalScroll(rememberScrollState()),
         horizontalArrangement = Arrangement.spacedBy(10.dp)

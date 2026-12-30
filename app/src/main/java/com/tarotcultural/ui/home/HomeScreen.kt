@@ -50,7 +50,8 @@ class HomeActions(
     val onGraph: () -> Unit,
     val onCabala: () -> Unit,
     val onJung: () -> Unit,
-    val onNotes: () -> Unit
+    val onNotes: () -> Unit,
+    val onWorkshop: () -> Unit
 )
 
 /**
@@ -82,6 +83,7 @@ fun HomeScreen(actions: HomeActions) {
         Entry("IV", "La cábala y el tarot", "El Árbol de la Vida, las letras y cómo llegaron a las cartas", actions.onCabala)
         Entry("V", "Jung y el tarot", "Arquetipos, el viaje del Loco y lo que discuten los historiadores", actions.onJung)
         Entry("VI", "Notas de clase", "Lo que se dijo en el curso, carta por carta", actions.onNotes)
+        Entry("VII", "Crea tu propia carta", "Compón un arcano nuevo con piezas de un tarot de 1701", actions.onWorkshop)
         Spacer(Modifier.height(24.dp))
         Text(
             "ArcanApp no lee la suerte: cuenta la historia de las cartas.",

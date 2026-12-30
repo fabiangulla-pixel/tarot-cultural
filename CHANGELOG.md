@@ -4,9 +4,17 @@ Formato basado en [Keep a Changelog](https://keepachangelog.com/es-ES/1.1.0/).
 
 ## [0.11.0] - 2026-12-30
 
-La cábala, explicada, y una red con más relaciones y con sus razones.
+La cábala, explicada; una red con más relaciones y con sus razones; y un taller
+para componer cartas propias.
 
 ### Añadido
+- **Crea tu propia carta** (entrada VII de la portada): un taller con veinte
+  piezas recortadas del tarot de Jean Dodal (Lyon, 1701-1715, dominio público).
+  Cada pieza que se suma busca su sitio; después se puede mover, agrandar,
+  girar, reflejar o cambiar de capa. Lleva número y nombre, se guarda en el
+  teléfono y se comparte como imagen. La cartela dice de qué carta sale cada
+  pieza y qué otras cartas comparten sus símbolos. Sin IA generativa: los
+  recortes los hace `corpus_pipeline/taller/recortar.py` sobre los originales.
 - **La cábala y el tarot** (entrada IV de la portada): Árbol de la Vida que se
   toca, con las diez séfiras y los veintidós senderos; ensayos sobre el origen
   de la correspondencia, el Séfer Yetzirá, las cartas menores y lo que objetan

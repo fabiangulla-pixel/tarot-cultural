@@ -1,0 +1,204 @@
+package com.tarotcultural.ui.taller
+
+import android.app.Application
+import android.content.Context
+import android.net.Uri
+import android.util.Log
+import androidx.core.content.FileProvider
+import androidx.lifecycle.AndroidViewModel
+import androidx.lifecycle.ViewModel
+import androidx.lifecycle.ViewModelProvider
+import androidx.lifecycle.viewModelScope
+import com.tarotcultural.data.taller.PieceLoader
+import com.tarotcultural.di.AppContainer
+import com.tarotcultural.domain.taller.CardDesign
+import com.tarotcultural.domain.taller.PieceCatalog
+import com.tarotcultural.domain.taller.Workshop
+import java.io.File
+import java.io.IOException
+import kotlinx.coroutines.Dispatchers
+import kotlinx.coroutines.Job
+import kotlinx.coroutines.NonCancellable
+import kotlinx.coroutines.delay
+import kotlinx.coroutines.flow.MutableStateFlow
+import kotlinx.coroutines.flow.StateFlow
+import kotlinx.coroutines.flow.asStateFlow
+import kotlinx.coroutines.flow.update
+import kotlinx.coroutines.launch
+import kotlinx.coroutines.withContext
+
+data class TallerState(
+    val catalog: PieceCatalog? = null,
+    val painter: CardPainter? = null,
+    val saved: List<CardDesign> = emptyList(),
+    /** La carta abierta; null en la galería. */
+    val design: CardDesign? = null,
+    val selected: Int? = null,
+    /** Cambia con cada pieza sumada: dispara su aparición. */
+    val added: Int = 0,
+    val canUndo: Boolean = false,
+    val message: String? = null
+)
+
+/** Taller «Crea tu propia carta». Guarda solo, poco después de cada cambio. */
+class TallerViewModel(app: Application, private val container: AppContainer) : AndroidViewModel(app) {
+    private val _state = MutableStateFlow(TallerState())
+    val state: StateFlow<TallerState> = _state.asStateFlow()
+
+    private lateinit var workshop: Workshop
+    private val undo = ArrayDeque<CardDesign>()
+    private var saving: Job? = null
+
+    init {
+        viewModelScope.launch {
+            val (catalog, painter) = withContext(Dispatchers.Default) {
+                val c = container.pieces
+                c to CardPainter(app, PieceLoader.images(app, c))
+            }
+            val saved = withContext(Dispatchers.IO) { container.designs.all() }
+            workshop = Workshop(catalog)
+            _state.update { it.copy(catalog = catalog, painter = painter, saved = saved) }
+            if (saved.isEmpty()) newDesign()
+        }
+    }
+
+    fun newDesign() = open(CardDesign(id = System.currentTimeMillis().toString()))
+
+    fun open(design: CardDesign) {
+        undo.clear()
+        _state.update { it.copy(design = design, selected = null, canUndo = false) }
+    }
+
+    /** Vuelve a la galería. Una carta en blanco no se guarda. */
+    fun close() {
+        val design = _state.value.design ?: return
+        saving?.cancel()
+        viewModelScope.launch {
+            val saved = withContext(Dispatchers.IO + NonCancellable) {
+                if (design.isBlank) container.designs.delete(design.id) else container.designs.save(design)
+                container.designs.all()
+            }
+            _state.update { it.copy(design = null, selected = null, saved = saved) }
+        }
+    }
+
+    fun delete(design: CardDesign) {
+        viewModelScope.launch {
+            val saved = withContext(Dispatchers.IO) { container.designs.delete(design.id); container.designs.all() }
+            _state.update { it.copy(saved = saved) }
+        }
+    }
+
+    fun add(pieceId: String) {
+        val before = _state.value.design ?: return
+        val after = workshop.add(before, pieceId)
+        if (after === before) {
+            _state.update { it.copy(message = "Caben ${Workshop.MAX_PIECES} piezas. Quita una para sumar otra.") }
+            return
+        }
+        change { after }
+        // La recién llegada queda elegida: es la última de esa pieza que puso el taller.
+        val index = after.pieces.indexOfLast { it.pieceId == pieceId && !it.placedByHand }
+        _state.update { it.copy(selected = index, added = it.added + 1) }
+    }
+
+    fun select(index: Int?) = _state.update { it.copy(selected = index) }
+
+    /** Al empezar un gesto: deshacer vuelve a como estaba antes, no a cada milímetro. */
+    fun beginGesture() { _state.value.design?.let(::remember) }
+
+    fun transform(dx: Float = 0f, dy: Float = 0f, zoom: Float = 1f, turn: Float = 0f) {
+        val i = _state.value.selected ?: return
+        set { workshop.transform(it, i, dx, dy, zoom, turn) }
+    }
+
+    fun nudge(zoom: Float = 1f, turn: Float = 0f) { beginGesture(); transform(zoom = zoom, turn = turn) }
+
+    fun flip() { val i = _state.value.selected ?: return; change { workshop.flip(it, i) } }
+
+    fun shift(up: Boolean) {
+        val i = _state.value.selected ?: return
+        val design = _state.value.design ?: return
+        val (next, to) = workshop.shift(design, i, up)
+        change { next }
+        _state.update { it.copy(selected = to) }
+    }
+
+    fun remove() {
+        val i = _state.value.selected ?: return
+        change { workshop.remove(it, i) }
+        _state.update { it.copy(selected = null) }
+    }
+
+    fun tidy() = change { workshop.tidy(it) }
+    fun setTitle(title: String) = set { it.copy(title = title.take(MAX_TITLE)) }
+    fun setNumber(text: String) = set { d -> d.copy(number = text.filter { it.isDigit() }.take(2).toIntOrNull()?.takeIf { it > 0 }) }
+
+    fun undo() {
+        val last = undo.removeLastOrNull() ?: return
+        _state.update { it.copy(design = last, selected = null, canUndo = undo.isNotEmpty()) }
+        saveSoon()
+    }
+
+    fun motifs(design: CardDesign) = workshop.motifs(design)
+    fun messageShown() = _state.update { it.copy(message = null) }
+
+    /** Prepara la imagen para compartir; null si no se pudo escribir. */
+    suspend fun exportImage(context: Context): Uri? {
+        val s = _state.value
+        val design = s.design ?: return null
+        val painter = s.painter ?: return null
+        return withContext(Dispatchers.IO) {
+            try {
+                val dir = File(context.cacheDir, "cartas").apply { deleteRecursively(); mkdirs() }
+                val file = File(dir, "carta-${System.currentTimeMillis()}.png")
+                val image = painter.bitmap(design, EXPORT_WIDTH)
+                file.outputStream().use { image.compress(android.graphics.Bitmap.CompressFormat.PNG, 100, it) }
+                image.recycle()
+                FileProvider.getUriForFile(context, "${context.packageName}.compartir", file)
+            } catch (e: IOException) {
+                Log.w("Taller", "no se pudo exportar", e)
+                _state.update { it.copy(message = "No se pudo preparar la imagen.") }
+                null
+            }
+        }
+    }
+
+    private fun remember(design: CardDesign) {
+        if (undo.lastOrNull() == design) return
+        undo.addLast(design)
+        while (undo.size > MAX_UNDO) undo.removeFirst()
+        _state.update { it.copy(canUndo = true) }
+    }
+
+    private fun change(edit: (CardDesign) -> CardDesign) {
+        _state.value.design?.let(::remember)
+        set(edit)
+    }
+
+    private fun set(edit: (CardDesign) -> CardDesign) {
+        _state.update { s -> s.copy(design = s.design?.let(edit)) }
+        saveSoon()
+    }
+
+    private fun saveSoon() {
+        saving?.cancel()
+        saving = viewModelScope.launch {
+            delay(SAVE_DELAY_MS)
+            val design = _state.value.design ?: return@launch
+            if (!design.isBlank) withContext(Dispatchers.IO) { container.designs.save(design) }
+        }
+    }
+
+    companion object {
+        const val MAX_TITLE = 24
+        private const val MAX_UNDO = 40
+        private const val SAVE_DELAY_MS = 600L
+        private const val EXPORT_WIDTH = 1080
+
+        fun factory(app: Application, container: AppContainer) = object : ViewModelProvider.Factory {
+            @Suppress("UNCHECKED_CAST")
+            override fun <T : ViewModel> create(modelClass: Class<T>): T = TallerViewModel(app, container) as T
+        }
+    }
+}

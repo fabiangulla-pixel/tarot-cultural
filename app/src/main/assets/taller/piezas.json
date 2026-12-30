@@ -1,0 +1,237 @@
+{
+ "schemaVersion": 1,
+ "source": "Jean Dodal, Lyon, 1701-1715. Bibliothèque nationale de France. Dominio público, vía Wikimedia Commons.",
+ "pieces": [
+  {
+   "id": "paisaje_luna",
+   "name": "La laguna, las torres y los perros",
+   "kind": "paisaje",
+   "card": "the_moon",
+   "motifs": [
+    "symbol:motivo_agua",
+    "symbol:motivo_perro",
+    "symbol:motivo_edificios"
+   ],
+   "scale": 1.0,
+   "width": 771,
+   "height": 923
+  },
+  {
+   "id": "laguna",
+   "name": "La laguna del cangrejo",
+   "kind": "paisaje",
+   "card": "the_moon",
+   "motifs": [
+    "symbol:motivo_agua"
+   ],
+   "scale": 1.0,
+   "width": 771,
+   "height": 489
+  },
+  {
+   "id": "sol",
+   "name": "El sol",
+   "kind": "cielo",
+   "card": "the_sun",
+   "motifs": [
+    "symbol:motivo_sol"
+   ],
+   "scale": 1.0,
+   "width": 727,
+   "height": 653
+  },
+  {
+   "id": "luna",
+   "name": "La luna",
+   "kind": "cielo",
+   "card": "the_moon",
+   "motifs": [
+    "symbol:motivo_luna"
+   ],
+   "scale": 1.0,
+   "width": 584,
+   "height": 380
+  },
+  {
+   "id": "estrella",
+   "name": "La estrella grande",
+   "kind": "cielo",
+   "card": "the_star",
+   "motifs": [
+    "symbol:motivo_estrellas"
+   ],
+   "scale": 0.7,
+   "width": 322,
+   "height": 281
+  },
+  {
+   "id": "estrella_amarilla",
+   "name": "Una estrella amarilla",
+   "kind": "cielo",
+   "card": "the_star",
+   "motifs": [
+    "symbol:motivo_estrellas"
+   ],
+   "scale": 0.35,
+   "width": 185,
+   "height": 182
+  },
+  {
+   "id": "estrella_azul",
+   "name": "Una estrella azul",
+   "kind": "cielo",
+   "card": "the_star",
+   "motifs": [
+    "symbol:motivo_estrellas"
+   ],
+   "scale": 0.35,
+   "width": 169,
+   "height": 150
+  },
+  {
+   "id": "corona",
+   "name": "La corona",
+   "kind": "cielo",
+   "card": "ace_of_swords",
+   "motifs": [
+    "symbol:motivo_corona"
+   ],
+   "scale": 0.9,
+   "width": 560,
+   "height": 351
+  },
+  {
+   "id": "cupido",
+   "name": "Cupido",
+   "kind": "cielo",
+   "card": "the_lovers",
+   "motifs": [],
+   "scale": 1.1,
+   "width": 758,
+   "height": 631
+  },
+  {
+   "id": "angel_trompeta",
+   "name": "El ángel de la trompeta",
+   "kind": "cielo",
+   "card": "judgement",
+   "motifs": [
+    "symbol:motivo_angel"
+   ],
+   "scale": 1.2,
+   "width": 763,
+   "height": 901
+  },
+  {
+   "id": "loco",
+   "name": "El Loco",
+   "kind": "figura",
+   "card": "the_fool",
+   "motifs": [],
+   "scale": 1.0,
+   "width": 751,
+   "height": 1386
+  },
+  {
+   "id": "templanza",
+   "name": "El ángel de la Templanza",
+   "kind": "figura",
+   "card": "temperance",
+   "motifs": [
+    "symbol:motivo_angel"
+   ],
+   "scale": 1.0,
+   "width": 738,
+   "height": 1318
+  },
+  {
+   "id": "gemelos",
+   "name": "Los gemelos",
+   "kind": "figura",
+   "card": "the_sun",
+   "motifs": [
+    "symbol:motivo_nino"
+   ],
+   "scale": 0.8,
+   "width": 513,
+   "height": 577
+  },
+  {
+   "id": "diablo",
+   "name": "El Diablo",
+   "kind": "figura",
+   "card": "the_devil",
+   "motifs": [],
+   "scale": 1.0,
+   "width": 722,
+   "height": 1223
+  },
+  {
+   "id": "torre",
+   "name": "La torre herida",
+   "kind": "figura",
+   "card": "the_tower",
+   "motifs": [
+    "symbol:motivo_edificios",
+    "symbol:motivo_corona"
+   ],
+   "scale": 1.1,
+   "width": 769,
+   "height": 1284
+  },
+  {
+   "id": "perro",
+   "name": "El perro que aúlla",
+   "kind": "objeto",
+   "card": "the_moon",
+   "motifs": [
+    "symbol:motivo_perro"
+   ],
+   "scale": 1.0,
+   "width": 293,
+   "height": 328
+  },
+  {
+   "id": "copa",
+   "name": "La copa",
+   "kind": "objeto",
+   "card": "ace_of_cups",
+   "motifs": [],
+   "scale": 1.0,
+   "width": 693,
+   "height": 1456
+  },
+  {
+   "id": "espada",
+   "name": "La espada",
+   "kind": "objeto",
+   "card": "ace_of_swords",
+   "motifs": [],
+   "scale": 1.2,
+   "width": 400,
+   "height": 1156
+  },
+  {
+   "id": "basto",
+   "name": "El basto",
+   "kind": "objeto",
+   "card": "ace_of_wands",
+   "motifs": [
+    "symbol:motivo_nubes"
+   ],
+   "scale": 1.2,
+   "width": 693,
+   "height": 1446
+  },
+  {
+   "id": "oros",
+   "name": "El oro",
+   "kind": "objeto",
+   "card": "ace_of_pentacles",
+   "motifs": [],
+   "scale": 0.9,
+   "width": 625,
+   "height": 573
+  }
+ ]
+}

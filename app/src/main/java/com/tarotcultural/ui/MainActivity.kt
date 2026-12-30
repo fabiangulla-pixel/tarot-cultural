@@ -16,6 +16,8 @@ import com.tarotcultural.domain.cabala.CabalaLayer
 import com.tarotcultural.ui.cabala.CabalaScreen
 import com.tarotcultural.ui.cabala.LocalCabala
 import com.tarotcultural.ui.jung.LocalJung
+import com.tarotcultural.ui.taller.TallerScreen
+import com.tarotcultural.ui.taller.TallerViewModel
 import com.tarotcultural.domain.jung.JungLayer
 import com.tarotcultural.domain.literatura.LiteraturaLayer
 import com.tarotcultural.ui.literatura.LocalLiteratura
@@ -23,6 +25,7 @@ import androidx.compose.runtime.CompositionLocalProvider
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.withContext
 import androidx.compose.ui.Modifier
+import androidx.compose.ui.platform.LocalContext
 import androidx.lifecycle.viewmodel.compose.viewModel
 import androidx.navigation.NavHostController
 import androidx.navigation.compose.NavHost
@@ -56,6 +59,7 @@ object Routes {
     const val DECK = "deck/{deckId}"
     const val JUNG = "jung"
     const val CABALA = "cabala?node={node}"
+    const val WORKSHOP = "taller"
     const val SCAN = "scan"
     const val RESULTS = "results"
     const val CARD_DETAIL = "card/{cardId}"
@@ -135,8 +139,21 @@ fun TarotNavHost(container: AppContainer) {
                     onGraph = { navController.navigate(Routes.explore()) },
                     onCabala = { navController.navigate(Routes.cabala()) },
                     onJung = { navController.navigate(Routes.JUNG) },
-                    onNotes = { navController.navigate(Routes.CORPUS) }
+                    onNotes = { navController.navigate(Routes.CORPUS) },
+                    onWorkshop = { navController.navigate(Routes.WORKSHOP) }
                 )
+            )
+        }
+        composable(Routes.WORKSHOP) {
+            // Su ViewModel vive con esta pantalla: al salir se liberan las imágenes.
+            val app = LocalContext.current.applicationContext as android.app.Application
+            val workshop: TallerViewModel = viewModel(factory = TallerViewModel.factory(app, container))
+            TallerScreen(
+                viewModel = workshop,
+                state = workshop.state.collectAsStateWithLifecycle().value,
+                graph = graph,
+                onOpenCard = { navController.navigate(Routes.cardDetail(it)) },
+                onBack = { navController.popBackStack() }
             )
         }
         composable(Routes.SCAN) {

@@ -20,6 +20,8 @@ import com.tarotcultural.data.cabala.CabalaLoader
 import com.tarotcultural.data.iconography.IconographyLoader
 import com.tarotcultural.data.jung.JungLoader
 import com.tarotcultural.data.literatura.LiteraturaLoader
+import com.tarotcultural.data.taller.DesignStore
+import com.tarotcultural.data.taller.PieceLoader
 
 /**
  * Inyección de dependencias manual (el proyecto es pequeño; Hilt sería
@@ -58,6 +60,10 @@ class AppContainer(context: Context) {
 
     /** La cábala y el tarot: el Árbol, las letras y la lectura por carta. */
     val cabala by lazy { CabalaLoader.load(appContext) }
+
+    /** «Crea tu propia carta»: piezas recortadas de grabados y las cartas guardadas. */
+    val pieces by lazy { PieceLoader.load(appContext) }
+    val designs by lazy { DesignStore(java.io.File(appContext.filesDir, "taller")) }
 
     /** Las cartas en la literatura, la filosofía y la cultura popular: escena y papel. */
     val literatura by lazy { LiteraturaLoader.load(appContext) }
