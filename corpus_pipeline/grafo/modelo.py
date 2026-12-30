@@ -38,6 +38,7 @@ TIPOS_NODO = {
     "decan",
     "pillar",
     "archetype",
+    "deity",
 }
 
 # tipo de relación -> (tipo de origen, tipo de destino, dirigida)
@@ -76,6 +77,14 @@ TIPOS_RELACION: dict[str, tuple[str, str, bool]] = {
     "muestra": ("card", "symbol", True),
     "arquetipo": ("card", "archetype", True),
     "aparece_en": ("card", "work", True),
+    # Egipto
+    "evoca_dios": ("card", "deity", True),
+    "hijo_divino": ("deity", "deity", True),
+    "pareja_divina": ("deity", "deity", False),
+    "fusion_divina": ("deity", "deity", False),
+    "forma_de": ("deity", "deity", True),
+    "enemigo_de": ("deity", "deity", False),
+    "astro_divino": ("deity", "*", True),
 }
 
 ESTADOS = {"propuesta", "revisada", "rechazada"}

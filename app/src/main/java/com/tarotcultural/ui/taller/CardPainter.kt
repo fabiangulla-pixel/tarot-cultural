@@ -6,11 +6,17 @@ import android.graphics.BitmapShader
 import android.graphics.Canvas
 import android.graphics.Matrix
 import android.graphics.Paint
+import android.graphics.Path
+import android.graphics.PorterDuff
+import android.graphics.PorterDuffColorFilter
+import android.graphics.PorterDuffXfermode
 import android.graphics.Shader
 import android.graphics.Typeface
 import androidx.core.content.res.ResourcesCompat
 import com.tarotcultural.R
+import com.tarotcultural.data.taller.PieceImages
 import com.tarotcultural.data.taller.PieceLoader
+import com.tarotcultural.domain.taller.Backdrop
 import com.tarotcultural.domain.taller.CardDesign
 import com.tarotcultural.domain.taller.CardFrame
 import com.tarotcultural.domain.taller.PlacedPiece
@@ -20,14 +26,24 @@ import com.tarotcultural.domain.taller.engraverNumeral
  * Pinta la carta. Lo usan la pantalla, las miniaturas y la imagen que se comparte:
  * lo que se ve es exactamente lo que sale.
  */
-class CardPainter(context: Context, private val images: Map<String, Bitmap>) {
+class CardPainter(context: Context, private val images: PieceImages) {
     private val typeface: Typeface? = ResourcesCompat.getFont(context, R.font.cormorant_garamond)
     private val piecePaint = Paint(Paint.ANTI_ALIAS_FLAG or Paint.FILTER_BITMAP_FLAG)
     private val paperPaint = Paint().apply {
-        images[PieceLoader.PAPER]?.let { shader = BitmapShader(it, Shader.TileMode.REPEAT, Shader.TileMode.REPEAT) }
+        images.full(PieceLoader.PAPER)?.let { shader = BitmapShader(it, Shader.TileMode.REPEAT, Shader.TileMode.REPEAT) }
             ?: run { color = PAPER }
     }
-    private val inkPaint = Paint(Paint.ANTI_ALIAS_FLAG).apply { color = INK; style = Paint.Style.STROKE; strokeWidth = 5f }
+    private val inkPaint = Paint(Paint.ANTI_ALIAS_FLAG).apply { color = INK; style = Paint.Style.STROKE; strokeWidth = 4f }
+    // El color se posa sobre el papel sin taparle el grano, como una aguada.
+    private val washPaint = Paint().apply { xfermode = PorterDuffXfermode(PorterDuff.Mode.MULTIPLY) }
+    // La sombra corta de un papel pegado sobre otro.
+    private val shadowPaint = Paint(Paint.ANTI_ALIAS_FLAG or Paint.FILTER_BITMAP_FLAG).apply {
+        colorFilter = PorterDuffColorFilter(SHADOW, PorterDuff.Mode.SRC_IN)
+    }
+    private val border: Path = dashedBorder()
+    private val borderPaint = Paint(Paint.ANTI_ALIAS_FLAG).apply {
+        color = INK; style = Paint.Style.STROKE; strokeWidth = 4.5f; strokeCap = Paint.Cap.ROUND
+    }
     private val textPaint = Paint(Paint.ANTI_ALIAS_FLAG).apply {
         color = INK
         textAlign = Paint.Align.CENTER
@@ -50,21 +66,33 @@ class CardPainter(context: Context, private val images: Map<String, Bitmap>) {
         // Como en el grabado, el marco corta las figuras.
         canvas.save()
         canvas.clipRect(left, top, w - left, bottom)
+        wash(design.backdrop)?.let { canvas.drawRect(left, top, w - left, bottom, washPaint.apply { color = it }) }
         design.pieces.forEachIndexed { i, p ->
-            images[p.pieceId]?.let { canvas.drawBitmap(it, matrix(p, it, grow(i)), piecePaint) }
+            val image = images.full(p.pieceId) ?: return@forEachIndexed
+            val m = matrix(p, image, grow(i))
+            canvas.save()
+            canvas.translate(4f, 6f)
+            canvas.drawBitmap(image, m, shadowPaint)
+            canvas.restore()
+            canvas.drawBitmap(image, m, piecePaint)
         }
         canvas.restore()
-        canvas.drawRect(left, 40f, w - left, h - 33f, inkPaint)
+        canvas.drawPath(border, borderPaint)
+        canvas.drawRect(left, left, w - left, h - left, inkPaint)
         canvas.drawLine(left, top, w - left, top, inkPaint)
         canvas.drawLine(left, bottom, w - left, bottom, inkPaint)
-        design.number?.let { label(canvas, engraverNumeral(it), (40f + top) / 2, 56f) }
-        if (design.title.isNotBlank()) label(canvas, design.title.uppercase(), (bottom + h - 33f) / 2, 54f)
+        design.number?.let { label(canvas, engraverNumeral(it), (left + top) / 2, 58f) }
+        if (design.title.isNotBlank()) label(canvas, design.title.uppercase(), (bottom + h - left) / 2, 56f)
         canvas.restore()
     }
 
+    /** Deja las imágenes en memoria antes de pintar. Fuera del hilo principal. */
+    fun preload(design: CardDesign) = design.pieces.forEach { images.full(it.pieceId) }
+    fun preloadThumb(pieceId: String) { images.thumb(pieceId) }
+
     /** Una pieza sola, centrada y entera, para la bandeja. */
     fun drawPiece(canvas: Canvas, pieceId: String, w: Float, h: Float) {
-        val image = images[pieceId] ?: return
+        val image = images.thumb(pieceId) ?: return
         val s = minOf(w / image.width, h / image.height)
         val m = Matrix().apply {
             postScale(s, s)
@@ -82,7 +110,7 @@ class CardPainter(context: Context, private val images: Map<String, Bitmap>) {
     /** Pieza bajo el dedo, de delante hacia atrás; lo transparente no cuenta. x, y en fracciones. */
     fun hit(design: CardDesign, x: Float, y: Float): Int? {
         for (i in design.pieces.indices.reversed()) {
-            val image = images[design.pieces[i].pieceId] ?: continue
+            val image = images.full(design.pieces[i].pieceId) ?: continue
             val inverse = Matrix()
             if (!matrix(design.pieces[i], image, 1f).invert(inverse)) continue
             val pt = floatArrayOf(x * CardFrame.WIDTH, y * CardFrame.HEIGHT)
@@ -96,7 +124,7 @@ class CardPainter(context: Context, private val images: Map<String, Bitmap>) {
 
     /** Las cuatro esquinas de la pieza, en fracciones de la carta. */
     fun corners(p: PlacedPiece): FloatArray? {
-        val image = images[p.pieceId] ?: return null
+        val image = images.full(p.pieceId) ?: return null
         val w = image.width.toFloat()
         val h = image.height.toFloat()
         val pts = floatArrayOf(0f, 0f, w, 0f, w, h, 0f, h)
@@ -122,8 +150,40 @@ class CardPainter(context: Context, private val images: Map<String, Bitmap>) {
         canvas.drawText(text, CardFrame.WIDTH / 2, centerY - (m.ascent + m.descent) / 2 - m.descent * 0.15f, textPaint)
     }
 
-    private companion object {
-        const val INK = 0xFF26221E.toInt()
+    /** La orla del minchiate de Florencia: tres hileras de trazos inclinados. */
+    private fun dashedBorder() = Path().apply {
+        val w = CardFrame.WIDTH
+        val h = CardFrame.HEIGHT
+        for (row in 0 until 3) {
+            val d = 17f + row * 14f
+            val shift = row * 5f
+            var x = d + shift
+            while (x < w - d - 8f) {
+                moveTo(x, d); lineTo(x + 8f, d + 4f)
+                moveTo(x, h - d); lineTo(x + 8f, h - d - 4f)
+                x += 17f
+            }
+            var y = d + shift
+            while (y < h - d - 8f) {
+                moveTo(d, y); lineTo(d + 4f, y + 8f)
+                moveTo(w - d, y); lineTo(w - d - 4f, y + 8f)
+                y += 17f
+            }
+        }
+    }
+
+    companion object {
+        private const val SHADOW = 0x4A1A120C
+        private const val INK = 0xFF26221E.toInt()
         const val PAPER = 0xFFF8F3E9.toInt()
+
+        /** El tinte del fondo; null: el papel tal cual. */
+        fun wash(backdrop: Backdrop): Int? = when (backdrop) {
+            Backdrop.PAPER -> null
+            Backdrop.CRIMSON -> 0xFFB4392E.toInt()
+            Backdrop.SKY -> 0xFFA9CBD0.toInt()
+            Backdrop.SAND -> 0xFFDDB36A.toInt()
+            Backdrop.NIGHT -> 0xFF2F3F63.toInt()
+        }
     }
 }

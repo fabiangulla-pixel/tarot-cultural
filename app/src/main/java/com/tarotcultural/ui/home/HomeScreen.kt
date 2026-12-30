@@ -49,6 +49,7 @@ class HomeActions(
     val onDecks: () -> Unit,
     val onGraph: () -> Unit,
     val onCabala: () -> Unit,
+    val onEgypt: () -> Unit,
     val onJung: () -> Unit,
     val onNotes: () -> Unit,
     val onWorkshop: () -> Unit
@@ -81,9 +82,10 @@ fun HomeScreen(actions: HomeActions) {
         Entry("II", "Los mazos", span, actions.onDecks)
         Entry("III", "La red", "Cartas, símbolos y tradiciones, unidos por sus fuentes", actions.onGraph)
         Entry("IV", "La cábala y el tarot", "El Árbol de la Vida, las letras y cómo llegaron a las cartas", actions.onCabala)
-        Entry("V", "Jung y el tarot", "Arquetipos, el viaje del Loco y lo que discuten los historiadores", actions.onJung)
-        Entry("VI", "Notas de clase", "Lo que se dijo en el curso, carta por carta", actions.onNotes)
-        Entry("VII", "Crea tu propia carta", "Compón un arcano nuevo con piezas de un tarot de 1701", actions.onWorkshop)
+        Entry("V", "Egipto y el mazo Thoth", "Isis, Anubis y compañía: el mito egipcio y la baraja de Crowley y Harris", actions.onEgypt)
+        Entry("VI", "Jung y el tarot", "Arquetipos, el viaje del Loco y lo que discuten los historiadores", actions.onJung)
+        Entry("VII", "Notas de clase", "Lo que se dijo en el curso, carta por carta", actions.onNotes)
+        Entry("VIII", "Crea tu propia carta", "Compón un arcano con más de cien recortes de grabados antiguos", actions.onWorkshop)
         Spacer(Modifier.height(24.dp))
         Text(
             "ArcanApp no lee la suerte: cuenta la historia de las cartas.",

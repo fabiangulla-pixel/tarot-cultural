@@ -29,7 +29,8 @@ enum class NodeType(val id: String, val label: String, val plural: String) {
     SUIT("suit", "Palo", "Palos"),
     DECAN("decan", "Decanato", "Decanatos"),
     PILLAR("pillar", "Pilar del Árbol", "Pilares del Árbol"),
-    ARCHETYPE("archetype", "Arquetipo", "Arquetipos");
+    ARCHETYPE("archetype", "Arquetipo", "Arquetipos"),
+    DEITY("deity", "Dios de Egipto", "Dioses de Egipto");
 
     companion object {
         fun of(id: String): NodeType? = entries.firstOrNull { it.id == id }
@@ -97,6 +98,9 @@ object Traditions {
         "mathers" to "Cábala de Mathers",
         "mellet" to "Mellet (1781)",
         "crowley" to "Crowley",
+        "gebelin" to "Court de Gébelin (1781)",
+        "papus" to "Papus",
+        "falconnier" to "Falconnier (1896)",
         "posjunguiana" to "Lectura posjunguiana"
     )
 
@@ -112,6 +116,9 @@ object Traditions {
         "mathers" -> "Según la cábala que resume Mathers"
         "mellet" -> "Según el conde de Mellet"
         "crowley" -> "Según Crowley"
+        "gebelin" -> "Según Court de Gébelin"
+        "papus" -> "Según Papus"
+        "falconnier" -> "Según Falconnier"
         "posjunguiana" -> "En la lectura posjunguiana"
         else -> "Según la tradición ${label(id)}"
     }
@@ -176,7 +183,14 @@ enum class RelationType(
     SWAPPED("intercambio", "cambió su lugar con", "cambió su lugar con", RelationGroup.CARDS),
     SHOWS("muestra", "muestra, en el mazo de Waite y Smith,", "aparece, en el mazo de Waite y Smith, en", RelationGroup.SYMBOLS),
     ARCHETYPE("arquetipo", "se lee como", "se reconoce en", RelationGroup.PSYCHOLOGY),
-    APPEARS_IN("aparece_en", "aparece en", "usa la carta", RelationGroup.CULTURE);
+    APPEARS_IN("aparece_en", "aparece en", "usa la carta", RelationGroup.CULTURE),
+    EVOKES("evoca_dios", "se ha unido a", "se ha visto en", RelationGroup.DEITIES),
+    DIVINE_CHILD("hijo_divino", "desciende de", "engendra a", RelationGroup.DEITIES),
+    DIVINE_CONSORT("pareja_divina", "forma pareja con", "forma pareja con", RelationGroup.DEITIES),
+    DIVINE_FUSION("fusion_divina", "se funde con", "se funde con", RelationGroup.DEITIES),
+    FORM_OF("forma_de", "es una forma de", "tiene por forma a", RelationGroup.DEITIES),
+    ENEMY_OF("enemigo_de", "se enfrenta a", "se enfrenta a", RelationGroup.DEITIES),
+    DIVINE_ASTRO("astro_divino", "se identifica con", "es el astro o elemento de", RelationGroup.DEITIES);
 
     companion object {
         fun of(id: String): RelationType? = entries.firstOrNull { it.id == id }
@@ -190,7 +204,8 @@ enum class RelationGroup(val label: String) {
     WORKS("Obras y autores"),
     CARDS("Cartas"),
     CULTURE("Literatura y cultura"),
-    PSYCHOLOGY("Arquetipos")
+    PSYCHOLOGY("Arquetipos"),
+    DEITIES("Dioses de Egipto")
 }
 
 /**

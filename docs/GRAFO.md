@@ -34,7 +34,7 @@ grafo/curaduria.json ◄──── revisión humana ────────�
 El grafo está **en memoria**, armado una vez desde el asset y el catálogo; no hay
 servidor, motor de grafos ni tablas nuevas en Room. Los motivos:
 
-- es pequeño (471 nodos, 1403 afirmaciones contando la semilla) y se carga en
+- es pequeño (499 nodos, 1484 afirmaciones contando la semilla) y se carga en
   milisegundos, fuera del hilo principal;
 - es de solo lectura y no contiene datos del usuario, así que no hay nada que migrar:
   la base de datos (v2) queda intacta;
@@ -158,14 +158,21 @@ los autores y los mazos tampoco sirven de puente: «ambas se estudian en Waite»
 nada, porque Waite trata todas las cartas. Los caminos de una sola tradición salen
 primero.
 
+**Dioses de Egipto.** Los nodos `deity:*` salen de `corpus_pipeline/egipto/`. Un dios se
+une a una carta (`evoca_dios`) solo si un autor lo escribió, y la relación lleva su
+tradición: `gebelin`, `mellet`, `levi`, `papus`, `falconnier`, `waite` o `crowley`. Es
+historia de lo que se dijo, no una prueba de que el tarot venga de Egipto. El parentesco
+entre dioses (`hijo_divino`, `pareja_divina`, `fusion_divina`, `forma_de`, `enemigo_de`)
+y sus astros (`astro_divino`) citan sobre todo a Budge.
+
 ## Cobertura real (30-dic-2026)
 
 | | |
 |---|---|
-| Nodos | 471 (78 cartas, 43 ejes, 93 símbolos de la semilla, 257 del asset) |
-| Afirmaciones del asset | 1002: 858 con evidencia y 144 arquetipos sin cita |
-| Con evidencia, por origen | 783 de `fuente`, 75 de `curaduria` |
-| Con localizador | 515 de 858 |
+| Nodos | 499 (78 cartas, 43 ejes, 93 símbolos de la semilla, 285 del asset) |
+| Afirmaciones del asset | 1083: 939 con evidencia y 144 arquetipos sin cita |
+| Con evidencia, por origen | 864 de `fuente`, 75 de `curaduria` |
+| Con localizador | 592 de 939 |
 | Semilla sin cita | 401 |
 | Cartas con al menos una relación documentada | 78 de 78 (22 mayores y 56 menores) |
 | Propuestas del corpus sin publicar | 92 pares de cartas comentadas juntas |

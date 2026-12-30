@@ -4,6 +4,7 @@ import android.content.Intent
 import androidx.activity.compose.BackHandler
 import androidx.compose.animation.core.Animatable
 import androidx.compose.foundation.Canvas
+import androidx.compose.foundation.Image
 import androidx.compose.foundation.background
 import androidx.compose.foundation.border
 import androidx.compose.foundation.clickable
@@ -29,11 +30,14 @@ import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.size
 import androidx.compose.foundation.layout.statusBarsPadding
 import androidx.compose.foundation.layout.width
+import androidx.compose.foundation.lazy.LazyRow
+import androidx.compose.foundation.lazy.items
 import androidx.compose.foundation.lazy.grid.GridCells
 import androidx.compose.foundation.lazy.grid.GridItemSpan
 import androidx.compose.foundation.lazy.grid.LazyVerticalGrid
 import androidx.compose.foundation.lazy.grid.items
 import androidx.compose.foundation.rememberScrollState
+import androidx.compose.foundation.selection.selectable
 import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.foundation.text.KeyboardOptions
 import androidx.compose.foundation.verticalScroll
@@ -42,6 +46,7 @@ import androidx.compose.material.icons.automirrored.outlined.RotateRight
 import androidx.compose.material.icons.automirrored.outlined.Undo
 import androidx.compose.material.icons.outlined.Add
 import androidx.compose.material.icons.outlined.AutoFixHigh
+import androidx.compose.material.icons.outlined.Casino
 import androidx.compose.material.icons.outlined.DeleteOutline
 import androidx.compose.material.icons.outlined.Flip
 import androidx.compose.material.icons.outlined.FlipToBack
@@ -58,6 +63,8 @@ import androidx.compose.material3.TextButton
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.LaunchedEffect
 import androidx.compose.runtime.getValue
+import androidx.compose.runtime.key
+import androidx.compose.runtime.mutableIntStateOf
 import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.remember
 import androidx.compose.runtime.rememberCoroutineScope
@@ -71,6 +78,8 @@ import androidx.compose.ui.draw.shadow
 import androidx.compose.ui.geometry.Offset
 import androidx.compose.ui.graphics.PathEffect
 import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.graphics.ImageBitmap
+import androidx.compose.ui.graphics.asImageBitmap
 import androidx.compose.ui.graphics.drawscope.drawIntoCanvas
 import androidx.compose.ui.graphics.nativeCanvas
 import androidx.compose.ui.graphics.vector.ImageVector
@@ -88,9 +97,11 @@ import androidx.compose.ui.text.style.TextAlign
 import androidx.compose.ui.unit.dp
 import com.tarotcultural.domain.graph.KnowledgeGraph
 import com.tarotcultural.domain.model.TarotCatalog
+import com.tarotcultural.domain.taller.Backdrop
 import com.tarotcultural.domain.taller.CardDesign
 import com.tarotcultural.domain.taller.CardFrame
 import com.tarotcultural.domain.taller.Piece
+import com.tarotcultural.domain.taller.PieceCatalog
 import com.tarotcultural.domain.taller.PieceKind
 import com.tarotcultural.ui.cabala.CardStrip
 import com.tarotcultural.ui.graph.ToggleChip
@@ -100,7 +111,9 @@ import com.tarotcultural.ui.theme.Eyebrow
 import com.tarotcultural.ui.theme.TopBar
 import com.tarotcultural.ui.theme.rememberReducedMotion
 import kotlin.math.abs
+import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.launch
+import kotlinx.coroutines.withContext
 
 private const val CARD_RATIO = CardFrame.WIDTH / CardFrame.HEIGHT
 
@@ -161,7 +174,7 @@ private fun Gallery(state: TallerState, painter: CardPainter, vm: TallerViewMode
             items(state.saved, key = { it.id }) { design ->
                 val name = design.title.ifBlank { "Sin nombre" }
                 Column {
-                    CardCanvas(
+                    CardPreview(
                         design, painter,
                         Modifier.fillMaxWidth().shadow(3.dp, RoundedCornerShape(6.dp)).clip(RoundedCornerShape(6.dp))
                             .clickable(onClickLabel = "Abrir", role = Role.Button) { vm.open(design) }
@@ -191,7 +204,7 @@ private fun Gallery(state: TallerState, painter: CardPainter, vm: TallerViewMode
     }
 }
 
-private enum class Panel(val label: String) { PIECES("Piezas"), LABEL("Rótulo"), CAPTION("Cartela") }
+private enum class Panel(val label: String) { PIECES("Piezas"), BACKDROP("Fondo"), LABEL("Rótulo"), CAPTION("Cartela") }
 
 @Composable
 private fun Editor(
@@ -212,14 +225,18 @@ private fun Editor(
         Row(verticalAlignment = Alignment.CenterVertically) {
             Box(Modifier.weight(1f)) { TopBar(onBack, "Taller") }
             Tool(Icons.AutoMirrored.Outlined.Undo, "Deshacer", state.canUndo, vm::undo)
+            Tool(Icons.Outlined.Casino, "Componer una carta al azar", true, vm::surprise)
             Tool(Icons.Outlined.AutoFixHigh, "Ordenar la carta", design.pieces.any { it.placedByHand }, vm::tidy)
             Tool(Icons.Outlined.Share, "Compartir la carta", design.pieces.isNotEmpty()) {
                 scope.launch {
+                    val used = design.pieces.mapNotNull { catalog[it.pieceId]?.collectionId }.toSet()
+                    val credit = "Hecha en ArcanApp con láminas de dominio público. " +
+                        catalog.collections.filter { it.id in used }.joinToString(" ") { it.source }
                     val uri = vm.exportImage(context) ?: return@launch
                     val send = Intent(Intent.ACTION_SEND).apply {
                         type = "image/png"
                         putExtra(Intent.EXTRA_STREAM, uri)
-                        putExtra(Intent.EXTRA_TEXT, "Hecha en ArcanApp con piezas del tarot de Jean Dodal (Lyon, 1701-1715).")
+                        putExtra(Intent.EXTRA_TEXT, credit)
                         clipData = android.content.ClipData.newRawUri(null, uri)
                         addFlags(Intent.FLAG_GRANT_READ_URI_PERMISSION)
                     }
@@ -239,11 +256,15 @@ private fun Editor(
             )
             LaunchedEffect(it) { kotlinx.coroutines.delay(4000); vm.messageShown() }
         }
-        Row(Modifier.padding(horizontal = 20.dp), horizontalArrangement = Arrangement.spacedBy(8.dp)) {
+        Row(
+            Modifier.horizontalScroll(rememberScrollState()).padding(horizontal = 20.dp),
+            horizontalArrangement = Arrangement.spacedBy(8.dp)
+        ) {
             Panel.entries.forEach { p -> ToggleChip(p.label, panel == p) { panel = p } }
         }
         when (panel) {
-            Panel.PIECES -> PieceTray(catalog.pieces, painter, vm::add)
+            Panel.PIECES -> PieceTray(catalog, painter, vm::add)
+            Panel.BACKDROP -> BackdropPanel(design.backdrop, vm::setBackdrop)
             Panel.LABEL -> LabelPanel(design, vm)
             Panel.CAPTION -> CaptionPanel(design, state, vm, graph, onOpenCard)
         }
@@ -347,33 +368,50 @@ private fun Tool(icon: ImageVector, label: String, enabled: Boolean, onClick: ()
     }
 }
 
+/** Una pestaña de la bandeja: las clases de pieza y, aparte, las colecciones que no son del minchiate. */
+private class TrayTab(val label: String, val pieces: List<Piece>)
+
+private fun tabs(catalog: PieceCatalog): List<TrayTab> {
+    val main = catalog.collections.firstOrNull()?.id
+    fun of(kind: PieceKind) = TrayTab(kind.label, catalog.pieces.filter { it.kind == kind && (it.collectionId == main || kind == PieceKind.LANDSCAPE) })
+    val others = catalog.collections.drop(1).map { c ->
+        TrayTab(c.name, catalog.pieces.filter { it.collectionId == c.id && it.kind != PieceKind.LANDSCAPE })
+    }
+    return listOf(of(PieceKind.FIGURE)) + others +
+        listOf(PieceKind.ANIMAL, PieceKind.SKY, PieceKind.LANDSCAPE, PieceKind.OBJECT).map(::of)
+}
+
 @Composable
-private fun PieceTray(pieces: List<Piece>, painter: CardPainter, onAdd: (String) -> Unit) {
-    var kind by rememberSaveable { mutableStateOf(PieceKind.SKY) }
+private fun PieceTray(catalog: PieceCatalog, painter: CardPainter, onAdd: (String) -> Unit) {
+    val tabs = remember(catalog) { tabs(catalog) }
+    var tab by rememberSaveable { mutableIntStateOf(0) }
     Column(Modifier.fillMaxWidth()) {
         Row(
             Modifier.horizontalScroll(rememberScrollState()).padding(horizontal = 20.dp),
             horizontalArrangement = Arrangement.spacedBy(18.dp)
         ) {
-            PieceKind.entries.forEach { k ->
+            tabs.forEachIndexed { i, t ->
                 Text(
-                    k.label, style = MaterialTheme.typography.titleMedium,
-                    color = if (k == kind) Arcan.Vermilion else Arcan.InkSoft,
-                    modifier = Modifier.clickable(role = Role.Tab) { kind = k }.padding(vertical = 10.dp)
+                    t.label, style = MaterialTheme.typography.titleMedium,
+                    color = if (i == tab) Arcan.Vermilion else Arcan.InkSoft,
+                    modifier = Modifier.selectable(i == tab, role = Role.Tab) { tab = i }.padding(vertical = 10.dp)
                 )
             }
         }
-        Row(
-            Modifier.horizontalScroll(rememberScrollState()).padding(start = 20.dp, end = 20.dp, bottom = 10.dp),
-            horizontalArrangement = Arrangement.spacedBy(10.dp)
-        ) {
-            pieces.filter { it.kind == kind }.forEach { piece ->
-                val shape = RoundedCornerShape(10.dp)
-                Box(
-                    Modifier.size(84.dp).clip(shape).background(Arcan.Card).border(1.dp, Arcan.Rule, shape)
-                        .clickable(role = Role.Button, onClickLabel = "Sumar a la carta") { onAdd(piece.id) }
-                        .semantics { contentDescription = piece.name }.padding(7.dp)
-                ) { PieceThumb(piece, painter) }
+        // Cada pestaña empieza por el principio.
+        key(tab) {
+            LazyRow(
+                contentPadding = PaddingValues(start = 20.dp, end = 20.dp, bottom = 10.dp),
+                horizontalArrangement = Arrangement.spacedBy(10.dp)
+            ) {
+                items(tabs[tab].pieces, key = { it.id }) { piece ->
+                    val shape = RoundedCornerShape(10.dp)
+                    Box(
+                        Modifier.size(width = 84.dp, height = 104.dp).clip(shape).background(Arcan.PaperHigh)
+                            .clickable(role = Role.Button, onClickLabel = "Sumar a la carta") { onAdd(piece.id) }
+                            .semantics { contentDescription = piece.name }.padding(7.dp)
+                    ) { PieceThumb(piece, painter) }
+                }
             }
         }
     }
@@ -381,8 +419,39 @@ private fun PieceTray(pieces: List<Piece>, painter: CardPainter, onAdd: (String)
 
 @Composable
 private fun PieceThumb(piece: Piece, painter: CardPainter) {
-    Canvas(Modifier.fillMaxSize()) {
+    var ready by remember(piece.id) { mutableStateOf(false) }
+    LaunchedEffect(piece.id) {
+        withContext(Dispatchers.IO) { painter.preloadThumb(piece.id) }
+        ready = true
+    }
+    if (ready) Canvas(Modifier.fillMaxSize()) {
         drawIntoCanvas { painter.drawPiece(it.nativeCanvas, piece.id, size.width, size.height) }
+    }
+}
+
+@Composable
+private fun BackdropPanel(current: Backdrop, onPick: (Backdrop) -> Unit) {
+    Row(
+        Modifier.fillMaxWidth().horizontalScroll(rememberScrollState()).padding(horizontal = 20.dp, vertical = 14.dp),
+        horizontalArrangement = Arrangement.spacedBy(16.dp)
+    ) {
+        Backdrop.entries.forEach { b ->
+            val on = b == current
+            Column(
+                Modifier.selectable(on, role = Role.RadioButton) { onPick(b) },
+                horizontalAlignment = Alignment.CenterHorizontally
+            ) {
+                Box(
+                    Modifier.size(width = 56.dp, height = 72.dp).clip(RoundedCornerShape(8.dp))
+                        .background(Color(CardPainter.wash(b) ?: CardPainter.PAPER))
+                        .border(if (on) 3.dp else 1.dp, if (on) Arcan.Vermilion else Arcan.RuleStrong, RoundedCornerShape(8.dp))
+                )
+                Text(
+                    b.label, style = MaterialTheme.typography.bodyMedium, color = if (on) Arcan.Ink else Arcan.InkSoft,
+                    modifier = Modifier.padding(top = 6.dp)
+                )
+            }
+        }
     }
 }
 
@@ -412,26 +481,42 @@ private fun CaptionPanel(design: CardDesign, state: TallerState, vm: TallerViewM
     val pieces = design.pieces.mapNotNull { catalog[it.pieceId] }.distinct()
     Column(Modifier.fillMaxWidth().height(230.dp).verticalScroll(rememberScrollState()).padding(horizontal = 20.dp, vertical = 10.dp)) {
         if (pieces.isEmpty()) {
-            Text("Cuando sumes piezas, aquí verás de qué carta sale cada una y con cuáles comparte símbolos.", style = MaterialTheme.typography.bodyLarge)
+            Text("Cuando sumes piezas, aquí verás de qué lámina sale cada una y con qué cartas se relaciona.", style = MaterialTheme.typography.bodyLarge)
             return@Column
         }
-        Eyebrow("De dónde sale cada pieza")
-        pieces.forEach { p ->
-            Text(
-                "${p.name}, de «${TarotCatalog.byId(p.cardId)?.canonicalName}» ›", style = MaterialTheme.typography.bodyLarge,
-                modifier = Modifier.fillMaxWidth().clickable(role = Role.Button) { onOpenCard(p.cardId) }.padding(vertical = 6.dp)
-            )
+        catalog.collections.forEach { c ->
+            val mine = pieces.filter { it.collectionId == c.id }
+            if (mine.isEmpty()) return@forEach
+            Eyebrow(c.name)
+            mine.forEach { p ->
+                val card = p.cardId?.let(TarotCatalog::byId)
+                Column(
+                    Modifier.fillMaxWidth()
+                        .then(if (card != null) Modifier.clickable(role = Role.Button) { onOpenCard(p.cardId) } else Modifier)
+                        .padding(vertical = 6.dp)
+                ) {
+                    Text(p.name, style = MaterialTheme.typography.bodyLarge)
+                    Text(
+                        p.origin + card?.let { ". Ver ${it.canonicalName} ›" }.orEmpty(),
+                        style = MaterialTheme.typography.bodyMedium, color = Arcan.InkSoft
+                    )
+                }
+            }
+            Text(c.source, style = MaterialTheme.typography.bodySmall, color = Arcan.InkMuted, modifier = Modifier.padding(top = 4.dp, bottom = 12.dp))
         }
-        Text(catalog.source, style = MaterialTheme.typography.bodySmall, color = Arcan.InkMuted, modifier = Modifier.padding(top = 4.dp))
         if (graph != null) {
-            vm.motifs(design).forEach { (motif, _) ->
-                val cards = graph.relationsOf(motif).map { it.other(motif) }
+            vm.nodes(design).keys.forEach { node ->
+                val cards = graph.relationsOf(node).map { it.other(node) }
                     .filter { it.startsWith("card:") }.map { it.removePrefix("card:") }.distinct()
                 if (cards.isNotEmpty()) {
                     Spacer(Modifier.height(16.dp))
-                    Text(graph.label(motif), style = MaterialTheme.typography.titleLarge)
+                    Text(graph.label(node), style = MaterialTheme.typography.titleLarge)
                     Text(
-                        "En el mazo de Waite y Smith aparece en estas cartas:",
+                        when (node.substringBefore(':')) {
+                            "symbol" -> "En el mazo de Waite y Smith aparece en estas cartas:"
+                            "deity" -> "Los autores del tarot lo han visto en estas cartas:"
+                            else -> "La tradición esotérica lo asocia con estas cartas:"
+                        },
                         style = MaterialTheme.typography.bodyMedium, color = Arcan.InkSoft
                     )
                     CardStrip(cards, onOpenCard)
@@ -441,9 +526,14 @@ private fun CaptionPanel(design: CardDesign, state: TallerState, vm: TallerViewM
     }
 }
 
+/** Miniatura de una carta guardada, pintada fuera del hilo principal. */
 @Composable
-private fun CardCanvas(design: CardDesign, painter: CardPainter, modifier: Modifier) {
-    Canvas(modifier.aspectRatio(CARD_RATIO)) {
-        drawIntoCanvas { painter.draw(it.nativeCanvas, size.width, design) }
+private fun CardPreview(design: CardDesign, painter: CardPainter, modifier: Modifier) {
+    var image by remember { mutableStateOf<ImageBitmap?>(null) }
+    LaunchedEffect(design) {
+        image = withContext(Dispatchers.Default) { painter.bitmap(design, 420).asImageBitmap() }
+    }
+    Box(modifier.aspectRatio(CARD_RATIO).background(Arcan.Card)) {
+        image?.let { Image(it, null, Modifier.fillMaxSize()) }
     }
 }

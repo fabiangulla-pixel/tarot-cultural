@@ -9,13 +9,15 @@ import androidx.lifecycle.AndroidViewModel
 import androidx.lifecycle.ViewModel
 import androidx.lifecycle.ViewModelProvider
 import androidx.lifecycle.viewModelScope
-import com.tarotcultural.data.taller.PieceLoader
+import com.tarotcultural.data.taller.PieceImages
 import com.tarotcultural.di.AppContainer
+import com.tarotcultural.domain.taller.Backdrop
 import com.tarotcultural.domain.taller.CardDesign
 import com.tarotcultural.domain.taller.PieceCatalog
 import com.tarotcultural.domain.taller.Workshop
 import java.io.File
 import java.io.IOException
+import kotlin.random.Random
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.Job
 import kotlinx.coroutines.NonCancellable
@@ -53,9 +55,9 @@ class TallerViewModel(app: Application, private val container: AppContainer) : A
         viewModelScope.launch {
             val (catalog, painter) = withContext(Dispatchers.Default) {
                 val c = container.pieces
-                c to CardPainter(app, PieceLoader.images(app, c))
+                c to CardPainter(app, PieceImages(app.assets))
             }
-            val saved = withContext(Dispatchers.IO) { container.designs.all() }
+            val saved = withContext(Dispatchers.IO) { container.designs.all().map(catalog::current) }
             workshop = Workshop(catalog)
             _state.update { it.copy(catalog = catalog, painter = painter, saved = saved) }
             if (saved.isEmpty()) newDesign()
@@ -66,7 +68,10 @@ class TallerViewModel(app: Application, private val container: AppContainer) : A
 
     fun open(design: CardDesign) {
         undo.clear()
-        _state.update { it.copy(design = design, selected = null, canUndo = false) }
+        viewModelScope.launch {
+            preload(design)
+            _state.update { it.copy(design = design, selected = null, canUndo = false) }
+        }
     }
 
     /** Vuelve a la galería. Una carta en blanco no se guarda. */
@@ -76,7 +81,7 @@ class TallerViewModel(app: Application, private val container: AppContainer) : A
         viewModelScope.launch {
             val saved = withContext(Dispatchers.IO + NonCancellable) {
                 if (design.isBlank) container.designs.delete(design.id) else container.designs.save(design)
-                container.designs.all()
+                saved()
             }
             _state.update { it.copy(design = null, selected = null, saved = saved) }
         }
@@ -84,7 +89,7 @@ class TallerViewModel(app: Application, private val container: AppContainer) : A
 
     fun delete(design: CardDesign) {
         viewModelScope.launch {
-            val saved = withContext(Dispatchers.IO) { container.designs.delete(design.id); container.designs.all() }
+            val saved = withContext(Dispatchers.IO) { container.designs.delete(design.id); saved() }
             _state.update { it.copy(saved = saved) }
         }
     }
@@ -96,6 +101,15 @@ class TallerViewModel(app: Application, private val container: AppContainer) : A
             _state.update { it.copy(message = "Caben ${Workshop.MAX_PIECES} piezas. Quita una para sumar otra.") }
             return
         }
+        viewModelScope.launch {
+            preload(after)
+            // Mientras cargaba la imagen pudo llegar otro cambio: se parte de lo último.
+            put(pieceId)
+        }
+    }
+
+    private fun put(pieceId: String) {
+        val after = workshop.add(_state.value.design ?: return, pieceId)
         change { after }
         // La recién llegada queda elegida: es la última de esa pieza que puso el taller.
         val index = after.pieces.indexOfLast { it.pieceId == pieceId && !it.placedByHand }
@@ -130,6 +144,18 @@ class TallerViewModel(app: Application, private val container: AppContainer) : A
         _state.update { it.copy(selected = null) }
     }
 
+    /** Una carta al azar en lugar de la que hay; deshacer la devuelve. */
+    fun surprise() {
+        val before = _state.value.design ?: return
+        viewModelScope.launch {
+            val next = workshop.surprise(before, Random.Default)
+            preload(next)
+            change { next }
+            _state.update { it.copy(selected = null) }
+        }
+    }
+
+    fun setBackdrop(backdrop: Backdrop) = change { it.copy(backdrop = backdrop) }
     fun tidy() = change { workshop.tidy(it) }
     fun setTitle(title: String) = set { it.copy(title = title.take(MAX_TITLE)) }
     fun setNumber(text: String) = set { d -> d.copy(number = text.filter { it.isDigit() }.take(2).toIntOrNull()?.takeIf { it > 0 }) }
@@ -140,7 +166,7 @@ class TallerViewModel(app: Application, private val container: AppContainer) : A
         saveSoon()
     }
 
-    fun motifs(design: CardDesign) = workshop.motifs(design)
+    fun nodes(design: CardDesign) = workshop.nodes(design)
     fun messageShown() = _state.update { it.copy(message = null) }
 
     /** Prepara la imagen para compartir; null si no se pudo escribir. */
@@ -162,6 +188,13 @@ class TallerViewModel(app: Application, private val container: AppContainer) : A
                 null
             }
         }
+    }
+
+    private suspend fun preload(design: CardDesign) = withContext(Dispatchers.IO) { _state.value.painter?.preload(design) }
+
+    private fun saved(): List<CardDesign> {
+        val designs = container.designs.all()
+        return _state.value.catalog?.let { designs.map(it::current) } ?: designs
     }
 
     private fun remember(design: CardDesign) {

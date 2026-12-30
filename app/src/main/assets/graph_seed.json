@@ -158,6 +158,11 @@
    "label": "Boecio"
   },
   {
+   "id": "author:budge",
+   "type": "author",
+   "label": "E. A. Wallis Budge"
+  },
+  {
    "id": "author:crowley",
    "type": "author",
    "label": "Aleister Crowley"
@@ -176,6 +181,11 @@
    "id": "author:dummett",
    "type": "author",
    "label": "Michael Dummett"
+  },
+  {
+   "id": "author:falconnier",
+   "type": "author",
+   "label": "Robert Falconnier"
   },
   {
    "id": "author:farley",
@@ -201,6 +211,11 @@
    "id": "author:mathers",
    "type": "author",
    "label": "Samuel L. MacGregor Mathers"
+  },
+  {
+   "id": "author:papus",
+   "type": "author",
+   "label": "Papus (Gérard Encausse)"
   },
   {
    "id": "author:regardie",
@@ -426,6 +441,132 @@
    "id": "deck:thoth",
    "type": "deck",
    "label": "Thoth (Crowley y Harris, 1944)"
+  },
+  {
+   "id": "deity:anubis",
+   "type": "deity",
+   "label": "Anubis",
+   "description": "El guía de los muertos. Embalsamó a Osiris, recibe a los muertos en la puerta de la tumba y vigila la aguja de la balanza. Quizá su figura nació de ver a los chacales rondar los cementerios."
+  },
+  {
+   "id": "deity:bastet",
+   "type": "deity",
+   "label": "Bastet",
+   "description": "La señora del este. Diosa de Bubastis, en el delta del Nilo. Con cabeza de leona era la luz del Sol; con cabeza de gata se la unía a la Luna. Heródoto describió sus fiestas."
+  },
+  {
+   "id": "deity:hathor",
+   "type": "deity",
+   "label": "Hathor",
+   "description": "El cielo y la vaca celeste. Su nombre quiere decir «casa de Horus»: la parte del cielo por donde pasa el Sol. Su forma más antigua es la de una vaca. Con el tiempo reunió los atributos de muchas diosas locales, y los griegos la compararon con Afrodita."
+  },
+  {
+   "id": "deity:hermanubis",
+   "type": "deity",
+   "label": "Hermanubis",
+   "description": "Mitad Hermes, mitad Anubis. No es un dios de los faraones: nació en el Egipto gobernado por Roma, al unir a dos dioses que hacían el mismo trabajo. Lévi lo eligió para la Rueda de la Fortuna en 1856."
+  },
+  {
+   "id": "deity:horus",
+   "type": "deity",
+   "label": "Horus",
+   "description": "El cielo y el hijo que hereda. El halcón fue quizá el primer animal que se veneró en todo Egipto. Hubo muchos Horus. El más conocido es el hijo de Isis y de Osiris, que lucha contra Set. Cuando es niño se llama Harpócrates y representa los primeros rayos del Sol."
+  },
+  {
+   "id": "deity:iah",
+   "type": "deity",
+   "label": "Iah",
+   "description": "La Luna. La Luna, y con ella el cálculo de los meses. Los egipcios lo unieron pronto a Thot, que llevaba la cuenta de todo. En Egipto la Luna es un dios, no una diosa."
+  },
+  {
+   "id": "deity:isis",
+   "type": "deity",
+   "label": "Isis",
+   "description": "La maga y la madre. Esposa de Osiris, madre de Horus, dueña de las «palabras de poder». Su estrella era Sirio, que anunciaba la crecida del Nilo. Su culto llegó a Roma y a toda Europa, y por eso los eruditos del siglo XVIII la veían en todas partes."
+  },
+  {
+   "id": "deity:jepri",
+   "type": "deity",
+   "label": "Jepri",
+   "description": "El Sol que nace. Es el Sol que se crea a sí mismo cada mañana. Su signo es el escarabajo, que empuja una bola como el dios empuja el disco solar."
+  },
+  {
+   "id": "deity:maat",
+   "type": "deity",
+   "label": "Maat",
+   "description": "La verdad y el orden justo. Su nombre significa «lo que está derecho»: la regla del albañil y también la ley. En el juicio de los muertos, el corazón se pesaba frente a su signo en la balanza. Es la figura egipcia más cercana a la Justicia del tarot, pero ninguna carta antigua la representa."
+  },
+  {
+   "id": "deity:mut",
+   "type": "deity",
+   "label": "Mut",
+   "description": "La madre de Tebas. Esposa de Amón y señora de Tebas. Su nombre significa «madre» y se escribe con un buitre."
+  },
+  {
+   "id": "deity:neftis",
+   "type": "deity",
+   "label": "Neftis",
+   "description": "La que acompaña a los muertos. Hermana de Isis, llora con ella a Osiris y tejen juntas las vendas de la momia."
+  },
+  {
+   "id": "deity:neit",
+   "type": "deity",
+   "label": "Neit",
+   "description": "La que nadie ha desvelado. Una de las diosas más antiguas, señora de la ciudad de Sais. Plutarco copió la inscripción de una estatua suya: «Soy todo lo que ha sido, lo que es y lo que será, y nadie ha levantado mi velo». Los griegos la llamaron Atenea, y también Isis. De ese pasaje viene «el velo de Isis» que tantos libros pusieron en la Sacerdotisa."
+  },
+  {
+   "id": "deity:nut",
+   "type": "deity",
+   "label": "Nut",
+   "description": "La bóveda del cielo. El cielo es su cuerpo, arqueado sobre la tierra y cubierto de estrellas. Según un mito, se traga el Sol cada tarde y lo da a luz cada mañana. Se pintaba en el interior de los ataúdes, como una madre que recibe al muerto."
+  },
+  {
+   "id": "deity:osiris",
+   "type": "deity",
+   "label": "Osiris",
+   "description": "El dios que muere y vuelve. Fue rey, su hermano Set lo mató y lo despedazó, e Isis reunió su cuerpo. Desde entonces reina sobre los muertos y preside el juicio. Era la promesa de que morir no es el final."
+  },
+  {
+   "id": "deity:ra",
+   "type": "deity",
+   "label": "Ra",
+   "description": "El Sol. Su primera salida sobre las aguas fue, para los egipcios, el comienzo del tiempo: decir que algo existía «desde la época de Ra» era decir que existía desde siempre. Cruzaba el cielo en dos barcas, una por la mañana y otra por la tarde."
+  },
+  {
+   "id": "deity:sejmet",
+   "type": "deity",
+   "label": "Sejmet",
+   "description": "El calor que abrasa. Su nombre viene de una palabra que significa «ser fuerte». Es el ardor del Sol que mata. Un mito cuenta que casi acaba con la humanidad, y que la engañaron con cerveza teñida para que se detuviera."
+  },
+  {
+   "id": "deity:set",
+   "type": "deity",
+   "label": "Set",
+   "description": "El desierto y el desorden. En los textos más antiguos ayuda a los muertos a subir al cielo junto con Horus. Con los siglos se volvió el asesino de su hermano y la imagen del mal. Los griegos lo confundieron con el monstruo Tifón, y con ese nombre entró en los libros de tarot."
+  },
+  {
+   "id": "deity:shu",
+   "type": "deity",
+   "label": "Shu",
+   "description": "El aire que separa. Se puso entre la tierra y el cielo y levantó a la diosa Nut con los brazos. Gracias a él hay un espacio donde vivir."
+  },
+  {
+   "id": "deity:sobek",
+   "type": "deity",
+   "label": "Sobek",
+   "description": "El cocodrilo. Los egipcios lo temían y lo veneraban. Unas ciudades cazaban cocodrilos y otras los adornaban con joyas. Los textos funerarios lo muestran ayudando al niño Horus a sentarse en el trono de su padre."
+  },
+  {
+   "id": "deity:thot",
+   "type": "deity",
+   "label": "Thot",
+   "description": "La escritura y la medida. Escriba de los dioses, inventor de las artes y las ciencias, «señor de los libros». Lo llamaban «tres veces grande», y de ahí viene el Trismegisto de los griegos. Clemente de Alejandría habla de cuarenta y dos libros sagrados suyos. Ninguno era una baraja."
+  },
+  {
+   "id": "deity:tueris",
+   "type": "deity",
+   "label": "Tueris",
+   "description": "La protectora de los partos. Diosa hipopótamo, bondadosa a pesar de su aspecto, que cuidaba a las madres y a los muertos. En 1896, Falconnier dibujó a Tifón como un hipopótamo con cabeza de cocodrilo: se parece más a ella que a Set."
   },
   {
    "id": "element:agua",
@@ -1045,6 +1186,14 @@
    "rights": "dominio_publico"
   },
   {
+   "id": "work:budge",
+   "type": "work",
+   "label": "E. A. Wallis Budge, The Gods of the Egyptians",
+   "citation": "E. A. Wallis Budge, The Gods of the Egyptians (Londres, 1904), 2 tomos",
+   "url": "https://archive.org/details/cu31924092320500",
+   "rights": "dominio_publico"
+  },
+  {
    "id": "work:crowley",
    "type": "work",
    "label": "Aleister Crowley, The Book of Thoth",
@@ -1058,6 +1207,14 @@
    "label": "«A Description of the Cards of the Tarot»",
    "citation": "«A Description of the Cards of the Tarot» (Libro T), en The Equinox, vol. I, n.º 8 (Londres, 1912)",
    "url": "https://archive.org/details/oto-equinox-vol-1-no-01-10",
+   "rights": "dominio_publico"
+  },
+  {
+   "id": "work:falconnier",
+   "type": "work",
+   "label": "R. Falconnier, Les XXII lames hermétiques du tarot divinatoire",
+   "citation": "R. Falconnier, Les XXII lames hermétiques du tarot divinatoire (París, 1896): la primera baraja dibujada como si fuera egipcia",
+   "url": null,
    "rights": "dominio_publico"
   },
   {
@@ -1379,6 +1536,14 @@
    "rights": "obra_de_creacion"
   },
   {
+   "id": "work:papus",
+   "type": "work",
+   "label": "Papus, Le Tarot des bohémiens",
+   "citation": "Papus, Le Tarot des bohémiens (1889), trad. inglesa de 1896",
+   "url": "https://sacred-texts.com/tarot/tob/index.htm",
+   "rights": "dominio_publico"
+  },
+  {
    "id": "work:regardie",
    "type": "work",
    "label": "Israel Regardie, The Golden Dawn",
@@ -1472,6 +1637,14 @@
    "label": "Wikipedia: Hécate",
    "citation": "Wikipedia: Hécate",
    "url": "https://es.wikipedia.org/wiki/Hecate",
+   "rights": "enciclopedia"
+  },
+  {
+   "id": "work:w_hermanubis",
+   "type": "work",
+   "label": "Wikipedia: Hermanubis",
+   "citation": "Wikipedia: Hermanubis",
+   "url": "https://es.wikipedia.org/wiki/Hermanubis",
    "rights": "enciclopedia"
   },
   {
@@ -5131,6 +5304,78 @@
    "note": "Al disponer las cartas sobre el borde dorado de la mesa, Henry esconde el Loco debajo de la Rueda de la Fortuna."
   },
   {
+   "id": "base:astro_divino:deity:iah->planet:luna",
+   "type": "astro_divino",
+   "from": "deity:iah",
+   "to": "planet:luna",
+   "directed": true,
+   "tradition": null,
+   "deck": null,
+   "evidence": [
+    {
+     "work": "work:budge",
+     "locator": "t. I, p. 412"
+    }
+   ],
+   "status": "revisada",
+   "origin": "fuente",
+   "version": 1
+  },
+  {
+   "id": "base:astro_divino:deity:ra->planet:sol",
+   "type": "astro_divino",
+   "from": "deity:ra",
+   "to": "planet:sol",
+   "directed": true,
+   "tradition": null,
+   "deck": null,
+   "evidence": [
+    {
+     "work": "work:budge",
+     "locator": "t. I, pp. 322-349"
+    }
+   ],
+   "status": "revisada",
+   "origin": "fuente",
+   "version": 1
+  },
+  {
+   "id": "base:astro_divino:deity:shu->element:aire",
+   "type": "astro_divino",
+   "from": "deity:shu",
+   "to": "element:aire",
+   "directed": true,
+   "tradition": null,
+   "deck": null,
+   "evidence": [
+    {
+     "work": "work:budge",
+     "locator": "t. II, pp. 87-93"
+    }
+   ],
+   "status": "revisada",
+   "origin": "fuente",
+   "version": 1
+  },
+  {
+   "id": "base:astro_divino:deity:thot->planet:luna",
+   "type": "astro_divino",
+   "from": "deity:thot",
+   "to": "planet:luna",
+   "directed": true,
+   "tradition": null,
+   "deck": null,
+   "evidence": [
+    {
+     "work": "work:budge",
+     "locator": "t. I, pp. 400-415"
+    }
+   ],
+   "status": "revisada",
+   "origin": "fuente",
+   "version": 1
+  },
+  {
    "id": "base:creado_por:deck:rider_waite_smith->author:smith",
    "type": "creado_por",
    "from": "deck:rider_waite_smith",
@@ -5207,6 +5452,44 @@
    "version": 1
   },
   {
+   "id": "base:enemigo_de:deity:set->deity:horus",
+   "type": "enemigo_de",
+   "from": "deity:set",
+   "to": "deity:horus",
+   "directed": false,
+   "tradition": null,
+   "deck": null,
+   "evidence": [
+    {
+     "work": "work:budge",
+     "locator": "t. II, pp. 242-246"
+    }
+   ],
+   "status": "revisada",
+   "origin": "fuente",
+   "version": 1,
+   "note": "Horus pelea con él para vengar a su padre."
+  },
+  {
+   "id": "base:enemigo_de:deity:set->deity:osiris",
+   "type": "enemigo_de",
+   "from": "deity:set",
+   "to": "deity:osiris",
+   "directed": false,
+   "tradition": null,
+   "deck": null,
+   "evidence": [
+    {
+     "work": "work:budge",
+     "locator": "t. II, p. 245"
+    }
+   ],
+   "status": "revisada",
+   "origin": "fuente",
+   "version": 1,
+   "note": "Lo mata para quedarse con el trono."
+  },
+  {
    "id": "base:escrita_por:work:boecio->author:boecio",
    "type": "escrita_por",
    "from": "work:boecio",
@@ -5225,6 +5508,24 @@
    "version": 1
   },
   {
+   "id": "base:escrita_por:work:budge->author:budge",
+   "type": "escrita_por",
+   "from": "work:budge",
+   "to": "author:budge",
+   "directed": true,
+   "tradition": null,
+   "deck": null,
+   "evidence": [
+    {
+     "work": "work:budge",
+     "locator": null
+    }
+   ],
+   "status": "revisada",
+   "origin": "fuente",
+   "version": 1
+  },
+  {
    "id": "base:escrita_por:work:crowley->author:crowley",
    "type": "escrita_por",
    "from": "work:crowley",
@@ -5235,6 +5536,24 @@
    "evidence": [
     {
      "work": "work:crowley",
+     "locator": null
+    }
+   ],
+   "status": "revisada",
+   "origin": "fuente",
+   "version": 1
+  },
+  {
+   "id": "base:escrita_por:work:falconnier->author:falconnier",
+   "type": "escrita_por",
+   "from": "work:falconnier",
+   "to": "author:falconnier",
+   "directed": true,
+   "tradition": null,
+   "deck": null,
+   "evidence": [
+    {
+     "work": "work:falconnier",
      "locator": null
     }
    ],
@@ -5325,6 +5644,24 @@
    "evidence": [
     {
      "work": "work:mathers",
+     "locator": null
+    }
+   ],
+   "status": "revisada",
+   "origin": "fuente",
+   "version": 1
+  },
+  {
+   "id": "base:escrita_por:work:papus->author:papus",
+   "type": "escrita_por",
+   "from": "work:papus",
+   "to": "author:papus",
+   "directed": true,
+   "tradition": null,
+   "deck": null,
+   "evidence": [
+    {
+     "work": "work:papus",
      "locator": null
     }
    ],
@@ -6843,6 +7180,253 @@
    "status": "revisada",
    "origin": "curaduria",
    "version": 1
+  },
+  {
+   "id": "base:forma_de:deity:jepri->deity:ra",
+   "type": "forma_de",
+   "from": "deity:jepri",
+   "to": "deity:ra",
+   "directed": true,
+   "tradition": null,
+   "deck": null,
+   "evidence": [
+    {
+     "work": "work:budge",
+     "locator": "t. I, p. 355"
+    }
+   ],
+   "status": "revisada",
+   "origin": "fuente",
+   "version": 1,
+   "note": "Es la tercera forma del dios del Sol."
+  },
+  {
+   "id": "base:forma_de:deity:sejmet->deity:bastet",
+   "type": "forma_de",
+   "from": "deity:sejmet",
+   "to": "deity:bastet",
+   "directed": true,
+   "tradition": null,
+   "deck": null,
+   "evidence": [
+    {
+     "work": "work:budge",
+     "locator": "t. I, p. 514"
+    }
+   ],
+   "status": "revisada",
+   "origin": "fuente",
+   "version": 1,
+   "note": "Se la considera una hermana, o la otra cara, de Bastet."
+  },
+  {
+   "id": "base:fusion_divina:deity:hermanubis->deity:anubis",
+   "type": "fusion_divina",
+   "from": "deity:hermanubis",
+   "to": "deity:anubis",
+   "directed": false,
+   "tradition": null,
+   "deck": null,
+   "evidence": [
+    {
+     "work": "work:w_hermanubis",
+     "locator": null
+    }
+   ],
+   "status": "revisada",
+   "origin": "fuente",
+   "version": 1,
+   "note": "Une a Anubis con el Hermes griego: los dos guían a los muertos."
+  },
+  {
+   "id": "base:fusion_divina:deity:iah->deity:thot",
+   "type": "fusion_divina",
+   "from": "deity:iah",
+   "to": "deity:thot",
+   "directed": false,
+   "tradition": null,
+   "deck": null,
+   "evidence": [
+    {
+     "work": "work:budge",
+     "locator": "t. I, p. 412"
+    }
+   ],
+   "status": "revisada",
+   "origin": "fuente",
+   "version": 1,
+   "note": "Como medidor de los tiempos, Thot es también Iah-Thot, el dios Luna."
+  },
+  {
+   "id": "base:hijo_divino:deity:anubis->deity:neftis",
+   "type": "hijo_divino",
+   "from": "deity:anubis",
+   "to": "deity:neftis",
+   "directed": true,
+   "tradition": null,
+   "deck": null,
+   "evidence": [
+    {
+     "work": "work:budge",
+     "locator": "t. II, pp. 254 y 261"
+    }
+   ],
+   "status": "revisada",
+   "origin": "fuente",
+   "version": 1,
+   "note": "Su padre es Osiris o Set, según la versión."
+  },
+  {
+   "id": "base:hijo_divino:deity:horus->deity:isis",
+   "type": "hijo_divino",
+   "from": "deity:horus",
+   "to": "deity:isis",
+   "directed": true,
+   "tradition": null,
+   "deck": null,
+   "evidence": [
+    {
+     "work": "work:budge",
+     "locator": "t. I, pp. 486-495"
+    }
+   ],
+   "status": "revisada",
+   "origin": "fuente",
+   "version": 1,
+   "note": "Ella lo crió escondido."
+  },
+  {
+   "id": "base:hijo_divino:deity:horus->deity:osiris",
+   "type": "hijo_divino",
+   "from": "deity:horus",
+   "to": "deity:osiris",
+   "directed": true,
+   "tradition": null,
+   "deck": null,
+   "evidence": [
+    {
+     "work": "work:budge",
+     "locator": "t. I, pp. 486-495"
+    }
+   ],
+   "status": "revisada",
+   "origin": "fuente",
+   "version": 1,
+   "note": "Venga la muerte de su padre y ocupa su trono."
+  },
+  {
+   "id": "base:hijo_divino:deity:isis->deity:nut",
+   "type": "hijo_divino",
+   "from": "deity:isis",
+   "to": "deity:nut",
+   "directed": true,
+   "tradition": null,
+   "deck": null,
+   "evidence": [
+    {
+     "work": "work:budge",
+     "locator": "t. II, p. 241"
+    }
+   ],
+   "status": "revisada",
+   "origin": "fuente",
+   "version": 1,
+   "note": "Hija del cielo y de la tierra."
+  },
+  {
+   "id": "base:hijo_divino:deity:maat->deity:ra",
+   "type": "hijo_divino",
+   "from": "deity:maat",
+   "to": "deity:ra",
+   "directed": true,
+   "tradition": null,
+   "deck": null,
+   "evidence": [
+    {
+     "work": "work:budge",
+     "locator": "t. I, p. 418"
+    }
+   ],
+   "status": "revisada",
+   "origin": "fuente",
+   "version": 1,
+   "note": "Los textos la llaman «hija de Ra»."
+  },
+  {
+   "id": "base:hijo_divino:deity:neftis->deity:nut",
+   "type": "hijo_divino",
+   "from": "deity:neftis",
+   "to": "deity:nut",
+   "directed": true,
+   "tradition": null,
+   "deck": null,
+   "evidence": [
+    {
+     "work": "work:budge",
+     "locator": "t. II, p. 254"
+    }
+   ],
+   "status": "revisada",
+   "origin": "fuente",
+   "version": 1,
+   "note": "Hermana de Osiris, Isis y Set."
+  },
+  {
+   "id": "base:hijo_divino:deity:nut->deity:shu",
+   "type": "hijo_divino",
+   "from": "deity:nut",
+   "to": "deity:shu",
+   "directed": true,
+   "tradition": null,
+   "deck": null,
+   "evidence": [
+    {
+     "work": "work:budge",
+     "locator": "t. II, pp. 95-105"
+    }
+   ],
+   "status": "revisada",
+   "origin": "fuente",
+   "version": 1,
+   "note": "Nut es hija de Shu, que la separa de la tierra."
+  },
+  {
+   "id": "base:hijo_divino:deity:osiris->deity:nut",
+   "type": "hijo_divino",
+   "from": "deity:osiris",
+   "to": "deity:nut",
+   "directed": true,
+   "tradition": null,
+   "deck": null,
+   "evidence": [
+    {
+     "work": "work:budge",
+     "locator": "t. II, p. 241"
+    }
+   ],
+   "status": "revisada",
+   "origin": "fuente",
+   "version": 1,
+   "note": "Hijo del cielo y de la tierra."
+  },
+  {
+   "id": "base:hijo_divino:deity:set->deity:nut",
+   "type": "hijo_divino",
+   "from": "deity:set",
+   "to": "deity:nut",
+   "directed": true,
+   "tradition": null,
+   "deck": null,
+   "evidence": [
+    {
+     "work": "work:budge",
+     "locator": "t. II, p. 241"
+    }
+   ],
+   "status": "revisada",
+   "origin": "fuente",
+   "version": 1,
+   "note": "Hermano de Osiris, Isis y Neftis."
   },
   {
    "id": "base:intercambio:card:strength->card:justice",
@@ -10038,6 +10622,63 @@
    "version": 1
   },
   {
+   "id": "base:pareja_divina:deity:maat->deity:thot",
+   "type": "pareja_divina",
+   "from": "deity:maat",
+   "to": "deity:thot",
+   "directed": false,
+   "tradition": null,
+   "deck": null,
+   "evidence": [
+    {
+     "work": "work:budge",
+     "locator": "t. I, p. 416"
+    }
+   ],
+   "status": "revisada",
+   "origin": "fuente",
+   "version": 1,
+   "note": "Se la considera su contraparte femenina: iban juntos en la barca de Ra."
+  },
+  {
+   "id": "base:pareja_divina:deity:neftis->deity:set",
+   "type": "pareja_divina",
+   "from": "deity:neftis",
+   "to": "deity:set",
+   "directed": false,
+   "tradition": null,
+   "deck": null,
+   "evidence": [
+    {
+     "work": "work:budge",
+     "locator": "t. II, p. 254"
+    }
+   ],
+   "status": "revisada",
+   "origin": "fuente",
+   "version": 1,
+   "note": "Es la esposa de Set, pero ayuda a Isis."
+  },
+  {
+   "id": "base:pareja_divina:deity:osiris->deity:isis",
+   "type": "pareja_divina",
+   "from": "deity:osiris",
+   "to": "deity:isis",
+   "directed": false,
+   "tradition": null,
+   "deck": null,
+   "evidence": [
+    {
+     "work": "work:budge",
+     "locator": "t. II, p. 202"
+    }
+   ],
+   "status": "revisada",
+   "origin": "fuente",
+   "version": 1,
+   "note": "Hermanos y esposos."
+  },
+  {
    "id": "base:sigue_sistema:deck:rider_waite_smith->tradition:golden_dawn",
    "type": "sigue_sistema",
    "from": "deck:rider_waite_smith",
@@ -10057,6 +10698,538 @@
    "note": "Solo en parte: Waite tomó el orden de la Fuerza y la Justicia y varios detalles, pero en 1910 escribió que no adoptaba la correspondencia con el alfabeto hebreo."
   },
   {
+   "id": "crowley:evoca_dios:card:death->deity:osiris",
+   "type": "evoca_dios",
+   "from": "card:death",
+   "to": "deity:osiris",
+   "directed": true,
+   "tradition": "crowley",
+   "deck": null,
+   "evidence": [
+    {
+     "work": "work:crowley",
+     "locator": "parte II, Death"
+    }
+   ],
+   "status": "revisada",
+   "origin": "fuente",
+   "version": 1,
+   "note": "Un esqueleto que baila y, con la guadaña, teje burbujas donde se forman figuras nuevas. Lleva la corona de Osiris: es «Osiris en las aguas del Amenti», el país de los muertos."
+  },
+  {
+   "id": "crowley:evoca_dios:card:judgement->deity:horus",
+   "type": "evoca_dios",
+   "from": "card:judgement",
+   "to": "deity:horus",
+   "directed": true,
+   "tradition": "crowley",
+   "deck": null,
+   "evidence": [
+    {
+     "work": "work:crowley",
+     "locator": "parte II, The Aeon"
+    }
+   ],
+   "status": "revisada",
+   "origin": "fuente",
+   "version": 1,
+   "note": "«El Eón». Desaparecen el ángel y los muertos: la carta es una versión de una tablilla egipcia, la Estela de la Revelación. El cuerpo de Nuit rodea la escena, un globo de fuego con alas representa a Hadit y, en el centro, está Horus, como niño que calla y como Ra-Hoor-Khuit en su trono."
+  },
+  {
+   "id": "crowley:evoca_dios:card:judgement->deity:nut",
+   "type": "evoca_dios",
+   "from": "card:judgement",
+   "to": "deity:nut",
+   "directed": true,
+   "tradition": "crowley",
+   "deck": null,
+   "evidence": [
+    {
+     "work": "work:crowley",
+     "locator": "parte II, The Aeon"
+    }
+   ],
+   "status": "revisada",
+   "origin": "fuente",
+   "version": 1,
+   "note": "«El Eón». Desaparecen el ángel y los muertos: la carta es una versión de una tablilla egipcia, la Estela de la Revelación. El cuerpo de Nuit rodea la escena, un globo de fuego con alas representa a Hadit y, en el centro, está Horus, como niño que calla y como Ra-Hoor-Khuit en su trono."
+  },
+  {
+   "id": "crowley:evoca_dios:card:judgement->deity:ra",
+   "type": "evoca_dios",
+   "from": "card:judgement",
+   "to": "deity:ra",
+   "directed": true,
+   "tradition": "crowley",
+   "deck": null,
+   "evidence": [
+    {
+     "work": "work:crowley",
+     "locator": "parte II, The Aeon"
+    }
+   ],
+   "status": "revisada",
+   "origin": "fuente",
+   "version": 1,
+   "note": "«El Eón». Desaparecen el ángel y los muertos: la carta es una versión de una tablilla egipcia, la Estela de la Revelación. El cuerpo de Nuit rodea la escena, un globo de fuego con alas representa a Hadit y, en el centro, está Horus, como niño que calla y como Ra-Hoor-Khuit en su trono."
+  },
+  {
+   "id": "crowley:evoca_dios:card:justice->deity:maat",
+   "type": "evoca_dios",
+   "from": "card:justice",
+   "to": "deity:maat",
+   "directed": true,
+   "tradition": "crowley",
+   "deck": null,
+   "evidence": [
+    {
+     "work": "work:crowley",
+     "locator": "parte II, Adjustment"
+    }
+   ],
+   "status": "revisada",
+   "origin": "fuente",
+   "version": 1,
+   "note": "«Ajuste»: Crowley le quitó el nombre de Justicia, porque esta es una idea humana y la naturaleza solo busca el equilibrio. Una mujer enmascarada se sostiene en la punta de los pies, con la espada hacia abajo. Lleva las plumas de avestruz de Maat y es Maat."
+  },
+  {
+   "id": "crowley:evoca_dios:card:queen_of_cups->deity:isis",
+   "type": "evoca_dios",
+   "from": "card:queen_of_cups",
+   "to": "deity:isis",
+   "directed": true,
+   "tradition": "crowley",
+   "deck": null,
+   "evidence": [
+    {
+     "work": "work:crowley",
+     "locator": "parte III, Queen of Cups"
+    }
+   ],
+   "status": "revisada",
+   "origin": "fuente",
+   "version": 1,
+   "note": "En el mazo Thoth lleva en la mano el loto de Isis, «la Gran Madre», y va cubierta por velos de luz."
+  },
+  {
+   "id": "crowley:evoca_dios:card:temperance->deity:isis",
+   "type": "evoca_dios",
+   "from": "card:temperance",
+   "to": "deity:isis",
+   "directed": true,
+   "tradition": "crowley",
+   "deck": null,
+   "evidence": [
+    {
+     "work": "work:crowley",
+     "locator": "parte II, Art"
+    }
+   ],
+   "status": "revisada",
+   "origin": "fuente",
+   "version": 1,
+   "note": "«Arte» es aquí el arte de los alquimistas. Una figura doble, mitad blanca y mitad negra, mezcla fuego y agua en un caldero de oro. Crowley parte de Diana, la cazadora, y la llama «una forma de Isis»."
+  },
+  {
+   "id": "crowley:evoca_dios:card:the_devil->deity:horus",
+   "type": "evoca_dios",
+   "from": "card:the_devil",
+   "to": "deity:horus",
+   "directed": true,
+   "tradition": "crowley",
+   "deck": null,
+   "evidence": [
+    {
+     "work": "work:crowley",
+     "locator": "parte II, The Devil"
+    }
+   ],
+   "status": "revisada",
+   "origin": "fuente",
+   "version": 1,
+   "note": "Un macho cabrío sonriente, con un tercer ojo, ante el tronco de un árbol. Es Pan. Pero su planeta, Saturno, lleva a Crowley hasta Set, dios de los desiertos de Egipto. El bastón termina en un disco alado con dos serpientes, la de Horus y la de Osiris."
+  },
+  {
+   "id": "crowley:evoca_dios:card:the_devil->deity:osiris",
+   "type": "evoca_dios",
+   "from": "card:the_devil",
+   "to": "deity:osiris",
+   "directed": true,
+   "tradition": "crowley",
+   "deck": null,
+   "evidence": [
+    {
+     "work": "work:crowley",
+     "locator": "parte II, The Devil"
+    }
+   ],
+   "status": "revisada",
+   "origin": "fuente",
+   "version": 1,
+   "note": "Un macho cabrío sonriente, con un tercer ojo, ante el tronco de un árbol. Es Pan. Pero su planeta, Saturno, lleva a Crowley hasta Set, dios de los desiertos de Egipto. El bastón termina en un disco alado con dos serpientes, la de Horus y la de Osiris."
+  },
+  {
+   "id": "crowley:evoca_dios:card:the_devil->deity:set",
+   "type": "evoca_dios",
+   "from": "card:the_devil",
+   "to": "deity:set",
+   "directed": true,
+   "tradition": "crowley",
+   "deck": null,
+   "evidence": [
+    {
+     "work": "work:crowley",
+     "locator": "parte II, The Devil"
+    }
+   ],
+   "status": "revisada",
+   "origin": "fuente",
+   "version": 1,
+   "note": "Un macho cabrío sonriente, con un tercer ojo, ante el tronco de un árbol. Es Pan. Pero su planeta, Saturno, lleva a Crowley hasta Set, dios de los desiertos de Egipto. El bastón termina en un disco alado con dos serpientes, la de Horus y la de Osiris."
+  },
+  {
+   "id": "crowley:evoca_dios:card:the_empress->deity:isis",
+   "type": "evoca_dios",
+   "from": "card:the_empress",
+   "to": "deity:isis",
+   "directed": true,
+   "tradition": "crowley",
+   "deck": null,
+   "evidence": [
+    {
+     "work": "work:crowley",
+     "locator": "parte II, The Empress"
+    }
+   ],
+   "status": "revisada",
+   "origin": "fuente",
+   "version": 1,
+   "note": "Una mujer de perfil en un trono de llamas azules, entre dos lunas que giran, con el loto de Isis en la mano. Crowley ve en la carta la perfección del comienzo y la del final: «no solo Isis, sino Neftis»."
+  },
+  {
+   "id": "crowley:evoca_dios:card:the_empress->deity:neftis",
+   "type": "evoca_dios",
+   "from": "card:the_empress",
+   "to": "deity:neftis",
+   "directed": true,
+   "tradition": "crowley",
+   "deck": null,
+   "evidence": [
+    {
+     "work": "work:crowley",
+     "locator": "parte II, The Empress"
+    }
+   ],
+   "status": "revisada",
+   "origin": "fuente",
+   "version": 1,
+   "note": "Una mujer de perfil en un trono de llamas azules, entre dos lunas que giran, con el loto de Isis en la mano. Crowley ve en la carta la perfección del comienzo y la del final: «no solo Isis, sino Neftis»."
+  },
+  {
+   "id": "crowley:evoca_dios:card:the_fool->deity:horus",
+   "type": "evoca_dios",
+   "from": "card:the_fool",
+   "to": "deity:horus",
+   "directed": true,
+   "tradition": "crowley",
+   "deck": null,
+   "evidence": [
+    {
+     "work": "work:crowley",
+     "locator": "parte II, The Fool"
+    }
+   ],
+   "status": "revisada",
+   "origin": "fuente",
+   "version": 1,
+   "note": "Harris pintó un loco verde y con cuernos, en el aire, entre una vid, un tigre y un cocodrilo. Crowley reunió en él a los inocentes de muchas mitologías. De Egipto tomó a Harpócrates, el niño que guarda silencio; a Sobek, el cocodrilo que lo amenaza, y a Mut, la madre buitre."
+  },
+  {
+   "id": "crowley:evoca_dios:card:the_fool->deity:mut",
+   "type": "evoca_dios",
+   "from": "card:the_fool",
+   "to": "deity:mut",
+   "directed": true,
+   "tradition": "crowley",
+   "deck": null,
+   "evidence": [
+    {
+     "work": "work:crowley",
+     "locator": "parte II, The Fool"
+    }
+   ],
+   "status": "revisada",
+   "origin": "fuente",
+   "version": 1,
+   "note": "Harris pintó un loco verde y con cuernos, en el aire, entre una vid, un tigre y un cocodrilo. Crowley reunió en él a los inocentes de muchas mitologías. De Egipto tomó a Harpócrates, el niño que guarda silencio; a Sobek, el cocodrilo que lo amenaza, y a Mut, la madre buitre."
+  },
+  {
+   "id": "crowley:evoca_dios:card:the_fool->deity:sobek",
+   "type": "evoca_dios",
+   "from": "card:the_fool",
+   "to": "deity:sobek",
+   "directed": true,
+   "tradition": "crowley",
+   "deck": null,
+   "evidence": [
+    {
+     "work": "work:crowley",
+     "locator": "parte II, The Fool"
+    }
+   ],
+   "status": "revisada",
+   "origin": "fuente",
+   "version": 1,
+   "note": "Harris pintó un loco verde y con cuernos, en el aire, entre una vid, un tigre y un cocodrilo. Crowley reunió en él a los inocentes de muchas mitologías. De Egipto tomó a Harpócrates, el niño que guarda silencio; a Sobek, el cocodrilo que lo amenaza, y a Mut, la madre buitre."
+  },
+  {
+   "id": "crowley:evoca_dios:card:the_hanged_man->deity:osiris",
+   "type": "evoca_dios",
+   "from": "card:the_hanged_man",
+   "to": "deity:osiris",
+   "directed": true,
+   "tradition": "crowley",
+   "deck": null,
+   "evidence": [
+    {
+     "work": "work:crowley",
+     "locator": "parte II, The Hanged Man"
+    }
+   ],
+   "status": "revisada",
+   "origin": "fuente",
+   "version": 1,
+   "note": "Cuelga cabeza abajo sobre el agua, y lo que lo sujeta por el pie es un anj, la cruz egipcia de la vida. Crowley lo une a los dioses que mueren, entre ellos Osiris, a quien el agua mató."
+  },
+  {
+   "id": "crowley:evoca_dios:card:the_hierophant->deity:horus",
+   "type": "evoca_dios",
+   "from": "card:the_hierophant",
+   "to": "deity:horus",
+   "directed": true,
+   "tradition": "crowley",
+   "deck": null,
+   "evidence": [
+    {
+     "work": "work:crowley",
+     "locator": "parte II, The Hierophant"
+    }
+   ],
+   "status": "revisada",
+   "origin": "fuente",
+   "version": 1,
+   "note": "Un sacerdote sentado sobre un toro, con los cuatro animales en las esquinas y un niño que baila en su pecho. En la mano lleva tres anillos entrelazados, uno por cada edad del mundo según Crowley: la de Isis, la de Osiris y la de Horus."
+  },
+  {
+   "id": "crowley:evoca_dios:card:the_hierophant->deity:isis",
+   "type": "evoca_dios",
+   "from": "card:the_hierophant",
+   "to": "deity:isis",
+   "directed": true,
+   "tradition": "crowley",
+   "deck": null,
+   "evidence": [
+    {
+     "work": "work:crowley",
+     "locator": "parte II, The Hierophant"
+    }
+   ],
+   "status": "revisada",
+   "origin": "fuente",
+   "version": 1,
+   "note": "Un sacerdote sentado sobre un toro, con los cuatro animales en las esquinas y un niño que baila en su pecho. En la mano lleva tres anillos entrelazados, uno por cada edad del mundo según Crowley: la de Isis, la de Osiris y la de Horus."
+  },
+  {
+   "id": "crowley:evoca_dios:card:the_hierophant->deity:osiris",
+   "type": "evoca_dios",
+   "from": "card:the_hierophant",
+   "to": "deity:osiris",
+   "directed": true,
+   "tradition": "crowley",
+   "deck": null,
+   "evidence": [
+    {
+     "work": "work:crowley",
+     "locator": "parte II, The Hierophant"
+    }
+   ],
+   "status": "revisada",
+   "origin": "fuente",
+   "version": 1,
+   "note": "Un sacerdote sentado sobre un toro, con los cuatro animales en las esquinas y un niño que baila en su pecho. En la mano lleva tres anillos entrelazados, uno por cada edad del mundo según Crowley: la de Isis, la de Osiris y la de Horus."
+  },
+  {
+   "id": "crowley:evoca_dios:card:the_high_priestess->deity:isis",
+   "type": "evoca_dios",
+   "from": "card:the_high_priestess",
+   "to": "deity:isis",
+   "directed": true,
+   "tradition": "crowley",
+   "deck": null,
+   "evidence": [
+    {
+     "work": "work:crowley",
+     "locator": "parte II, The Priestess"
+    }
+   ],
+   "status": "revisada",
+   "origin": "fuente",
+   "version": 1,
+   "note": "Una figura sentada tras un velo de luz, con el arco de Artemisa sobre las rodillas. Para Crowley es la forma más espiritual de Isis, «la eterna virgen»."
+  },
+  {
+   "id": "crowley:evoca_dios:card:the_magician->deity:thot",
+   "type": "evoca_dios",
+   "from": "card:the_magician",
+   "to": "deity:thot",
+   "directed": true,
+   "tradition": "crowley",
+   "deck": null,
+   "evidence": [
+    {
+     "work": "work:crowley",
+     "locator": "parte II, The Magus"
+    }
+   ],
+   "status": "revisada",
+   "origin": "fuente",
+   "version": 1,
+   "note": "Es Mercurio, en equilibrio, con sus herramientas flotando alrededor. Crowley dice que diseñó la carta sobre todo a partir de la tradición grecoegipcia: Mercurio es Thot. A sus pies va un mono, el cinocéfalo, que imita y deforma las palabras del dios."
+  },
+  {
+   "id": "crowley:evoca_dios:card:the_moon->deity:anubis",
+   "type": "evoca_dios",
+   "from": "card:the_moon",
+   "to": "deity:anubis",
+   "directed": true,
+   "tradition": "crowley",
+   "deck": null,
+   "evidence": [
+    {
+     "work": "work:crowley",
+     "locator": "parte II, The Moon"
+    }
+   ],
+   "status": "revisada",
+   "origin": "fuente",
+   "version": 1,
+   "note": "Es medianoche. Dos torres, y ante cada una un Anubis con cabeza de chacal que vigila el umbral. Abajo, en vez del cangrejo, el escarabajo Jepri lleva el disco del Sol a través de la noche. Es la carta más egipcia del mazo."
+  },
+  {
+   "id": "crowley:evoca_dios:card:the_moon->deity:jepri",
+   "type": "evoca_dios",
+   "from": "card:the_moon",
+   "to": "deity:jepri",
+   "directed": true,
+   "tradition": "crowley",
+   "deck": null,
+   "evidence": [
+    {
+     "work": "work:crowley",
+     "locator": "parte II, The Moon"
+    }
+   ],
+   "status": "revisada",
+   "origin": "fuente",
+   "version": 1,
+   "note": "Es medianoche. Dos torres, y ante cada una un Anubis con cabeza de chacal que vigila el umbral. Abajo, en vez del cangrejo, el escarabajo Jepri lleva el disco del Sol a través de la noche. Es la carta más egipcia del mazo."
+  },
+  {
+   "id": "crowley:evoca_dios:card:the_star->deity:nut",
+   "type": "evoca_dios",
+   "from": "card:the_star",
+   "to": "deity:nut",
+   "directed": true,
+   "tradition": "crowley",
+   "deck": null,
+   "evidence": [
+    {
+     "work": "work:crowley",
+     "locator": "parte II, The Star"
+    }
+   ],
+   "status": "revisada",
+   "origin": "fuente",
+   "version": 1,
+   "note": "Una mujer vierte el agua de dos copas, una de oro y otra de plata, delante de un globo celeste. Es Nuit, «Nuestra Señora de las Estrellas»: el nombre que Crowley dio a Nut, el cielo."
+  },
+  {
+   "id": "crowley:evoca_dios:card:the_sun->deity:horus",
+   "type": "evoca_dios",
+   "from": "card:the_sun",
+   "to": "deity:horus",
+   "directed": true,
+   "tradition": "crowley",
+   "deck": null,
+   "evidence": [
+    {
+     "work": "work:crowley",
+     "locator": "parte II, The Sun"
+    }
+   ],
+   "status": "revisada",
+   "origin": "fuente",
+   "version": 1,
+   "note": "Un sol de doce rayos con una rosa en el centro, y dos niños que bailan ante una colina verde. Crowley lo llama Heru-ra-ha, un nombre de Horus: el Señor de la nueva edad."
+  },
+  {
+   "id": "crowley:evoca_dios:card:the_tower->deity:horus",
+   "type": "evoca_dios",
+   "from": "card:the_tower",
+   "to": "deity:horus",
+   "directed": true,
+   "tradition": "crowley",
+   "deck": null,
+   "evidence": [
+    {
+     "work": "work:crowley",
+     "locator": "parte II, The Tower"
+    }
+   ],
+   "status": "revisada",
+   "origin": "fuente",
+   "version": 1,
+   "note": "La destrucción por el fuego: la torre se quiebra y los guardias caen convertidos en figuras geométricas. Arriba domina el Ojo de Horus, que Crowley une al ojo de Shiva, el que destruye el universo al abrirse."
+  },
+  {
+   "id": "crowley:evoca_dios:card:wheel_of_fortune->deity:hermanubis",
+   "type": "evoca_dios",
+   "from": "card:wheel_of_fortune",
+   "to": "deity:hermanubis",
+   "directed": true,
+   "tradition": "crowley",
+   "deck": null,
+   "evidence": [
+    {
+     "work": "work:crowley",
+     "locator": "parte II, Fortune"
+    }
+   ],
+   "status": "revisada",
+   "origin": "fuente",
+   "version": 1,
+   "note": "Diez radios bajo un cielo de rayos. Arriba, la esfinge con su espada; por un lado sube Hermanubis y por el otro cae Tifón. Crowley les dio además un papel alquímico: Hermanubis es el mercurio y Tifón, la sal."
+  },
+  {
+   "id": "crowley:evoca_dios:card:wheel_of_fortune->deity:set",
+   "type": "evoca_dios",
+   "from": "card:wheel_of_fortune",
+   "to": "deity:set",
+   "directed": true,
+   "tradition": "crowley",
+   "deck": null,
+   "evidence": [
+    {
+     "work": "work:crowley",
+     "locator": "parte II, Fortune"
+    }
+   ],
+   "status": "revisada",
+   "origin": "fuente",
+   "version": 1,
+   "note": "Diez radios bajo un cielo de rayos. Arriba, la esfinge con su espada; por un lado sube Hermanubis y por el otro cae Tifón. Crowley les dio además un papel alquímico: Hermanubis es el mercurio y Tifón, la sal."
+  },
+  {
    "id": "crowley:intercambio:card:the_emperor->card:the_star",
    "type": "intercambio",
    "from": "card:the_emperor",
@@ -10074,6 +11247,215 @@
    "origin": "fuente",
    "version": 1,
    "note": "Crowley intercambió sus letras en 1944: la Tsadi para el Emperador y la He para la Estrella."
+  },
+  {
+   "id": "falconnier:evoca_dios:card:the_devil->deity:set",
+   "type": "evoca_dios",
+   "from": "card:the_devil",
+   "to": "deity:set",
+   "directed": true,
+   "tradition": "falconnier",
+   "deck": null,
+   "evidence": [
+    {
+     "work": "work:falconnier",
+     "locator": "lámina XV"
+    }
+   ],
+   "status": "revisada",
+   "origin": "fuente",
+   "version": 1,
+   "note": "Lo dibujó como un hipopótamo con cabeza de cocodrilo, alas de murciélago y una antorcha."
+  },
+  {
+   "id": "falconnier:evoca_dios:card:the_hierophant->deity:isis",
+   "type": "evoca_dios",
+   "from": "card:the_hierophant",
+   "to": "deity:isis",
+   "directed": true,
+   "tradition": "falconnier",
+   "deck": null,
+   "evidence": [
+    {
+     "work": "work:falconnier",
+     "locator": "lámina V"
+    }
+   ],
+   "status": "revisada",
+   "origin": "fuente",
+   "version": 1,
+   "note": "Lo convirtió en el gran sacerdote de Isis, sentado entre las columnas del santuario y con la mano en una cruz ansada."
+  },
+  {
+   "id": "gebelin:evoca_dios:card:nine_of_pentacles->deity:thot",
+   "type": "evoca_dios",
+   "from": "card:nine_of_pentacles",
+   "to": "deity:thot",
+   "directed": true,
+   "tradition": "gebelin",
+   "deck": null,
+   "evidence": [
+    {
+     "work": "work:gebelin",
+     "locator": "p. 394"
+    }
+   ],
+   "status": "revisada",
+   "origin": "fuente",
+   "version": 1,
+   "note": "La llamaban «Mercurio», que era el nombre latino de Thot."
+  },
+  {
+   "id": "gebelin:evoca_dios:card:the_chariot->deity:osiris",
+   "type": "evoca_dios",
+   "from": "card:the_chariot",
+   "to": "deity:osiris",
+   "directed": true,
+   "tradition": "gebelin",
+   "deck": null,
+   "evidence": [
+    {
+     "work": "work:gebelin",
+     "locator": "pp. 370-371"
+    }
+   ],
+   "status": "revisada",
+   "origin": "fuente",
+   "version": 1,
+   "note": "La tituló «Osiris triunfante»: el Sol que vence al invierno y reaparece en primavera."
+  },
+  {
+   "id": "gebelin:evoca_dios:card:the_devil->deity:set",
+   "type": "evoca_dios",
+   "from": "card:the_devil",
+   "to": "deity:set",
+   "directed": true,
+   "tradition": "gebelin",
+   "deck": null,
+   "evidence": [
+    {
+     "work": "work:gebelin",
+     "locator": "p. 376"
+    }
+   ],
+   "status": "revisada",
+   "origin": "fuente",
+   "version": 1,
+   "note": "Lo tituló directamente «Tifón», hermano de Osiris y de Isis, «el mal principio, el gran demonio del infierno»."
+  },
+  {
+   "id": "gebelin:evoca_dios:card:the_hierophant->deity:osiris",
+   "type": "evoca_dios",
+   "from": "card:the_hierophant",
+   "to": "deity:osiris",
+   "directed": true,
+   "tradition": "gebelin",
+   "deck": null,
+   "evidence": [
+    {
+     "work": "work:gebelin",
+     "locator": "p. 370"
+    }
+   ],
+   "status": "revisada",
+   "origin": "fuente",
+   "version": 1,
+   "note": "Dijo que el cetro de triple cruz era «un monumento absolutamente egipcio», visto en la Tabla de Isis, y lo unió a la fiesta en que se celebraba haber encontrado a Osiris. Waite respondió que es la cruz de los patriarcas cristianos."
+  },
+  {
+   "id": "gebelin:evoca_dios:card:the_high_priestess->deity:isis",
+   "type": "evoca_dios",
+   "from": "card:the_high_priestess",
+   "to": "deity:isis",
+   "directed": true,
+   "tradition": "gebelin",
+   "deck": null,
+   "evidence": [
+    {
+     "work": "work:gebelin",
+     "locator": "p. 370"
+    }
+   ],
+   "status": "revisada",
+   "origin": "fuente",
+   "version": 1,
+   "note": "Es la Gran Sacerdotisa, casada con el Gran Sacerdote. Lleva una doble corona «con dos cuernos, como los tenía Isis». Una papisa, razonaba, no la habría inventado ningún moderno."
+  },
+  {
+   "id": "gebelin:evoca_dios:card:the_moon->deity:isis",
+   "type": "evoca_dios",
+   "from": "card:the_moon",
+   "to": "deity:isis",
+   "directed": true,
+   "tradition": "gebelin",
+   "deck": null,
+   "evidence": [
+    {
+     "work": "work:gebelin",
+     "locator": "pp. 373-374"
+    }
+   ],
+   "status": "revisada",
+   "origin": "fuente",
+   "version": 1,
+   "note": "Las gotas que caen son las lágrimas de Isis, que cada año hacían crecer el Nilo. Los dos perros guardan los trópicos para que la Luna no se escape hacia los polos."
+  },
+  {
+   "id": "gebelin:evoca_dios:card:the_star->deity:isis",
+   "type": "evoca_dios",
+   "from": "card:the_star",
+   "to": "deity:isis",
+   "directed": true,
+   "tradition": "gebelin",
+   "deck": null,
+   "evidence": [
+    {
+     "work": "work:gebelin",
+     "locator": "pp. 374-375"
+    }
+   ],
+   "status": "revisada",
+   "origin": "fuente",
+   "version": 1,
+   "note": "«Esto es egipcianismo puro». La estrella grande es Sirio, y la mujer es Isis, que con sus dos vasos provoca la crecida del Nilo. En algo acertaba: los egipcios sí veían a Isis en Sirio. Lo que nadie ha encontrado es la relación con el naipe."
+  },
+  {
+   "id": "gebelin:evoca_dios:card:three_of_cups->deity:isis",
+   "type": "evoca_dios",
+   "from": "card:three_of_cups",
+   "to": "deity:isis",
+   "directed": true,
+   "tradition": "gebelin",
+   "deck": null,
+   "evidence": [
+    {
+     "work": "work:gebelin",
+     "locator": "p. 394"
+    }
+   ],
+   "status": "revisada",
+   "origin": "fuente",
+   "version": 1,
+   "note": "Para los jugadores era «la Soberana»; para él, Isis."
+  },
+  {
+   "id": "gebelin:evoca_dios:card:three_of_pentacles->deity:osiris",
+   "type": "evoca_dios",
+   "from": "card:three_of_pentacles",
+   "to": "deity:osiris",
+   "directed": true,
+   "tradition": "gebelin",
+   "deck": null,
+   "evidence": [
+    {
+     "work": "work:gebelin",
+     "locator": "p. 394"
+    }
+   ],
+   "status": "revisada",
+   "origin": "fuente",
+   "version": 1,
+   "note": "Contó que los jugadores españoles llamaban a esta carta «el Señor», y entendió que era Osiris."
   },
   {
    "id": "golden_dawn:astrologia:card:death->sign:escorpio",
@@ -16504,6 +17886,101 @@
    "note": "Lévi escribe «el cielo de la Luna»."
   },
   {
+   "id": "levi:evoca_dios:card:the_devil->deity:set",
+   "type": "evoca_dios",
+   "from": "card:the_devil",
+   "to": "deity:set",
+   "directed": true,
+   "tradition": "levi",
+   "deck": null,
+   "evidence": [
+    {
+     "work": "work:levi",
+     "locator": "p. 268"
+    }
+   ],
+   "status": "revisada",
+   "origin": "fuente",
+   "version": 1,
+   "note": "En su calendario mágico lo anota así: «Tifón o el diablo»."
+  },
+  {
+   "id": "levi:evoca_dios:card:the_high_priestess->deity:isis",
+   "type": "evoca_dios",
+   "from": "card:the_high_priestess",
+   "to": "deity:isis",
+   "directed": true,
+   "tradition": "levi",
+   "deck": null,
+   "evidence": [
+    {
+     "work": "work:levi",
+     "locator": "p. 346"
+    }
+   ],
+   "status": "revisada",
+   "origin": "fuente",
+   "version": 1,
+   "note": "Describió dos láminas en las que la Papisa tiene los atributos de Isis; en una acaricia a su hijo Horus."
+  },
+  {
+   "id": "levi:evoca_dios:card:three_of_cups->deity:isis",
+   "type": "evoca_dios",
+   "from": "card:three_of_cups",
+   "to": "deity:isis",
+   "directed": true,
+   "tradition": "levi",
+   "deck": null,
+   "evidence": [
+    {
+     "work": "work:levi",
+     "locator": "cap. XXII"
+    }
+   ],
+   "status": "revisada",
+   "origin": "fuente",
+   "version": 1,
+   "note": "También anotó que el tres de copas presenta la figura de Isis."
+  },
+  {
+   "id": "levi:evoca_dios:card:wheel_of_fortune->deity:hermanubis",
+   "type": "evoca_dios",
+   "from": "card:wheel_of_fortune",
+   "to": "deity:hermanubis",
+   "directed": true,
+   "tradition": "levi",
+   "deck": null,
+   "evidence": [
+    {
+     "work": "work:levi",
+     "locator": "p. 350"
+    }
+   ],
+   "status": "revisada",
+   "origin": "fuente",
+   "version": 1,
+   "note": "Aquí empieza la rueda egipcia: «un Hermanubis que sube a la derecha, un Tifón que baja a la izquierda y una esfinge en equilibrio arriba». Es una reconstrucción suya."
+  },
+  {
+   "id": "levi:evoca_dios:card:wheel_of_fortune->deity:set",
+   "type": "evoca_dios",
+   "from": "card:wheel_of_fortune",
+   "to": "deity:set",
+   "directed": true,
+   "tradition": "levi",
+   "deck": null,
+   "evidence": [
+    {
+     "work": "work:levi",
+     "locator": "p. 350"
+    }
+   ],
+   "status": "revisada",
+   "origin": "fuente",
+   "version": 1,
+   "note": "Aquí empieza la rueda egipcia: «un Hermanubis que sube a la derecha, un Tifón que baja a la izquierda y una esfinge en equilibrio arriba». Es una reconstrucción suya."
+  },
+  {
    "id": "levi:letra_del_palo:suit:cups->letter:he",
    "type": "letra_del_palo",
    "from": "suit:cups",
@@ -17415,6 +18892,63 @@
    "version": 1
   },
   {
+   "id": "mellet:evoca_dios:card:judgement->deity:osiris",
+   "type": "evoca_dios",
+   "from": "card:judgement",
+   "to": "deity:osiris",
+   "directed": true,
+   "tradition": "mellet",
+   "deck": null,
+   "evidence": [
+    {
+     "work": "work:gebelin",
+     "locator": "p. 397"
+    }
+   ],
+   "status": "revisada",
+   "origin": "fuente",
+   "version": 1,
+   "note": "No es el Juicio, sino la creación del hombre: el que toca la trompeta es Osiris, y los cuerpos no resucitan, salen de la tierra por primera vez."
+  },
+  {
+   "id": "mellet:evoca_dios:card:the_devil->deity:set",
+   "type": "evoca_dios",
+   "from": "card:the_devil",
+   "to": "deity:set",
+   "directed": true,
+   "tradition": "mellet",
+   "deck": null,
+   "evidence": [
+    {
+     "work": "work:gebelin",
+     "locator": "pp. 397-398"
+    }
+   ],
+   "status": "revisada",
+   "origin": "fuente",
+   "version": 1,
+   "note": "«El Diablo o Tifón» cierra la primera serie de siete cartas y pone fin a la edad de oro."
+  },
+  {
+   "id": "mellet:evoca_dios:card:the_world->deity:isis",
+   "type": "evoca_dios",
+   "from": "card:the_world",
+   "to": "deity:isis",
+   "directed": true,
+   "tradition": "mellet",
+   "deck": null,
+   "evidence": [
+    {
+     "work": "work:gebelin",
+     "locator": "p. 396"
+    }
+   ],
+   "status": "revisada",
+   "origin": "fuente",
+   "version": 1,
+   "note": "Creyó que se leía al revés, del veintiuno al uno. Por eso esta era la primera carta: «el Universo representado por la diosa Isis dentro de un óvalo», con las cuatro estaciones en las esquinas."
+  },
+  {
    "id": "mellet:letra_hebrea:card:the_fool->letter:tav",
    "type": "letra_hebrea",
    "from": "card:the_fool",
@@ -17432,6 +18966,120 @@
    "origin": "fuente",
    "version": 1,
    "note": "«No tiene rango: completa el alfabeto sagrado y responde a la Tav»."
+  },
+  {
+   "id": "papus:evoca_dios:card:the_devil->deity:set",
+   "type": "evoca_dios",
+   "from": "card:the_devil",
+   "to": "deity:set",
+   "directed": true,
+   "tradition": "papus",
+   "deck": null,
+   "evidence": [
+    {
+     "work": "work:papus",
+     "locator": "p. 288"
+    }
+   ],
+   "status": "revisada",
+   "origin": "fuente",
+   "version": 1,
+   "note": "Lo iguala con Tifón y con el Bafomet de los templarios."
+  },
+  {
+   "id": "papus:evoca_dios:card:the_empress->deity:horus",
+   "type": "evoca_dios",
+   "from": "card:the_empress",
+   "to": "deity:horus",
+   "directed": true,
+   "tradition": "papus",
+   "deck": null,
+   "evidence": [
+    {
+     "work": "work:papus",
+     "locator": "carta III, p. 116"
+    }
+   ],
+   "status": "revisada",
+   "origin": "fuente",
+   "version": 1,
+   "note": "La tercera carta nace de las dos primeras: si el Mago es Osiris y la Sacerdotisa es Isis, esta es Horus, el que resulta de ambos."
+  },
+  {
+   "id": "papus:evoca_dios:card:the_high_priestess->deity:isis",
+   "type": "evoca_dios",
+   "from": "card:the_high_priestess",
+   "to": "deity:isis",
+   "directed": true,
+   "tradition": "papus",
+   "deck": null,
+   "evidence": [
+    {
+     "work": "work:papus",
+     "locator": "p. 113"
+    }
+   ],
+   "status": "revisada",
+   "origin": "fuente",
+   "version": 1,
+   "note": "«Es la imagen de Isis, de la Naturaleza, cuyo velo no debe levantarse ante los profanos». La sentó bajo el pórtico de su templo."
+  },
+  {
+   "id": "papus:evoca_dios:card:the_magician->deity:osiris",
+   "type": "evoca_dios",
+   "from": "card:the_magician",
+   "to": "deity:osiris",
+   "directed": true,
+   "tradition": "papus",
+   "deck": null,
+   "evidence": [
+    {
+     "work": "work:papus",
+     "locator": "carta II, pp. 113-114"
+    }
+   ],
+   "status": "revisada",
+   "origin": "fuente",
+   "version": 1,
+   "note": "La primera carta expresa a Osiris en los tres mundos: en lo divino, en lo humano y en la naturaleza."
+  },
+  {
+   "id": "papus:evoca_dios:card:wheel_of_fortune->deity:anubis",
+   "type": "evoca_dios",
+   "from": "card:wheel_of_fortune",
+   "to": "deity:anubis",
+   "directed": true,
+   "tradition": "papus",
+   "deck": null,
+   "evidence": [
+    {
+     "work": "work:papus",
+     "locator": "carta X, p. 146"
+    }
+   ],
+   "status": "revisada",
+   "origin": "fuente",
+   "version": 1,
+   "note": "Copió la rueda de Lévi con otro nombre: Anubis, el genio del bien, sube, y Tifón, el del mal, desciende."
+  },
+  {
+   "id": "papus:evoca_dios:card:wheel_of_fortune->deity:set",
+   "type": "evoca_dios",
+   "from": "card:wheel_of_fortune",
+   "to": "deity:set",
+   "directed": true,
+   "tradition": "papus",
+   "deck": null,
+   "evidence": [
+    {
+     "work": "work:papus",
+     "locator": "carta X, p. 146"
+    }
+   ],
+   "status": "revisada",
+   "origin": "fuente",
+   "version": 1,
+   "note": "Copió la rueda de Lévi con otro nombre: Anubis, el genio del bien, sube, y Tifón, el del mal, desciende."
   },
   {
    "id": "posjunguiana:arquetipo:card:ace_of_cups->archetype:funciones",
@@ -19304,6 +20952,63 @@
    "status": "revisada",
    "origin": "curaduria",
    "version": 1
+  },
+  {
+   "id": "waite:evoca_dios:card:the_emperor->deity:isis",
+   "type": "evoca_dios",
+   "from": "card:the_emperor",
+   "to": "deity:isis",
+   "directed": true,
+   "tradition": "waite",
+   "deck": null,
+   "evidence": [
+    {
+     "work": "work:waite",
+     "locator": "parte II, The Emperor"
+    }
+   ],
+   "status": "revisada",
+   "origin": "fuente",
+   "version": 1,
+   "note": "Su cetro es una forma de la «crux ansata», la cruz con asa, el anj egipcio. Es también el que quiere levantar el velo de Isis, «y sin embargo ella permanece intacta»."
+  },
+  {
+   "id": "waite:evoca_dios:card:wheel_of_fortune->deity:hermanubis",
+   "type": "evoca_dios",
+   "from": "card:wheel_of_fortune",
+   "to": "deity:hermanubis",
+   "directed": true,
+   "tradition": "waite",
+   "deck": null,
+   "evidence": [
+    {
+     "work": "work:waite",
+     "locator": "parte II, Wheel of Fortune"
+    }
+   ],
+   "status": "revisada",
+   "origin": "fuente",
+   "version": 1,
+   "note": "Siguió a Lévi y pintó a Tifón como serpiente. Dijo que es lícito usar símbolos egipcios «siempre que no se dé a entender con ello ninguna teoría sobre el origen»."
+  },
+  {
+   "id": "waite:evoca_dios:card:wheel_of_fortune->deity:set",
+   "type": "evoca_dios",
+   "from": "card:wheel_of_fortune",
+   "to": "deity:set",
+   "directed": true,
+   "tradition": "waite",
+   "deck": null,
+   "evidence": [
+    {
+     "work": "work:waite",
+     "locator": "parte II, Wheel of Fortune"
+    }
+   ],
+   "status": "revisada",
+   "origin": "fuente",
+   "version": 1,
+   "note": "Siguió a Lévi y pintó a Tifón como serpiente. Dijo que es lícito usar símbolos egipcios «siempre que no se dé a entender con ello ninguna teoría sobre el origen»."
   },
   {
    "id": "waite:sefira:card:the_high_priestess->sefira:bina",

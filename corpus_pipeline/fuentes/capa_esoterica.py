@@ -74,6 +74,15 @@ REFERENCIAS: dict[str, tuple[str, str | None]] = {
         "(Londres, 1912)",
         "https://archive.org/details/oto-equinox-vol-1-no-01-10",
     ),
+    "falconnier": (
+        "R. Falconnier, Les XXII lames hermétiques du tarot divinatoire (París, 1896): la "
+        "primera baraja dibujada como si fuera egipcia",
+        None,
+    ),
+    "budge": (
+        "E. A. Wallis Budge, The Gods of the Egyptians (Londres, 1904), 2 tomos",
+        "https://archive.org/details/cu31924092320500",
+    ),
     # Estudios (sin enlace: libros con derechos vigentes)
     "dummett": (
         "Michael Dummett, The Game of Tarot (Londres: Duckworth, 1980): el estudio que "
@@ -140,6 +149,7 @@ REFERENCIAS: dict[str, tuple[str, str | None]] = {
     "w_baphomet": ("Wikipedia: Baphomet", W + "Baphomet"),
     "w_juana": ("Wikipedia: Papisa Juana", W + "Papisa_Juana"),
     "w_tetramorfos": ("Wikipedia: Tetramorfos", W + "Tetramorfos"),
+    "w_hermanubis": ("Wikipedia: Hermanubis", W + "Hermanubis"),
     "w_grial": ("Wikipedia: Grial", W + "Grial"),
     "w_naipe": ("Wikipedia: Naipe", W + "Naipe"),
 }

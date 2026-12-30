@@ -13,8 +13,11 @@ import androidx.compose.runtime.produceState
 import com.tarotcultural.domain.iconography.Iconography
 import com.tarotcultural.ui.iconography.LocalIconography
 import com.tarotcultural.domain.cabala.CabalaLayer
+import com.tarotcultural.domain.egipto.EgiptoLayer
 import com.tarotcultural.ui.cabala.CabalaScreen
 import com.tarotcultural.ui.cabala.LocalCabala
+import com.tarotcultural.ui.egipto.EgiptoScreen
+import com.tarotcultural.ui.egipto.LocalEgipto
 import com.tarotcultural.ui.jung.LocalJung
 import com.tarotcultural.ui.taller.TallerScreen
 import com.tarotcultural.ui.taller.TallerViewModel
@@ -59,6 +62,7 @@ object Routes {
     const val DECK = "deck/{deckId}"
     const val JUNG = "jung"
     const val CABALA = "cabala?node={node}"
+    const val EGYPT = "egipto?dios={dios}"
     const val WORKSHOP = "taller"
     const val SCAN = "scan"
     const val RESULTS = "results"
@@ -70,6 +74,8 @@ object Routes {
     fun cardDetail(cardId: String) = "card/$cardId"
     fun cabala(nodeId: String? = null) =
         if (nodeId == null) "cabala" else "cabala?node=${android.net.Uri.encode(nodeId)}"
+    fun egypt(god: String? = null) =
+        if (god == null) "egipto" else "egipto?dios=${android.net.Uri.encode(god)}"
     fun deck(deckId: String) = "deck/$deckId"
     fun explore(nodeId: String? = null) =
         if (nodeId == null) "explore" else "explore?node=${android.net.Uri.encode(nodeId)}"
@@ -120,7 +126,11 @@ fun TarotNavHost(container: AppContainer) {
         value = withContext(Dispatchers.Default) { container.cabala }
     }
 
-    CompositionLocalProvider(LocalCabala provides cabala, LocalIconography provides iconography, LocalJung provides jung, LocalLiteratura provides literatura) {
+    val egipto by produceState<EgiptoLayer?>(null) {
+        value = withContext(Dispatchers.Default) { container.egipto }
+    }
+
+    CompositionLocalProvider(LocalCabala provides cabala, LocalEgipto provides egipto, LocalIconography provides iconography, LocalJung provides jung, LocalLiteratura provides literatura) {
     NavHost(
         navController = navController,
         startDestination = Routes.HOME,
@@ -138,6 +148,7 @@ fun TarotNavHost(container: AppContainer) {
                     onDecks = { navController.navigate(Routes.DECKS) },
                     onGraph = { navController.navigate(Routes.explore()) },
                     onCabala = { navController.navigate(Routes.cabala()) },
+                    onEgypt = { navController.navigate(Routes.egypt()) },
                     onJung = { navController.navigate(Routes.JUNG) },
                     onNotes = { navController.navigate(Routes.CORPUS) },
                     onWorkshop = { navController.navigate(Routes.WORKSHOP) }
@@ -202,6 +213,18 @@ fun TarotNavHost(container: AppContainer) {
                 onBack = { navController.popBackStack() }
             )
         }
+        composable(
+            Routes.EGYPT,
+            arguments = listOf(navArgument("dios") { type = NavType.StringType; nullable = true; defaultValue = null })
+        ) { entry ->
+            EgiptoScreen(
+                layer = egipto,
+                startGod = entry.arguments?.getString("dios"),
+                onOpenCard = { navController.navigate(Routes.cardDetail(it)) },
+                onExplore = { navController.navigate(Routes.explore(it)) },
+                onBack = { navController.popBackStack() }
+            )
+        }
         composable(Routes.RESULTS) {
             RecognitionResultScreen(
                 viewModel = readingViewModel,
@@ -222,6 +245,7 @@ fun TarotNavHost(container: AppContainer) {
                 onExplore = { nodeId -> navController.navigate(Routes.explore(nodeId)) },
                 onOpenJung = { navController.navigate(Routes.JUNG) },
                 onOpenTree = { navController.navigate(Routes.cabala(it)) },
+                onOpenGod = { navController.navigate(Routes.egypt(it)) },
                 onBack = { navController.popBackStack() }
             )
         }
@@ -242,6 +266,7 @@ fun TarotNavHost(container: AppContainer) {
                 graph = graph,
                 startNode = entry.arguments?.getString("node"),
                 onOpenTree = { navController.navigate(Routes.cabala(it)) },
+                onOpenGod = { navController.navigate(Routes.egypt(it)) },
                 onOpenCard = { cardId -> navController.navigate(Routes.cardDetail(cardId)) },
                 onBack = { navController.popBackStack() }
             )

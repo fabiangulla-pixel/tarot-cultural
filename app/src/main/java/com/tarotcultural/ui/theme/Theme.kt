@@ -60,6 +60,9 @@ object Arcan {
     val LensCompareInk = Blue
     val LensGolden = Color(0xFFC2A8F0)
     val LensGoldenInk = Color(0xFF5E3F96)
+
+    /** Fayenza: el azul verdoso de los dioses de Egipto en la red. */
+    val Faience = Color(0xFF17695F)
 }
 
 @OptIn(ExperimentalTextApi::class)

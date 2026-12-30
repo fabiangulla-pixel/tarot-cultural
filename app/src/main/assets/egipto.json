@@ -1,0 +1,1095 @@
+{
+ "schemaVersion": 1,
+ "intro": [
+  "Durante más de cien años, casi todos los libros de tarot repitieron que las cartas venían del antiguo Egipto. No es verdad: el tarot nació en Italia en el siglo XV, como un juego.",
+  "Pero la idea cambió las cartas. Por ella hay esfinges en el Carro, un chacal en la Rueda y, en el mazo Thoth de 1944, un panteón entero. Este capítulo cuenta de dónde salió la historia, qué dioses entraron en los naipes y quién los puso allí."
+ ],
+ "gods": [
+  {
+   "id": "ra",
+   "name": "Ra",
+   "also": "Re",
+   "role": "El Sol",
+   "piece": "ra",
+   "text": "Su primera salida sobre las aguas fue, para los egipcios, el comienzo del tiempo: decir que algo existía «desde la época de Ra» era decir que existía desde siempre. Cruzaba el cielo en dos barcas, una por la mañana y otra por la tarde.",
+   "recognizeTitle": "Cómo reconocerlo",
+   "recognize": "Hombre con cabeza de halcón y, encima, el disco solar rodeado por una serpiente.",
+   "source": "Budge, The Gods of the Egyptians, t. I, pp. 322-349",
+   "cards": [
+    "judgement"
+   ]
+  },
+  {
+   "id": "jepri",
+   "name": "Jepri",
+   "also": "Khepera",
+   "role": "El Sol que nace",
+   "piece": "jepri",
+   "text": "Es el Sol que se crea a sí mismo cada mañana. Su signo es el escarabajo, que empuja una bola como el dios empuja el disco solar.",
+   "recognizeTitle": "Cómo reconocerlo",
+   "recognize": "Hombre con un escarabajo sobre la cabeza o en lugar de ella.",
+   "source": "Budge, The Gods of the Egyptians, t. I, pp. 355-357",
+   "cards": [
+    "the_moon"
+   ]
+  },
+  {
+   "id": "thot",
+   "name": "Thot",
+   "also": "Tahuti, Thoth",
+   "role": "La escritura y la medida",
+   "piece": "thot",
+   "text": "Escriba de los dioses, inventor de las artes y las ciencias, «señor de los libros». Lo llamaban «tres veces grande», y de ahí viene el Trismegisto de los griegos. Clemente de Alejandría habla de cuarenta y dos libros sagrados suyos. Ninguno era una baraja.",
+   "recognizeTitle": "Cómo reconocerlo",
+   "recognize": "Cabeza de ibis, con la paleta y la caña de escribir. Su otro animal es el babuino.",
+   "source": "Budge, The Gods of the Egyptians, t. I, pp. 400-415",
+   "cards": [
+    "the_magician",
+    "nine_of_pentacles"
+   ]
+  },
+  {
+   "id": "iah",
+   "name": "Iah",
+   "also": "Aah",
+   "role": "La Luna",
+   "piece": "iah",
+   "text": "La Luna, y con ella el cálculo de los meses. Los egipcios lo unieron pronto a Thot, que llevaba la cuenta de todo. En Egipto la Luna es un dios, no una diosa.",
+   "recognizeTitle": "Cómo reconocerlo",
+   "recognize": "Lleva en la cabeza la luna creciente y, dentro, el disco lleno.",
+   "source": "Budge, The Gods of the Egyptians, t. I, p. 412",
+   "cards": []
+  },
+  {
+   "id": "maat",
+   "name": "Maat",
+   "also": "Maa",
+   "role": "La verdad y el orden justo",
+   "piece": "maat",
+   "text": "Su nombre significa «lo que está derecho»: la regla del albañil y también la ley. En el juicio de los muertos, el corazón se pesaba frente a su signo en la balanza. Es la figura egipcia más cercana a la Justicia del tarot, pero ninguna carta antigua la representa.",
+   "recognizeTitle": "Cómo reconocerla",
+   "recognize": "Una pluma de avestruz en la cabeza.",
+   "source": "Budge, The Gods of the Egyptians, t. I, pp. 416-421",
+   "cards": [
+    "justice"
+   ]
+  },
+  {
+   "id": "hathor",
+   "name": "Hathor",
+   "also": "Het-Hert, «la casa de Horus»",
+   "role": "El cielo y la vaca celeste",
+   "piece": "hathor",
+   "text": "Su nombre quiere decir «casa de Horus»: la parte del cielo por donde pasa el Sol. Su forma más antigua es la de una vaca. Con el tiempo reunió los atributos de muchas diosas locales, y los griegos la compararon con Afrodita.",
+   "recognizeTitle": "Cómo reconocerla",
+   "recognize": "Cuernos de vaca con el disco solar en medio. Isis tomó el mismo tocado, y por eso se confunden.",
+   "source": "Budge, The Gods of the Egyptians, t. I, pp. 428-437",
+   "cards": []
+  },
+  {
+   "id": "bastet",
+   "name": "Bastet",
+   "also": "Bast",
+   "role": "La señora del este",
+   "piece": "bastet",
+   "text": "Diosa de Bubastis, en el delta del Nilo. Con cabeza de leona era la luz del Sol; con cabeza de gata se la unía a la Luna. Heródoto describió sus fiestas.",
+   "recognizeTitle": "Cómo reconocerla",
+   "recognize": "Cabeza de gata o de leona y, a menudo, un sistro en la mano.",
+   "source": "Budge, The Gods of the Egyptians, t. I, pp. 444-450",
+   "cards": []
+  },
+  {
+   "id": "neit",
+   "name": "Neit",
+   "also": "Net, Neith",
+   "role": "La que nadie ha desvelado",
+   "piece": "neit",
+   "text": "Una de las diosas más antiguas, señora de la ciudad de Sais. Plutarco copió la inscripción de una estatua suya: «Soy todo lo que ha sido, lo que es y lo que será, y nadie ha levantado mi velo». Los griegos la llamaron Atenea, y también Isis. De ese pasaje viene «el velo de Isis» que tantos libros pusieron en la Sacerdotisa.",
+   "recognizeTitle": "Cómo reconocerla",
+   "recognize": "La corona roja del Bajo Egipto; a veces, un arco y dos flechas.",
+   "source": "Budge, The Gods of the Egyptians, t. I, pp. 450-465",
+   "cards": []
+  },
+  {
+   "id": "horus",
+   "name": "Horus",
+   "also": "Heru; de niño, Harpócrates",
+   "role": "El cielo y el hijo que hereda",
+   "piece": "horus",
+   "text": "El halcón fue quizá el primer animal que se veneró en todo Egipto. Hubo muchos Horus. El más conocido es el hijo de Isis y de Osiris, que lucha contra Set. Cuando es niño se llama Harpócrates y representa los primeros rayos del Sol.",
+   "recognizeTitle": "Cómo reconocerlo",
+   "recognize": "Cabeza de halcón con la doble corona. De niño, desnudo, con un mechón a un lado y un dedo en la boca. Los griegos tomaron ese gesto por una petición de silencio.",
+   "source": "Budge, The Gods of the Egyptians, t. I, pp. 466-499",
+   "cards": [
+    "the_fool",
+    "the_empress",
+    "the_hierophant",
+    "the_devil",
+    "the_tower",
+    "the_sun",
+    "judgement"
+   ]
+  },
+  {
+   "id": "sejmet",
+   "name": "Sejmet",
+   "also": "Sekhet",
+   "role": "El calor que abrasa",
+   "piece": "sejmet",
+   "text": "Su nombre viene de una palabra que significa «ser fuerte». Es el ardor del Sol que mata. Un mito cuenta que casi acaba con la humanidad, y que la engañaron con cerveza teñida para que se detuviera.",
+   "recognizeTitle": "Cómo reconocerla",
+   "recognize": "Cabeza de leona bajo el disco solar.",
+   "source": "Budge, The Gods of the Egyptians, t. I, pp. 514-517",
+   "cards": []
+  },
+  {
+   "id": "shu",
+   "name": "Shu",
+   "also": "Su",
+   "role": "El aire que separa",
+   "piece": "shu",
+   "text": "Se puso entre la tierra y el cielo y levantó a la diosa Nut con los brazos. Gracias a él hay un espacio donde vivir.",
+   "recognizeTitle": "Cómo reconocerlo",
+   "recognize": "Una pluma en la cabeza, o los brazos en alto sosteniendo el cielo.",
+   "source": "Budge, The Gods of the Egyptians, t. II, pp. 87-93",
+   "cards": []
+  },
+  {
+   "id": "nut",
+   "name": "Nut",
+   "also": "Nuit, en los libros de Crowley",
+   "role": "La bóveda del cielo",
+   "piece": "nut",
+   "text": "El cielo es su cuerpo, arqueado sobre la tierra y cubierto de estrellas. Según un mito, se traga el Sol cada tarde y lo da a luz cada mañana. Se pintaba en el interior de los ataúdes, como una madre que recibe al muerto.",
+   "recognizeTitle": "Cómo reconocerla",
+   "recognize": "Arqueada sobre el mundo; o de pie, con una vasija de agua sobre la cabeza.",
+   "source": "Budge, The Gods of the Egyptians, t. II, pp. 102-109",
+   "cards": [
+    "the_star",
+    "judgement"
+   ]
+  },
+  {
+   "id": "osiris",
+   "name": "Osiris",
+   "also": "Asar",
+   "role": "El dios que muere y vuelve",
+   "piece": "osiris",
+   "text": "Fue rey, su hermano Set lo mató y lo despedazó, e Isis reunió su cuerpo. Desde entonces reina sobre los muertos y preside el juicio. Era la promesa de que morir no es el final.",
+   "recognizeTitle": "Cómo reconocerlo",
+   "recognize": "Envuelto como una momia, con la corona blanca entre dos plumas, el cayado y el látigo.",
+   "source": "Budge, The Gods of the Egyptians, t. II, pp. 113-193",
+   "cards": [
+    "the_magician",
+    "the_hierophant",
+    "the_chariot",
+    "the_hanged_man",
+    "death",
+    "the_devil",
+    "judgement",
+    "three_of_pentacles"
+   ]
+  },
+  {
+   "id": "isis",
+   "name": "Isis",
+   "also": "Ast",
+   "role": "La maga y la madre",
+   "piece": "isis",
+   "text": "Esposa de Osiris, madre de Horus, dueña de las «palabras de poder». Su estrella era Sirio, que anunciaba la crecida del Nilo. Su culto llegó a Roma y a toda Europa, y por eso los eruditos del siglo XVIII la veían en todas partes.",
+   "recognizeTitle": "Cómo reconocerla",
+   "recognize": "Un trono pequeño en la cabeza, que es el signo de su nombre; más tarde, cuernos y disco solar.",
+   "source": "Budge, The Gods of the Egyptians, t. II, pp. 202-240",
+   "cards": [
+    "the_high_priestess",
+    "the_empress",
+    "the_emperor",
+    "the_hierophant",
+    "temperance",
+    "the_star",
+    "the_moon",
+    "the_world",
+    "three_of_cups",
+    "queen_of_cups"
+   ]
+  },
+  {
+   "id": "neftis",
+   "name": "Neftis",
+   "also": "Nebt-het, «la señora de la casa»",
+   "role": "La que acompaña a los muertos",
+   "piece": "neftis",
+   "text": "Hermana de Isis, llora con ella a Osiris y tejen juntas las vendas de la momia.",
+   "recognizeTitle": "Cómo reconocerla",
+   "recognize": "Lleva en la cabeza el signo de su nombre: una casa y, encima, un cesto.",
+   "source": "Budge, The Gods of the Egyptians, t. II, pp. 254-260",
+   "cards": [
+    "the_empress"
+   ]
+  },
+  {
+   "id": "anubis",
+   "name": "Anubis",
+   "also": "Anpu",
+   "role": "El guía de los muertos",
+   "piece": "anubis",
+   "text": "Embalsamó a Osiris, recibe a los muertos en la puerta de la tumba y vigila la aguja de la balanza. Quizá su figura nació de ver a los chacales rondar los cementerios.",
+   "recognizeTitle": "Cómo reconocerlo",
+   "recognize": "Cabeza negra de chacal.",
+   "source": "Budge, The Gods of the Egyptians, t. II, pp. 261-266",
+   "cards": [
+    "wheel_of_fortune",
+    "the_moon"
+   ]
+  },
+  {
+   "id": "set",
+   "name": "Set",
+   "also": "Sutej; los griegos lo llamaron Tifón",
+   "role": "El desierto y el desorden",
+   "piece": "set",
+   "text": "En los textos más antiguos ayuda a los muertos a subir al cielo junto con Horus. Con los siglos se volvió el asesino de su hermano y la imagen del mal. Los griegos lo confundieron con el monstruo Tifón, y con ese nombre entró en los libros de tarot.",
+   "recognizeTitle": "Cómo reconocerlo",
+   "recognize": "Un animal que nadie ha identificado con seguridad: hocico largo y curvo, orejas cortadas en recto y cola tiesa.",
+   "source": "Budge, The Gods of the Egyptians, t. II, pp. 241-254",
+   "cards": [
+    "wheel_of_fortune",
+    "the_devil"
+   ]
+  },
+  {
+   "id": "tueris",
+   "name": "Tueris",
+   "also": "Ta-urt",
+   "role": "La protectora de los partos",
+   "piece": "tueris",
+   "text": "Diosa hipopótamo, bondadosa a pesar de su aspecto, que cuidaba a las madres y a los muertos. En 1896, Falconnier dibujó a Tifón como un hipopótamo con cabeza de cocodrilo: se parece más a ella que a Set.",
+   "recognizeTitle": "Cómo reconocerla",
+   "recognize": "Hipopótamo de pie, con patas de león y espalda de cocodrilo.",
+   "source": "Budge, The Gods of the Egyptians, t. II, p. 359",
+   "cards": []
+  },
+  {
+   "id": "sobek",
+   "name": "Sobek",
+   "also": "Sebek",
+   "role": "El cocodrilo",
+   "piece": "sobek",
+   "text": "Los egipcios lo temían y lo veneraban. Unas ciudades cazaban cocodrilos y otras los adornaban con joyas. Los textos funerarios lo muestran ayudando al niño Horus a sentarse en el trono de su padre.",
+   "recognizeTitle": "Cómo reconocerlo",
+   "recognize": "Cabeza de cocodrilo, con cuernos, plumas y disco solar.",
+   "source": "Budge, The Gods of the Egyptians, t. II, pp. 354-358",
+   "cards": [
+    "the_fool"
+   ]
+  },
+  {
+   "id": "mut",
+   "name": "Mut",
+   "also": "«la Madre»; Maut, en Crowley",
+   "role": "La madre de Tebas",
+   "piece": "mut",
+   "text": "Esposa de Amón y señora de Tebas. Su nombre significa «madre» y se escribe con un buitre.",
+   "recognizeTitle": "Cómo reconocerla",
+   "recognize": "La doble corona sobre un tocado con forma de buitre.",
+   "source": "Budge, The Gods of the Egyptians, t. II, pp. 28-33",
+   "cards": [
+    "the_fool"
+   ]
+  },
+  {
+   "id": "hermanubis",
+   "name": "Hermanubis",
+   "role": "Mitad Hermes, mitad Anubis",
+   "text": "No es un dios de los faraones: nació en el Egipto gobernado por Roma, al unir a dos dioses que hacían el mismo trabajo. Lévi lo eligió para la Rueda de la Fortuna en 1856.",
+   "recognizeTitle": "Cómo reconocerlo",
+   "recognize": "Cuerpo de hombre, cabeza de chacal y el caduceo de Hermes.",
+   "source": "Wikipedia: Hermanubis",
+   "cards": [
+    "wheel_of_fortune"
+   ]
+  }
+ ],
+ "cards": {
+  "the_fool": {
+   "voices": [
+    {
+     "title": "Court de Gébelin, 1781",
+     "text": "Lo llamó «Cero», porque no vale por sí mismo y aumenta el valor de los demás. Vio en el animal que lo muerde, un tigre según él, los remordimientos que persiguen al que comete faltas.",
+     "source": "pp. 368-369",
+     "gods": []
+    }
+   ],
+   "thoth": {
+    "name": "The Fool",
+    "text": "Harris pintó un loco verde y con cuernos, en el aire, entre una vid, un tigre y un cocodrilo. Crowley reunió en él a los inocentes de muchas mitologías. De Egipto tomó a Harpócrates, el niño que guarda silencio; a Sobek, el cocodrilo que lo amenaza, y a Mut, la madre buitre.",
+    "gods": [
+     "horus",
+     "sobek",
+     "mut"
+    ]
+   }
+  },
+  "the_magician": {
+   "voices": [
+    {
+     "title": "Papus, 1889",
+     "text": "La primera carta expresa a Osiris en los tres mundos: en lo divino, en lo humano y en la naturaleza.",
+     "source": "carta II, pp. 113-114",
+     "gods": [
+      "osiris"
+     ]
+    }
+   ],
+   "thoth": {
+    "name": "The Magus",
+    "text": "Es Mercurio, en equilibrio, con sus herramientas flotando alrededor. Crowley dice que diseñó la carta sobre todo a partir de la tradición grecoegipcia: Mercurio es Thot. A sus pies va un mono, el cinocéfalo, que imita y deforma las palabras del dios.",
+    "gods": [
+     "thot"
+    ]
+   }
+  },
+  "the_high_priestess": {
+   "voices": [
+    {
+     "title": "Court de Gébelin, 1781",
+     "text": "Es la Gran Sacerdotisa, casada con el Gran Sacerdote. Lleva una doble corona «con dos cuernos, como los tenía Isis». Una papisa, razonaba, no la habría inventado ningún moderno.",
+     "source": "p. 370",
+     "gods": [
+      "isis"
+     ]
+    },
+    {
+     "title": "Éliphas Lévi, 1856",
+     "text": "Describió dos láminas en las que la Papisa tiene los atributos de Isis; en una acaricia a su hijo Horus.",
+     "source": "p. 346",
+     "gods": [
+      "isis"
+     ]
+    },
+    {
+     "title": "Papus, 1889",
+     "text": "«Es la imagen de Isis, de la Naturaleza, cuyo velo no debe levantarse ante los profanos». La sentó bajo el pórtico de su templo.",
+     "source": "p. 113",
+     "gods": [
+      "isis"
+     ]
+    }
+   ],
+   "thoth": {
+    "name": "The Priestess",
+    "text": "Una figura sentada tras un velo de luz, con el arco de Artemisa sobre las rodillas. Para Crowley es la forma más espiritual de Isis, «la eterna virgen».",
+    "gods": [
+     "isis"
+    ]
+   }
+  },
+  "the_empress": {
+   "voices": [
+    {
+     "title": "Papus, 1889",
+     "text": "La tercera carta nace de las dos primeras: si el Mago es Osiris y la Sacerdotisa es Isis, esta es Horus, el que resulta de ambos.",
+     "source": "carta III, p. 116",
+     "gods": [
+      "horus"
+     ]
+    }
+   ],
+   "thoth": {
+    "name": "The Empress",
+    "text": "Una mujer de perfil en un trono de llamas azules, entre dos lunas que giran, con el loto de Isis en la mano. Crowley ve en la carta la perfección del comienzo y la del final: «no solo Isis, sino Neftis».",
+    "gods": [
+     "isis",
+     "neftis"
+    ]
+   }
+  },
+  "the_emperor": {
+   "voices": [
+    {
+     "title": "A. E. Waite, 1910",
+     "text": "Su cetro es una forma de la «crux ansata», la cruz con asa, el anj egipcio. Es también el que quiere levantar el velo de Isis, «y sin embargo ella permanece intacta».",
+     "source": "parte II, The Emperor",
+     "gods": [
+      "isis"
+     ]
+    }
+   ],
+   "thoth": {
+    "name": "The Emperor",
+    "text": "Un hombre coronado, con cabezas de carnero en el trono y un cordero a los pies. Sus brazos y sus piernas dibujan el signo alquímico del azufre. No hay dioses egipcios aquí.",
+    "gods": []
+   }
+  },
+  "the_hierophant": {
+   "voices": [
+    {
+     "title": "Court de Gébelin, 1781",
+     "text": "Dijo que el cetro de triple cruz era «un monumento absolutamente egipcio», visto en la Tabla de Isis, y lo unió a la fiesta en que se celebraba haber encontrado a Osiris. Waite respondió que es la cruz de los patriarcas cristianos.",
+     "source": "p. 370",
+     "gods": [
+      "osiris"
+     ]
+    },
+    {
+     "title": "Robert Falconnier, 1896",
+     "text": "Lo convirtió en el gran sacerdote de Isis, sentado entre las columnas del santuario y con la mano en una cruz ansada.",
+     "source": "lámina V",
+     "gods": [
+      "isis"
+     ]
+    }
+   ],
+   "thoth": {
+    "name": "The Hierophant",
+    "text": "Un sacerdote sentado sobre un toro, con los cuatro animales en las esquinas y un niño que baila en su pecho. En la mano lleva tres anillos entrelazados, uno por cada edad del mundo según Crowley: la de Isis, la de Osiris y la de Horus.",
+    "gods": [
+     "isis",
+     "osiris",
+     "horus"
+    ]
+   }
+  },
+  "the_lovers": {
+   "voices": [
+    {
+     "title": "Court de Gébelin, 1781",
+     "text": "La llamó «El Matrimonio». No buscó aquí a Egipto: la comparó con un relieve romano dedicado por un esposo a su mujer.",
+     "source": "p. 371",
+     "gods": []
+    }
+   ],
+   "thoth": {
+    "name": "The Lovers",
+    "text": "Una boda real bajo un arco de espadas: un rey, una reina y un sacerdote encapuchado. La escena viene de la alquimia, no de Egipto.",
+    "gods": []
+   }
+  },
+  "the_chariot": {
+   "voices": [
+    {
+     "title": "Court de Gébelin, 1781",
+     "text": "La tituló «Osiris triunfante»: el Sol que vence al invierno y reaparece en primavera.",
+     "source": "pp. 370-371",
+     "gods": [
+      "osiris"
+     ]
+    },
+    {
+     "title": "Éliphas Lévi, 1856",
+     "text": "Cambió los caballos por dos esfinges, una negra y otra blanca, y puso en el frente el disco alado, «la esfera volante de los egipcios».",
+     "source": "p. 349",
+     "gods": []
+    },
+    {
+     "title": "A. E. Waite, 1910",
+     "text": "Conservó las esfinges de Lévi, pero avisó de que no son originales: se inventaron «para apoyar una hipótesis histórica».",
+     "source": "parte II, The Chariot",
+     "gods": []
+    }
+   ],
+   "thoth": {
+    "name": "The Chariot",
+    "text": "Un guerrero con armadura dorada y la visera cerrada sostiene el Grial. Tiran del carro cuatro esfinges, hechas de toro, león, águila y hombre mezclados. Crowley reconoce que la carta debe mucho a la que dibujó Lévi.",
+    "gods": []
+   }
+  },
+  "justice": {
+   "voices": [
+    {
+     "title": "Court de Gébelin, 1781",
+     "text": "No la hizo egipcia. Dijo que era Astrea, la justicia de los griegos.",
+     "source": "p. 372",
+     "gods": []
+    }
+   ],
+   "thoth": {
+    "name": "Adjustment",
+    "text": "«Ajuste»: Crowley le quitó el nombre de Justicia, porque esta es una idea humana y la naturaleza solo busca el equilibrio. Una mujer enmascarada se sostiene en la punta de los pies, con la espada hacia abajo. Lleva las plumas de avestruz de Maat y es Maat.",
+    "gods": [
+     "maat"
+    ]
+   }
+  },
+  "the_hermit": {
+   "voices": [
+    {
+     "title": "Court de Gébelin, 1781",
+     "text": "Es el sabio que busca la justicia. Creyó que de «esta pintura egipcia» salió la historia de Diógenes, que buscaba un hombre con una linterna a mediodía.",
+     "source": "pp. 372-373",
+     "gods": []
+    }
+   ],
+   "thoth": {
+    "name": "The Hermit",
+    "text": "Un viejo encorvado, visto casi de espaldas, con una lámpara que encierra el Sol. Lo acompañan el huevo rodeado por la serpiente y el perro Cerbero. El mito que cuenta es griego, el de Perséfone.",
+    "gods": []
+   }
+  },
+  "wheel_of_fortune": {
+   "voices": [
+    {
+     "title": "Court de Gébelin, 1781",
+     "text": "Esta vez no vio dioses, sino una sátira: monos, perros y conejos que la fortuna sube deprisa y deja caer igual.",
+     "source": "p. 377",
+     "gods": []
+    },
+    {
+     "title": "Éliphas Lévi, 1856",
+     "text": "Aquí empieza la rueda egipcia: «un Hermanubis que sube a la derecha, un Tifón que baja a la izquierda y una esfinge en equilibrio arriba». Es una reconstrucción suya.",
+     "source": "p. 350",
+     "gods": [
+      "hermanubis",
+      "set"
+     ]
+    },
+    {
+     "title": "Papus, 1889",
+     "text": "Copió la rueda de Lévi con otro nombre: Anubis, el genio del bien, sube, y Tifón, el del mal, desciende.",
+     "source": "carta X, p. 146",
+     "gods": [
+      "anubis",
+      "set"
+     ]
+    },
+    {
+     "title": "A. E. Waite, 1910",
+     "text": "Siguió a Lévi y pintó a Tifón como serpiente. Dijo que es lícito usar símbolos egipcios «siempre que no se dé a entender con ello ninguna teoría sobre el origen».",
+     "source": "parte II, Wheel of Fortune",
+     "gods": [
+      "set",
+      "hermanubis"
+     ]
+    }
+   ],
+   "thoth": {
+    "name": "Fortune",
+    "text": "Diez radios bajo un cielo de rayos. Arriba, la esfinge con su espada; por un lado sube Hermanubis y por el otro cae Tifón. Crowley les dio además un papel alquímico: Hermanubis es el mercurio y Tifón, la sal.",
+    "gods": [
+     "hermanubis",
+     "set"
+    ]
+   }
+  },
+  "strength": {
+   "voices": [
+    {
+     "title": "Court de Gébelin, 1781",
+     "text": "Una mujer domina a un león «con la misma facilidad con que abriría la boca de su perrito». Para él era una de las cuatro virtudes cardinales.",
+     "source": "pp. 371-372",
+     "gods": []
+    }
+   ],
+   "thoth": {
+    "name": "Lust",
+    "text": "«Lujuria», en el sentido de vigor y alegría de la fuerza. Una mujer cabalga un león de varias cabezas y levanta una copa. La imagen viene del Apocalipsis de san Juan, no de Egipto.",
+    "gods": []
+   }
+  },
+  "the_hanged_man": {
+   "voices": [
+    {
+     "title": "Court de Gébelin, 1781",
+     "text": "Creyó que un fabricante torpe había puesto la carta del revés. Debía ser la Prudencia: un hombre de pie que mira dónde pisa.",
+     "source": "p. 372",
+     "gods": []
+    }
+   ],
+   "thoth": {
+    "name": "The Hanged Man",
+    "text": "Cuelga cabeza abajo sobre el agua, y lo que lo sujeta por el pie es un anj, la cruz egipcia de la vida. Crowley lo une a los dioses que mueren, entre ellos Osiris, a quien el agua mató.",
+    "gods": [
+     "osiris"
+    ]
+   }
+  },
+  "death": {
+   "voices": [
+    {
+     "title": "Court de Gébelin, 1781",
+     "text": "Recordó que en los banquetes egipcios se mostraba un esqueleto llamado Maneros. Supuso que servía para que los invitados no se mataran comiendo.",
+     "source": "p. 375",
+     "gods": []
+    }
+   ],
+   "thoth": {
+    "name": "Death",
+    "text": "Un esqueleto que baila y, con la guadaña, teje burbujas donde se forman figuras nuevas. Lleva la corona de Osiris: es «Osiris en las aguas del Amenti», el país de los muertos.",
+    "gods": [
+     "osiris"
+    ]
+   }
+  },
+  "temperance": {
+   "voices": [
+    {
+     "title": "A. E. Waite, 1910",
+     "text": "Contó que Papus, en su último libro sobre el tarot, abandonó la forma tradicional y la dibujó como una mujer con tocado egipcio.",
+     "source": "parte I",
+     "gods": []
+    }
+   ],
+   "thoth": {
+    "name": "Art",
+    "text": "«Arte» es aquí el arte de los alquimistas. Una figura doble, mitad blanca y mitad negra, mezcla fuego y agua en un caldero de oro. Crowley parte de Diana, la cazadora, y la llama «una forma de Isis».",
+    "gods": [
+     "isis"
+    ]
+   }
+  },
+  "the_devil": {
+   "voices": [
+    {
+     "title": "Court de Gébelin, 1781",
+     "text": "Lo tituló directamente «Tifón», hermano de Osiris y de Isis, «el mal principio, el gran demonio del infierno».",
+     "source": "p. 376",
+     "gods": [
+      "set"
+     ]
+    },
+    {
+     "title": "El conde de Mellet, 1781",
+     "text": "«El Diablo o Tifón» cierra la primera serie de siete cartas y pone fin a la edad de oro.",
+     "source": "pp. 397-398",
+     "gods": [
+      "set"
+     ]
+    },
+    {
+     "title": "Éliphas Lévi, 1856",
+     "text": "En su calendario mágico lo anota así: «Tifón o el diablo».",
+     "source": "p. 268",
+     "gods": [
+      "set"
+     ]
+    },
+    {
+     "title": "Papus, 1889",
+     "text": "Lo iguala con Tifón y con el Bafomet de los templarios.",
+     "source": "p. 288",
+     "gods": [
+      "set"
+     ]
+    },
+    {
+     "title": "Robert Falconnier, 1896",
+     "text": "Lo dibujó como un hipopótamo con cabeza de cocodrilo, alas de murciélago y una antorcha.",
+     "source": "lámina XV",
+     "gods": [
+      "set"
+     ]
+    }
+   ],
+   "thoth": {
+    "name": "The Devil",
+    "text": "Un macho cabrío sonriente, con un tercer ojo, ante el tronco de un árbol. Es Pan. Pero su planeta, Saturno, lleva a Crowley hasta Set, dios de los desiertos de Egipto. El bastón termina en un disco alado con dos serpientes, la de Horus y la de Osiris.",
+    "gods": [
+     "set",
+     "horus",
+     "osiris"
+    ]
+   }
+  },
+  "the_tower": {
+   "voices": [
+    {
+     "title": "Court de Gébelin, 1781",
+     "text": "Creyó ver un cuento de Heródoto: el faraón Rampsinito guardó su tesoro en una torre de piedra, y los hijos del arquitecto entraban a robarlo por un sillar suelto.",
+     "source": "pp. 376-377",
+     "gods": []
+    }
+   ],
+   "thoth": {
+    "name": "The Tower",
+    "text": "La destrucción por el fuego: la torre se quiebra y los guardias caen convertidos en figuras geométricas. Arriba domina el Ojo de Horus, que Crowley une al ojo de Shiva, el que destruye el universo al abrirse.",
+    "gods": [
+     "horus"
+    ]
+   }
+  },
+  "the_star": {
+   "voices": [
+    {
+     "title": "Court de Gébelin, 1781",
+     "text": "«Esto es egipcianismo puro». La estrella grande es Sirio, y la mujer es Isis, que con sus dos vasos provoca la crecida del Nilo. En algo acertaba: los egipcios sí veían a Isis en Sirio. Lo que nadie ha encontrado es la relación con el naipe.",
+     "source": "pp. 374-375",
+     "gods": [
+      "isis"
+     ]
+    }
+   ],
+   "thoth": {
+    "name": "The Star",
+    "text": "Una mujer vierte el agua de dos copas, una de oro y otra de plata, delante de un globo celeste. Es Nuit, «Nuestra Señora de las Estrellas»: el nombre que Crowley dio a Nut, el cielo.",
+    "gods": [
+     "nut"
+    ]
+   }
+  },
+  "the_moon": {
+   "voices": [
+    {
+     "title": "Court de Gébelin, 1781",
+     "text": "Las gotas que caen son las lágrimas de Isis, que cada año hacían crecer el Nilo. Los dos perros guardan los trópicos para que la Luna no se escape hacia los polos.",
+     "source": "pp. 373-374",
+     "gods": [
+      "isis"
+     ]
+    }
+   ],
+   "thoth": {
+    "name": "The Moon",
+    "text": "Es medianoche. Dos torres, y ante cada una un Anubis con cabeza de chacal que vigila el umbral. Abajo, en vez del cangrejo, el escarabajo Jepri lleva el disco del Sol a través de la noche. Es la carta más egipcia del mazo.",
+    "gods": [
+     "jepri",
+     "anubis"
+    ]
+   }
+  },
+  "the_sun": {
+   "voices": [
+    {
+     "title": "Court de Gébelin, 1781",
+     "text": "Las lágrimas de oro y perlas que caen del astro son su influencia sobre la tierra. Dijo que la carta era «perfectamente conforme» con la doctrina egipcia.",
+     "source": "p. 373",
+     "gods": []
+    }
+   ],
+   "thoth": {
+    "name": "The Sun",
+    "text": "Un sol de doce rayos con una rosa en el centro, y dos niños que bailan ante una colina verde. Crowley lo llama Heru-ra-ha, un nombre de Horus: el Señor de la nueva edad.",
+    "gods": [
+     "horus"
+    ]
+   }
+  },
+  "judgement": {
+   "voices": [
+    {
+     "title": "El conde de Mellet, 1781",
+     "text": "No es el Juicio, sino la creación del hombre: el que toca la trompeta es Osiris, y los cuerpos no resucitan, salen de la tierra por primera vez.",
+     "source": "p. 397",
+     "gods": [
+      "osiris"
+     ]
+    }
+   ],
+   "thoth": {
+    "name": "The Aeon",
+    "text": "«El Eón». Desaparecen el ángel y los muertos: la carta es una versión de una tablilla egipcia, la Estela de la Revelación. El cuerpo de Nuit rodea la escena, un globo de fuego con alas representa a Hadit y, en el centro, está Horus, como niño que calla y como Ra-Hoor-Khuit en su trono.",
+    "gods": [
+     "nut",
+     "horus",
+     "ra"
+    ]
+   }
+  },
+  "the_world": {
+   "voices": [
+    {
+     "title": "El conde de Mellet, 1781",
+     "text": "Creyó que se leía al revés, del veintiuno al uno. Por eso esta era la primera carta: «el Universo representado por la diosa Isis dentro de un óvalo», con las cuatro estaciones en las esquinas.",
+     "source": "p. 396",
+     "gods": [
+      "isis"
+     ]
+    }
+   ],
+   "thoth": {
+    "name": "The Universe",
+    "text": "Una bailarina y una gran serpiente en un óvalo de estrellas, con los cuatro animales en las esquinas. Para Crowley es el final que vuelve a empezar, el complemento del Loco.",
+    "gods": []
+   }
+  },
+  "three_of_pentacles": {
+   "voices": [
+    {
+     "title": "Court de Gébelin, 1781",
+     "text": "Contó que los jugadores españoles llamaban a esta carta «el Señor», y entendió que era Osiris.",
+     "source": "p. 394",
+     "gods": [
+      "osiris"
+     ]
+    }
+   ]
+  },
+  "three_of_cups": {
+   "voices": [
+    {
+     "title": "Court de Gébelin, 1781",
+     "text": "Para los jugadores era «la Soberana»; para él, Isis.",
+     "source": "p. 394",
+     "gods": [
+      "isis"
+     ]
+    },
+    {
+     "title": "Éliphas Lévi, 1856",
+     "text": "También anotó que el tres de copas presenta la figura de Isis.",
+     "source": "cap. XXII",
+     "gods": [
+      "isis"
+     ]
+    }
+   ]
+  },
+  "two_of_cups": {
+   "voices": [
+    {
+     "title": "Court de Gébelin, 1781",
+     "text": "La apodaban «la Vaca», y él pensó en Apis, el toro sagrado de Menfis.",
+     "source": "p. 394",
+     "gods": []
+    }
+   ]
+  },
+  "nine_of_pentacles": {
+   "voices": [
+    {
+     "title": "Court de Gébelin, 1781",
+     "text": "La llamaban «Mercurio», que era el nombre latino de Thot.",
+     "source": "p. 394",
+     "gods": [
+      "thot"
+     ]
+    }
+   ]
+  },
+  "ace_of_wands": {
+   "voices": [
+    {
+     "title": "Court de Gébelin, 1781",
+     "text": "«La Serpiente», según él el símbolo de la agricultura entre los egipcios.",
+     "source": "p. 394",
+     "gods": []
+    }
+   ]
+  },
+  "queen_of_cups": {
+   "voices": [
+    {
+     "title": "Aleister Crowley, 1944",
+     "text": "En el mazo Thoth lleva en la mano el loto de Isis, «la Gran Madre», y va cubierta por velos de luz.",
+     "source": "parte III, Queen of Cups",
+     "gods": [
+      "isis"
+     ]
+    }
+   ]
+  }
+ },
+ "essays": [
+  {
+   "id": "mito",
+   "title": "Cómo el tarot se volvió egipcio",
+   "sections": [
+    {
+     "title": "Una tarde en París",
+     "text": "Antoine Court de Gébelin era un erudito francés que preparaba una enciclopedia sobre el mundo primitivo. Vio a unas personas jugar al tarot, un juego casi desconocido en París, y creyó reconocer un libro sagrado. Lo publicó en 1781, en el tomo VIII de su obra: la Papisa era una sacerdotisa de Isis; el Carro, Osiris; el Diablo, Tifón; la Estrella, Sirio.",
+     "cards": [
+      "the_high_priestess",
+      "the_chariot",
+      "the_star",
+      "the_devil"
+     ]
+    },
+    {
+     "title": "El Libro de Thot",
+     "text": "En el mismo tomo escribió el conde de Mellet, que firmaba «el C. de M.». Fue él quien llamó «Libro de Thot» a la baraja. Explicó la palabra tarot como «Ta-Rosh», la doctrina de Mercurio, y contó las cartas al revés, como un relato de la creación.",
+     "cards": [
+      "judgement",
+      "the_world"
+     ]
+    },
+    {
+     "title": "Una lengua que nadie leía",
+     "text": "Los dos inventaban etimologías de un idioma que nadie entendía. La piedra de Rosetta se encontró en 1799, y Jean-François Champollion descifró los jeroglíficos en 1822, cuarenta años después. Cuando por fin se pudo leer a los egipcios, no apareció ninguna baraja.",
+     "cards": []
+    },
+    {
+     "title": "Un negocio y un mazo",
+     "text": "Un vendedor de semillas, Jean-Baptiste Alliette, firmaba con su apellido al revés: Etteilla. Contó que el libro lo habían escrito diecisiete magos cerca de Menfis. En 1789 publicó la primera baraja hecha expresamente para el ocultismo, y en 1790, un curso sobre el Libro de Thot.",
+     "cards": []
+    },
+    {
+     "title": "Por qué gustó tanto",
+     "text": "Egipto era entonces un enigma prestigioso, y un naipe que venía de los faraones valía más que uno de taberna. Waite lo resumió con una frase en latín: «omne ignotum pro Aegyptiaco», todo lo desconocido se toma por egipcio.",
+     "cards": []
+    }
+   ]
+  },
+  {
+   "id": "imagen",
+   "title": "Egipto entra en las láminas",
+   "sections": [
+    {
+     "title": "La mano de Lévi",
+     "text": "Las barajas con las que se jugaba al tarot no muestran motivos egipcios. En 1856, Éliphas Lévi describió un Carro tirado por esfinges y una Rueda con Hermanubis, Tifón y una esfinge armada. Lo que hoy parece antiguo empezó ahí.",
+     "cards": [
+      "the_chariot",
+      "wheel_of_fortune"
+     ]
+    },
+    {
+     "title": "Barajas de faraones",
+     "text": "En 1896, Robert Falconnier publicó en París veintidós láminas «herméticas» dibujadas por Maurice Otto Wegener al estilo de los relieves egipcios. Muchas barajas «egipcias» que se venden hoy descienden de ellas.",
+     "cards": [
+      "the_hierophant",
+      "the_devil"
+     ]
+    },
+    {
+     "title": "Lo que quedó en el Rider-Waite",
+     "text": "Waite dedicó varias páginas a desmontar la teoría: sus argumentos eran, dijo, «pilares de arena». Aun así conservó las esfinges, la serpiente Tifón y la figura de chacal que sube por la Rueda. Le servían como símbolos, siempre que nadie los tomara por una prueba.",
+     "cards": [
+      "wheel_of_fortune",
+      "the_chariot",
+      "the_emperor"
+     ]
+    },
+    {
+     "title": "Lo que dicen los historiadores",
+     "text": "Michael Dummett, Ronald Decker y Thierry Depaulis reconstruyeron el recorrido completo. Las cartas de jugar llegaron a Europa en el siglo XIV, desde el mundo islámico; los triunfos se añadieron en el norte de Italia hacia 1440. Entre los faraones y esas cortes no hay ningún eslabón.",
+     "cards": []
+    }
+   ]
+  },
+  {
+   "id": "juicio",
+   "title": "Lo que sí se parece",
+   "sections": [
+    {
+     "title": "Una balanza para el corazón",
+     "text": "En el Libro de los Muertos, el corazón del difunto se pesa frente a la pluma de Maat. Anubis vigila la balanza, Thot anota el resultado y Osiris preside. La Justicia y el Juicio del tarot cuentan algo cercano, pero les llegó por la Biblia y por el arte cristiano.",
+     "cards": [
+      "justice",
+      "judgement"
+     ]
+    },
+    {
+     "title": "Parecido no es origen",
+     "text": "Que dos culturas usen una balanza para hablar de lo justo dice algo sobre las personas, no sobre las cartas. Comparar es útil si se recuerda la diferencia: aquí se señala un parecido, no un parentesco.",
+     "cards": []
+    }
+   ]
+  }
+ ],
+ "thoth": [
+  {
+   "id": "historia",
+   "title": "El mazo Thoth: Crowley y Harris",
+   "sections": [
+    {
+     "title": "Un encargo que se alargó",
+     "text": "En junio de 1937, el dramaturgo Clifford Bax presentó a Aleister Crowley a la pintora Frieda Harris, que tenía casi sesenta años. Crowley pensaba retocar una baraja antigua en unos meses. Harris lo animó a hacer una nueva con todas sus ideas, y le pagó una asignación mientras duró. Tardaron cinco años, de 1938 a 1943.",
+     "cards": []
+    },
+    {
+     "title": "La mano de la artista",
+     "text": "Harris estudiaba geometría proyectiva con seguidores de Rudolf Steiner. De ahí vienen las curvas y las redes de líneas que llenan las cartas. Crowley cuenta que llegó a pintar algunas hasta ocho veces. Las acuarelas se conservan en el Instituto Warburg de Londres, que terminó de restaurarlas en 2011.",
+     "cards": []
+    },
+    {
+     "title": "El libro",
+     "text": "The Book of Thoth salió en 1944, en una edición de doscientos ejemplares firmados. Su subtítulo es «Un breve ensayo sobre el tarot de los egipcios», aunque Crowley reconoce en las primeras páginas que el origen de las cartas es muy oscuro. Crowley murió en 1947 y Harris, en 1962.",
+     "cards": []
+    },
+    {
+     "title": "Por qué no ves aquí sus láminas",
+     "text": "Las pinturas de Harris todavía tienen derechos de autor. ArcanApp describe las cartas con sus palabras y las acompaña con las estampas del Rider-Waite.",
+     "cards": []
+    }
+   ]
+  },
+  {
+   "id": "estela",
+   "title": "La estela y las tres edades",
+   "sections": [
+    {
+     "title": "Un número en un museo",
+     "text": "En 1904, en El Cairo, Crowley se interesó por una tablilla funeraria de madera pintada, de hacia 680 a. C. Pertenecía a Ankh-ef-en-Khonsu, un sacerdote del dios Montu, y llevaba el número 666 en el inventario del museo de Bulaq. Muestra al sacerdote ante Ra-Harajti, un Horus solar sentado en su trono. Encima vuela el disco alado y, sobre todo ello, se arquea Nut.",
+     "cards": [
+      "judgement"
+     ]
+    },
+    {
+     "title": "Tres dioses nuevos",
+     "text": "Ese año escribió El libro de la Ley, el texto fundador de su religión, Thelema. En él hablan tres voces sacadas de la estela: Nuit, que es Nut; Hadit, el disco alado; y Ra-Hoor-Khuit, que es Ra-Harajti. Son los dioses egipcios leídos por Crowley, no los que conocieron los egipcios.",
+     "cards": [
+      "the_star",
+      "judgement",
+      "the_sun"
+     ]
+    },
+    {
+     "title": "Isis, Osiris, Horus",
+     "text": "Según él, la humanidad pasa por edades o eones. Primero fue la de Isis, la madre; después, la de Osiris, el dios que muere; y en 1904 empezó la de Horus, el niño. Por eso el Juicio Final ya no tenía sentido para él, y en su lugar puso el Eón.",
+     "cards": [
+      "the_hierophant",
+      "judgement"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "cambios",
+   "title": "Qué cambió en las cartas",
+   "sections": [
+    {
+     "title": "Nombres nuevos",
+     "text": "El Mago pasó a ser el Magus; la Justicia, Ajuste; la Rueda, Fortuna; la Fuerza, Lujuria; la Templanza, Arte; el Juicio, el Eón; y el Mundo, el Universo.",
+     "cards": [
+      "the_magician",
+      "justice",
+      "wheel_of_fortune",
+      "strength",
+      "temperance",
+      "judgement",
+      "the_world"
+     ]
+    },
+    {
+     "title": "Números y letras",
+     "text": "Crowley devolvió la Justicia al VIII y la Fuerza al XI, como en Marsella, sin tocar las letras que les había dado la Golden Dawn. También cruzó las letras del Emperador y de la Estrella, por un verso de El libro de la Ley: «Tsadi no es la Estrella».",
+     "cards": [
+      "justice",
+      "strength",
+      "the_emperor",
+      "the_star"
+     ]
+    },
+    {
+     "title": "Los palos y las figuras",
+     "text": "Los oros se llaman discos. Las figuras son caballero, reina, príncipe y princesa, como en la Golden Dawn. Las cartas del uno al diez no cuentan escenas, a diferencia de las del Rider-Waite: cada una lleva un título y una composición abstracta con los objetos de su palo.",
+     "cards": [
+      "knight_of_wands",
+      "king_of_wands",
+      "page_of_wands"
+     ]
+    }
+   ]
+  }
+ ],
+ "bibliography": [
+  {
+   "reference": "Antoine Court de Gébelin, Monde primitif, t. VIII (París, 1781), pp. 365-410",
+   "note": "El ensayo que inventó el origen egipcio y, a continuación, el del conde de Mellet. Se lee completo en Internet Archive."
+  },
+  {
+   "reference": "E. A. Wallis Budge, The Gods of the Egyptians (Londres, 1904), 2 tomos",
+   "note": "De aquí salen las láminas y casi todos los datos de los dioses. Es un clásico, pero tiene más de un siglo: los egiptólogos han corregido muchas de sus lecturas y de sus nombres."
+  },
+  {
+   "reference": "Aleister Crowley, The Book of Thoth (1944)",
+   "note": "La explicación de cada carta por su autor. Es un libro difícil y muy personal: conviene leerlo como la obra de un creyente, no como una historia del tarot."
+  },
+  {
+   "reference": "Ronald Decker, Thierry Depaulis y Michael Dummett, A Wicked Pack of Cards (1996)",
+   "note": "La historia documentada de cómo un juego de naipes se convirtió en un libro oculto."
+  },
+  {
+   "reference": "A. E. Waite, The Pictorial Key to the Tarot (1910), parte I",
+   "note": "Una refutación de la teoría egipcia escrita por alguien que venía del propio ocultismo."
+  }
+ ]
+}

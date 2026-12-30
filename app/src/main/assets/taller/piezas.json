@@ -1,237 +1,1393 @@
 {
- "schemaVersion": 1,
- "source": "Jean Dodal, Lyon, 1701-1715. Bibliothèque nationale de France. Dominio público, vía Wikimedia Commons.",
+ "schemaVersion": 2,
+ "collections": [
+  {
+   "id": "minchiate",
+   "name": "Minchiate de Florencia",
+   "source": "Minchiate, Florencia, 1860-1890. Bibliothèque nationale de France. Dominio público, vía Wikimedia Commons."
+  },
+  {
+   "id": "egipto",
+   "name": "Dioses de Egipto",
+   "source": "E. A. Wallis Budge, The Gods of the Egyptians, Londres, 1904. vía Internet Archive, y J.-F. Champollion, Panthéon égyptien, París, 1823, vía Wikimedia Commons. Dominio público."
+  }
+ ],
  "pieces": [
   {
-   "id": "paisaje_luna",
-   "name": "La laguna, las torres y los perros",
+   "id": "paisaje_torres",
+   "name": "Las torres, el árbol y la fuente",
    "kind": "paisaje",
-   "card": "the_moon",
-   "motifs": [
+   "collection": "minchiate",
+   "origin": "Triunfo XXII, la Tierra",
+   "nodes": [
     "symbol:motivo_agua",
-    "symbol:motivo_perro",
+    "symbol:motivo_edificios",
+    "element:tierra"
+   ],
+   "scale": 1.0,
+   "width": 800,
+   "height": 1422
+  },
+  {
+   "id": "mar_barco",
+   "name": "La nave en el mar",
+   "kind": "paisaje",
+   "collection": "minchiate",
+   "origin": "Triunfo XXI, el Agua",
+   "nodes": [
+    "symbol:motivo_agua",
+    "symbol:motivo_barcos",
+    "element:agua"
+   ],
+   "scale": 1.0,
+   "width": 800,
+   "height": 1414
+  },
+  {
+   "id": "cielo_nubes",
+   "name": "El cielo de nubes y palomas",
+   "kind": "paisaje",
+   "collection": "minchiate",
+   "origin": "Triunfo XXIII, el Aire",
+   "nodes": [
+    "symbol:motivo_nubes",
+    "symbol:motivo_estrellas",
+    "symbol:motivo_aves",
+    "element:aire"
+   ],
+   "scale": 1.0,
+   "width": 800,
+   "height": 1068
+  },
+  {
+   "id": "florencia",
+   "name": "Florencia a lo lejos",
+   "kind": "paisaje",
+   "collection": "minchiate",
+   "origin": "Triunfo sin número, la Fama",
+   "nodes": [
     "symbol:motivo_edificios"
    ],
    "scale": 1.0,
-   "width": 771,
-   "height": 923
+   "width": 800,
+   "height": 221
   },
   {
-   "id": "laguna",
-   "name": "La laguna del cangrejo",
+   "id": "arboleda",
+   "name": "La arboleda",
    "kind": "paisaje",
-   "card": "the_moon",
-   "motifs": [
-    "symbol:motivo_agua"
-   ],
+   "collection": "minchiate",
+   "origin": "As de oros",
+   "nodes": [],
    "scale": 1.0,
-   "width": 771,
-   "height": 489
+   "width": 800,
+   "height": 462
   },
   {
    "id": "sol",
    "name": "El sol",
    "kind": "cielo",
+   "collection": "minchiate",
+   "origin": "Triunfo sin número, el Sol",
    "card": "the_sun",
-   "motifs": [
-    "symbol:motivo_sol"
+   "nodes": [
+    "symbol:motivo_sol",
+    "planet:sol"
    ],
    "scale": 1.0,
-   "width": 727,
-   "height": 653
+   "width": 585,
+   "height": 585
   },
   {
    "id": "luna",
    "name": "La luna",
    "kind": "cielo",
+   "collection": "minchiate",
+   "origin": "Triunfo sin número, la Luna",
    "card": "the_moon",
-   "motifs": [
-    "symbol:motivo_luna"
+   "nodes": [
+    "symbol:motivo_luna",
+    "planet:luna"
    ],
-   "scale": 1.0,
-   "width": 584,
-   "height": 380
+   "scale": 0.9,
+   "width": 393,
+   "height": 362
   },
   {
    "id": "estrella",
-   "name": "La estrella grande",
+   "name": "La estrella",
    "kind": "cielo",
-   "card": "the_star",
-   "motifs": [
+   "collection": "minchiate",
+   "origin": "Tres de espadas",
+   "nodes": [
     "symbol:motivo_estrellas"
    ],
-   "scale": 0.7,
-   "width": 322,
-   "height": 281
+   "scale": 0.45,
+   "width": 161,
+   "height": 163
   },
   {
-   "id": "estrella_amarilla",
-   "name": "Una estrella amarilla",
+   "id": "nube",
+   "name": "La nube",
    "kind": "cielo",
-   "card": "the_star",
-   "motifs": [
-    "symbol:motivo_estrellas"
+   "collection": "minchiate",
+   "origin": "Triunfo XXIII, el Aire",
+   "nodes": [
+    "symbol:motivo_nubes"
    ],
-   "scale": 0.35,
-   "width": 185,
-   "height": 182
+   "scale": 0.8,
+   "width": 660,
+   "height": 156
   },
   {
-   "id": "estrella_azul",
-   "name": "Una estrella azul",
+   "id": "paloma",
+   "name": "La paloma",
    "kind": "cielo",
-   "card": "the_star",
-   "motifs": [
-    "symbol:motivo_estrellas"
+   "collection": "minchiate",
+   "origin": "Triunfo XXIII, el Aire",
+   "nodes": [
+    "symbol:motivo_aves"
    ],
-   "scale": 0.35,
-   "width": 169,
-   "height": 150
+   "scale": 0.55,
+   "width": 300,
+   "height": 191
   },
   {
    "id": "corona",
    "name": "La corona",
    "kind": "cielo",
-   "card": "ace_of_swords",
-   "motifs": [
+   "collection": "minchiate",
+   "origin": "As de copas",
+   "card": "ace_of_cups",
+   "nodes": [
     "symbol:motivo_corona"
    ],
-   "scale": 0.9,
-   "width": 560,
-   "height": 351
+   "scale": 0.8,
+   "width": 575,
+   "height": 283
   },
   {
-   "id": "cupido",
-   "name": "Cupido",
+   "id": "corona_trebol",
+   "name": "La corona del trébol",
    "kind": "cielo",
-   "card": "the_lovers",
-   "motifs": [],
-   "scale": 1.1,
-   "width": 758,
-   "height": 631
+   "collection": "minchiate",
+   "origin": "As de oros",
+   "card": "ace_of_pentacles",
+   "nodes": [
+    "symbol:motivo_corona"
+   ],
+   "scale": 0.8,
+   "width": 590,
+   "height": 340
+  },
+  {
+   "id": "reloj",
+   "name": "El reloj de arena y la flecha",
+   "kind": "cielo",
+   "collection": "minchiate",
+   "origin": "Triunfo XI, el Tiempo",
+   "card": "the_hermit",
+   "nodes": [],
+   "scale": 0.75,
+   "width": 455,
+   "height": 228
   },
   {
    "id": "angel_trompeta",
-   "name": "El ángel de la trompeta",
+   "name": "La Fama con sus trompetas",
    "kind": "cielo",
+   "collection": "minchiate",
+   "origin": "Triunfo sin número, la Fama",
    "card": "judgement",
-   "motifs": [
+   "nodes": [
     "symbol:motivo_angel"
    ],
-   "scale": 1.2,
-   "width": 763,
-   "height": 901
+   "scale": 1.3,
+   "width": 470,
+   "height": 660
   },
   {
-   "id": "loco",
-   "name": "El Loco",
+   "id": "emperador",
+   "name": "El emperador y el águila",
    "kind": "figura",
-   "card": "the_fool",
-   "motifs": [],
+   "collection": "minchiate",
+   "origin": "Triunfo III",
+   "card": "the_emperor",
+   "nodes": [
+    "symbol:motivo_corona",
+    "symbol:motivo_aves",
+    "symbol:motivo_globo"
+   ],
    "scale": 1.0,
-   "width": 751,
-   "height": 1386
+   "width": 412,
+   "height": 660
+  },
+  {
+   "id": "gran_duque",
+   "name": "El rey del globo",
+   "kind": "figura",
+   "collection": "minchiate",
+   "origin": "Triunfo IIII",
+   "card": "the_emperor",
+   "nodes": [
+    "symbol:motivo_corona",
+    "symbol:motivo_globo"
+   ],
+   "scale": 1.0,
+   "width": 384,
+   "height": 660
+  },
+  {
+   "id": "coronacion",
+   "name": "La coronación del amante",
+   "kind": "figura",
+   "collection": "minchiate",
+   "origin": "Triunfo V, el Amor",
+   "card": "the_lovers",
+   "nodes": [
+    "symbol:motivo_corona"
+   ],
+   "scale": 1.0,
+   "width": 460,
+   "height": 660
   },
   {
    "id": "templanza",
-   "name": "El ángel de la Templanza",
+   "name": "La Templanza",
    "kind": "figura",
+   "collection": "minchiate",
+   "origin": "Triunfo VI",
    "card": "temperance",
-   "motifs": [
-    "symbol:motivo_angel"
+   "nodes": [
+    "symbol:motivo_agua"
    ],
    "scale": 1.0,
-   "width": 738,
-   "height": 1318
+   "width": 398,
+   "height": 660
+  },
+  {
+   "id": "fortaleza",
+   "name": "La Fortaleza y la columna",
+   "kind": "figura",
+   "collection": "minchiate",
+   "origin": "Triunfo VII",
+   "card": "strength",
+   "nodes": [
+    "symbol:motivo_columnas"
+   ],
+   "scale": 1.0,
+   "width": 391,
+   "height": 660
+  },
+  {
+   "id": "ahorcado",
+   "name": "El colgado",
+   "kind": "figura",
+   "collection": "minchiate",
+   "origin": "Triunfo XII",
+   "card": "the_hanged_man",
+   "nodes": [],
+   "scale": 1.0,
+   "width": 327,
+   "height": 660
+  },
+  {
+   "id": "muerte",
+   "name": "La Muerte a caballo",
+   "kind": "figura",
+   "collection": "minchiate",
+   "origin": "Triunfo XIII",
+   "card": "death",
+   "nodes": [
+    "symbol:motivo_caballo"
+   ],
+   "scale": 1.0,
+   "width": 390,
+   "height": 660
+  },
+  {
+   "id": "diablo",
+   "name": "El Diablo del tridente",
+   "kind": "figura",
+   "collection": "minchiate",
+   "origin": "Triunfo XIIII",
+   "card": "the_devil",
+   "nodes": [
+    "symbol:motivo_serpiente"
+   ],
+   "scale": 1.0,
+   "width": 367,
+   "height": 660
+  },
+  {
+   "id": "esperanza",
+   "name": "La Esperanza",
+   "kind": "figura",
+   "collection": "minchiate",
+   "origin": "Triunfo XVI",
+   "nodes": [
+    "symbol:motivo_corona"
+   ],
+   "scale": 1.0,
+   "width": 435,
+   "height": 660
+  },
+  {
+   "id": "prudencia",
+   "name": "La Prudencia, su espejo y la serpiente",
+   "kind": "figura",
+   "collection": "minchiate",
+   "origin": "Triunfo XVII",
+   "card": "justice",
+   "nodes": [
+    "symbol:motivo_serpiente"
+   ],
+   "scale": 1.0,
+   "width": 414,
+   "height": 660
+  },
+  {
+   "id": "fe",
+   "name": "La Fe",
+   "kind": "figura",
+   "collection": "minchiate",
+   "origin": "Triunfo XVIII",
+   "nodes": [],
+   "scale": 1.0,
+   "width": 416,
+   "height": 660
+  },
+  {
+   "id": "caridad",
+   "name": "La Caridad",
+   "kind": "figura",
+   "collection": "minchiate",
+   "origin": "Triunfo XVIIII",
+   "nodes": [
+    "element:fuego"
+   ],
+   "scale": 1.0,
+   "width": 380,
+   "height": 660
+  },
+  {
+   "id": "virgen_palma",
+   "name": "La doncella alada de la palma",
+   "kind": "figura",
+   "collection": "minchiate",
+   "origin": "Triunfo XXV, Virgo",
+   "nodes": [
+    "symbol:motivo_angel",
+    "sign:virgo"
+   ],
+   "scale": 1.0,
+   "width": 328,
+   "height": 660
+  },
+  {
+   "id": "aguador",
+   "name": "El aguador",
+   "kind": "figura",
+   "collection": "minchiate",
+   "origin": "Triunfo XXXII, Acuario",
+   "nodes": [
+    "symbol:motivo_agua",
+    "sign:acuario"
+   ],
+   "scale": 1.0,
+   "width": 353,
+   "height": 660
   },
   {
    "id": "gemelos",
    "name": "Los gemelos",
    "kind": "figura",
-   "card": "the_sun",
-   "motifs": [
-    "symbol:motivo_nino"
+   "collection": "minchiate",
+   "origin": "Triunfo XXXV, Géminis",
+   "nodes": [
+    "symbol:motivo_estrellas",
+    "sign:geminis"
    ],
-   "scale": 0.8,
-   "width": 513,
-   "height": 577
-  },
-  {
-   "id": "diablo",
-   "name": "El Diablo",
-   "kind": "figura",
-   "card": "the_devil",
-   "motifs": [],
    "scale": 1.0,
-   "width": 722,
-   "height": 1223
+   "width": 326,
+   "height": 660
   },
   {
-   "id": "torre",
-   "name": "La torre herida",
+   "id": "rey_mago",
+   "name": "El rey a caballo",
    "kind": "figura",
-   "card": "the_tower",
-   "motifs": [
-    "symbol:motivo_edificios",
+   "collection": "minchiate",
+   "origin": "Triunfo sin número, la Estrella",
+   "card": "the_star",
+   "nodes": [
+    "symbol:motivo_caballo",
     "symbol:motivo_corona"
    ],
+   "scale": 1.0,
+   "width": 447,
+   "height": 660
+  },
+  {
+   "id": "astronomo",
+   "name": "El astrónomo",
+   "kind": "figura",
+   "collection": "minchiate",
+   "origin": "Triunfo sin número, la Luna",
+   "card": "the_moon",
+   "nodes": [],
+   "scale": 1.0,
+   "width": 586,
+   "height": 660
+  },
+  {
+   "id": "enamorados",
+   "name": "La pareja en el campo",
+   "kind": "figura",
+   "collection": "minchiate",
+   "origin": "Triunfo sin número, el Sol",
+   "card": "the_sun",
+   "nodes": [],
+   "scale": 0.85,
+   "width": 660,
+   "height": 602
+  },
+  {
+   "id": "angel_mundo",
+   "name": "El ángel sobre el mundo",
+   "kind": "figura",
+   "collection": "minchiate",
+   "origin": "Triunfo sin número, el Mundo",
+   "card": "the_world",
+   "nodes": [
+    "symbol:motivo_angel",
+    "symbol:motivo_corona",
+    "symbol:motivo_globo"
+   ],
    "scale": 1.1,
-   "width": 769,
-   "height": 1284
+   "width": 325,
+   "height": 660
+  },
+  {
+   "id": "arquero",
+   "name": "El centauro arquero",
+   "kind": "figura",
+   "collection": "minchiate",
+   "origin": "Triunfo XXVIIII, Sagitario",
+   "nodes": [
+    "sign:sagitario"
+   ],
+   "scale": 1.0,
+   "width": 408,
+   "height": 660
+  },
+  {
+   "id": "soldado",
+   "name": "El soldado del bastón",
+   "kind": "figura",
+   "collection": "minchiate",
+   "origin": "Sota de bastos",
+   "card": "page_of_wands",
+   "nodes": [],
+   "scale": 1.0,
+   "width": 369,
+   "height": 660
+  },
+  {
+   "id": "guerrero",
+   "name": "El soldado de la espada",
+   "kind": "figura",
+   "collection": "minchiate",
+   "origin": "Sota de espadas",
+   "card": "page_of_swords",
+   "nodes": [],
+   "scale": 1.0,
+   "width": 354,
+   "height": 660
+  },
+  {
+   "id": "dama_copa",
+   "name": "La dama de la copa",
+   "kind": "figura",
+   "collection": "minchiate",
+   "origin": "Sota de copas",
+   "card": "page_of_cups",
+   "nodes": [],
+   "scale": 1.0,
+   "width": 346,
+   "height": 660
+  },
+  {
+   "id": "dama_moneda",
+   "name": "La dama del laurel",
+   "kind": "figura",
+   "collection": "minchiate",
+   "origin": "Sota de oros",
+   "card": "page_of_pentacles",
+   "nodes": [],
+   "scale": 1.0,
+   "width": 382,
+   "height": 660
+  },
+  {
+   "id": "reina_copa",
+   "name": "La reina de la copa",
+   "kind": "figura",
+   "collection": "minchiate",
+   "origin": "Reina de copas",
+   "card": "queen_of_cups",
+   "nodes": [
+    "symbol:motivo_corona"
+   ],
+   "scale": 1.0,
+   "width": 378,
+   "height": 660
+  },
+  {
+   "id": "rey_copa",
+   "name": "El rey de la copa",
+   "kind": "figura",
+   "collection": "minchiate",
+   "origin": "Rey de copas",
+   "card": "king_of_cups",
+   "nodes": [
+    "symbol:motivo_corona"
+   ],
+   "scale": 1.0,
+   "width": 368,
+   "height": 660
+  },
+  {
+   "id": "reina_espada",
+   "name": "La reina de la espada",
+   "kind": "figura",
+   "collection": "minchiate",
+   "origin": "Reina de espadas",
+   "card": "queen_of_swords",
+   "nodes": [
+    "symbol:motivo_corona"
+   ],
+   "scale": 1.0,
+   "width": 364,
+   "height": 660
+  },
+  {
+   "id": "rey_espada",
+   "name": "El rey de la espada",
+   "kind": "figura",
+   "collection": "minchiate",
+   "origin": "Rey de espadas",
+   "card": "king_of_swords",
+   "nodes": [
+    "symbol:motivo_corona"
+   ],
+   "scale": 1.0,
+   "width": 317,
+   "height": 660
+  },
+  {
+   "id": "esfinge_copa",
+   "name": "La esfinge de la copa",
+   "kind": "figura",
+   "collection": "minchiate",
+   "origin": "Caballero de copas",
+   "card": "knight_of_cups",
+   "nodes": [],
+   "scale": 1.0,
+   "width": 431,
+   "height": 660
+  },
+  {
+   "id": "centauro_escudo",
+   "name": "El centauro del escudo",
+   "kind": "figura",
+   "collection": "minchiate",
+   "origin": "Caballero de bastos",
+   "card": "knight_of_wands",
+   "nodes": [],
+   "scale": 1.0,
+   "width": 446,
+   "height": 660
+  },
+  {
+   "id": "leon_moneda",
+   "name": "El hombre león",
+   "kind": "figura",
+   "collection": "minchiate",
+   "origin": "Caballero de oros",
+   "card": "knight_of_pentacles",
+   "nodes": [
+    "symbol:motivo_leon"
+   ],
+   "scale": 1.0,
+   "width": 335,
+   "height": 660
+  },
+  {
+   "id": "leon",
+   "name": "El león",
+   "kind": "animal",
+   "collection": "minchiate",
+   "origin": "Triunfo XXXIII, Leo",
+   "card": "strength",
+   "nodes": [
+    "symbol:motivo_leon",
+    "sign:leo"
+   ],
+   "scale": 1.3,
+   "width": 368,
+   "height": 660
+  },
+  {
+   "id": "toro",
+   "name": "El toro",
+   "kind": "animal",
+   "collection": "minchiate",
+   "origin": "Triunfo XXXIIII, Tauro",
+   "nodes": [
+    "symbol:motivo_toro",
+    "sign:tauro"
+   ],
+   "scale": 1.3,
+   "width": 510,
+   "height": 660
+  },
+  {
+   "id": "carnero",
+   "name": "El carnero",
+   "kind": "animal",
+   "collection": "minchiate",
+   "origin": "Triunfo XXVII, Aries",
+   "nodes": [
+    "sign:aries"
+   ],
+   "scale": 1.3,
+   "width": 404,
+   "height": 660
+  },
+  {
+   "id": "escorpion",
+   "name": "El escorpión",
+   "kind": "animal",
+   "collection": "minchiate",
+   "origin": "Triunfo XXVI, Escorpio",
+   "nodes": [
+    "sign:escorpio"
+   ],
+   "scale": 1.2,
+   "width": 461,
+   "height": 660
+  },
+  {
+   "id": "cangrejo",
+   "name": "El cangrejo",
+   "kind": "animal",
+   "collection": "minchiate",
+   "origin": "Triunfo XXX, Cáncer",
+   "card": "the_moon",
+   "nodes": [
+    "sign:cancer"
+   ],
+   "scale": 1.2,
+   "width": 425,
+   "height": 660
+  },
+  {
+   "id": "peces",
+   "name": "Los dos peces",
+   "kind": "animal",
+   "collection": "minchiate",
+   "origin": "Triunfo XXXI, Piscis",
+   "nodes": [
+    "sign:piscis"
+   ],
+   "scale": 1.2,
+   "width": 454,
+   "height": 660
+  },
+  {
+   "id": "capricornio",
+   "name": "La cabra marina",
+   "kind": "animal",
+   "collection": "minchiate",
+   "origin": "Triunfo XXVIII, Capricornio",
+   "nodes": [
+    "sign:capricornio"
+   ],
+   "scale": 1.3,
+   "width": 420,
+   "height": 660
+  },
+  {
+   "id": "zorro_balanza",
+   "name": "El zorro en la balanza",
+   "kind": "animal",
+   "collection": "minchiate",
+   "origin": "Triunfo XXIIII, Libra",
+   "card": "justice",
+   "nodes": [
+    "symbol:motivo_balanza",
+    "sign:libra"
+   ],
+   "scale": 1.4,
+   "width": 511,
+   "height": 660
+  },
+  {
+   "id": "puercoespin",
+   "name": "El puercoespín",
+   "kind": "animal",
+   "collection": "minchiate",
+   "origin": "Triunfo XXIIII, Libra",
+   "nodes": [],
+   "scale": 1.0,
+   "width": 660,
+   "height": 399
+  },
+  {
+   "id": "ciervo",
+   "name": "El ciervo",
+   "kind": "animal",
+   "collection": "minchiate",
+   "origin": "Dos de espadas",
+   "card": "two_of_swords",
+   "nodes": [],
+   "scale": 1.2,
+   "width": 628,
+   "height": 507
+  },
+  {
+   "id": "unicornio",
+   "name": "El unicornio",
+   "kind": "animal",
+   "collection": "minchiate",
+   "origin": "Cuatro de espadas",
+   "card": "four_of_swords",
+   "nodes": [],
+   "scale": 1.3,
+   "width": 660,
+   "height": 416
+  },
+  {
+   "id": "gato",
+   "name": "El gato",
+   "kind": "animal",
+   "collection": "minchiate",
+   "origin": "Seis de espadas",
+   "card": "six_of_swords",
+   "nodes": [],
+   "scale": 1.0,
+   "width": 417,
+   "height": 288
+  },
+  {
+   "id": "oso",
+   "name": "El oso que lee",
+   "kind": "animal",
+   "collection": "minchiate",
+   "origin": "Cuatro de espadas",
+   "card": "four_of_swords",
+   "nodes": [],
+   "scale": 0.8,
+   "width": 275,
+   "height": 333
   },
   {
    "id": "perro",
-   "name": "El perro que aúlla",
-   "kind": "objeto",
-   "card": "the_moon",
-   "motifs": [
+   "name": "La perra del prado",
+   "kind": "animal",
+   "collection": "minchiate",
+   "origin": "Tres de copas",
+   "card": "three_of_cups",
+   "nodes": [
     "symbol:motivo_perro"
    ],
+   "scale": 1.2,
+   "width": 660,
+   "height": 503
+  },
+  {
+   "id": "mono",
+   "name": "El mono del espejo",
+   "kind": "animal",
+   "collection": "minchiate",
+   "origin": "Cuatro de copas",
+   "card": "four_of_cups",
+   "nodes": [],
    "scale": 1.0,
-   "width": 293,
-   "height": 328
+   "width": 660,
+   "height": 451
+  },
+  {
+   "id": "elefante",
+   "name": "El cazador del elefante",
+   "kind": "animal",
+   "collection": "minchiate",
+   "origin": "Cuatro de oros",
+   "card": "four_of_pentacles",
+   "nodes": [],
+   "scale": 1.2,
+   "width": 395,
+   "height": 660
+  },
+  {
+   "id": "grulla",
+   "name": "La grulla",
+   "kind": "animal",
+   "collection": "minchiate",
+   "origin": "Dos de bastos",
+   "card": "two_of_wands",
+   "nodes": [
+    "symbol:motivo_aves"
+   ],
+   "scale": 0.9,
+   "width": 345,
+   "height": 447
+  },
+  {
+   "id": "zorro",
+   "name": "El zorro sentado",
+   "kind": "animal",
+   "collection": "minchiate",
+   "origin": "Dos de bastos",
+   "card": "two_of_wands",
+   "nodes": [],
+   "scale": 0.9,
+   "width": 373,
+   "height": 415
+  },
+  {
+   "id": "jabali",
+   "name": "El jabalí",
+   "kind": "animal",
+   "collection": "minchiate",
+   "origin": "Triunfo XXVIIII, Sagitario",
+   "nodes": [],
+   "scale": 1.0,
+   "width": 464,
+   "height": 292
+  },
+  {
+   "id": "pato",
+   "name": "El pato",
+   "kind": "animal",
+   "collection": "minchiate",
+   "origin": "Triunfo XXVI, Escorpio",
+   "nodes": [
+    "symbol:motivo_aves"
+   ],
+   "scale": 0.7,
+   "width": 274,
+   "height": 254
   },
   {
    "id": "copa",
-   "name": "La copa",
+   "name": "La gran copa",
    "kind": "objeto",
+   "collection": "minchiate",
+   "origin": "As de copas",
    "card": "ace_of_cups",
-   "motifs": [],
+   "nodes": [],
+   "scale": 1.1,
+   "width": 418,
+   "height": 660
+  },
+  {
+   "id": "jarron",
+   "name": "El jarrón de las serpientes",
+   "kind": "objeto",
+   "collection": "minchiate",
+   "origin": "Dos de copas",
+   "card": "two_of_cups",
+   "nodes": [
+    "symbol:motivo_serpiente"
+   ],
    "scale": 1.0,
-   "width": 693,
-   "height": 1456
+   "width": 498,
+   "height": 617
+  },
+  {
+   "id": "anfora",
+   "name": "El ánfora",
+   "kind": "objeto",
+   "collection": "minchiate",
+   "origin": "Cuatro de copas",
+   "card": "four_of_cups",
+   "nodes": [],
+   "scale": 0.8,
+   "width": 243,
+   "height": 418
   },
   {
    "id": "espada",
-   "name": "La espada",
+   "name": "La espada coronada",
    "kind": "objeto",
+   "collection": "minchiate",
+   "origin": "As de espadas",
    "card": "ace_of_swords",
-   "motifs": [],
-   "scale": 1.2,
-   "width": 400,
-   "height": 1156
+   "nodes": [
+    "symbol:motivo_corona"
+   ],
+   "scale": 1.5,
+   "width": 347,
+   "height": 660
   },
   {
    "id": "basto",
-   "name": "El basto",
+   "name": "El bastón coronado",
    "kind": "objeto",
+   "collection": "minchiate",
+   "origin": "As de bastos",
    "card": "ace_of_wands",
-   "motifs": [
-    "symbol:motivo_nubes"
+   "nodes": [
+    "symbol:motivo_corona"
    ],
-   "scale": 1.2,
-   "width": 693,
-   "height": 1446
+   "scale": 1.5,
+   "width": 329,
+   "height": 660
   },
   {
    "id": "oros",
-   "name": "El oro",
+   "name": "La moneda del lirio y el león",
    "kind": "objeto",
+   "collection": "minchiate",
+   "origin": "As de oros",
    "card": "ace_of_pentacles",
-   "motifs": [],
+   "nodes": [
+    "symbol:motivo_lirios",
+    "symbol:motivo_leon"
+   ],
+   "scale": 1.0,
+   "width": 617,
+   "height": 613
+  },
+  {
+   "id": "globo",
+   "name": "La esfera",
+   "kind": "objeto",
+   "collection": "minchiate",
+   "origin": "Seis de espadas",
+   "card": "six_of_swords",
+   "nodes": [
+    "symbol:motivo_globo"
+   ],
+   "scale": 0.8,
+   "width": 244,
+   "height": 240
+  },
+  {
+   "id": "hoguera",
+   "name": "La hoguera de la salamandra",
+   "kind": "objeto",
+   "collection": "minchiate",
+   "origin": "Triunfo XX, el Fuego",
+   "nodes": [
+    "element:fuego"
+   ],
+   "scale": 1.4,
+   "width": 392,
+   "height": 660
+  },
+  {
+   "id": "cipres",
+   "name": "El ciprés",
+   "kind": "objeto",
+   "collection": "minchiate",
+   "origin": "Triunfo XXV, Virgo",
+   "nodes": [],
    "scale": 0.9,
-   "width": 625,
-   "height": 573
+   "width": 147,
+   "height": 529
+  },
+  {
+   "id": "jarra",
+   "name": "La jarra azul",
+   "kind": "objeto",
+   "collection": "minchiate",
+   "origin": "Dos de bastos",
+   "card": "two_of_wands",
+   "nodes": [],
+   "scale": 0.7,
+   "width": 139,
+   "height": 251
+  },
+  {
+   "id": "ra",
+   "name": "Ra",
+   "kind": "figura",
+   "collection": "egipto",
+   "origin": "Budge, tomo I, 1904",
+   "nodes": [
+    "deity:ra",
+    "symbol:motivo_sol"
+   ],
+   "scale": 1.0,
+   "width": 331,
+   "height": 660
+  },
+  {
+   "id": "jepri",
+   "name": "Jepri, el escarabajo",
+   "kind": "figura",
+   "collection": "egipto",
+   "origin": "Budge, tomo I, 1904",
+   "nodes": [
+    "deity:jepri"
+   ],
+   "scale": 1.0,
+   "width": 466,
+   "height": 660
+  },
+  {
+   "id": "thot",
+   "name": "Thot",
+   "kind": "figura",
+   "collection": "egipto",
+   "origin": "Budge, tomo I, 1904",
+   "nodes": [
+    "deity:thot",
+    "symbol:motivo_aves"
+   ],
+   "scale": 1.0,
+   "width": 386,
+   "height": 660
+  },
+  {
+   "id": "iah",
+   "name": "Iah, la luna",
+   "kind": "figura",
+   "collection": "egipto",
+   "origin": "Budge, tomo I, 1904",
+   "nodes": [
+    "deity:iah",
+    "symbol:motivo_luna"
+   ],
+   "scale": 1.0,
+   "width": 188,
+   "height": 660
+  },
+  {
+   "id": "hathor",
+   "name": "Hathor",
+   "kind": "figura",
+   "collection": "egipto",
+   "origin": "Budge, tomo I, 1904",
+   "nodes": [
+    "deity:hathor"
+   ],
+   "scale": 1.0,
+   "width": 225,
+   "height": 660
+  },
+  {
+   "id": "bastet",
+   "name": "Bastet",
+   "kind": "figura",
+   "collection": "egipto",
+   "origin": "Budge, tomo I, 1904",
+   "nodes": [
+    "deity:bastet"
+   ],
+   "scale": 1.0,
+   "width": 297,
+   "height": 660
+  },
+  {
+   "id": "neit",
+   "name": "Neit",
+   "kind": "figura",
+   "collection": "egipto",
+   "origin": "Budge, tomo I, 1904",
+   "nodes": [
+    "deity:neit"
+   ],
+   "scale": 1.0,
+   "width": 341,
+   "height": 660
+  },
+  {
+   "id": "horus",
+   "name": "Horus",
+   "kind": "figura",
+   "collection": "egipto",
+   "origin": "Budge, tomo I, 1904",
+   "nodes": [
+    "deity:horus",
+    "symbol:motivo_aves"
+   ],
+   "scale": 1.0,
+   "width": 389,
+   "height": 660
+  },
+  {
+   "id": "horus_nino",
+   "name": "Horus niño sobre el loto",
+   "kind": "figura",
+   "collection": "egipto",
+   "origin": "Budge, tomo I, 1904",
+   "nodes": [
+    "deity:horus",
+    "symbol:motivo_nino"
+   ],
+   "scale": 1.0,
+   "width": 303,
+   "height": 660
+  },
+  {
+   "id": "sejmet",
+   "name": "Sejmet",
+   "kind": "figura",
+   "collection": "egipto",
+   "origin": "Budge, tomo I, 1904",
+   "nodes": [
+    "deity:sejmet",
+    "symbol:motivo_leon"
+   ],
+   "scale": 1.0,
+   "width": 268,
+   "height": 660
+  },
+  {
+   "id": "osiris",
+   "name": "Osiris",
+   "kind": "figura",
+   "collection": "egipto",
+   "origin": "Budge, tomo II, 1904",
+   "nodes": [
+    "deity:osiris"
+   ],
+   "scale": 1.0,
+   "width": 253,
+   "height": 660
+  },
+  {
+   "id": "isis_alada",
+   "name": "Isis alada",
+   "kind": "figura",
+   "collection": "egipto",
+   "origin": "Budge, tomo II, 1904",
+   "nodes": [
+    "deity:isis"
+   ],
+   "scale": 1.1,
+   "width": 485,
+   "height": 660
+  },
+  {
+   "id": "isis",
+   "name": "Isis",
+   "kind": "figura",
+   "collection": "egipto",
+   "origin": "Budge, tomo II, 1904",
+   "nodes": [
+    "deity:isis"
+   ],
+   "scale": 1.0,
+   "width": 261,
+   "height": 660
+  },
+  {
+   "id": "neftis",
+   "name": "Neftis",
+   "kind": "figura",
+   "collection": "egipto",
+   "origin": "Budge, tomo II, 1904",
+   "nodes": [
+    "deity:neftis"
+   ],
+   "scale": 1.0,
+   "width": 285,
+   "height": 660
+  },
+  {
+   "id": "anubis",
+   "name": "Anubis",
+   "kind": "figura",
+   "collection": "egipto",
+   "origin": "Budge, tomo II, 1904",
+   "nodes": [
+    "deity:anubis",
+    "symbol:motivo_perro"
+   ],
+   "scale": 1.0,
+   "width": 300,
+   "height": 660
+  },
+  {
+   "id": "set",
+   "name": "Set",
+   "kind": "figura",
+   "collection": "egipto",
+   "origin": "Budge, tomo II, 1904",
+   "nodes": [
+    "deity:set"
+   ],
+   "scale": 1.0,
+   "width": 322,
+   "height": 660
+  },
+  {
+   "id": "tueris",
+   "name": "Tueris",
+   "kind": "figura",
+   "collection": "egipto",
+   "origin": "Budge, tomo II, 1904",
+   "nodes": [
+    "deity:tueris"
+   ],
+   "scale": 1.0,
+   "width": 344,
+   "height": 660
+  },
+  {
+   "id": "sobek",
+   "name": "Sobek",
+   "kind": "figura",
+   "collection": "egipto",
+   "origin": "Budge, tomo II, 1904",
+   "nodes": [
+    "deity:sobek",
+    "symbol:motivo_sol"
+   ],
+   "scale": 1.0,
+   "width": 321,
+   "height": 660
+  },
+  {
+   "id": "nut",
+   "name": "Nut",
+   "kind": "figura",
+   "collection": "egipto",
+   "origin": "Budge, tomo II, 1904",
+   "nodes": [
+    "deity:nut"
+   ],
+   "scale": 1.0,
+   "width": 374,
+   "height": 660
+  },
+  {
+   "id": "shu",
+   "name": "Shu",
+   "kind": "figura",
+   "collection": "egipto",
+   "origin": "Budge, tomo II, 1904",
+   "nodes": [
+    "deity:shu",
+    "element:aire"
+   ],
+   "scale": 1.0,
+   "width": 399,
+   "height": 660
+  },
+  {
+   "id": "mut",
+   "name": "Mut",
+   "kind": "figura",
+   "collection": "egipto",
+   "origin": "Budge, tomo II, 1904",
+   "nodes": [
+    "deity:mut"
+   ],
+   "scale": 1.0,
+   "width": 207,
+   "height": 660
+  },
+  {
+   "id": "maat",
+   "name": "Maat alada",
+   "kind": "figura",
+   "collection": "egipto",
+   "origin": "Champollion, Panthéon égyptien, 1823",
+   "nodes": [
+    "deity:maat"
+   ],
+   "scale": 0.85,
+   "width": 403,
+   "height": 540
+  },
+  {
+   "id": "halcon_alado",
+   "name": "Halcón de alas abiertas",
+   "kind": "animal",
+   "collection": "egipto",
+   "origin": "Champollion, Panthéon égyptien, 1823",
+   "nodes": [
+    "deity:horus",
+    "symbol:motivo_aves",
+    "symbol:motivo_sol"
+   ],
+   "scale": 1.0,
+   "width": 660,
+   "height": 338
+  },
+  {
+   "id": "escarabajo",
+   "name": "Escarabajo alado",
+   "kind": "animal",
+   "collection": "egipto",
+   "origin": "Champollion, Panthéon égyptien, 1823",
+   "nodes": [
+    "deity:jepri",
+    "symbol:motivo_sol"
+   ],
+   "scale": 1.0,
+   "width": 660,
+   "height": 195
+  },
+  {
+   "id": "ibis",
+   "name": "Ibis",
+   "kind": "animal",
+   "collection": "egipto",
+   "origin": "Champollion, Panthéon égyptien, 1823",
+   "nodes": [
+    "deity:thot",
+    "symbol:motivo_aves"
+   ],
+   "scale": 1.0,
+   "width": 554,
+   "height": 509
+  },
+  {
+   "id": "esfinge",
+   "name": "Esfinge con cabeza de halcón",
+   "kind": "animal",
+   "collection": "egipto",
+   "origin": "Champollion, Panthéon égyptien, 1823",
+   "nodes": [
+    "deity:horus",
+    "symbol:motivo_leon"
+   ],
+   "scale": 1.0,
+   "width": 318,
+   "height": 624
+  },
+  {
+   "id": "lotos",
+   "name": "Lotos del Nilo",
+   "kind": "objeto",
+   "collection": "egipto",
+   "origin": "Champollion, Panthéon égyptien, 1823",
+   "nodes": [
+    "symbol:motivo_agua"
+   ],
+   "scale": 1.0,
+   "width": 413,
+   "height": 313
+  },
+  {
+   "id": "papiros",
+   "name": "Hathor entre los papiros",
+   "kind": "paisaje",
+   "collection": "egipto",
+   "origin": "Budge, tomo I, 1904",
+   "nodes": [
+    "deity:hathor",
+    "symbol:motivo_toro"
+   ],
+   "scale": 1.0,
+   "width": 800,
+   "height": 1125
   }
  ]
 }

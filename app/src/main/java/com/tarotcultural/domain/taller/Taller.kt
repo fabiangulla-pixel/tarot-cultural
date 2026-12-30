@@ -1,20 +1,29 @@
 package com.tarotcultural.domain.taller
 
+import kotlin.random.Random
+
 /** Clase de pieza: decide su sitio y qué queda detrás de qué. El orden es el de las capas. */
 enum class PieceKind(val id: String, val label: String) {
     LANDSCAPE("paisaje", "Paisajes"),
     SKY("cielo", "Cielo"),
     FIGURE("figura", "Figuras"),
-    OBJECT("objeto", "Objetos y animales")
+    ANIMAL("animal", "Animales"),
+    OBJECT("objeto", "Objetos")
 }
 
-/** Un recorte de un grabado antiguo. [motifs]: nodos de la red que comparte con otras cartas. */
+/**
+ * Un recorte de un grabado antiguo. [origin]: la lámina de donde sale, dentro de su
+ * colección. [cardId]: la carta del tarot equivalente, si la hay. [nodes]: lo que la
+ * une a la red (símbolos, signos, dioses).
+ */
 data class Piece(
     val id: String,
     val name: String,
     val kind: PieceKind,
-    val cardId: String,
-    val motifs: List<String>,
+    val collectionId: String,
+    val origin: String,
+    val cardId: String?,
+    val nodes: List<String>,
     val scale: Float,
     val width: Int,
     val height: Int
@@ -23,18 +32,42 @@ data class Piece(
     val ratio: Float get() = height.toFloat() / width
 }
 
-data class PieceCatalog(val source: String, val pieces: List<Piece>) {
+/** De dónde vienen las piezas: un mazo o un libro, con su crédito. */
+data class PieceCollection(val id: String, val name: String, val source: String)
+
+data class PieceCatalog(val collections: List<PieceCollection>, val pieces: List<Piece>) {
     private val byId = pieces.associateBy { it.id }
     operator fun get(id: String): Piece? = byId[id]
+
+    /** Las cartas guardadas con piezas de la primera versión del taller siguen abriendo. */
+    fun current(design: CardDesign): CardDesign = design.copy(
+        pieces = design.pieces.mapNotNull { p ->
+            val id = RENAMED[p.pieceId] ?: p.pieceId
+            if (id in byId) p.copy(pieceId = id) else null
+        }
+    )
+
+    private companion object {
+        val RENAMED = mapOf("estrella_amarilla" to "estrella", "estrella_azul" to "estrella", "laguna" to "arboleda")
+    }
 }
 
-/** Medidas de la carta, las del original de Dodal. Todo lo demás va en fracciones. */
+/** Medidas de la carta: la proporción del Dodal y la orla punteada del minchiate. El resto va en fracciones. */
 object CardFrame {
     const val WIDTH = 840f
     const val HEIGHT = 1533f
-    const val SIDE = 28f / WIDTH
-    const val TOP = 108f / HEIGHT
-    const val BOTTOM = 1433f / HEIGHT
+    const val SIDE = 64f / WIDTH
+    const val TOP = 138f / HEIGHT
+    const val BOTTOM = 1395f / HEIGHT
+}
+
+/** Color detrás de las piezas. Los tres primeros son los del minchiate; la arena, la de las láminas egipcias. */
+enum class Backdrop(val id: String, val label: String) {
+    PAPER("papel", "Papel"),
+    CRIMSON("carmesi", "Carmesí"),
+    SKY("cielo", "Celeste"),
+    SAND("arena", "Arena"),
+    NIGHT("noche", "Noche")
 }
 
 /**
@@ -56,7 +89,8 @@ data class CardDesign(
     val id: String,
     val number: Int? = null,
     val title: String = "",
-    val pieces: List<PlacedPiece> = emptyList()
+    val pieces: List<PlacedPiece> = emptyList(),
+    val backdrop: Backdrop = Backdrop.PAPER
 ) {
     val isBlank: Boolean get() = pieces.isEmpty() && title.isBlank() && number == null
 }
@@ -110,10 +144,28 @@ class Workshop(private val catalog: PieceCatalog) {
     fun tidy(design: CardDesign): CardDesign =
         arrange(design.copy(pieces = design.pieces.map { it.copy(placedByHand = false, rotation = 0f) }))
 
-    /** Cartas que muestran los mismos motivos: motivo -> piezas de la carta que lo traen. */
-    fun motifs(design: CardDesign): Map<String, List<Piece>> =
+    /** Una carta al azar, para empezar por algo: fondo, figura y una o dos compañías. */
+    fun surprise(design: CardDesign, random: Random): CardDesign {
+        fun one(vararg kinds: PieceKind, fits: (Piece) -> Boolean = { true }) =
+            catalog.pieces.filter { it.kind in kinds && fits(it) }.randomOrNull(random)
+        val hero = if (random.nextInt(4) > 0) one(PieceKind.FIGURE) else one(PieceKind.ANIMAL)
+        val ids = listOfNotNull(
+            // Un paisaje que llena la carta le quitaría el sitio a la figura: solo los bajos.
+            one(PieceKind.LANDSCAPE) { it.ratio < LOW }.takeIf { random.nextInt(4) > 0 },
+            one(PieceKind.SKY),
+            hero,
+            // Un animal protagonista queda solo en el centro.
+            if (hero?.kind == PieceKind.ANIMAL) one(PieceKind.OBJECT) else one(PieceKind.ANIMAL, PieceKind.OBJECT),
+            one(PieceKind.OBJECT).takeIf { random.nextInt(3) == 0 }
+        ).map { it.id }.distinct()
+        val start = design.copy(pieces = emptyList(), backdrop = Backdrop.entries.random(random))
+        return ids.fold(start) { d, id -> add(d, id) }
+    }
+
+    /** Lo que une la carta con la red: nodo -> piezas de la carta que lo traen. */
+    fun nodes(design: CardDesign): Map<String, List<Piece>> =
         design.pieces.mapNotNull { catalog[it.pieceId] }.distinct()
-            .flatMap { p -> p.motifs.map { it to p } }
+            .flatMap { p -> p.nodes.map { it to p } }
             .groupBy({ it.first }, { it.second })
 
     private fun kindOf(p: PlacedPiece): PieceKind = catalog[p.pieceId]?.kind ?: PieceKind.OBJECT
@@ -128,6 +180,7 @@ class Workshop(private val catalog: PieceCatalog) {
         val turn = mutableMapOf<PieceKind, Int>()
         val hasSky = PieceKind.SKY in count
         val hasFigure = PieceKind.FIGURE in count
+        val hasAnimal = PieceKind.ANIMAL in count
         val hasLandscape = PieceKind.LANDSCAPE in count
         val placed = design.pieces.map { p ->
             val piece = catalog[p.pieceId] ?: return@map p
@@ -137,17 +190,26 @@ class Workshop(private val catalog: PieceCatalog) {
             val n = count.getValue(piece.kind)
             when (piece.kind) {
                 PieceKind.LANDSCAPE -> fit(p, piece, 0.5f, CardFrame.BOTTOM, 1f - 2 * CardFrame.SIDE, 1f, standing = true)
-                PieceKind.SKY -> sky(p, piece, i, n, hasFigure || hasLandscape || PieceKind.OBJECT in count)
-                PieceKind.FIGURE -> fit(
-                    p, piece, (2 * i + 1) / (2f * n), CardFrame.BOTTOM - 0.012f,
-                    if (n == 1) 0.8f else 0.92f / n,
-                    (if (hasSky) 0.56f else 0.8f) * piece.scale.coerceAtMost(1f) * (if (n > 2) 0.8f else 1f), standing = true
-                )
-                PieceKind.OBJECT -> objects(p, piece, i, n, alone = !hasFigure && !hasLandscape, hasSky)
+                PieceKind.SKY -> sky(p, piece, i, n, hasFigure || hasAnimal || hasLandscape || PieceKind.OBJECT in count)
+                PieceKind.FIGURE -> standing(p, piece, i, n, hasSky)
+                // Sin figuras, el animal es el protagonista; con ellas, la acompaña a sus pies.
+                PieceKind.ANIMAL -> if (hasFigure) {
+                    val (x, y) = ANIMAL_SPOTS[i % ANIMAL_SPOTS.size]
+                    fit(p, piece, x, y, 0.36f * piece.scale, 0.22f * piece.scale, standing = true)
+                } else {
+                    standing(p, piece, i, n, hasSky)
+                }
+                PieceKind.OBJECT -> objects(p, piece, i, n, alone = !hasFigure && !hasAnimal && !hasLandscape, hasSky)
             }
         }
         return design.copy(pieces = placed)
     }
+
+    private fun standing(p: PlacedPiece, piece: Piece, i: Int, n: Int, hasSky: Boolean) = fit(
+        p, piece, CardFrame.SIDE + (1 - 2 * CardFrame.SIDE) * (2 * i + 1) / (2f * n), CardFrame.BOTTOM - 0.012f,
+        if (n == 1) 0.78f else 0.86f / n,
+        (if (hasSky) 0.55f else 0.76f) * piece.scale.coerceAtMost(1f) * (if (n > 2) 0.8f else 1f), standing = true
+    )
 
     private fun sky(p: PlacedPiece, piece: Piece, i: Int, n: Int, below: Boolean): PlacedPiece {
         // Sin nada debajo, el cielo es toda la carta.
@@ -175,13 +237,19 @@ class Workshop(private val catalog: PieceCatalog) {
 
     companion object {
         const val MAX_PIECES = 14
+
+        /** Alto por ancho hasta el que un paisaje es un horizonte y no la escena entera. */
+        private const val LOW = 0.9f
         const val MIN_WIDTH = 0.08f
         const val MAX_WIDTH = 1.6f
         private val SKY_SPOTS = listOf(
             0.27f to 0.18f, 0.73f to 0.18f, 0.5f to 0.3f, 0.17f to 0.36f, 0.83f to 0.36f, 0.5f to 0.12f
         )
         private val OBJECT_SPOTS = listOf(
-            0.18f to 0.8f, 0.82f to 0.8f, 0.18f to 0.52f, 0.82f to 0.52f, 0.5f to 0.82f, 0.5f to 0.5f
+            0.2f to 0.55f, 0.8f to 0.55f, 0.2f to 0.79f, 0.8f to 0.79f, 0.5f to 0.81f, 0.5f to 0.5f
+        )
+        private val ANIMAL_SPOTS = listOf(
+            0.76f to 0.895f, 0.25f to 0.895f, 0.5f to 0.9f, 0.78f to 0.72f, 0.22f to 0.72f
         )
     }
 }

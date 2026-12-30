@@ -2,6 +2,27 @@
 
 Formato basado en [Keep a Changelog](https://keepachangelog.com/es-ES/1.1.0/).
 
+## [0.12.0] - 2026-12-30
+
+El taller, rehecho; y un capítulo sobre los dioses de Egipto y el mazo Thoth.
+
+### Añadido
+- **Egipto y el mazo Thoth** (entrada V de la portada): panteón de 21 dioses con
+  láminas de Budge (1904) y Champollion (1823), cómo se reconocen y en qué cartas
+  los vieron los autores del tarot; ensayos sobre el mito del origen egipcio y
+  sobre la baraja de Crowley y Harris, con sus veintidós mayores una por una. Las
+  cartas Thoth se describen, pero no se muestran: siguen con derechos de autor.
+- **Capítulo «Egipto y el mazo Thoth»** en 28 fichas: los 22 mayores y 6 menores.
+- **La red** suma 21 dioses y pasa de 1002 a 1083 afirmaciones.
+- Taller: cinco fondos de color, dioses egipcios y carta al azar.
+
+### Cambiado
+- **Crea tu propia carta**, de 20 piezas a 103, recortadas de nuevo de un
+  Minchiate de Florencia y de las láminas de Budge y Champollion. Tienen borde de
+  papel y sombra, como un collage, y la carta lleva la orla del minchiate.
+- Las piezas del tarot de Dodal salen del taller. En las cartas ya guardadas, las
+  que tienen equivalente se sustituyen; el Loco, la torre y Cupido desaparecen.
+
 ## [0.11.0] - 2026-12-30
 
 La cábala, explicada; una red con más relaciones y con sus razones; y un taller

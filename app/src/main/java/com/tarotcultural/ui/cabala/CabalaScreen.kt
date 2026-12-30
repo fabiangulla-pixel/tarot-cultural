@@ -325,7 +325,7 @@ private fun SystemLine(system: String, card: String, onOpenCard: (String) -> Uni
 }
 
 @Composable
-private fun SectionText(s: CabalaSection, onOpenCard: (String) -> Unit) {
+internal fun SectionText(s: CabalaSection, onOpenCard: (String) -> Unit) {
     Spacer(Modifier.height(18.dp))
     Text(s.title, style = MaterialTheme.typography.titleLarge)
     if (s.cards.isNotEmpty()) CardStrip(s.cards, onOpenCard)
@@ -354,7 +354,7 @@ internal fun CardStrip(cards: List<String>, onOpenCard: (String) -> Unit) {
 }
 
 @Composable
-private fun ActionLink(text: String, onClick: () -> Unit) {
+internal fun ActionLink(text: String, onClick: () -> Unit) {
     Text(
         text, style = MaterialTheme.typography.labelLarge, color = Arcan.Vermilion,
         modifier = Modifier.padding(top = 8.dp).clickable(role = Role.Button, onClick = onClick).padding(vertical = 10.dp)
@@ -362,7 +362,7 @@ private fun ActionLink(text: String, onClick: () -> Unit) {
 }
 
 @Composable
-private fun Chapter(
+internal fun Chapter(
     title: String,
     subtitle: String,
     expanded: Boolean,

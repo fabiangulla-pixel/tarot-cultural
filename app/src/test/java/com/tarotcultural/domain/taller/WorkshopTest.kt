@@ -21,29 +21,31 @@ class WorkshopTest {
     private fun CardDesign.ids() = pieces.map { it.pieceId }
 
     @Test
-    fun `cada pieza tiene imagen, carta de origen y motivos que existen en la red`() {
+    fun `cada pieza tiene imagen, crédito y enlaces que existen en la red`() {
         val graph = GraphLoader.build(File("src/main/assets/${GraphLoader.ASSET}").readText())
-        assertTrue(catalog.pieces.size >= 20)
+        assertTrue(catalog.pieces.size >= 90)
+        assertEquals(listOf("minchiate", "egipto"), catalog.collections.map { it.id })
         for (p in catalog.pieces) {
             assertTrue(p.id, File(dir, "${p.id}.webp").length() > 1000)
-            assertNotNull(p.id, TarotCatalog.byId(p.cardId))
-            p.motifs.forEach { assertNotNull("${p.id}: $it", graph.node(it)) }
+            assertTrue(p.id, catalog.collections.any { it.id == p.collectionId } && p.origin.isNotBlank())
+            p.cardId?.let { assertNotNull(p.id, TarotCatalog.byId(it)) }
+            p.nodes.forEach { assertNotNull("${p.id}: $it", graph.node(it)) }
         }
         assertTrue(File(dir, "${PieceLoader.PAPER}.webp").exists())
     }
 
     @Test
     fun `sin importar el orden en que se suman, el paisaje queda al fondo y los objetos delante`() {
-        val ids = listOf("perro", "loco", "sol", "laguna")
+        val ids = listOf("copa", "perro", "thot", "sol", "arboleda")
         repeat(10) { seed ->
             val d = card(*ids.shuffled(Random(seed)).toTypedArray())
-            assertEquals(listOf("laguna", "sol", "loco", "perro"), d.ids())
+            assertEquals(listOf("arboleda", "sol", "thot", "perro", "copa"), d.ids())
         }
     }
 
     @Test
     fun `un paisaje nuevo reemplaza al anterior`() {
-        assertEquals(listOf("paisaje_luna"), card("laguna", "paisaje_luna").ids())
+        assertEquals(listOf("mar_barco"), card("arboleda", "mar_barco").ids())
     }
 
     @Test
@@ -63,7 +65,7 @@ class WorkshopTest {
 
     @Test
     fun `lo que se movió a mano se respeta y ordenar lo devuelve a su sitio`() {
-        val auto = card("sol", "loco")
+        val auto = card("sol", "muerte")
         val moved = workshop.transform(auto, 1, dx = -0.2f, zoom = 0.5f, turn = 30f)
         val after = workshop.add(moved, "perro")
         assertEquals(moved.pieces[1], after.pieces[1])
@@ -80,9 +82,9 @@ class WorkshopTest {
 
     @Test
     fun `cambiar de capa, quitar y los índices que no existen`() {
-        val d = card("sol", "loco")
+        val d = card("sol", "muerte")
         val (up, to) = workshop.shift(d, 0, up = true)
-        assertEquals(listOf("loco", "sol") to 1, up.ids() to to)
+        assertEquals(listOf("muerte", "sol") to 1, up.ids() to to)
         assertEquals(d to 1, workshop.shift(d, 1, up = true))
         assertEquals(listOf("sol"), workshop.remove(d, 1).ids())
         assertEquals(d, workshop.remove(d, 7))
@@ -90,15 +92,33 @@ class WorkshopTest {
     }
 
     @Test
+    fun `las cartas de la primera versión abren con las piezas de ahora`() {
+        val old = DesignStore.decode(
+            """{"id":"1","title":"Vieja","pieces":[{"piece":"loco","cx":0.5,"cy":0.5,"width":0.5},{"piece":"estrella_azul","cx":0.2,"cy":0.2,"width":0.3}]}"""
+        )
+        assertEquals(Backdrop.PAPER, old.backdrop)
+        assertEquals(listOf("estrella"), catalog.current(old).ids())
+    }
+
+    @Test
+    fun `la carta al azar siempre trae algo y conserva su nombre`() {
+        for (seed in 0..60) {
+            val d = workshop.surprise(blank.copy(title = "Mía"), Random(seed))
+            assertEquals("Mía", d.title)
+            assertTrue(d.pieces.size in 2..5)
+        }
+    }
+
+    @Test
     fun `hay un máximo de piezas`() {
-        assertEquals(Workshop.MAX_PIECES, card(*Array(30) { "estrella_azul" }).pieces.size)
+        assertEquals(Workshop.MAX_PIECES, card(*Array(30) { "estrella" }).pieces.size)
     }
 
     @Test
     fun `la cartela reúne los motivos sin repetir piezas`() {
-        val motifs = workshop.motifs(card("estrella", "estrella_azul", "estrella_azul", "loco"))
-        assertEquals(setOf("symbol:motivo_estrellas"), motifs.keys)
-        assertEquals(2, motifs.values.single().size)
+        val motifs = workshop.nodes(card("estrella", "estrella", "cielo_nubes", "corona"))
+        assertEquals(listOf("cielo_nubes", "estrella"), motifs.getValue("symbol:motivo_estrellas").map { it.id })
+        assertTrue("symbol:motivo_corona" in motifs)
     }
 
     @Test
@@ -106,7 +126,7 @@ class WorkshopTest {
         val folder = File.createTempFile("taller", "").apply { delete() }
         try {
             val store = DesignStore(folder)
-            val d = workshop.flip(workshop.transform(card("sol", "loco"), 1, dx = 0.1f, turn = 12f), 0).copy(number = 22, title = "La Vigilia")
+            val d = workshop.flip(workshop.transform(card("sol", "muerte"), 1, dx = 0.1f, turn = 12f), 0).copy(number = 22, title = "La Vigilia", backdrop = Backdrop.NIGHT)
             assertTrue(store.save(d))
             assertTrue(store.save(d.copy(title = "El Alba")))
             assertEquals(listOf(d.copy(title = "El Alba")), store.all())

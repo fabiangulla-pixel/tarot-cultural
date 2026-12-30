@@ -53,6 +53,7 @@ private val TYPE_GROUPS: List<Pair<String, Set<NodeType>?>> = listOf(
         NodeType.LETTER, NodeType.PATH, NodeType.SEFIRA, NodeType.PLANET,
         NodeType.SIGN, NodeType.ELEMENT, NodeType.SUIT, NodeType.DECAN, NodeType.PILLAR
     ),
+    "Dioses" to setOf(NodeType.DEITY),
     "Arquetipos" to setOf(NodeType.ARCHETYPE),
     "Obras y mazos" to setOf(NodeType.WORK, NodeType.AUTHOR, NodeType.DECK, NodeType.TRADITION)
 )
@@ -71,6 +72,7 @@ fun ExplorerScreen(
     startNode: String?,
     onOpenCard: (String) -> Unit,
     onOpenTree: (String) -> Unit,
+    onOpenGod: (String) -> Unit,
     onBack: () -> Unit
 ) {
     val history = remember { mutableStateListOf<String>().apply { startNode?.let { add(it) } } }
@@ -100,7 +102,8 @@ fun ExplorerScreen(
                 onOpenNode = { history.add(it) },
                 onShowEvidence = { evidence = it },
                 onOpenCard = onOpenCard,
-                onOpenTree = onOpenTree
+                onOpenTree = onOpenTree,
+                onOpenGod = onOpenGod
             )
         }
     }
@@ -210,7 +213,8 @@ private fun NodePage(
     onOpenNode: (String) -> Unit,
     onShowEvidence: (Viewed) -> Unit,
     onOpenCard: (String) -> Unit,
-    onOpenTree: (String) -> Unit
+    onOpenTree: (String) -> Unit,
+    onOpenGod: (String) -> Unit
 ) {
     val node = graph.node(nodeId) ?: return
     Column(
@@ -232,6 +236,14 @@ private fun NodePage(
                     color = Arcan.Vermilion,
                     style = MaterialTheme.typography.labelLarge,
                     modifier = Modifier.clickable { onOpenCard(nodeId.substringAfter(':')) }.padding(vertical = 6.dp)
+                )
+            }
+            if (node.type == NodeType.DEITY) {
+                Text(
+                    "Ver en el panteón ›",
+                    color = Arcan.Vermilion,
+                    style = MaterialTheme.typography.labelLarge,
+                    modifier = Modifier.clickable { onOpenGod(nodeId) }.padding(vertical = 8.dp)
                 )
             }
             if (node.type in ON_TREE) {

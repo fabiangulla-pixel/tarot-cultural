@@ -32,6 +32,8 @@ from cabala.construir import (
     letras,
     sefirot,
 )
+from egipto.construir import VOCES, panteon
+from egipto.construir import cartas as cartas_egipto
 from fuentes.capa_esoterica import (
     DECANOS,
     GOLDEN_DAWN,
@@ -87,6 +89,8 @@ AUTORES: dict[str, list[tuple[str, str]]] = {
     "regardie": [("regardie", "Israel Regardie")],
     "crowley": [("crowley", "Aleister Crowley")],
     "weston": [("weston", "Jessie L. Weston")],
+    "falconnier": [("falconnier", "Robert Falconnier")],
+    "budge": [("budge", "E. A. Wallis Budge")],
     "westcott": [("westcott", "W. Wynn Westcott")],
     "kabbalah_unveiled": [("mathers", "Samuel L. MacGregor Mathers")],
 }
@@ -95,7 +99,8 @@ AUTORES: dict[str, list[tuple[str, str]]] = {
 def derechos(clave: str) -> str:
     if clave.startswith("w_"):
         return "enciclopedia"
-    return "dominio_publico" if REFERENCIAS[clave][1] else "derechos_vigentes"
+    libre = REFERENCIAS[clave][1] or clave in {"falconnier"}  # 1896, sin enlace estable
+    return "dominio_publico" if libre else "derechos_vigentes"
 
 
 def etiqueta_obra(clave: str, cita: str) -> str:
@@ -302,6 +307,7 @@ class Constructor:
         self.motivos()
         self.obras_de_creacion()
         self.arquetipos()
+        self.egipto()
 
         # Mazos documentados (autoría y sistema que siguen)
         rws = self.nodo("deck:rider_waite_smith", "Rider-Waite-Smith (1909)")
@@ -552,6 +558,50 @@ class Constructor:
                     f"archetype:{slug(a)}", concepto["name"], description=concepto["definition"]
                 )
                 self.relacion("arquetipo", f"card:{card}", nid, "posjunguiana", [], "curaduria")
+
+    def egipto(self) -> None:
+        """Los dioses de Egipto: quién los vio en cada carta y qué los une entre sí."""
+        nombres = {b["id"]: b["meta"]["nombre"] for b in panteon()}
+        for b in panteon():
+            self.nodo(
+                f"deity:{b['id']}",
+                nombres[b["id"]],
+                description=f"{b['meta']['resumen']}. {' '.join(b['texto'])}",
+            )
+        lazos = {
+            "hijo_de": ("hijo_divino", True),
+            "hija_de": ("hijo_divino", True),
+            "pareja": ("pareja_divina", False),
+            "fusion": ("fusion_divina", False),
+            "forma_de": ("forma_de", True),
+            "enemigo": ("enemigo_de", False),
+        }
+        for b in panteon():
+            origen, meta = f"deity:{b['id']}", b["meta"]
+            obra = meta.get("obra", "budge")
+            for tipo, otro, nota, lugar in b["lazos"]:
+                rel, dirigida = lazos[tipo]
+                ev = [(obra, None if lugar == "-" else lugar)]
+                self.relacion(
+                    rel, origen, f"deity:{otro}", None, ev, "fuente", nota, dirigida=dirigida
+                )
+            ev = [(obra, meta.get("paginas"))]
+            if astro_id := meta.get("astro"):
+                self.relacion("astro_divino", origen, f"planet:{astro_id}", None, ev, "fuente")
+            if elemento := meta.get("elemento"):
+                self.relacion("astro_divino", origen, f"element:{elemento}", None, ev, "fuente")
+        for card, c in cartas_egipto().items():
+            for x in c.dichos:
+                for d in x.dioses:
+                    ev = [(VOCES[x.voz][1], x.lugar)]
+                    self.relacion(
+                        "evoca_dios", f"card:{card}", f"deity:{d}", x.voz, ev, "fuente", x.texto
+                    )
+            for d in c.crowley:
+                ev = [("crowley", f"parte II, {c.thoth}")]
+                self.relacion(
+                    "evoca_dios", f"card:{card}", f"deity:{d}", "crowley", ev, "fuente", c.lamina
+                )
 
     def curaduria(self, ruta: Path) -> None:
         """Añade las afirmaciones REVISADAS de un archivo de curaduría."""

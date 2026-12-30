@@ -53,6 +53,8 @@ import com.tarotcultural.domain.graph.KnowledgeGraph
 import com.tarotcultural.domain.iconography.Iconography
 import com.tarotcultural.ui.cabala.CabalaContent
 import com.tarotcultural.ui.cabala.LocalCabala
+import com.tarotcultural.ui.egipto.EgiptoContent
+import com.tarotcultural.ui.egipto.LocalEgipto
 import com.tarotcultural.ui.jung.JungContent
 import com.tarotcultural.ui.jung.LocalJung
 import com.tarotcultural.ui.literatura.AppearancesContent
@@ -97,7 +99,8 @@ fun CardDetailScreen(
     iconography: Iconography? = null,
     onExplore: (String) -> Unit = {},
     onOpenJung: () -> Unit = {},
-    onOpenTree: (String) -> Unit = {}
+    onOpenTree: (String) -> Unit = {},
+    onOpenGod: (String?) -> Unit = {}
 ) {
     LaunchedEffect(cardId) { viewModel.loadCardDetail(cardId) }
     var evidence by remember { mutableStateOf<Viewed?>(null) }
@@ -204,6 +207,7 @@ fun CardDetailScreen(
             // una pared de títulos plegados que obliga a adivinar dónde está qué.
             val jung = LocalJung.current
             val cabala = LocalCabala.current
+            val egipto = LocalEgipto.current
             val letters = LocalLiteratura.current?.letters(cardId).orEmpty()
             val popular = LocalLiteratura.current?.popular(cardId).orEmpty()
             val chapters = buildList {
@@ -215,6 +219,7 @@ fun CardDetailScreen(
                 if (knowledge.mythologicalContexts.isNotEmpty()) add("Mitología" to knowledge.mythologicalContexts)
                 if (knowledge.esotericContexts.isNotEmpty()) add("Tradición esotérica" to knowledge.esotericContexts)
                 if (cabala?.reading(cardId) != null) add(CABALA to emptyList())
+                if (egipto?.reading(cardId) != null) add(EGIPTO to emptyList())
                 if (knowledge.classNotes.isNotEmpty()) add("Según la academia" to knowledge.classNotes)
                 if (jung?.hasContent(cardId) == true) add(JUNG to emptyList())
                 if (knowledge.academicSummary.isNotBlank()) add("En síntesis" to listOf(knowledge.academicSummary))
@@ -253,6 +258,9 @@ fun CardDetailScreen(
                         content = when {
                             title == CABALA && cabala != null -> {
                                 { CabalaContent(cabala, cardId, onOpenTree, onExplore) }
+                            }
+                            title == EGIPTO && egipto != null -> {
+                                { EgiptoContent(egipto, cardId, onOpenGod) }
                             }
                             title == JUNG && jung != null -> {
                                 { JungContent(jung, cardId, onOpenJung) }
@@ -444,6 +452,7 @@ private fun Section(
 
 private const val JUNG = "Lectura junguiana"
 private const val CABALA = "Cábala"
+private const val EGIPTO = "Egipto y el mazo Thoth"
 private const val LETRAS = "Ecos literarios y filosóficos"
 private const val POP = "Cultura popular"
 

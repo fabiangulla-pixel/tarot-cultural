@@ -78,6 +78,7 @@ fun groupColor(group: RelationGroup): Color = when (group) {
     RelationGroup.CARDS -> Arcan.InkSoft
     RelationGroup.CULTURE -> Arcan.LensGoldenInk
     RelationGroup.PSYCHOLOGY -> Arcan.LensSourceInk
+    RelationGroup.DEITIES -> Arcan.Faience
 }
 
 /** Un vecino del dibujo: sus afirmaciones con el centro, ya ordenadas. */

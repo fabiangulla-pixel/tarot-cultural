@@ -1,12 +1,16 @@
 package com.tarotcultural.data.taller
 
 import android.content.Context
+import android.content.res.AssetManager
 import android.graphics.Bitmap
 import android.graphics.BitmapFactory
 import android.util.Log
+import android.util.LruCache
+import com.tarotcultural.domain.taller.Backdrop
 import com.tarotcultural.domain.taller.CardDesign
 import com.tarotcultural.domain.taller.Piece
 import com.tarotcultural.domain.taller.PieceCatalog
+import com.tarotcultural.domain.taller.PieceCollection
 import com.tarotcultural.domain.taller.PieceKind
 import com.tarotcultural.domain.taller.PlacedPiece
 import java.io.File
@@ -22,13 +26,14 @@ private val json = Json { ignoreUnknownKeys = true }
 object PieceLoader {
     const val DIR = "taller"
     const val PAPER = "papel"
-    private const val SCHEMA_VERSION = 1
+    private val EMPTY = PieceCatalog(emptyList(), emptyList())
+    private const val SCHEMA_VERSION = 2
 
     fun load(context: Context): PieceCatalog = try {
         build(context.assets.open("$DIR/piezas.json").bufferedReader().use { it.readText() }) { Log.w(TAG, it) }
     } catch (e: IOException) {
         Log.w(TAG, "sin piezas", e)
-        PieceCatalog("", emptyList())
+        EMPTY
     }
 
     fun build(text: String, warn: (String) -> Unit = {}): PieceCatalog {
@@ -36,41 +41,63 @@ object PieceLoader {
             json.decodeFromString<FileDto>(text)
         } catch (e: IllegalArgumentException) {
             warn("piezas ilegibles: ${e.message}")
-            return PieceCatalog("", emptyList())
+            return EMPTY
         }
         if (file.schemaVersion != SCHEMA_VERSION) {
             warn("piezas con esquema ${file.schemaVersion}: se ignoran")
-            return PieceCatalog("", emptyList())
+            return EMPTY
         }
         return PieceCatalog(
-            file.source,
+            file.collections.map { PieceCollection(it.id, it.name, it.source) },
             file.pieces.mapNotNull { p ->
                 val kind = PieceKind.entries.firstOrNull { it.id == p.kind }
                 if (kind == null) { warn("pieza ${p.id}: clase ${p.kind} desconocida"); return@mapNotNull null }
-                Piece(p.id, p.name, kind, p.card, p.motifs, p.scale, p.width, p.height)
+                Piece(p.id, p.name, kind, p.collection, p.origin, p.card, p.nodes, p.scale, p.width, p.height)
             }
         )
     }
 
-    /** Todas las imágenes (unos 25 MB en memoria): se cargan solo al abrir el taller. */
-    fun images(context: Context, catalog: PieceCatalog): Map<String, Bitmap> =
-        (catalog.pieces.map { it.id } + PAPER).mapNotNull { id ->
-            try {
-                context.assets.open("$DIR/$id.webp").use { BitmapFactory.decodeStream(it) }?.let { id to it }
-            } catch (e: IOException) {
-                Log.w(TAG, "falta la imagen de $id", e)
-                null
-            }
-        }.toMap()
+    @Serializable
+    internal data class FileDto(val schemaVersion: Int, val collections: List<CollectionDto> = emptyList(), val pieces: List<PieceDto> = emptyList())
 
     @Serializable
-    internal data class FileDto(val schemaVersion: Int, val source: String, val pieces: List<PieceDto>)
+    internal data class CollectionDto(val id: String, val name: String, val source: String)
 
     @Serializable
     internal data class PieceDto(
-        val id: String, val name: String, val kind: String, val card: String,
-        val motifs: List<String>, val scale: Float, val width: Int, val height: Int
+        val id: String, val name: String, val kind: String, val collection: String, val origin: String,
+        val card: String? = null, val nodes: List<String>, val scale: Float, val width: Int, val height: Int
     )
+}
+
+/**
+ * Las imágenes de las piezas, leídas cuando hacen falta. La bandeja usa miniaturas y
+ * la carta el tamaño completo; lo que lleva rato sin usarse sale de la memoria.
+ */
+class PieceImages(private val assets: AssetManager) {
+    private val full = cache(FULL_KB)
+    private val thumbs = cache(THUMBS_KB)
+
+    fun full(id: String): Bitmap? = read(full, id, 1)
+    fun thumb(id: String): Bitmap? = read(thumbs, id, 3)
+
+    private fun read(cache: LruCache<String, Bitmap>, id: String, sample: Int): Bitmap? = cache.get(id) ?: try {
+        assets.open("${PieceLoader.DIR}/$id.webp")
+            .use { BitmapFactory.decodeStream(it, null, BitmapFactory.Options().apply { inSampleSize = sample }) }
+            ?.also { cache.put(id, it) }
+    } catch (e: IOException) {
+        Log.w(TAG, "falta la imagen de $id", e)
+        null
+    }
+
+    private fun cache(maxKb: Int) = object : LruCache<String, Bitmap>(maxKb) {
+        override fun sizeOf(key: String, value: Bitmap) = value.byteCount / 1024
+    }
+
+    private companion object {
+        const val FULL_KB = 40 * 1024
+        const val THUMBS_KB = 10 * 1024
+    }
 }
 
 /** Las cartas de la persona: un archivo por carta, solo en el teléfono. */
@@ -107,16 +134,20 @@ class DesignStore(private val dir: File) {
 
     companion object {
         fun encode(d: CardDesign): String = json.encodeToString(
-            DesignDto(d.id, d.number, d.title, d.pieces.map { PlacedDto(it.pieceId, it.cx, it.cy, it.width, it.rotation, it.flipped, it.placedByHand) })
+            DesignDto(d.id, d.number, d.title, d.pieces.map { PlacedDto(it.pieceId, it.cx, it.cy, it.width, it.rotation, it.flipped, it.placedByHand) }, d.backdrop.id)
         )
 
         fun decode(text: String): CardDesign = json.decodeFromString<DesignDto>(text).let { d ->
-            CardDesign(d.id, d.number, d.title, d.pieces.map { PlacedPiece(it.piece, it.cx, it.cy, it.width, it.rotation, it.flipped, it.byHand) })
+            CardDesign(d.id, d.number, d.title, d.pieces.map { PlacedPiece(it.piece, it.cx, it.cy, it.width, it.rotation, it.flipped, it.byHand) },
+                Backdrop.entries.firstOrNull { it.id == d.backdrop } ?: Backdrop.PAPER)
         }
     }
 
     @Serializable
-    private data class DesignDto(val id: String, val number: Int? = null, val title: String = "", val pieces: List<PlacedDto> = emptyList())
+    private data class DesignDto(
+        val id: String, val number: Int? = null, val title: String = "",
+        val pieces: List<PlacedDto> = emptyList(), val backdrop: String = "papel"
+    )
 
     @Serializable
     private data class PlacedDto(

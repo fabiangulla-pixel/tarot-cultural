@@ -17,6 +17,7 @@ import com.tarotcultural.domain.usecase.GetCardKnowledgeUseCase
 import com.tarotcultural.domain.usecase.IngestTranscriptUseCase
 import com.tarotcultural.domain.usecase.RecognizeCardsUseCase
 import com.tarotcultural.data.cabala.CabalaLoader
+import com.tarotcultural.data.egipto.EgiptoLoader
 import com.tarotcultural.data.iconography.IconographyLoader
 import com.tarotcultural.data.jung.JungLoader
 import com.tarotcultural.data.literatura.LiteraturaLoader
@@ -60,6 +61,9 @@ class AppContainer(context: Context) {
 
     /** La cábala y el tarot: el Árbol, las letras y la lectura por carta. */
     val cabala by lazy { CabalaLoader.load(appContext) }
+
+    /** Egipto y el mazo Thoth: el panteón, las cartas y los ensayos. */
+    val egipto by lazy { EgiptoLoader.load(appContext) }
 
     /** «Crea tu propia carta»: piezas recortadas de grabados y las cartas guardadas. */
     val pieces by lazy { PieceLoader.load(appContext) }
