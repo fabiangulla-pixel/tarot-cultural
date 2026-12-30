@@ -6,11 +6,14 @@ import androidx.compose.foundation.clickable
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.Column
+import androidx.compose.foundation.layout.ExperimentalLayoutApi
+import androidx.compose.foundation.layout.FlowRow
 import androidx.compose.foundation.layout.Row
 import androidx.compose.foundation.layout.Spacer
 import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.height
+import androidx.compose.foundation.layout.heightIn
 import androidx.compose.foundation.layout.navigationBarsPadding
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.size
@@ -33,6 +36,7 @@ import androidx.compose.ui.draw.clip
 import androidx.compose.ui.semantics.Role
 import androidx.compose.ui.text.font.FontStyle
 import androidx.compose.ui.unit.dp
+import com.tarotcultural.domain.legal.LegalDoc
 import com.tarotcultural.domain.model.TarotCatalog
 import com.tarotcultural.ui.iconography.CardImage
 import com.tarotcultural.ui.iconography.LocalIconography
@@ -52,7 +56,8 @@ class HomeActions(
     val onEgypt: () -> Unit,
     val onJung: () -> Unit,
     val onNotes: () -> Unit,
-    val onWorkshop: () -> Unit
+    val onWorkshop: () -> Unit,
+    val onLegal: (LegalDoc) -> Unit
 )
 
 /**
@@ -106,7 +111,25 @@ fun HomeScreen(actions: HomeActions) {
             style = MaterialTheme.typography.bodySmall,
             color = Arcan.InkMuted
         )
-        Spacer(Modifier.height(28.dp))
+        Spacer(Modifier.height(12.dp))
+        LegalLinks(actions.onLegal)
+        Spacer(Modifier.height(16.dp))
+    }
+}
+
+/** Google Play pide que la política de privacidad también se pueda leer dentro de la app. */
+@OptIn(ExperimentalLayoutApi::class)
+@Composable
+private fun LegalLinks(onLegal: (LegalDoc) -> Unit) {
+    FlowRow(horizontalArrangement = Arrangement.spacedBy(24.dp)) {
+        LegalDoc.entries.forEach { doc ->
+            Box(
+                Modifier.heightIn(min = 48.dp).clickable(role = Role.Button) { onLegal(doc) },
+                contentAlignment = Alignment.CenterStart
+            ) {
+                Text(doc.label, style = MaterialTheme.typography.labelLarge, color = Arcan.Vermilion)
+            }
+        }
     }
 }
 

@@ -52,6 +52,8 @@ import com.tarotcultural.ui.home.DecksScreen
 import com.tarotcultural.ui.home.HomeActions
 import com.tarotcultural.ui.home.HomeScreen
 import com.tarotcultural.ui.jung.JungScreen
+import com.tarotcultural.domain.legal.LegalDoc
+import com.tarotcultural.ui.legal.LegalScreen
 import com.tarotcultural.ui.theme.ArcanMotion
 import com.tarotcultural.ui.theme.ArcanTheme
 
@@ -64,6 +66,7 @@ object Routes {
     const val CABALA = "cabala?node={node}"
     const val EGYPT = "egipto?dios={dios}"
     const val WORKSHOP = "taller"
+    const val LEGAL = "legal/{doc}"
     const val SCAN = "scan"
     const val RESULTS = "results"
     const val CARD_DETAIL = "card/{cardId}"
@@ -77,6 +80,7 @@ object Routes {
     fun egypt(god: String? = null) =
         if (god == null) "egipto" else "egipto?dios=${android.net.Uri.encode(god)}"
     fun deck(deckId: String) = "deck/$deckId"
+    fun legal(doc: LegalDoc) = "legal/${doc.id}"
     fun explore(nodeId: String? = null) =
         if (nodeId == null) "explore" else "explore?node=${android.net.Uri.encode(nodeId)}"
 }
@@ -151,9 +155,14 @@ fun TarotNavHost(container: AppContainer) {
                     onEgypt = { navController.navigate(Routes.egypt()) },
                     onJung = { navController.navigate(Routes.JUNG) },
                     onNotes = { navController.navigate(Routes.CORPUS) },
-                    onWorkshop = { navController.navigate(Routes.WORKSHOP) }
+                    onWorkshop = { navController.navigate(Routes.WORKSHOP) },
+                    onLegal = { navController.navigate(Routes.legal(it)) }
                 )
             )
+        }
+        composable(Routes.LEGAL) { entry ->
+            val doc = LegalDoc.byId(entry.arguments?.getString("doc")) ?: return@composable
+            LegalScreen(doc = doc, onBack = { navController.popBackStack() })
         }
         composable(Routes.WORKSHOP) {
             // Su ViewModel vive con esta pantalla: al salir se liberan las imágenes.
