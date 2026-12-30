@@ -1,5 +1,6 @@
 package com.tarotcultural.ui.legal
 
+import android.content.Context
 import android.util.Log
 import androidx.compose.foundation.background
 import androidx.compose.foundation.layout.Row
@@ -15,9 +16,11 @@ import androidx.compose.foundation.lazy.items
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
+import androidx.compose.runtime.LaunchedEffect
 import androidx.compose.runtime.getValue
-import androidx.compose.runtime.produceState
+import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.remember
+import androidx.compose.runtime.setValue
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.platform.LocalUriHandler
@@ -44,19 +47,20 @@ import java.io.IOException
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.withContext
 
+private fun readLegal(context: Context, doc: LegalDoc): List<LegalBlock> = try {
+    LegalText.parse(context.assets.open(doc.asset).bufferedReader().use { it.readText() })
+} catch (e: IOException) {
+    Log.w("LegalScreen", "sin ${doc.asset}", e)
+    emptyList()
+}
+
 /** Política de privacidad o condiciones del servicio, leídas de assets/legal. */
 @Composable
 fun LegalScreen(doc: LegalDoc, onBack: () -> Unit) {
     val context = LocalContext.current
-    val blocks by produceState<List<LegalBlock>?>(null, doc) {
-        value = withContext(Dispatchers.IO) {
-            try {
-                LegalText.parse(context.assets.open(doc.asset).bufferedReader().use { it.readText() })
-            } catch (e: IOException) {
-                Log.w("LegalScreen", "sin ${doc.asset}", e)
-                emptyList()
-            }
-        }
+    var blocks by remember(doc) { mutableStateOf<List<LegalBlock>?>(null) }
+    LaunchedEffect(doc) {
+        blocks = withContext(Dispatchers.IO) { readLegal(context, doc) }
     }
     val bottom = WindowInsets.navigationBars.asPaddingValues().calculateBottomPadding()
     LazyColumn(
