@@ -9,7 +9,7 @@ contexto social) en lugar de significados adivinatorios. Si se escanean **dos o
 más cartas** en una misma captura, genera además una **narración breve** que
 conecta sus historias y tensiones culturales.
 
-**Versión 0.3.0:** las **78 cartas** (22 mayores + 56 menores) con ficha
+**Versión 0.13.0:** las **78 cartas** (22 mayores + 56 menores) con ficha
 propia, identificadores canónicos agnósticos de mazo (`the_fool`,
 `queen_of_cups`, …) y lectura de rótulos en siete lenguas (español, inglés,
 francés, italiano, alemán, portugués y catalán, más las grafías antiguas de
@@ -19,6 +19,13 @@ está en español. APK instalable en
 `G:\Mi unidad\ArcanApp - app Android\` (el de número más alto).
 
 Novedades desde la 0.1.0:
+
+- **Comparar cartas** (0.13.0). Desde La red, abre una carta y elige otra.
+  Consulta las rutas, sus fuentes y las escenas que comparten. La red muestra
+  163 relaciones entre las cartas y los motivos de la lupa.
+- **Egipto y el mazo Thoth** (0.12.0). El panteón, los ensayos y 28 fichas.
+  El taller reúne 103 piezas y conserva los recortes de cartas antiguas.
+- **La cábala y el tarot** (0.11.0). Árbol de la Vida, letras y correspondencias.
 
 - **Lupa de museo** (0.10.0): cada símbolo lleva el color de su fuente (Waite,
   lo que se ve, otro mazo); cartela con autoría; recorrido guiado; título de
@@ -46,11 +53,8 @@ Novedades desde la 0.1.0:
 
 Límites conocidos:
 
-- El reconocimiento lee el **rótulo impreso**. En el mazo Waite-Smith funciona
-  con mayores, ases y figuras («QUEEN of CUPS»), pero las cartas numeradas del
-  2 al 10 solo traen un número romano arriba y en Marsella los menores no traen
-  nombre: esas se eligen a mano hasta que exista el motor visual
-  (`docs/PLAN_RECONOCIMIENTO_78.md`).
+- El reconocimiento de varias cartas usa los rótulos. El modelo visual propone
+  una carta por imagen. Para varias cartas sin rótulo, añade las restantes a mano.
 - Probada en emulador (Android 17, foto y cámara virtual); falta probarla en un
   teléfono con cartas físicas.
 
@@ -93,9 +97,9 @@ cumplen WCAG AA (bermellón A9301F: 5,8:1 sobre el papel).
 La ficha abre con la carta real de un mazo histórico (`ui/iconography/PlateHero.kt`)
 y una regla «El paso de los siglos» para cambiar de época; resultados y lectura
 usan esa misma estampa (`CardPlate.kt`). Sin imagen empaquetada —por derechos o
-porque falta— queda el emblema propio, que no reproduce ningún mazo. Para el
-Rider-Waite (dibujos posiblemente protegidos en Colombia hasta 2032) hay en su
-lugar láminas esquemáticas propias de las 78 cartas: qué elementos trae cada
+porque falta— queda el emblema propio, que no reproduce ningún mazo. Los dibujos
+del Rider-Waite se muestran con permiso. Si se genera la app sin ellos, en su
+lugar van láminas esquemáticas propias de las 78 cartas: qué elementos trae cada
 escena y dónde, sin copiar el dibujo (`SchematicPlate.kt`, `esquemas_rws.json`).
 
 La ficha incluye una «Lectura junguiana» (`assets/jung.json`): la relectura
@@ -127,13 +131,13 @@ Fuentes, todas con SIL Open Font License (`docs/licencias/`): Cormorant Garamond
 ## Compilar y ejecutar
 
 Requisitos: **JDK 17** (no basta un JRE: AGP necesita `jlink`) y el Android
-SDK con `platforms;android-35`. AGP 8.7.3, Kotlin 2.0.21, Gradle 8.9 (wrapper
-incluido), minSdk 26, targetSdk 35.
+SDK con `platforms;android-36`. AGP 8.7.3, Kotlin 2.0.21, Gradle 8.9 (wrapper
+incluido), minSdk 26, targetSdk 36.
 
 ```powershell
 $env:JAVA_HOME = 'C:\ruta\a\jdk-17'
 .\gradlew.bat assembleDebug testDebugUnitTest lintDebug
-adb install -r app\build\outputs\apk\debug\app-debug.apk
+adb install -r app\build\outputs\apk\debug\app-x86_64-debug.apk
 ```
 
 `local.properties` (no versionado) debe apuntar al SDK: `sdk.dir=C\:\\...\\Sdk`.
@@ -148,7 +152,7 @@ python scripts\instalar_modelo_vision.py   # copia y verifica la huella sha256
 Sin el modelo la app compila igual y solo lee el rótulo impreso. Los APK salen
 uno por arquitectura: `app-arm64-v8a-release.apk` es el de los teléfonos.
 
-Tests Kotlin (43): normalización de nombres y rótulos OCR, catálogo de 78
+Tests Kotlin: normalización de nombres y rótulos OCR, catálogo de 78
 cartas, segmentación de transcripciones, recuperación de fichas, temas comunes,
 narrativa (artículos y enumeración en español) y fallback de baja confianza.
 
@@ -225,8 +229,8 @@ en una sola línea de OCR → matching por n-gramas en ambos motores.
   (corre `check.py --rapido`, sin lint de Android, para no alargar cada commit).
 - CI remota: GitHub Actions corre `scripts/check.py` completo en cada push a master.
 - Cambios por versión: `CHANGELOG.md`.
-- `gradlew lintDebug`: sin errores; solo avisos de versiones nuevas de dependencias.
-- Deuda consciente: sin ktlint/detekt; APK de depuración (sin firma de publicación).
+- `gradlew lintDebug` informa de nuevas versiones de dependencias.
+- El APK de lanzamiento se firma si existe la configuración local de firma.
 
 ## Licencia
 
@@ -245,5 +249,5 @@ en una sola línea de OCR → matching por n-gramas en ambos motores.
    plan en `docs/PLAN_RECONOCIMIENTO_78.md`.
 4. Detección de contorno (4-point transform) para multicarta robusto en mesas
    con fondo cargado — ver `magic_card_detector` como referencia.
-5. APK firmado para publicación (hoy es de depuración).
+5. Verificar la versión de lanzamiento en un teléfono físico.
 6. Exportar lecturas/fichas (Markdown/PDF) para uso docente.

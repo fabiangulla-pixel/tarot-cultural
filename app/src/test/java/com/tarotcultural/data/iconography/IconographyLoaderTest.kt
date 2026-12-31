@@ -63,10 +63,13 @@ class IconographyLoaderTest {
             val t = icon.timeline(card.cardId)
             assertEquals(t.map { it.first.sortYear }.sorted(), t.map { it.first.sortYear })
             for ((deck, entry) in t) {
-                // Los dibujos de Pamela Colman Smith pueden estar protegidos en Colombia:
-                // solo se muestran en la beta privada (RWS_CON_IMAGEN en linea_tiempo.py),
-                // y la nota del mazo lo advierte.
-                if (deck.id == "rider-waite") assertTrue(deck.note, "Colombia" in deck.note)
+                // Los dibujos de Pamela Colman Smith se usan con permiso: ni el rótulo ni
+                // la nota del mazo pueden presentarlos como de dominio público.
+                if (deck.id == "rider-waite" && entry.image != null) {
+                    assertEquals("Con permiso", entry.license)
+                    assertTrue(deck.note, "con permiso" in deck.note)
+                    continue
+                }
                 // Las IA no son patrimonio: el mazo Soimoi no entra.
                 assertTrue(deck.id != "soimoi")
                 if (entry.image != null) {

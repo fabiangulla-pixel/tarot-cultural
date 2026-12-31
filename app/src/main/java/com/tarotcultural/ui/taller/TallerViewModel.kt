@@ -39,7 +39,8 @@ data class TallerState(
     /** Cambia con cada pieza sumada: dispara su aparición. */
     val added: Int = 0,
     val canUndo: Boolean = false,
-    val message: String? = null
+    val message: String? = null,
+    val closing: Boolean = false
 )
 
 /** Taller «Crea tu propia carta». Guarda solo, poco después de cada cambio. */
@@ -50,6 +51,8 @@ class TallerViewModel(app: Application, private val container: AppContainer) : A
     private lateinit var workshop: Workshop
     private val undo = ArrayDeque<CardDesign>()
     private var saving: Job? = null
+    private var opened: CardDesign? = null
+    private var stored = false
 
     init {
         viewModelScope.launch {
@@ -70,27 +73,42 @@ class TallerViewModel(app: Application, private val container: AppContainer) : A
         undo.clear()
         viewModelScope.launch {
             preload(design)
-            _state.update { it.copy(design = design, selected = null, canUndo = false) }
+            saving = null
+            opened = design
+            stored = _state.value.saved.any { it.id == design.id }
+            _state.update { it.copy(design = design, selected = null, canUndo = false, message = null) }
         }
     }
 
-    /** Vuelve a la galería. Una carta en blanco no se guarda. */
+    /** Vuelve a la galería. Solo se descarta un borrador nuevo que sigue vacío. */
     fun close() {
         val design = _state.value.design ?: return
-        saving?.cancel()
+        if (_state.value.closing) return
+        _state.update { it.copy(closing = true) }
+        val pending = saving
+        pending?.cancel()
         viewModelScope.launch {
             val saved = withContext(Dispatchers.IO + NonCancellable) {
-                if (design.isBlank) container.designs.delete(design.id) else container.designs.save(design)
-                saved()
+                pending?.join()
+                // Abrir y volver nunca reescribe una carta ni elimina piezas antiguas.
+                val changed = design != opened || pending != null
+                if (changed && (!design.isBlank || stored) && !container.designs.save(design)) null
+                else saved()
             }
-            _state.update { it.copy(design = null, selected = null, saved = saved) }
+            _state.update {
+                if (saved == null) it.copy(closing = false, message = "No se pudo guardar. Libera espacio y vuelve a intentarlo.")
+                else it.copy(design = null, selected = null, saved = saved, closing = false, message = null)
+            }
         }
     }
 
     fun delete(design: CardDesign) {
         viewModelScope.launch {
-            val saved = withContext(Dispatchers.IO) { container.designs.delete(design.id); saved() }
-            _state.update { it.copy(saved = saved) }
+            val saved = withContext(Dispatchers.IO) { if (container.designs.delete(design.id)) saved() else null }
+            _state.update {
+                if (saved == null) it.copy(message = "No se pudo borrar la carta.")
+                else it.copy(saved = saved, message = null)
+            }
         }
     }
 
@@ -104,7 +122,7 @@ class TallerViewModel(app: Application, private val container: AppContainer) : A
         viewModelScope.launch {
             preload(after)
             // Mientras cargaba la imagen pudo llegar otro cambio: se parte de lo último.
-            put(pieceId)
+            if (_state.value.design?.id == before.id && !_state.value.closing) put(pieceId)
         }
     }
 
@@ -150,6 +168,7 @@ class TallerViewModel(app: Application, private val container: AppContainer) : A
         viewModelScope.launch {
             val next = workshop.surprise(before, Random.Default)
             preload(next)
+            if (_state.value.design != before || _state.value.closing) return@launch
             change { next }
             _state.update { it.copy(selected = null) }
         }
@@ -215,11 +234,18 @@ class TallerViewModel(app: Application, private val container: AppContainer) : A
     }
 
     private fun saveSoon() {
-        saving?.cancel()
+        val pending = saving
+        pending?.cancel()
         saving = viewModelScope.launch {
+            pending?.join()
             delay(SAVE_DELAY_MS)
             val design = _state.value.design ?: return@launch
-            if (!design.isBlank) withContext(Dispatchers.IO) { container.designs.save(design) }
+            if (design.isBlank && !stored) return@launch
+            val ok = withContext(Dispatchers.IO + NonCancellable) { container.designs.save(design) }
+            if (ok) stored = true
+            else {
+                _state.update { it.copy(message = "No se pudo guardar. Comprueba el espacio disponible.") }
+            }
         }
     }
 

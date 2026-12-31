@@ -72,10 +72,10 @@ fun CorpusScreen(
                     .orEmpty()
                 val segments = container.ingestTranscript(name, content)
                 val assigned = segments.count { it.assignedCards.isNotEmpty() }
-                lastResult = "Ingerido \"$name\": ${segments.size} segmentos, " +
+                lastResult = "Importado \"$name\": ${segments.size} segmentos, " +
                     "$assigned asignados a cartas."
             } catch (e: Exception) {
-                lastResult = "Error al ingerir: ${e.message}"
+                lastResult = "No se pudo importar el archivo. Comprueba el formato e inténtalo de nuevo."
             }
         }
     }
@@ -91,9 +91,9 @@ fun CorpusScreen(
             Text("Notas de clase", style = MaterialTheme.typography.headlineLarge)
             Spacer(Modifier.height(10.dp))
             Text(
-                "Transcribe las clases en el PC con corpus_pipeline/ (Whisper local, sin " +
-                    "costo) e importa aquí el .json, .srt o .txt. Lo que se importe " +
-                    "enriquece las fichas de las cartas que se mencionan.",
+                "Importa un texto (.txt), subtítulos (.srt) o una transcripción del proyecto (.json). " +
+                    "Los fragmentos se añaden a las fichas de las cartas mencionadas. " +
+                    "Las notas de la academia se consultan en cada ficha y se cuentan aparte.",
                 style = MaterialTheme.typography.bodyMedium,
                 color = Arcan.InkSoft
             )

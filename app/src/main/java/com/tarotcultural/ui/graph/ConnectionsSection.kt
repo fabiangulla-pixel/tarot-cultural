@@ -1,5 +1,12 @@
 package com.tarotcultural.ui.graph
 
+import androidx.compose.runtime.getValue
+import androidx.compose.runtime.setValue
+import androidx.compose.runtime.mutableIntStateOf
+import androidx.compose.runtime.saveable.rememberSaveable
+import com.tarotcultural.domain.graph.GraphFilter
+import androidx.compose.material3.TextButton
+import androidx.compose.foundation.layout.heightIn
 import androidx.compose.foundation.clickable
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Box
@@ -37,18 +44,32 @@ fun ConnectionsSection(
     graph: KnowledgeGraph,
     cardIds: List<String>,
     onShowEvidence: (Viewed) -> Unit,
-    onExplore: (String) -> Unit
+    onExplore: (String) -> Unit,
+    filter: GraphFilter = GraphFilter.DEFAULT,
+    showEditorial: Boolean = true
 ) {
-    val pairs = remember(graph, cardIds) { Connections.forReading(graph, cardIds) }
+    val count = cardIds.distinct().size
+    val total = count * (count - 1) / 2
+    var offset by rememberSaveable(cardIds) { mutableIntStateOf(0) }
+    val pairs = remember(graph, cardIds, filter, offset) {
+        Connections.forReading(graph, cardIds, filter, offset = offset)
+    }
     Column(Modifier.fillMaxWidth()) {
         Eyebrow("Lo que la documentación une")
         Spacer(Modifier.height(6.dp))
         Text(
-            "Caminos en la red de relaciones con fuente. Muestran por dónde se tocan las cartas " +
-                "según las obras citadas; no son una interpretación.",
+            "Cada paso tiene una fuente. Toca una frase para consultarla. " +
+                "Los recorridos son inferencias de ArcanApp.",
             style = MaterialTheme.typography.bodySmall,
             color = Arcan.InkMuted
         )
+        if (total > Connections.MAX_PAIRS) {
+            androidx.compose.foundation.layout.Row(verticalAlignment = Alignment.CenterVertically) {
+                TextButton(enabled = offset > 0, onClick = { offset -= Connections.MAX_PAIRS }) { Text("Atrás") }
+                Text("${offset + 1}–${offset + pairs.size} de $total", style = MaterialTheme.typography.bodySmall)
+                TextButton(enabled = offset + pairs.size < total, onClick = { offset += Connections.MAX_PAIRS }) { Text("Siguientes") }
+            }
+        }
         pairs.forEachIndexed { i, pair ->
             Column(Modifier.reveal(i, pair.a + pair.b).padding(top = 18.dp)) {
                 Text(
@@ -58,8 +79,7 @@ fun ConnectionsSection(
                 Spacer(Modifier.height(4.dp))
                 if (!pair.hasDocumented) {
                     Text(
-                        "La red cargada no documenta ningún vínculo entre estas dos cartas " +
-                            "(hasta 4 pasos). La lectura de arriba se apoya solo en los ejes del catálogo.",
+                        "No se encontraron vínculos con fuente de hasta cuatro pasos con estos filtros.",
                         style = MaterialTheme.typography.bodyMedium,
                         color = Arcan.InkSoft
                     )
@@ -67,10 +87,24 @@ fun ConnectionsSection(
                 for (a in pair.direct) {
                     StepRow(graph.sentence(a, pair.a), "relación directa") { onShowEvidence(Viewed(a, pair.a)) }
                 }
-                pair.paths.forEachIndexed { n, path ->
-                    PathBlock(graph, path, n + 1, onShowEvidence, onExplore)
+                pair.routes.forEachIndexed { n, routes ->
+                    PathBlock(graph, routes, n + 1, onShowEvidence, onExplore)
                 }
-                if (pair.seedThemes.isNotEmpty()) {
+                if (pair.scenes.isNotEmpty()) {
+                    Spacer(Modifier.height(12.dp))
+                    Eyebrow("Obras en común")
+                    for (scene in pair.scenes) {
+                        val work = graph.node(scene.first().to)
+                        Text(work?.description ?: graph.label(scene.first().to), style = MaterialTheme.typography.titleMedium)
+                        Text(graph.label(scene.first().to), style = MaterialTheme.typography.bodyMedium)
+                        for (link in scene) {
+                            StepRow("${graph.label(link.from)} · ${link.note.orEmpty()}", "escena") {
+                                onShowEvidence(Viewed(link, link.from))
+                            }
+                        }
+                    }
+                }
+                if (showEditorial && pair.seedThemes.isNotEmpty()) {
                     Spacer(Modifier.height(8.dp))
                     Text(
                         "Según el catálogo de ArcanApp (sin fuente), comparten: " +
@@ -81,14 +115,6 @@ fun ConnectionsSection(
                 }
             }
         }
-        if (cardIds.distinct().size > 1 && pairs.size < cardIds.distinct().size * (cardIds.distinct().size - 1) / 2) {
-            Text(
-                "Se muestran los primeros ${Connections.MAX_PAIRS} pares.",
-                style = MaterialTheme.typography.bodySmall,
-                color = Arcan.InkMuted,
-                modifier = Modifier.padding(top = 8.dp)
-            )
-        }
     }
 }
 
@@ -96,11 +122,12 @@ fun ConnectionsSection(
 @Composable
 private fun PathBlock(
     graph: KnowledgeGraph,
-    path: GraphPath,
+    routes: List<GraphPath>,
     number: Int,
     onShowEvidence: (Viewed) -> Unit,
     onExplore: (String) -> Unit
 ) {
+    val path = routes.first()
     Column(Modifier.padding(top = 10.dp)) {
         // FlowRow: con dos tradiciones, la segunda etiqueta baja de línea en vez de
         // aplastarse a una letra por renglón.
@@ -118,23 +145,29 @@ private fun PathBlock(
         }
         if (path.mixesTraditions) {
             Text(
-                "Atención: mezcla tradiciones distintas; cada sistema por separado no une estas cartas así.",
+                "Este recorrido combina atribuciones de distintas tradiciones.",
                 style = MaterialTheme.typography.bodySmall,
                 color = Arcan.Alert
             )
         }
-        for (step in path.steps) {
-            StepRow(graph.sentence(step.assertion, step.fromNode), step.assertion.type.group.label.lowercase()) {
-                onShowEvidence(Viewed(step.assertion, step.fromNode))
+        for ((index, step) in path.steps.withIndex()) {
+            val variants = routes.map { it.steps[index] }.distinctBy { it.assertion.id }
+            for (variant in variants) {
+                val label = if (variant == step) step.assertion.type.group.label.lowercase() else "otra atribución"
+                StepRow(graph.sentence(variant.assertion, variant.fromNode), label) {
+                    onShowEvidence(Viewed(variant.assertion, variant.fromNode))
+                }
             }
         }
-        path.intermediate.firstOrNull()?.let { mid ->
-            Text(
-                "Explorar ${graph.label(mid)} ›",
-                color = Arcan.Vermilion,
-                style = MaterialTheme.typography.labelLarge,
-                modifier = Modifier.clickable(role = Role.Button) { onExplore(mid) }.padding(vertical = 6.dp)
-            )
+        FlowRow(horizontalArrangement = Arrangement.spacedBy(12.dp)) {
+            for (mid in path.intermediate) {
+                Text(
+                    "Explorar ${graph.label(mid)} ›",
+                    color = Arcan.Vermilion,
+                    style = MaterialTheme.typography.labelLarge,
+                    modifier = Modifier.clickable(role = Role.Button) { onExplore(mid) }.padding(vertical = 12.dp)
+                )
+            }
         }
     }
 }
@@ -144,7 +177,7 @@ private fun StepRow(text: String, kind: String, onClick: () -> Unit) {
     Column(
         Modifier.fillMaxWidth()
             .clickable(role = Role.Button, onClickLabel = "Ver evidencia", onClick = onClick)
-            .padding(vertical = 6.dp)
+            .heightIn(min = 48.dp).padding(vertical = 6.dp)
     ) {
         Text(text, style = MaterialTheme.typography.bodyMedium)
         Text("$kind · ver fuente", style = MaterialTheme.typography.bodySmall, color = Arcan.InkMuted)

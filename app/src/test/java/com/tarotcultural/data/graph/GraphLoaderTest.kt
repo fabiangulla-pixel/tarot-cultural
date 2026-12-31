@@ -120,6 +120,33 @@ class GraphLoaderTest {
     }
 
     @Test
+    fun elComparadorAgrupaAtribucionesYSeparaLasEscenas() {
+        val pair = Connections.forReading(graph, listOf("the_fool", "wheel_of_fortune")).single()
+        val routes = pair.routes.single { it.first().intermediate == listOf("deity:horus", "deity:set") }
+        assertTrue(routes.any { it.mixesTraditions })
+        assertTrue(routes.any { !it.mixesTraditions })
+        assertTrue(pair.scenes.isNotEmpty())
+        assertTrue(pair.scenes.all { it.size == 2 && it.all(graph::isVerifiable) })
+        assertTrue(pair.paths.none { it.intermediate.any { id -> id.startsWith("work:") } })
+    }
+
+    @Test
+    fun losParesSePuedenRecorrerSinDuplicarRelacionesDirectas() {
+        val cards = listOf("strength", "justice", "the_fool", "the_star", "the_sun")
+        val first = Connections.forReading(graph, cards)
+        val next = Connections.forReading(graph, cards, offset = first.size)
+        assertEquals(10, (first + next).map { it.a to it.b }.distinct().size)
+        assertTrue(first.first().direct.isNotEmpty())
+        assertTrue(first.first().paths.none { it.length == 1 })
+    }
+
+    @Test
+    fun unaSemillaDañadaDejaElCatalogoDisponible() {
+        val g = GraphLoader.build("{")
+        assertTrue(g.degree("card:the_fool", GraphFilter.WITH_SEED) > 0)
+    }
+
+    @Test
     fun laAfinidadNoMezclaTradiciones() {
         // Shin es del Loco en Lévi y del Juicio en la Golden Dawn: no los emparienta.
         val judgement = graph.kindred("card:the_fool", limit = 78).firstOrNull { it.cardId == "card:judgement" }

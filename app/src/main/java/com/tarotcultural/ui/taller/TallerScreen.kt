@@ -1,5 +1,6 @@
 package com.tarotcultural.ui.taller
 
+import androidx.compose.ui.platform.LocalDensity
 import android.content.Intent
 import androidx.activity.compose.BackHandler
 import androidx.compose.animation.core.Animatable
@@ -137,8 +138,7 @@ fun TallerScreen(
         // Sin cartas guardadas no hay galería a la que volver: se sale directamente.
         val leave = {
             val straightOut = state.saved.isEmpty() && state.design.isBlank
-            viewModel.close()
-            if (straightOut) onBack()
+            if (straightOut) onBack() else viewModel.close()
         }
         BackHandler(onBack = leave)
         Editor(state, state.design, painter, viewModel, graph, onOpenCard, leave)
@@ -150,6 +150,7 @@ private fun Gallery(state: TallerState, painter: CardPainter, vm: TallerViewMode
     var toDelete by remember { mutableStateOf<CardDesign?>(null) }
     Column(Modifier.fillMaxSize().background(Arcan.Paper).statusBarsPadding()) {
         TopBar(onBack, "Taller")
+        state.message?.let { Text(it, color = Arcan.Alert, modifier = Modifier.padding(horizontal = 24.dp)) }
         LazyVerticalGrid(
             GridCells.Adaptive(140.dp),
             contentPadding = PaddingValues(start = 24.dp, end = 24.dp, bottom = 40.dp),
@@ -223,7 +224,8 @@ private fun Editor(
 
     Column(Modifier.fillMaxSize().background(Arcan.Paper).statusBarsPadding().navigationBarsPadding().imePadding()) {
         Row(verticalAlignment = Alignment.CenterVertically) {
-            Box(Modifier.weight(1f)) { TopBar(onBack, "Taller") }
+            val compact = LocalDensity.current.fontScale > 1.2f
+            Box(Modifier.weight(1f)) { TopBar(onBack, if (compact) null else "Taller") }
             Tool(Icons.AutoMirrored.Outlined.Undo, "Deshacer", state.canUndo, vm::undo)
             Tool(Icons.Outlined.Casino, "Componer una carta al azar", true, vm::surprise)
             Tool(Icons.Outlined.AutoFixHigh, "Ordenar la carta", design.pieces.any { it.placedByHand }, vm::tidy)
@@ -248,6 +250,11 @@ private fun Editor(
             EditableCard(state, design, painter, vm)
         }
         val selected = state.selected?.let { design.pieces.getOrNull(it) }
+        val missing = design.pieces.count { catalog[it.pieceId] == null }
+        if (missing > 0) {
+            Text("Hay piezas antiguas sin imagen. Se conservan en la carta.", color = Arcan.Alert,
+                style = MaterialTheme.typography.bodySmall, modifier = Modifier.padding(horizontal = 20.dp))
+        }
         SelectionBar(selected?.let { catalog[it.pieceId]?.name }, design, state, vm)
         state.message?.let {
             Text(
@@ -331,9 +338,11 @@ private fun EditableCard(state: TallerState, design: CardDesign, painter: CardPa
             }
         }
         if (design.pieces.isEmpty()) {
+            val light = design.backdrop == Backdrop.NIGHT || design.backdrop == Backdrop.CRIMSON
             Text(
-                "Elige una pieza\ny empieza tu carta", style = MaterialTheme.typography.headlineSmall,
-                color = Arcan.InkMuted, textAlign = TextAlign.Center
+                "Elige una pieza", style = MaterialTheme.typography.bodyLarge,
+                color = if (light) Arcan.Card else Arcan.Ink, textAlign = TextAlign.Center,
+                modifier = Modifier.padding(horizontal = 12.dp)
             )
         }
     }
@@ -350,13 +359,13 @@ private fun SelectionBar(name: String?, design: CardDesign, state: TallerState, 
         val on = name != null
         val i = state.selected ?: 0
         Row(Modifier.fillMaxWidth().horizontalScroll(rememberScrollState()), horizontalArrangement = Arrangement.SpaceBetween) {
+            Tool(Icons.Outlined.DeleteOutline, "Quitar", on, vm::remove)
             Tool(Icons.Outlined.Remove, "Reducir", on) { vm.nudge(zoom = 0.88f) }
             Tool(Icons.Outlined.Add, "Agrandar", on) { vm.nudge(zoom = 1.14f) }
             Tool(Icons.AutoMirrored.Outlined.RotateRight, "Girar", on) { vm.nudge(turn = 15f) }
             Tool(Icons.Outlined.Flip, "Reflejar como en un espejo", on, vm::flip)
             Tool(Icons.Outlined.FlipToBack, "Pasar atrás", on && i > 0) { vm.shift(up = false) }
             Tool(Icons.Outlined.FlipToFront, "Traer adelante", on && i < design.pieces.lastIndex) { vm.shift(up = true) }
-            Tool(Icons.Outlined.DeleteOutline, "Quitar", on, vm::remove)
         }
     }
 }
@@ -377,7 +386,7 @@ private fun tabs(catalog: PieceCatalog): List<TrayTab> {
     val others = catalog.collections.drop(1).map { c ->
         TrayTab(c.name, catalog.pieces.filter { it.collectionId == c.id && it.kind != PieceKind.LANDSCAPE })
     }
-    return listOf(of(PieceKind.FIGURE)) + others +
+    return listOf(of(PieceKind.FIGURE)) + others.filter { it.pieces.isNotEmpty() } +
         listOf(PieceKind.ANIMAL, PieceKind.SKY, PieceKind.LANDSCAPE, PieceKind.OBJECT).map(::of)
 }
 
@@ -458,11 +467,14 @@ private fun BackdropPanel(current: Backdrop, onPick: (Backdrop) -> Unit) {
 @Composable
 private fun LabelPanel(design: CardDesign, vm: TallerViewModel) {
     // El texto vive aquí mientras se escribe: así el cursor no salta.
-    var title by remember(design.id) { mutableStateOf(design.title) }
-    var number by remember(design.id) { mutableStateOf(design.number?.toString().orEmpty()) }
+    var title by remember(design.id, design.title) { mutableStateOf(design.title) }
+    var number by remember(design.id, design.number) { mutableStateOf(design.number?.toString().orEmpty()) }
     Row(Modifier.fillMaxWidth().padding(horizontal = 20.dp, vertical = 12.dp), horizontalArrangement = Arrangement.spacedBy(12.dp)) {
         OutlinedTextField(
-            number, { number = it.filter(Char::isDigit).take(2); vm.setNumber(number) },
+            number, {
+                number = it.filter(Char::isDigit).take(2).trimStart('0')
+                vm.setNumber(number)
+            },
             label = { Text("N.º") }, singleLine = true, modifier = Modifier.width(88.dp),
             keyboardOptions = KeyboardOptions(keyboardType = KeyboardType.Number)
         )

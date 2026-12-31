@@ -34,7 +34,7 @@ grafo/curaduria.json ◄──── revisión humana ────────�
 El grafo está **en memoria**, armado una vez desde el asset y el catálogo; no hay
 servidor, motor de grafos ni tablas nuevas en Room. Los motivos:
 
-- es pequeño (499 nodos, 1484 afirmaciones contando la semilla) y se carga en
+- es pequeño (515 nodos, 1533 afirmaciones contando la semilla) y se carga en
   milisegundos, fuera del hilo principal;
 - es de solo lectura y no contiene datos del usuario, así que no hay nada que migrar:
   la base de datos (v2) queda intacta;
@@ -169,24 +169,27 @@ y sus astros (`astro_divino`) citan sobre todo a Budge.
 
 | | |
 |---|---|
-| Nodos | 499 (78 cartas, 43 ejes, 93 símbolos de la semilla, 285 del asset) |
-| Afirmaciones del asset | 1083: 939 con evidencia y 144 arquetipos sin cita |
-| Con evidencia, por origen | 864 de `fuente`, 75 de `curaduria` |
-| Con localizador | 592 de 939 |
+| Nodos | 515 (78 cartas, 43 ejes, 93 símbolos de la semilla, 301 del asset) |
+| Afirmaciones del asset | 1132 (988 con evidencia y 144 asociaciones con arquetipos sin cita) |
+| Con evidencia, por origen | 913 de `fuente`, 75 de `curaduria` |
+| Con localizador | 641 de 988 |
 | Semilla sin cita | 401 |
 | Cartas con al menos una relación documentada | 78 de 78 (22 mayores y 56 menores) |
 | Propuestas del corpus sin publicar | 92 pares de cartas comentadas juntas |
 
-**Ejemplos: antes y después.** Antes, la lectura solo decía qué ejes comparten las
-cartas según el catálogo. Ahora:
+**Comparación.** La red permite elegir otra carta desde cualquier carta.
+Agrupa rutas por nodos intermedios y muestra las atribuciones alternativas en cada
+paso. Las obras creativas aparecen aparte, con el papel de cada carta. Entre los
+3003 pares, 2277 tienen una relación directa o una ruta de hasta cuatro pasos.
+Al incluir las obras comunes, 2368 pares tienen al menos un vínculo con fuente.
 
 - **La Torre y el Emperador.** Hay un camino Golden Dawn de 4 pasos: la Torre → Marte
   → «Marte en Aries» → Aries → el Emperador. Además, según la semilla, comparten «el
   orden».
 - **Cuatro de Oros y el Papa.** Hay un camino Golden Dawn por la séfira Jésed y el
   sendero 16. Hay otro, del sistema de Lévi, por la letra He.
-- **El Loco y el Juicio.** Solo se unen por la letra Shin mezclando sistemas: Lévi da
-  Shin al Loco y la Golden Dawn al Juicio. La app lo marca.
+- **El Loco y el Juicio.** Crowley los relaciona con Horus. La ruta por Shin
+  combina la atribución de Lévi al Loco y la de la Golden Dawn al Juicio.
 
 ## Límites y riesgos
 

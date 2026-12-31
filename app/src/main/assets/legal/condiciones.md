@@ -43,6 +43,7 @@ Para usar la app como servicio de una institución o con fines comerciales, escr
 ArcanApp reúne materiales con distintos derechos:
 
 - **Imágenes históricas:** son de dominio público o tienen licencias libres, como Creative Commons. Conservan el crédito y la licencia de su fuente.
+- **Dibujos del Rider-Waite, de Pamela Colman Smith:** se usan con permiso. Ese permiso es para ArcanApp y no autoriza a usarlos fuera de la app.
 - **Bibliotecas y tipografías de terceros:** se rigen por sus propias licencias.
 - **Código y textos publicados con licencia abierta:** se rigen por esa licencia.
 - **Los demás contenidos, el nombre y el ícono de ArcanApp:** pertenecen a su desarrollador o se usan con permiso de sus titulares.

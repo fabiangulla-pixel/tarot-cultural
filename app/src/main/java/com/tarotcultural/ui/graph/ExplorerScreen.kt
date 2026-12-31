@@ -1,5 +1,9 @@
 package com.tarotcultural.ui.graph
 
+import androidx.compose.runtime.saveable.rememberSaveableStateHolder
+import androidx.compose.foundation.lazy.rememberLazyListState
+import com.tarotcultural.ui.scan.CardPickerSheet
+import androidx.compose.foundation.layout.imePadding
 import androidx.activity.compose.BackHandler
 import androidx.compose.animation.AnimatedVisibility
 import androidx.compose.foundation.ExperimentalFoundationApi
@@ -26,7 +30,6 @@ import androidx.compose.material3.OutlinedTextFieldDefaults
 import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.getValue
-import androidx.compose.runtime.mutableStateListOf
 import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.remember
 import androidx.compose.runtime.saveable.rememberSaveable
@@ -75,42 +78,77 @@ fun ExplorerScreen(
     onOpenGod: (String) -> Unit,
     onBack: () -> Unit
 ) {
-    val history = remember { mutableStateListOf<String>().apply { startNode?.let { add(it) } } }
-    var filter by remember { mutableStateOf(GraphFilter.DEFAULT) }
+    var history by rememberSaveable(startNode) { mutableStateOf(listOfNotNull(startNode)) }
+    var includeSeed by rememberSaveable { mutableStateOf(false) }
+    var tradition by rememberSaveable { mutableStateOf<String?>(null) }
+    val filter = GraphFilter(includeSeed, tradition?.let { setOf(it) })
+    val onFilter: (GraphFilter) -> Unit = {
+        includeSeed = it.includeSeed
+        tradition = it.traditions?.singleOrNull()
+    }
+    val holder = rememberSaveableStateHolder()
+    val listState = rememberLazyListState()
+
+    var comparisons by rememberSaveable { mutableStateOf(emptyMap<Int, String>()) }
+    val compareWith = comparisons[history.size]
     var evidence by remember { mutableStateOf<Viewed?>(null) }
     val current = history.lastOrNull()
 
     // Con nodo inicial, volver desde él sale de la pantalla; si no, vuelve a la lista.
     val canPopInside = history.isNotEmpty() && !(history.size == 1 && startNode != null)
     val goBack: () -> Unit = {
-        if (canPopInside) history.removeAt(history.lastIndex) else onBack()
+        when {
+            compareWith != null -> {
+                holder.removeState("comparison-${history.size}")
+                comparisons = comparisons - history.size
+            }
+            canPopInside -> {
+                holder.removeState(history.size)
+                history = history.dropLast(1)
+            }
+            else -> onBack()
+        }
     }
-    BackHandler(enabled = canPopInside) { goBack() }
+    BackHandler(enabled = canPopInside || compareWith != null) { goBack() }
 
-    Column(Modifier.fillMaxSize().safeDrawingPadding()) {
-        TopBar(onBack = goBack, title = if (current == null) "Mapa de relaciones" else "La red")
+    Column(Modifier.fillMaxSize().safeDrawingPadding().imePadding()) {
+        TopBar(onBack = goBack, title = if (compareWith != null) "Comparar cartas" else "La red")
         if (graph == null) {
             Text("Cargando la red…", color = Arcan.InkSoft, modifier = Modifier.padding(24.dp))
             return@Column
         }
+        val openNode: (String) -> Unit = { id ->
+            if (id != current) history = history + id
+        }
+        val second = compareWith
         if (current == null) {
-            NodeList(graph, filter, onFilter = { filter = it }, onOpen = { history.add(it) })
+            holder.SaveableStateProvider("index") {
+                NodeList(graph, filter, onFilter, openNode, listState)
+            }
+        } else if (second != null) {
+            holder.SaveableStateProvider("comparison-${history.size}") {
+                Column(Modifier.fillMaxSize().verticalScroll(rememberScrollState()).padding(24.dp)) {
+                    FilterBar(graph, filter, onFilter)
+                    Spacer(Modifier.height(12.dp))
+                    ConnectionsSection(
+                        graph, listOf(current.substringAfter(':'), second), { evidence = it }, openNode, filter,
+                        showEditorial = filter.includeSeed
+                    )
+                }
+            }
         } else {
-            NodePage(
-                graph, current, filter,
-                onFilter = { filter = it },
-                onOpenNode = { history.add(it) },
-                onShowEvidence = { evidence = it },
-                onOpenCard = onOpenCard,
-                onOpenTree = onOpenTree,
-                onOpenGod = onOpenGod
-            )
+            holder.SaveableStateProvider(history.size) {
+                NodePage(
+                    graph, current, filter, onFilter, openNode, { evidence = it },
+                    onOpenCard, onOpenTree, onOpenGod, { comparisons = comparisons + (history.size to it) }
+                )
+            }
         }
     }
     evidence?.let { v ->
         EvidenceSheet(graph ?: return@let, v, onDismiss = { evidence = null }) { id ->
             evidence = null
-            history.add(id)
+            if (id != current) history = history + id
         }
     }
 }
@@ -121,19 +159,25 @@ private fun NodeList(
     graph: KnowledgeGraph,
     filter: GraphFilter,
     onFilter: (GraphFilter) -> Unit,
-    onOpen: (String) -> Unit
+    onOpen: (String) -> Unit,
+    listState: androidx.compose.foundation.lazy.LazyListState
 ) {
     var query by rememberSaveable { mutableStateOf("") }
     var group by rememberSaveable { mutableStateOf(0) }
-    val results = remember(graph, query, group) { graph.search(query, TYPE_GROUPS[group].second) }
-    val degrees = remember(graph, filter) { graph.degrees(filter) }
     var moreFilters by rememberSaveable { mutableStateOf(false) }
-    LazyColumn(Modifier.fillMaxSize().padding(horizontal = 24.dp)) {
+    val degrees = remember(graph, filter) { graph.degrees(filter) }
+    val matches = remember(graph, query, group) { graph.search(query, TYPE_GROUPS[group].second) }
+    val results = remember(matches, degrees) { matches.filter { (degrees[it.id] ?: 0) > 0 } }
+    val hidden = matches.size - results.size
+    androidx.compose.runtime.LaunchedEffect(query, group, filter) {
+        if (listState.firstVisibleItemIndex > 1) listState.scrollToItem(1)
+    }
+    LazyColumn(Modifier.fillMaxSize().padding(horizontal = 24.dp), state = listState) {
         item {
-            Text("La red", style = MaterialTheme.typography.displaySmall)
+            Text("Explora las cartas", style = MaterialTheme.typography.displaySmall)
             Spacer(Modifier.height(6.dp))
             Text(
-                "Cartas, ejes, símbolos, correspondencias y obras, unidos por relaciones con su fuente.",
+                "Abre una carta para ver sus vínculos o compararla con otra.",
                 style = MaterialTheme.typography.bodyMedium,
                 color = Arcan.InkSoft
             )
@@ -145,7 +189,11 @@ private fun NodeList(
                 OutlinedTextField(
                     value = query,
                     onValueChange = { query = it },
-                    label = { Text("Buscar") },
+                    label = { Text("Buscar en la red") },
+                    trailingIcon = {
+                        if (query.isNotEmpty()) Text("Borrar", color = Arcan.Vermilion,
+                            modifier = Modifier.clickable { query = "" }.padding(12.dp))
+                    },
                     singleLine = true,
                     modifier = Modifier.fillMaxWidth(),
                     colors = OutlinedTextFieldDefaults.colors(
@@ -155,7 +203,12 @@ private fun NodeList(
                 )
                 Spacer(Modifier.height(8.dp))
                 LazyRow(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
-                    itemsIndexed(TYPE_GROUPS) { i, (label, _) -> ToggleChip(label, group == i) { group = i } }
+                    itemsIndexed(TYPE_GROUPS) { i, (label, _) ->
+                        ToggleChip(label, group == i) {
+                            group = i
+                            if (label == "Ejes" || label == "Arquetipos") onFilter(filter.copy(includeSeed = true))
+                        }
+                    }
                 }
             }
         }
@@ -184,6 +237,22 @@ private fun NodeList(
                 }
             }
         }
+        if (results.isEmpty() || hidden > 0 && query.isNotBlank()) {
+            item {
+                Text(
+                    when {
+                        hidden > 0 && filter == GraphFilter.WITH_SEED -> "Hay entradas sin vínculos registrados."
+                        hidden > 0 -> "Hay coincidencias fuera de los filtros actuales."
+                        else -> "Prueba con otro nombre o abre todas las categorías."
+                    },
+                    style = MaterialTheme.typography.bodyMedium, color = Arcan.InkSoft
+                )
+                if (hidden > 0 && filter != GraphFilter.WITH_SEED) Text("Mostrar todas las relaciones ›", color = Arcan.Vermilion,
+                    modifier = Modifier.clickable { onFilter(GraphFilter.WITH_SEED) }.padding(vertical = 12.dp))
+                if (group != 0) Text("Buscar en todas las categorías ›", color = Arcan.Vermilion,
+                    modifier = Modifier.clickable { group = 0 }.padding(vertical = 12.dp))
+            }
+        }
         items(results, key = { it.id }) { node ->
             val degree = degrees[node.id] ?: 0
             Row(
@@ -193,6 +262,9 @@ private fun NodeList(
                 Column(Modifier.weight(1f)) {
                     TypeBadge(node.type)
                     Text(node.label, style = MaterialTheme.typography.titleMedium, maxLines = 2, overflow = TextOverflow.Ellipsis)
+                    if (node.type == NodeType.WORK) node.description?.let {
+                        Text(it, style = MaterialTheme.typography.bodySmall, color = Arcan.InkMuted)
+                    }
                 }
                 Text(
                     if (degree == 1) "1 relación" else "$degree relaciones",
@@ -214,9 +286,11 @@ private fun NodePage(
     onShowEvidence: (Viewed) -> Unit,
     onOpenCard: (String) -> Unit,
     onOpenTree: (String) -> Unit,
-    onOpenGod: (String) -> Unit
+    onOpenGod: (String) -> Unit,
+    onCompare: (String) -> Unit
 ) {
     val node = graph.node(nodeId) ?: return
+    var picker by rememberSaveable { mutableStateOf(false) }
     Column(
         Modifier.fillMaxSize().verticalScroll(rememberScrollState())
             .padding(horizontal = 24.dp).padding(bottom = 32.dp)
@@ -231,6 +305,11 @@ private fun NodePage(
             }
             if (node.type == NodeType.CARD) {
                 Spacer(Modifier.height(8.dp))
+                Text(
+                    "Comparar con otra carta ›",
+                    color = Arcan.Vermilion, style = MaterialTheme.typography.labelLarge,
+                    modifier = Modifier.clickable { picker = true }.padding(vertical = 12.dp)
+                )
                 Text(
                     "Abrir la ficha ›",
                     color = Arcan.Vermilion,
@@ -266,4 +345,11 @@ private fun NodePage(
         Spacer(Modifier.height(16.dp))
         Text(DEGREE_NOTE, style = MaterialTheme.typography.bodySmall, color = Arcan.InkMuted)
     }
+    if (picker) CardPickerSheet(
+        title = "Comparar con ${node.label}",
+        onDismiss = { picker = false },
+        onPick = { picker = false; onCompare(it.cardId) },
+        onRemove = null,
+        excludedId = nodeId.substringAfter(':')
+    )
 }

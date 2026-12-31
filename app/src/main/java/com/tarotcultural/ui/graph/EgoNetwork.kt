@@ -1,5 +1,9 @@
 package com.tarotcultural.ui.graph
 
+import androidx.compose.material3.TextButton
+import androidx.compose.runtime.mutableIntStateOf
+import androidx.compose.ui.semantics.CustomAccessibilityAction
+import androidx.compose.ui.semantics.customActions
 import androidx.compose.animation.AnimatedVisibility
 import androidx.compose.animation.core.Animatable
 import androidx.compose.foundation.Canvas
@@ -99,8 +103,6 @@ private fun drawnNeighbors(graph: KnowledgeGraph, nodeId: String, relations: Lis
         .flatMap { (_, list) -> list.sortedBy { graph.label(it.id) }.withIndex() }
         .sortedWith(compareBy({ !it.value.documented }, { it.index }, { it.value.group.ordinal }))
         .map { it.value }
-        .take(MAX_DRAWN_NEIGHBORS)
-        .sortedWith(compareBy({ it.group.ordinal }, { graph.label(it.id) }))
 
 /**
  * Red inmediata de un nodo con su leyenda y, al tocar un vecino, la frase que
@@ -118,13 +120,37 @@ fun NetworkPanel(
     modifier: Modifier = Modifier
 ) {
     val relations = remember(graph, nodeId, filter) { graph.relationsOf(nodeId, filter) }
-    val neighbors = remember(relations) { drawnNeighbors(graph, nodeId, relations) }
-    var selected by rememberSaveable(nodeId, filter) { mutableStateOf<String?>(null) }
-    if (selected != null && neighbors.none { it.id == selected }) selected = null
+    val all = remember(relations) { drawnNeighbors(graph, nodeId, relations) }
+    var page by rememberSaveable(nodeId, filter) { mutableIntStateOf(0) }
+    val neighbors = all.drop(page * MAX_DRAWN_NEIGHBORS).take(MAX_DRAWN_NEIGHBORS)
+    var selected by rememberSaveable(nodeId, filter, page) { mutableStateOf<String?>(null) }
 
     Column(modifier.fillMaxWidth()) {
         if (neighbors.isEmpty()) return@Column
-        EgoNetwork(graph, nodeId, filter, neighbors, selected) { id -> selected = if (selected == id) null else id }
+        if (all.size > MAX_DRAWN_NEIGHBORS) {
+            Row(Modifier.fillMaxWidth(), verticalAlignment = Alignment.CenterVertically,
+                horizontalArrangement = Arrangement.SpaceBetween) {
+                TextButton(enabled = page > 0, onClick = { page-- }) { Text("Atrás") }
+                Text("${page * MAX_DRAWN_NEIGHBORS + 1}–${page * MAX_DRAWN_NEIGHBORS + neighbors.size} de ${all.size}",
+                    style = MaterialTheme.typography.bodySmall)
+                TextButton(enabled = (page + 1) * MAX_DRAWN_NEIGHBORS < all.size, onClick = { page++ }) { Text("Más") }
+            }
+        }
+        val select: (String) -> Unit = { id -> selected = if (selected == id) null else id }
+        BoxWithConstraints(Modifier.fillMaxWidth()) {
+            if (maxWidth < 300.dp || LocalDensity.current.fontScale > 1.2f) {
+                Column {
+                    neighbors.forEach { neighbor ->
+                        TextButton(onClick = { select(neighbor.id) }) {
+                            Text(graph.label(neighbor.id), color = groupColor(neighbor.group),
+                                style = MaterialTheme.typography.bodyLarge)
+                        }
+                    }
+                }
+            } else {
+                EgoNetwork(graph, nodeId, filter, neighbors, selected, select)
+            }
+        }
 
         val pick = neighbors.firstOrNull { it.id == selected }
         AnimatedVisibility(pick != null, enter = ArcanMotion.expand, exit = ArcanMotion.collapse) {
@@ -133,7 +159,7 @@ fun NetworkPanel(
                 Modifier.fillMaxWidth().padding(top = 8.dp)
                     .background(Arcan.Card, RoundedCornerShape(12.dp)).padding(horizontal = 16.dp, vertical = 12.dp)
             ) {
-                for (a in n.links.take(3)) {
+                for (a in n.links) {
                     Text(graph.sentence(a, nodeId), style = MaterialTheme.typography.bodyMedium)
                     a.note?.let { Text(it, style = MaterialTheme.typography.bodyMedium, color = Arcan.InkSoft) }
                     Text(
@@ -161,10 +187,8 @@ fun NetworkPanel(
             for (g in groups) LegendDot(groupColor(g), g.label)
             if (dashed) LegendDash()
         }
-        val total = relations.map { it.other(nodeId) }.distinct().size
         Text(
-            (if (total > neighbors.size) "El dibujo muestra ${neighbors.size} de $total vecinos; la lista los tiene todos. " else "") +
-                "Toca un nodo para ver qué lo une.",
+            "Toca un nombre para conocer la relación.",
             style = MaterialTheme.typography.bodySmall,
             color = Arcan.InkMuted,
             modifier = Modifier.padding(top = 6.dp)
@@ -235,7 +259,15 @@ private fun EgoNetwork(
         }
         Canvas(
             Modifier.fillMaxWidth().height(heightDp)
-                .semantics { contentDescription = summary }
+                .semantics {
+                    contentDescription = summary
+                    customActions = neighbors.map { neighbor ->
+                        CustomAccessibilityAction("Ver ${graph.label(neighbor.id)}") {
+                            onSelect(neighbor.id)
+                            true
+                        }
+                    }
+                }
                 .pointerInput(positions) {
                     detectTapGestures { tap ->
                         positions.minByOrNull { (_, p) -> hypot(p.x - tap.x, p.y - tap.y) }

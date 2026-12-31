@@ -97,7 +97,21 @@ class WorkshopTest {
             """{"id":"1","title":"Vieja","pieces":[{"piece":"loco","cx":0.5,"cy":0.5,"width":0.5},{"piece":"estrella_azul","cx":0.2,"cy":0.2,"width":0.3}]}"""
         )
         assertEquals(Backdrop.PAPER, old.backdrop)
-        assertEquals(listOf("estrella"), catalog.current(old).ids())
+        assertEquals(listOf("loco", "estrella"), catalog.current(old).ids())
+    }
+
+    @Test
+    fun `las piezas retiradas siguen visibles en diseños anteriores y el color se guarda`() {
+        val restored = PieceLoader.withLegacy(catalog, File(dir, "dodal.json").readText())
+        val old = blank.copy(pieces = listOf(PlacedPiece("paisaje_luna"), PlacedPiece("loco"), PlacedPiece("torre"), PlacedPiece("cupido")))
+        assertEquals(old, restored.current(old))
+        old.pieces.forEach { p ->
+            assertNotNull(restored[p.pieceId])
+            assertTrue(File(dir, "${p.pieceId}.webp").length() > 1000)
+            assertTrue(restored.pieces.none { it.id == p.pieceId })
+        }
+        assertTrue(!blank.copy(backdrop = Backdrop.NIGHT).isBlank)
+        assertEquals(old, DesignStore.decode(DesignStore.encode(old)))
     }
 
     @Test

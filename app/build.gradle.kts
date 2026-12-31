@@ -18,12 +18,12 @@ android {
         applicationId = "app.arcanapp"
         minSdk = 26
         targetSdk = 36
-        versionCode = 16
-        versionName = "0.12.0"
+        versionCode = 17
+        versionName = "0.13.0"
         testInstrumentationRunner = "androidx.test.runner.AndroidJUnitRunner"
     }
-    // Sin comprimir: el modelo apenas gana con la compresión y así la
-    // copia a disco del primer arranque es más rápida.
+    // Sin comprimir: el modelo apenas gana con la compresión y así se lee
+    // directamente del APK, sin copiarlo (ver OnnxCardClassifier).
     androidResources { noCompress += "onnx" }
     // Un APK por arquitectura para instalar a mano: el del teléfono (arm64) no
     // carga las bibliotecas del emulador. Google Play usa el AAB y reparte solo.
@@ -55,7 +55,7 @@ android {
     buildTypes {
         release {
             signingConfigs.findByName("subida")?.let { signingConfig = it }
-            isMinifyEnabled = false
+            isMinifyEnabled = true
             proguardFiles(
                 getDefaultProguardFile("proguard-android-optimize.txt"),
                 "proguard-rules.pro"

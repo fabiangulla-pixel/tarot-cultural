@@ -85,6 +85,7 @@ fun RecognitionResultScreen(
 ) {
     val state = viewModel.recognition.collectAsStateWithLifecycle()
     val cards = (state.value as? ReadingViewModel.RecognitionState.Done)?.cards.orEmpty()
+    val uniqueCount = cards.distinctBy { it.cardId }.size
     var noKnowledge by remember { mutableStateOf(false) }
     var picker by remember { mutableStateOf<PickerMode?>(null) }
 
@@ -146,6 +147,13 @@ fun RecognitionResultScreen(
             }
         }
 
+        if (uniqueCount < cards.size) {
+            Text(
+                "Hay cartas repetidas. La lectura usa cada carta una vez.",
+                style = MaterialTheme.typography.bodyMedium, color = Arcan.InkSoft,
+                modifier = Modifier.padding(horizontal = 24.dp, vertical = 4.dp)
+            )
+        }
         if (noKnowledge) {
             Text(
                 "Todavía no hay ficha para esta carta.",
@@ -170,7 +178,7 @@ fun RecognitionResultScreen(
             }
         ) {
             Text(
-                if (cards.size >= 2) "Leer la narrativa" else "Ver la ficha",
+                if (uniqueCount >= 2) "Leer la narrativa" else "Ver la ficha",
                 style = MaterialTheme.typography.labelLarge
             )
         }
@@ -234,8 +242,9 @@ private fun RecognizedRow(
                 Text(
                     when {
                         source == RecognitionSource.MANUAL -> sourceLabel(source)
-                        needsReview -> sourceLabel(source) + " · dudosa (${(confidence * 100).toInt()}\u00A0%)"
-                        else -> sourceLabel(source) + " · segura (${(confidence * 100).toInt()}\u00A0%)"
+                        needsReview -> sourceLabel(source) + " · revisar"
+                        source == RecognitionSource.IMAGE -> "Propuesta por imagen · ${(confidence * 100).toInt()}\u00A0% de puntuación"
+                        else -> sourceLabel(source)
                     },
                     style = MaterialTheme.typography.bodySmall,
                     color = if (needsReview) Arcan.Alert else Arcan.InkSoft
@@ -280,11 +289,12 @@ private fun sourceLabel(source: RecognitionSource): String = when (source) {
  */
 @OptIn(ExperimentalMaterial3Api::class)
 @Composable
-private fun CardPickerSheet(
+internal fun CardPickerSheet(
     title: String,
     onDismiss: () -> Unit,
     onPick: (MajorArcanaCard) -> Unit,
-    onRemove: (() -> Unit)?
+    onRemove: (() -> Unit)?,
+    excludedId: String? = null
 ) {
     val sheetState = rememberModalBottomSheetState(skipPartiallyExpanded = true)
     var groupIndex by remember { mutableIntStateOf(0) }
@@ -340,7 +350,7 @@ private fun CardPickerSheet(
             ),
             verticalArrangement = Arrangement.spacedBy(14.dp)
         ) {
-            items(groups[groupIndex].second, key = { it.cardId }) { arcana ->
+            items(groups[groupIndex].second.filterNot { it.cardId == excludedId }, key = { it.cardId }) { arcana ->
                 Column(
                     modifier = Modifier.clickable { onPick(arcana) }.padding(4.dp),
                     horizontalAlignment = Alignment.CenterHorizontally

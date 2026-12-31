@@ -23,6 +23,22 @@
   "nino": "el niño",
   "edificios": "torres, casas y ciudades",
   "barcos": "los barcos",
+  "puente": "los puentes",
+  "esfinge": "las esfinges",
+  "venda": "los ojos vendados",
+  "vitral": "los vitrales",
+  "trono": "los tronos",
+  "cetro": "los cetros",
+  "manto": "los mantos",
+  "mano_alzada": "la mano alzada",
+  "arbol": "los árboles",
+  "gorro": "el gorro rojo",
+  "banco": "el banco",
+  "vara": "la vara que se sostiene",
+  "espada": "la espada",
+  "arco": "los arcos",
+  "rocio": "el rocío",
+  "copa": "la copa",
   "balanza": "la balanza",
   "globo": "el globo",
   "lemniscata": "el ocho tendido",
@@ -146,7 +162,7 @@
      "quote": "a wand raised towards heaven, while the left hand is pointing to the earth",
      "source": "Waite, The Pictorial Key to the Tarot (1910), parte II",
      "kind": "waite",
-     "motif": null
+     "motif": "vara"
     },
     {
      "x": 0.84,
@@ -186,7 +202,7 @@
      "quote": "which lie like counters before the adept, and he adapts them as he wills",
      "source": "Waite, The Pictorial Key to the Tarot (1910), parte II",
      "kind": "waite",
-     "motif": null
+     "motif": "copa"
     },
     {
      "x": 0.13,
@@ -226,7 +242,7 @@
      "quote": "the symbols of the four Tarot suits, signifying the elements of natural life",
      "source": "Waite, The Pictorial Key to the Tarot (1910), parte II",
      "kind": "waite",
-     "motif": null
+     "motif": "espada"
     },
     {
      "x": 0.15,
@@ -330,7 +346,7 @@
      "quote": "the mantle suggests light—a shimmering radiance",
      "source": "Waite, The Pictorial Key to the Tarot (1910), parte II",
      "kind": "waite",
-     "motif": null
+     "motif": "manto"
     },
     {
      "x": 0.67,
@@ -374,7 +390,7 @@
      "quote": "The sceptre which she bears is surmounted by the globe of this world.",
      "source": "Waite, The Pictorial Key to the Tarot (1910), parte II",
      "kind": "waite",
-     "motif": null
+     "motif": "cetro"
     },
     {
      "x": 0.59,
@@ -448,7 +464,7 @@
      "quote": "He has a form of the Crux ansata for his sceptre",
      "source": "Waite, The Pictorial Key to the Tarot (1910), parte II",
      "kind": "waite",
-     "motif": null
+     "motif": "cetro"
     },
     {
      "x": 0.83,
@@ -512,7 +528,7 @@
      "quote": "a sceptre terminating in the triple cross",
      "source": "Waite, The Pictorial Key to the Tarot (1910), parte II",
      "kind": "waite",
-     "motif": null
+     "motif": "cetro"
     },
     {
      "x": 0.15,
@@ -586,7 +602,7 @@
      "quote": "Behind the man is the Tree of Life, bearing twelve fruits",
      "source": "Waite, The Pictorial Key to the Tarot (1910), parte II",
      "kind": "waite",
-     "motif": null
+     "motif": "arbol"
     },
     {
      "x": 0.08,
@@ -670,7 +686,7 @@
      "quote": "two sphinxes thus draw his chariot",
      "source": "Waite, The Pictorial Key to the Tarot (1910), parte II",
      "kind": "waite",
-     "motif": null
+     "motif": "esfinge"
     },
     {
      "x": 0.71,
@@ -680,7 +696,7 @@
      "quote": "the question of the sphinx is concerned with a Mystery of Nature",
      "source": "Waite, The Pictorial Key to the Tarot (1910), parte II",
      "kind": "waite",
-     "motif": null
+     "motif": "esfinge"
     }
    ]
   },
@@ -832,7 +848,7 @@
      "quote": "The Sphinx is the equilibrium therein.",
      "source": "Waite, The Pictorial Key to the Tarot (1910), parte II",
      "kind": "waite",
-     "motif": null
+     "motif": "esfinge"
     },
     {
      "x": 0.76,
@@ -906,7 +922,7 @@
      "quote": "",
      "source": "Observación sobre la imagen",
      "kind": "visto",
-     "motif": null
+     "motif": "espada"
     },
     {
      "x": 0.48,
@@ -1162,7 +1178,7 @@
      "quote": "being the reverse of that benediction which is given by the Hierophant",
      "source": "Waite, The Pictorial Key to the Tarot (1910), parte II",
      "kind": "waite",
-     "motif": null
+     "motif": "mano_alzada"
     },
     {
      "x": 0.89,
@@ -1404,7 +1420,7 @@
      "quote": "the dew of thought falls",
      "source": "Waite, The Pictorial Key to the Tarot (1910), parte II",
      "kind": "waite",
-     "motif": null
+     "motif": "rocio"
     },
     {
      "x": 0.15,
@@ -1824,7 +1840,7 @@
      "quote": "he leans slightly on one of them",
      "source": "Waite, The Pictorial Key to the Tarot (1910), parte III",
      "kind": "waite",
-     "motif": null
+     "motif": "vara"
     },
     {
      "x": 0.2,
@@ -1918,7 +1934,7 @@
      "quote": "at their side is a bridge over a moat",
      "source": "Waite, The Pictorial Key to the Tarot (1910), parte III",
      "kind": "waite",
-     "motif": null
+     "motif": "puente"
     }
    ]
   },
@@ -2070,7 +2086,7 @@
      "quote": "brandishing a staff",
      "source": "Waite, The Pictorial Key to the Tarot (1910), parte III",
      "kind": "waite",
-     "motif": null
+     "motif": "vara"
     },
     {
      "x": 0.52,
@@ -2208,7 +2224,7 @@
      "quote": "The figure leans upon his staff",
      "source": "Waite, The Pictorial Key to the Tarot (1910), parte III",
      "kind": "waite",
-     "motif": null
+     "motif": "vara"
     },
     {
      "x": 0.4,
@@ -2586,7 +2602,7 @@
      "quote": "holding in its palm the cup",
      "source": "Waite, The Pictorial Key to the Tarot (1910), parte III",
      "kind": "waite",
-     "motif": null
+     "motif": "copa"
     },
     {
      "x": 0.31,
@@ -2626,7 +2642,7 @@
      "quote": "the dew of water is falling on all sides",
      "source": "Waite, The Pictorial Key to the Tarot (1910), parte III",
      "kind": "waite",
-     "motif": null
+     "motif": "rocio"
     },
     {
      "x": 0.49,
@@ -2798,7 +2814,7 @@
      "quote": "A young man is seated under a tree",
      "source": "Waite, The Pictorial Key to the Tarot (1910), parte III",
      "kind": "waite",
-     "motif": null
+     "motif": "arbol"
     },
     {
      "x": 0.38,
@@ -2852,7 +2868,7 @@
      "quote": "A dark, cloaked figure, looking sideways at three prone cups",
      "source": "Waite, The Pictorial Key to the Tarot (1910), parte III",
      "kind": "waite",
-     "motif": null
+     "motif": "manto"
     },
     {
      "x": 0.16,
@@ -2862,7 +2878,7 @@
      "quote": "leading to a small keep or holding",
      "source": "Waite, The Pictorial Key to the Tarot (1910), parte III",
      "kind": "waite",
-     "motif": null
+     "motif": "edificios"
     },
     {
      "x": 0.76,
@@ -2872,7 +2888,7 @@
      "quote": "a bridge is in the background",
      "source": "Waite, The Pictorial Key to the Tarot (1910), parte III",
      "kind": "waite",
-     "motif": null
+     "motif": "puente"
     },
     {
      "x": 0.22,
@@ -3172,7 +3188,7 @@
      "quote": "",
      "source": "Observación sobre la imagen",
      "kind": "visto",
-     "motif": null
+     "motif": "gorro"
     },
     {
      "x": 0.24,
@@ -3182,7 +3198,7 @@
      "quote": "",
      "source": "Observación sobre la imagen",
      "kind": "visto",
-     "motif": null
+     "motif": "banco"
     },
     {
      "x": 0.86,
@@ -3356,7 +3372,7 @@
      "quote": "",
      "source": "Observación sobre la imagen",
      "kind": "visto",
-     "motif": null
+     "motif": "copa"
     },
     {
      "x": 0.29,
@@ -3396,7 +3412,7 @@
      "quote": "",
      "source": "Observación sobre la imagen",
      "kind": "visto",
-     "motif": null
+     "motif": "trono"
     },
     {
      "x": 0.3,
@@ -3406,7 +3422,7 @@
      "quote": "as one who sees visions in a cup",
      "source": "Waite, The Pictorial Key to the Tarot (1910), parte III",
      "kind": "waite",
-     "motif": null
+     "motif": "copa"
     },
     {
      "x": 0.55,
@@ -3456,7 +3472,7 @@
      "quote": "a great cup in his right",
      "source": "Waite, The Pictorial Key to the Tarot (1910), parte III",
      "kind": "waite",
-     "motif": null
+     "motif": "copa"
     },
     {
      "x": 0.82,
@@ -3466,7 +3482,7 @@
      "quote": "He holds a short sceptre in his left hand",
      "source": "Waite, The Pictorial Key to the Tarot (1910), parte III",
      "kind": "waite",
-     "motif": null
+     "motif": "cetro"
     },
     {
      "x": 0.15,
@@ -3536,7 +3552,7 @@
      "quote": "grasping a sword",
      "source": "Waite, The Pictorial Key to the Tarot (1910), parte III",
      "kind": "waite",
-     "motif": null
+     "motif": "espada"
     },
     {
      "x": 0.19,
@@ -3600,7 +3616,7 @@
      "quote": "A hoodwinked female figure",
      "source": "Waite, The Pictorial Key to the Tarot (1910), parte III",
      "kind": "waite",
-     "motif": null
+     "motif": "venda"
     },
     {
      "x": 0.8,
@@ -3698,7 +3714,7 @@
      "quote": "",
      "source": "Observación sobre la imagen",
      "kind": "visto",
-     "motif": null
+     "motif": "vitral"
     },
     {
      "x": 0.69,
@@ -3772,7 +3788,7 @@
      "quote": "a third sword is in his right hand, point to earth",
      "source": "Waite, The Pictorial Key to the Tarot (1910), parte III",
      "kind": "waite",
-     "motif": null
+     "motif": "espada"
     },
     {
      "x": 0.22,
@@ -3826,7 +3842,7 @@
      "quote": "the work is not beyond his strength",
      "source": "Waite, The Pictorial Key to the Tarot (1910), parte III",
      "kind": "waite",
-     "motif": null
+     "motif": "barcos"
     },
     {
      "x": 0.77,
@@ -3856,7 +3872,7 @@
      "quote": "The course is smooth",
      "source": "Waite, The Pictorial Key to the Tarot (1910), parte III",
      "kind": "waite",
-     "motif": null
+     "motif": "barcos"
     }
    ]
   },
@@ -3938,7 +3954,7 @@
      "quote": "A woman, bound and hoodwinked",
      "source": "Waite, The Pictorial Key to the Tarot (1910), parte III",
      "kind": "waite",
-     "motif": null
+     "motif": "venda"
     },
     {
      "x": 0.39,
@@ -4110,7 +4126,7 @@
      "quote": "",
      "source": "Observación sobre la imagen",
      "kind": "visto",
-     "motif": null
+     "motif": "manto"
     },
     {
      "x": 0.38,
@@ -4140,7 +4156,7 @@
      "quote": "holds a sword upright in both hands, while in the act of swift walking",
      "source": "Waite, The Pictorial Key to the Tarot (1910), parte III",
      "kind": "waite",
-     "motif": null
+     "motif": "espada"
     },
     {
      "x": 0.46,
@@ -4190,7 +4206,7 @@
      "quote": "whose sword is swift and sure because he is clean of heart",
      "source": "Waite, The Pictorial Key to the Tarot (1910), parte III",
      "kind": "waite",
-     "motif": null
+     "motif": "espada"
     },
     {
      "x": 0.66,
@@ -4240,7 +4256,7 @@
      "quote": "Her right hand raises the weapon vertically",
      "source": "Waite, The Pictorial Key to the Tarot (1910), parte III",
      "kind": "waite",
-     "motif": null
+     "motif": "espada"
     },
     {
      "x": 0.67,
@@ -4250,7 +4266,7 @@
      "quote": "the left hand is extended, the arm raised",
      "source": "Waite, The Pictorial Key to the Tarot (1910), parte III",
      "kind": "waite",
-     "motif": null
+     "motif": "mano_alzada"
     },
     {
      "x": 0.4,
@@ -4270,7 +4286,7 @@
      "quote": "the hilt rests on an arm of her royal chair",
      "source": "Waite, The Pictorial Key to the Tarot (1910), parte III",
      "kind": "waite",
-     "motif": null
+     "motif": "trono"
     }
    ]
   },
@@ -4300,7 +4316,7 @@
      "quote": "holding the un­sheathed sign of his suit",
      "source": "Waite, The Pictorial Key to the Tarot (1910), parte III",
      "kind": "waite",
-     "motif": null
+     "motif": "espada"
     },
     {
      "x": 0.48,
@@ -4488,7 +4504,7 @@
      "quote": "A sculptor at his work in a monastery.",
      "source": "Waite, The Pictorial Key to the Tarot (1910), parte III",
      "kind": "waite",
-     "motif": null
+     "motif": "edificios"
     },
     {
      "x": 0.16,
@@ -4518,7 +4534,7 @@
      "quote": "",
      "source": "Observación sobre la imagen",
      "kind": "visto",
-     "motif": null
+     "motif": "banco"
     },
     {
      "x": 0.53,
@@ -4606,7 +4622,7 @@
      "quote": "pass a lighted casement",
      "source": "Waite, The Pictorial Key to the Tarot (1910), parte III",
      "kind": "waite",
-     "motif": null
+     "motif": "vitral"
     },
     {
      "x": 0.22,
@@ -4896,7 +4912,7 @@
      "quote": "an archway which gives entrance to a house and domain",
      "source": "Waite, The Pictorial Key to the Tarot (1910), parte III",
      "kind": "waite",
-     "motif": null
+     "motif": "arco"
     },
     {
      "x": 0.63,
@@ -4976,7 +4992,7 @@
      "quote": "",
      "source": "Observación sobre la imagen",
      "kind": "visto",
-     "motif": null
+     "motif": "gorro"
     },
     {
      "x": 0.12,
@@ -4986,7 +5002,7 @@
      "quote": "",
      "source": "Observación sobre la imagen",
      "kind": "visto",
-     "motif": null
+     "motif": "arbol"
     },
     {
      "x": 0.75,

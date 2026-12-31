@@ -1,13 +1,17 @@
 package com.tarotcultural.data.recognition
 
 import android.graphics.Bitmap
+import android.graphics.Rect
 import com.google.mlkit.vision.common.InputImage
+import com.google.mlkit.vision.text.Text
 import com.google.mlkit.vision.text.TextRecognition
 import com.google.mlkit.vision.text.latin.TextRecognizerOptions
 import com.tarotcultural.domain.model.RecognizedTarotCard
 import com.tarotcultural.domain.model.TarotCatalog
 import com.tarotcultural.domain.normalization.ArcanaNameNormalizer
 import com.tarotcultural.domain.recognition.CardRegion
+import com.tarotcultural.domain.recognition.LabelReading
+import com.tarotcultural.domain.recognition.LabelReadings
 import com.tarotcultural.domain.recognition.TarotRecognitionEngine
 import kotlin.coroutines.resume
 import kotlin.coroutines.resumeWithException
@@ -40,30 +44,47 @@ class OcrTarotRecognitionEngine : TarotRecognitionEngine {
                 .addOnFailureListener { cont.resumeWithException(it) }
         }
 
-        val bestByCard = mutableMapOf<String, RecognizedTarotCard>()
-        for (block in text.textBlocks) {
-            for (line in block.lines) {
-                // Varias cartas alineadas pueden caer en UNA línea de OCR:
-                // se prueba la línea completa y sus n-gramas de palabras.
-                for (candidateText in wordNgrams(line.text)) {
-                    val match = ArcanaNameNormalizer.normalizeFuzzy(candidateText) ?: continue
-                    val card = TarotCatalog.byId(match.cardId) ?: continue
-                    val box = line.boundingBox
-                    val candidate = RecognizedTarotCard(
-                        cardId = match.cardId,
-                        name = card.canonicalName,
-                        confidence = match.score,
-                        boundingBox = box?.let { "${it.left},${it.top},${it.right},${it.bottom}" } ?: "",
-                        orientation = null
-                    )
-                    val existing = bestByCard[match.cardId]
-                    if (existing == null || candidate.confidence > existing.confidence) {
-                        bestByCard[match.cardId] = candidate
-                    }
-                }
+        val found = mutableListOf<Pair<LabelReading, Rect?>>()
+        for (line in text.textBlocks.flatMap { it.lines }) {
+            // Varias cartas alineadas pueden caer en UNA línea de OCR:
+            // se prueba la línea completa y sus n-gramas de palabras.
+            for (candidateText in wordNgrams(line.text)) {
+                val match = ArcanaNameNormalizer.normalizeFuzzy(candidateText) ?: continue
+                val box = boxOf(candidateText, line)
+                found += LabelReading(
+                    cardId = match.cardId,
+                    score = match.score,
+                    numeralOnly = match.numeralOnly,
+                    centerX = box?.exactCenterX() ?: 0f,
+                    width = box?.width()?.toFloat() ?: 0f
+                ) to line.boundingBox
             }
         }
-        return bestByCard.values.sortedByDescending { it.confidence }
+
+        val kept = LabelReadings.withoutRedundantNumerals(found.map { it.first }).toSet()
+        return found.filter { it.first in kept }
+            .groupBy { it.first.cardId }
+            .mapNotNull { (cardId, readings) ->
+                val (best, box) = readings.maxBy { it.first.score }
+                val card = TarotCatalog.byId(cardId) ?: return@mapNotNull null
+                RecognizedTarotCard(
+                    cardId = cardId,
+                    name = card.canonicalName,
+                    confidence = best.score,
+                    boundingBox = box?.let { "${it.left},${it.top},${it.right},${it.bottom}" } ?: "",
+                    orientation = null
+                )
+            }
+            .sortedByDescending { it.confidence }
+    }
+
+    /** Caja de esas palabras dentro de la línea, que puede abarcar varias cartas. */
+    private fun boxOf(words: String, line: Text.Line): Rect? {
+        val wanted = words.split(Regex("\\s+"))
+        val at = line.elements.windowed(wanted.size).firstOrNull { w -> w.map { it.text } == wanted }
+        val boxes = at?.mapNotNull { it.boundingBox }.orEmpty()
+        if (boxes.isEmpty()) return line.boundingBox
+        return Rect(boxes.minOf { it.left }, boxes.minOf { it.top }, boxes.maxOf { it.right }, boxes.maxOf { it.bottom })
     }
 
     /** La línea completa más sus n-gramas de 1 a 4 palabras. */

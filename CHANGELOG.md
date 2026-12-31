@@ -2,6 +2,24 @@
 
 Formato basado en [Keep a Changelog](https://keepachangelog.com/es-ES/1.1.0/).
 
+## [0.13.0] - 2026-12-30
+
+- La red permite comparar dos cartas y consultar los pasos, las atribuciones
+  alternativas y las obras en común. Se conservan las búsquedas al volver.
+- 49 vínculos nuevos de motivos de la lupa. El dibujo permite recorrer todos
+  los vecinos y cambia a una lista con letra ampliada o poco espacio.
+- El taller conserva los recortes antiguos de Dodal y guarda los fondos de color.
+  Solo la acción de borrado explícita elimina cartas guardadas.
+- La galería está disponible antes de solicitar acceso a la cámara. La pantalla
+  de resultados explica la puntuación visual y avisa de las cartas repetidas.
+- Correcciones de redacción y de las fichas de El Loco, La Justicia y La Luna.
+- El número romano de una carta ya no añade otra a los resultados si se leyó el
+  nombre: El Ermitaño («VIIII») o la Fuerza de Waite («VIII») sumaban La Justicia.
+- La app ocupa menos: el modelo de visión se lee del propio paquete, sin copiarlo
+  (96 MB menos en el teléfono), y la versión de lanzamiento no lleva código sin usar.
+- Los dibujos del Rider-Waite figuran «Con permiso», en la línea de tiempo y en las
+  condiciones, y no como de dominio público.
+
 ## [0.12.0] - 2026-12-30
 
 El taller, rehecho; y un capítulo sobre los dioses de Egipto y el mazo Thoth.

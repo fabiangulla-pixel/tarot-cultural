@@ -89,7 +89,7 @@ fun HomeScreen(actions: HomeActions) {
         Entry("IV", "La cábala y el tarot", "El Árbol de la Vida, las letras y cómo llegaron a las cartas", actions.onCabala)
         Entry("V", "Egipto y el mazo Thoth", "Isis, Anubis y compañía: el mito egipcio y la baraja de Crowley y Harris", actions.onEgypt)
         Entry("VI", "Jung y el tarot", "Arquetipos, el viaje del Loco y lo que discuten los historiadores", actions.onJung)
-        Entry("VII", "Notas de clase", "Lo que se dijo en el curso, carta por carta", actions.onNotes)
+        Entry("VII", "Notas de clase", "Importa transcripciones y consulta su estado", actions.onNotes)
         Entry("VIII", "Crea tu propia carta", "Compón un arcano con más de cien recortes de grabados antiguos", actions.onWorkshop)
         Spacer(Modifier.height(24.dp))
         Text(

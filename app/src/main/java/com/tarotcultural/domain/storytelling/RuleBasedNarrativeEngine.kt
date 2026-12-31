@@ -107,7 +107,7 @@ class RuleBasedNarrativeEngine : TarotNarrativeEngine {
                 val (a, b) = contrasts.first()
                 "entre ${ThemeLexicon.readable(a)} y ${ThemeLexicon.readable(b)}"
             }
-            shared.isNotEmpty() -> "bajo el signo de ${ThemeLexicon.readable(shared.first())}"
+            shared.isNotEmpty() -> "bajo el signo de ${ThemeLexicon.readable(shared.first())}".replace("de el ", "del ")
             else -> "en diálogo"
         }
         return joinNames(cards) + ": " + axis
@@ -173,9 +173,17 @@ class RuleBasedNarrativeEngine : TarotNarrativeEngine {
         // Párrafo 3: cierre con la convergencia documentada.
         if (shared.isNotEmpty()) {
             val sharedReadable = joinList(shared.take(3).map { ThemeLexicon.readable(it) })
-            paragraphs += "Leídas juntas, estas cartas no predicen: conversan. Comparten " +
-                sharedReadable + ", y en esa conversación el conjunto reorienta lo que cada " +
-                "imagen dice por separado hacia una historia común."
+            val clues = cards.mapNotNull { card ->
+                val words = card.symbolicKeywords + card.visualMotifs + card.narrativeHooks
+                val clue = words.firstOrNull { shared.first() in detectThemes(it) } ?: return@mapNotNull null
+                "${withArticle(card.canonicalName)} («$clue»)"
+            }
+            if (clues.size >= 2) {
+                paragraphs += "En las fichas, ${ThemeLexicon.readable(shared.first())} aparece en " +
+                    joinList(clues.take(3)) + "."
+            } else {
+                paragraphs += "Los ejes de esta lectura son $sharedReadable."
+            }
         }
 
         return paragraphs.take(3)

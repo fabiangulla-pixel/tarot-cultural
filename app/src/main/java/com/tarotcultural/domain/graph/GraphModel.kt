@@ -184,7 +184,7 @@ enum class RelationType(
     SHOWS("muestra", "muestra, en el mazo de Waite y Smith,", "aparece, en el mazo de Waite y Smith, en", RelationGroup.SYMBOLS),
     ARCHETYPE("arquetipo", "se lee como", "se reconoce en", RelationGroup.PSYCHOLOGY),
     APPEARS_IN("aparece_en", "aparece en", "usa la carta", RelationGroup.CULTURE),
-    EVOKES("evoca_dios", "se ha unido a", "se ha visto en", RelationGroup.DEITIES),
+    EVOKES("evoca_dios", "evoca a", "se ha visto en", RelationGroup.DEITIES),
     DIVINE_CHILD("hijo_divino", "desciende de", "engendra a", RelationGroup.DEITIES),
     DIVINE_CONSORT("pareja_divina", "forma pareja con", "forma pareja con", RelationGroup.DEITIES),
     DIVINE_FUSION("fusion_divina", "se funde con", "se funde con", RelationGroup.DEITIES),

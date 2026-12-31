@@ -12,7 +12,9 @@ import com.tarotcultural.domain.vision.VisionDecoder
 import com.tarotcultural.domain.vision.VisionGuess
 import com.tarotcultural.domain.vision.VisualPreprocessor
 import java.io.File
+import java.nio.ByteBuffer
 import java.nio.FloatBuffer
+import java.nio.channels.FileChannel
 import kotlinx.coroutines.sync.Mutex
 import kotlinx.coroutines.sync.withLock
 import kotlinx.serialization.Serializable
@@ -53,30 +55,32 @@ class OnnxCardClassifier private constructor(
     private val mutex = Mutex()
     private var session: OrtSession? = null
 
-    /** Abre la sesión (copia el modelo a disco la primera vez). Seguro de llamar varias veces. */
+    /** Abre la sesión. Seguro de llamar varias veces. */
     suspend fun warmUp() {
         mutex.withLock { sessionLocked() }
     }
 
     private fun sessionLocked(): OrtSession {
         session?.let { return it }
-        val file = File(context.filesDir, "vision/${spec.sha256.take(12)}.onnx")
-        if (!file.exists()) {
-            file.parentFile?.mkdirs()
-            // Se borran modelos de versiones anteriores para no acumular cientos de MB.
-            file.parentFile?.listFiles()?.forEach { it.delete() }
-            val tmp = File(file.path + ".tmp")
-            context.assets.open("vision/${spec.modelo}").use { input ->
-                tmp.outputStream().use { input.copyTo(it, 1 shl 20) }
-            }
-            tmp.renameTo(file)
-        }
+        // Hasta la 0.13.0 el modelo se copiaba aquí: 96 MB repetidos en el teléfono.
+        File(context.filesDir, "vision").deleteRecursively()
         val options = OrtSession.SessionOptions().apply {
             setIntraOpNumThreads(4)
             setOptimizationLevel(OrtSession.SessionOptions.OptLevel.ALL_OPT)
         }
-        return env.createSession(file.absolutePath, options).also { session = it }
+        return env.createSession(mapModel(), options).also { session = it }
     }
+
+    /**
+     * El modelo, leído del propio APK sin copiarlo. Exige que vaya sin comprimir
+     * (`noCompress` en build.gradle.kts); si no, `openFd` lanza una excepción.
+     */
+    private fun mapModel(): ByteBuffer =
+        context.assets.openFd("vision/${spec.modelo}").use { fd ->
+            fd.createInputStream().use {
+                it.channel.map(FileChannel.MapMode.READ_ONLY, fd.startOffset, fd.declaredLength)
+            }
+        }
 
     suspend fun classify(image: Bitmap, region: CardRegion?): VisionGuess = mutex.withLock {
         val s = sessionLocked()

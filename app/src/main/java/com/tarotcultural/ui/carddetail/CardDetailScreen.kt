@@ -235,6 +235,11 @@ fun CardDetailScreen(
                 horizontalArrangement = Arrangement.spacedBy(8.dp),
                 verticalArrangement = Arrangement.spacedBy(8.dp)
             ) {
+                if (graph != null) {
+                    ChapterChip("La red · ${graph.degree("card:$cardId")}", selected = false) {
+                        onExplore("card:$cardId")
+                    }
+                }
                 chapters.forEach { (title, _) ->
                     ChapterChip(title, selected = open[title] == true) {
                         open[title] = true
@@ -316,7 +321,7 @@ private fun GraphSection(
     onShowEvidence: (Viewed) -> Unit,
     onExplore: (String) -> Unit
 ) {
-    var expanded by remember { mutableStateOf(false) }
+    var expanded by rememberSaveable(nodeId) { mutableStateOf(false) }
     var filter by remember { mutableStateOf(GraphFilter.DEFAULT) }
     val arrow by animateFloatAsState(if (expanded) 180f else 0f, ArcanMotion.enter(360), label = "flecha")
     Column(modifier = Modifier.fillMaxWidth()) {
@@ -396,8 +401,8 @@ private fun Section(
     items: List<String>,
     expanded: Boolean,
     onToggle: () -> Unit,
-    bullets: Boolean = true,
     modifier: Modifier = Modifier,
+    bullets: Boolean = true,
     content: (@Composable () -> Unit)? = null
 ) {
     val arrow by animateFloatAsState(

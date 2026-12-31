@@ -52,8 +52,8 @@ import kotlin.math.cos
 import kotlin.math.sin
 
 /**
- * Lámina esquemática: la clave iconográfica de una carta cuyo dibujo no se
- * puede mostrar (el Rider-Waite, protegido en Colombia hasta 2032). Cada
+ * Lámina esquemática: la clave iconográfica de una carta cuyo dibujo no va en
+ * el paquete (el Rider-Waite, si se genera sin sus imágenes). Cada
  * elemento de la escena va en su zona como pictograma propio con su nombre:
  * se cuenta qué hay y dónde, sin copiar cómo lo dibujó Pamela Colman Smith.
  */

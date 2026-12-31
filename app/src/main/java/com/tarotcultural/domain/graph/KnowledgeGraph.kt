@@ -45,7 +45,7 @@ class KnowledgeGraph(nodes: Collection<GraphNode>, assertions: Collection<Assert
     private val verifiable: Map<String, Boolean> = this.assertions.associate { it.id to computeVerifiable(it) }
 
     fun passes(a: Assertion, filter: GraphFilter): Boolean {
-        if (!filter.includeSeed && !isVerifiable(a)) return false
+        if (!isVerifiable(a) && (!filter.includeSeed || a.evidence.isNotEmpty())) return false
         val traditions = filter.traditions ?: return true
         return a.tradition == null || a.tradition in traditions
     }
@@ -214,6 +214,11 @@ class KnowledgeGraph(nodes: Collection<GraphNode>, assertions: Collection<Assert
         for ((card, bridges) in byCard) for (b in bridges) byBridge.getOrPut(b) { mutableSetOf() } += card
         return BridgeIndex(byCard, byBridge)
     }
+
+    /** Las obras de una escena concreta sirven para comparar usos, no como atajos de la red. */
+    fun sharedScenes(a: String, b: String, filter: GraphFilter): List<List<Assertion>> =
+        sharedNeighbors(listOf(a, b), filter).values
+            .filter { links -> links.all { it.type == RelationType.APPEARS_IN } }
 
     /** Afirmaciones que unen dos cartas directamente. */
     fun directRelations(a: String, b: String, filter: GraphFilter = GraphFilter.DEFAULT): List<Assertion> =

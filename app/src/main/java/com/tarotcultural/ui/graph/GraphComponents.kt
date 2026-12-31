@@ -1,5 +1,12 @@
 package com.tarotcultural.ui.graph
 
+import androidx.compose.foundation.layout.FlowRow
+import androidx.compose.foundation.layout.ExperimentalLayoutApi
+import androidx.compose.material3.TextButton
+import androidx.compose.runtime.getValue
+import androidx.compose.runtime.setValue
+import androidx.compose.runtime.mutableStateOf
+import androidx.compose.runtime.saveable.rememberSaveable
 import androidx.compose.foundation.Canvas
 import androidx.compose.foundation.background
 import androidx.compose.foundation.border
@@ -15,8 +22,6 @@ import androidx.compose.foundation.layout.navigationBarsPadding
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.size
 import androidx.compose.foundation.layout.width
-import androidx.compose.foundation.lazy.LazyRow
-import androidx.compose.foundation.lazy.items
 import androidx.compose.foundation.shape.CircleShape
 import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.automirrored.filled.KeyboardArrowRight
@@ -140,21 +145,41 @@ fun ToggleChip(label: String, selected: Boolean, onClick: () -> Unit) {
 }
 
 /**
- * Filtros comunes en una sola fila deslizable: tradición (todas o una) y si se
+ * Filtros comunes: tradición (todas o una) y si se
  * incluyen las asociaciones del catálogo que no citan fuente.
  */
 @Composable
 fun FilterBar(graph: KnowledgeGraph, filter: GraphFilter, onChange: (GraphFilter) -> Unit) {
-    LazyRow(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
-        item { ToggleChip("Todas las tradiciones", filter.traditions == null) { onChange(filter.copy(traditions = null)) } }
-        items(graph.traditions) { t ->
-            ToggleChip(Traditions.label(t) ?: t, filter.traditions == setOf(t)) {
-                onChange(filter.copy(traditions = setOf(t)))
-            }
+    var choosing by rememberSaveable { mutableStateOf(false) }
+    val current = filter.traditions?.singleOrNull()
+    Column {
+        ToggleChip("Incluir sin fuente", filter.includeSeed) {
+            onChange(filter.copy(includeSeed = !filter.includeSeed))
         }
-        item {
-            ToggleChip("Incluir sin fuente", filter.includeSeed) {
-                onChange(filter.copy(includeSeed = !filter.includeSeed))
+        TextButton(onClick = { choosing = true }) {
+            Text((Traditions.label(current) ?: "Todas las tradiciones") + " ›", color = Arcan.Vermilion)
+        }
+        if (current != null) Text("También se incluyen los vínculos sin tradición asignada.",
+            style = MaterialTheme.typography.bodySmall, color = Arcan.InkMuted)
+    }
+    if (choosing) TraditionPicker(graph, current, onDismiss = { choosing = false }) {
+        onChange(filter.copy(traditions = it?.let { id -> setOf(id) }))
+        choosing = false
+    }
+}
+
+@OptIn(ExperimentalMaterial3Api::class, ExperimentalLayoutApi::class)
+@Composable
+private fun TraditionPicker(graph: KnowledgeGraph, current: String?, onDismiss: () -> Unit, select: (String?) -> Unit) {
+    ModalBottomSheet(onDismissRequest = onDismiss, containerColor = Arcan.Card) {
+        Column(Modifier.fillMaxWidth().sheetMaxHeight().verticalScroll(rememberScrollState())
+            .padding(24.dp).navigationBarsPadding()) {
+            Text("Tradiciones", style = MaterialTheme.typography.headlineSmall)
+            FlowRow(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
+                ToggleChip("Todas", current == null) { select(null) }
+                graph.traditions.forEach { id ->
+                    ToggleChip(Traditions.label(id) ?: id, current == id) { select(id) }
+                }
             }
         }
     }
@@ -176,7 +201,7 @@ fun RelationsList(
     if (relations.isEmpty()) {
         Text(
             if (filter.includeSeed) "No hay relaciones con estos filtros."
-            else "No hay relaciones con fuente para estos filtros. Prueba a incluir las que no la tienen.",
+            else "No hay relaciones con fuente en esta selección. Prueba con todas las tradiciones o incluye los vínculos sin fuente.",
             style = MaterialTheme.typography.bodyMedium,
             color = Arcan.InkMuted,
             modifier = Modifier.padding(top = 12.dp)
@@ -253,8 +278,7 @@ fun KindredCards(graph: KnowledgeGraph, cardNode: String, filter: GraphFilter, o
         Spacer(Modifier.height(20.dp))
         Eyebrow("Cartas afines")
         Text(
-            "Las que más comparten con esta en la red. Es una deducción de la app, no lo que dice una obra. " +
-                "Los símbolos son los del mazo de Waite y Smith.",
+            "Afinidades calculadas por ArcanApp. Toca una carta para explorar su red.",
             style = MaterialTheme.typography.bodySmall,
             color = Arcan.InkMuted,
             modifier = Modifier.padding(top = 4.dp, bottom = 4.dp)
@@ -273,7 +297,10 @@ fun KindredCards(graph: KnowledgeGraph, cardNode: String, filter: GraphFilter, o
                     }
                     if (k.shared.isNotEmpty()) {
                         Text(
-                            "Comparten: " + k.shared.joinToString(" · ") { graph.label(it) },
+                            "Comparten: " + k.shared.joinToString(" · ") {
+                                val label = graph.label(it)
+                                if (graph.degree(it) == 0) "$label (sin fuente)" else label
+                            },
                             style = MaterialTheme.typography.bodyMedium,
                             color = Arcan.InkSoft
                         )
@@ -316,14 +343,13 @@ fun EvidenceSheet(
             Fact("Tipo", "${a.type.group.label}: ${a.type.forward}")
             Fact("Tradición", Traditions.label(a.tradition) ?: "No depende de una tradición")
             Fact("Origen", "${a.origin.label}. ${a.origin.explain(a.evidence.isNotEmpty())}")
-            Fact("Estado", "${a.status.label} · versión ${a.version}")
+            Fact("Registro", "Versión ${a.version}")
             Spacer(Modifier.height(16.dp))
             Eyebrow("Fuentes")
             Spacer(Modifier.height(8.dp))
             if (a.evidence.isEmpty()) {
                 Text(
-                    "Sin fuente citada. Es una asociación editorial del catálogo de ArcanApp, " +
-                        "no la afirmación de una obra.",
+                    "Asociación editorial del catálogo de ArcanApp sin fuente citada.",
                     style = MaterialTheme.typography.bodyMedium,
                     color = Arcan.Alert
                 )

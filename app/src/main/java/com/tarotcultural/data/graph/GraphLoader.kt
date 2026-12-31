@@ -57,7 +57,12 @@ object GraphLoader {
     }
 
     internal fun parse(text: String, warn: (String) -> Unit = {}): GraphFile? {
-        val file = json.decodeFromString<GraphFile>(text)
+        val file = try {
+            json.decodeFromString<GraphFile>(text)
+        } catch (e: IllegalArgumentException) {
+            warn("Grafo ilegible: ${e.message}")
+            return null
+        }
         if (file.schemaVersion != SCHEMA_VERSION) {
             warn("Esquema ${file.schemaVersion} no soportado (se esperaba $SCHEMA_VERSION)")
             return null

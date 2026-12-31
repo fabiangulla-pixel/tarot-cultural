@@ -1053,6 +1053,16 @@
    "label": "El ángel"
   },
   {
+   "id": "symbol:motivo_arbol",
+   "type": "symbol",
+   "label": "Los árboles"
+  },
+  {
+   "id": "symbol:motivo_arco",
+   "type": "symbol",
+   "label": "Los arcos"
+  },
+  {
    "id": "symbol:motivo_aves",
    "type": "symbol",
    "label": "Las aves"
@@ -1061,6 +1071,11 @@
    "id": "symbol:motivo_balanza",
    "type": "symbol",
    "label": "La balanza"
+  },
+  {
+   "id": "symbol:motivo_banco",
+   "type": "symbol",
+   "label": "El banco"
   },
   {
    "id": "symbol:motivo_barcos",
@@ -1078,9 +1093,19 @@
    "label": "El caballo"
   },
   {
+   "id": "symbol:motivo_cetro",
+   "type": "symbol",
+   "label": "Los cetros"
+  },
+  {
    "id": "symbol:motivo_columnas",
    "type": "symbol",
    "label": "Las columnas"
+  },
+  {
+   "id": "symbol:motivo_copa",
+   "type": "symbol",
+   "label": "La copa"
   },
   {
    "id": "symbol:motivo_corona",
@@ -1093,6 +1118,16 @@
    "label": "Torres, casas y ciudades"
   },
   {
+   "id": "symbol:motivo_esfinge",
+   "type": "symbol",
+   "label": "Las esfinges"
+  },
+  {
+   "id": "symbol:motivo_espada",
+   "type": "symbol",
+   "label": "La espada"
+  },
+  {
    "id": "symbol:motivo_estrellas",
    "type": "symbol",
    "label": "Las estrellas"
@@ -1101,6 +1136,11 @@
    "id": "symbol:motivo_globo",
    "type": "symbol",
    "label": "El globo"
+  },
+  {
+   "id": "symbol:motivo_gorro",
+   "type": "symbol",
+   "label": "El gorro rojo"
   },
   {
    "id": "symbol:motivo_guirnalda",
@@ -1128,6 +1168,16 @@
    "label": "La luna"
   },
   {
+   "id": "symbol:motivo_mano_alzada",
+   "type": "symbol",
+   "label": "La mano alzada"
+  },
+  {
+   "id": "symbol:motivo_manto",
+   "type": "symbol",
+   "label": "Los mantos"
+  },
+  {
    "id": "symbol:motivo_montanas",
    "type": "symbol",
    "label": "Las montañas"
@@ -1148,6 +1198,16 @@
    "label": "El perro y el lobo"
   },
   {
+   "id": "symbol:motivo_puente",
+   "type": "symbol",
+   "label": "Los puentes"
+  },
+  {
+   "id": "symbol:motivo_rocio",
+   "type": "symbol",
+   "label": "El rocío"
+  },
+  {
    "id": "symbol:motivo_rosas",
    "type": "symbol",
    "label": "Las rosas"
@@ -1166,6 +1226,26 @@
    "id": "symbol:motivo_toro",
    "type": "symbol",
    "label": "El toro"
+  },
+  {
+   "id": "symbol:motivo_trono",
+   "type": "symbol",
+   "label": "Los tronos"
+  },
+  {
+   "id": "symbol:motivo_vara",
+   "type": "symbol",
+   "label": "La vara que se sostiene"
+  },
+  {
+   "id": "symbol:motivo_venda",
+   "type": "symbol",
+   "label": "Los ojos vendados"
+  },
+  {
+   "id": "symbol:motivo_vitral",
+   "type": "symbol",
+   "label": "Los vitrales"
   },
   {
    "id": "tradition:golden_dawn",
@@ -7467,6 +7547,25 @@
    "note": "La paloma: Una paloma, con una hostia marcada con la cruz en el pico, desciende a dejarla en la copa."
   },
   {
+   "id": "base:muestra:card:ace_of_cups->symbol:motivo_copa",
+   "type": "muestra",
+   "from": "card:ace_of_cups",
+   "to": "symbol:motivo_copa",
+   "directed": true,
+   "tradition": null,
+   "deck": null,
+   "evidence": [
+    {
+     "work": "work:waite",
+     "locator": "parte III"
+    }
+   ],
+   "status": "revisada",
+   "origin": "fuente",
+   "version": 1,
+   "note": "La copa: La mano sostiene la copa en la palma."
+  },
+  {
    "id": "base:muestra:card:ace_of_cups->symbol:motivo_nubes",
    "type": "muestra",
    "from": "card:ace_of_cups",
@@ -7484,6 +7583,25 @@
    "origin": "fuente",
    "version": 1,
    "note": "La nube: La mano sale de la nube, como en todos los ases."
+  },
+  {
+   "id": "base:muestra:card:ace_of_cups->symbol:motivo_rocio",
+   "type": "muestra",
+   "from": "card:ace_of_cups",
+   "to": "symbol:motivo_rocio",
+   "directed": true,
+   "tradition": null,
+   "deck": null,
+   "evidence": [
+    {
+     "work": "work:waite",
+     "locator": "parte III"
+    }
+   ],
+   "status": "revisada",
+   "origin": "fuente",
+   "version": 1,
+   "note": "El rocío: El rocío del agua cae por todos lados."
   },
   {
    "id": "base:muestra:card:ace_of_pentacles->symbol:motivo_lirios",
@@ -7541,6 +7659,25 @@
    "origin": "fuente",
    "version": 1,
    "note": "La corona: La punta de la espada está rodeada por una corona."
+  },
+  {
+   "id": "base:muestra:card:ace_of_swords->symbol:motivo_espada",
+   "type": "muestra",
+   "from": "card:ace_of_swords",
+   "to": "symbol:motivo_espada",
+   "directed": true,
+   "tradition": null,
+   "deck": null,
+   "evidence": [
+    {
+     "work": "work:waite",
+     "locator": "parte III"
+    }
+   ],
+   "status": "revisada",
+   "origin": "fuente",
+   "version": 1,
+   "note": "La espada: Una mano sale de una nube empuñando una espada."
   },
   {
    "id": "base:muestra:card:ace_of_swords->symbol:motivo_nubes",
@@ -7714,6 +7851,120 @@
    "note": "La ciudad: Al fondo, lejos, una ciudad."
   },
   {
+   "id": "base:muestra:card:eight_of_swords->symbol:motivo_venda",
+   "type": "muestra",
+   "from": "card:eight_of_swords",
+   "to": "symbol:motivo_venda",
+   "directed": true,
+   "tradition": null,
+   "deck": null,
+   "evidence": [
+    {
+     "work": "work:waite",
+     "locator": "parte III"
+    }
+   ],
+   "status": "revisada",
+   "origin": "fuente",
+   "version": 1,
+   "note": "La venda: Una mujer atada y con los ojos vendados."
+  },
+  {
+   "id": "base:muestra:card:five_of_cups->symbol:motivo_edificios",
+   "type": "muestra",
+   "from": "card:five_of_cups",
+   "to": "symbol:motivo_edificios",
+   "directed": true,
+   "tradition": null,
+   "deck": null,
+   "evidence": [
+    {
+     "work": "work:waite",
+     "locator": "parte III"
+    }
+   ],
+   "status": "revisada",
+   "origin": "fuente",
+   "version": 1,
+   "note": "El torreón: El puente lleva a una pequeña torre o heredad."
+  },
+  {
+   "id": "base:muestra:card:five_of_cups->symbol:motivo_manto",
+   "type": "muestra",
+   "from": "card:five_of_cups",
+   "to": "symbol:motivo_manto",
+   "directed": true,
+   "tradition": null,
+   "deck": null,
+   "evidence": [
+    {
+     "work": "work:waite",
+     "locator": "parte III"
+    }
+   ],
+   "status": "revisada",
+   "origin": "fuente",
+   "version": 1,
+   "note": "La figura del manto: Una figura oscura, envuelta en un manto, mira de lado tres copas caídas."
+  },
+  {
+   "id": "base:muestra:card:five_of_cups->symbol:motivo_puente",
+   "type": "muestra",
+   "from": "card:five_of_cups",
+   "to": "symbol:motivo_puente",
+   "directed": true,
+   "tradition": null,
+   "deck": null,
+   "evidence": [
+    {
+     "work": "work:waite",
+     "locator": "parte III"
+    }
+   ],
+   "status": "revisada",
+   "origin": "fuente",
+   "version": 1,
+   "note": "El puente: Al fondo hay un puente."
+  },
+  {
+   "id": "base:muestra:card:five_of_pentacles->symbol:motivo_vitral",
+   "type": "muestra",
+   "from": "card:five_of_pentacles",
+   "to": "symbol:motivo_vitral",
+   "directed": true,
+   "tradition": null,
+   "deck": null,
+   "evidence": [
+    {
+     "work": "work:waite",
+     "locator": "parte III"
+    }
+   ],
+   "status": "revisada",
+   "origin": "fuente",
+   "version": 1,
+   "note": "La ventana iluminada: Pasan junto a una ventana iluminada."
+  },
+  {
+   "id": "base:muestra:card:five_of_swords->symbol:motivo_espada",
+   "type": "muestra",
+   "from": "card:five_of_swords",
+   "to": "symbol:motivo_espada",
+   "directed": true,
+   "tradition": null,
+   "deck": null,
+   "evidence": [
+    {
+     "work": "work:waite",
+     "locator": "parte III"
+    }
+   ],
+   "status": "revisada",
+   "origin": "fuente",
+   "version": 1,
+   "note": "La espada hacia el suelo: Una tercera espada en la mano derecha, con la punta hacia la tierra."
+  },
+  {
    "id": "base:muestra:card:five_of_wands->symbol:motivo_brotes",
    "type": "muestra",
    "from": "card:five_of_wands",
@@ -7731,6 +7982,25 @@
    "origin": "fuente",
    "version": 1,
    "note": "Los brotes: Las varas tienen hojas que brotan de la madera, como en todo el palo de bastos."
+  },
+  {
+   "id": "base:muestra:card:four_of_cups->symbol:motivo_arbol",
+   "type": "muestra",
+   "from": "card:four_of_cups",
+   "to": "symbol:motivo_arbol",
+   "directed": true,
+   "tradition": null,
+   "deck": null,
+   "evidence": [
+    {
+     "work": "work:waite",
+     "locator": "parte III"
+    }
+   ],
+   "status": "revisada",
+   "origin": "fuente",
+   "version": 1,
+   "note": "El árbol: Un joven sentado bajo un árbol."
   },
   {
    "id": "base:muestra:card:four_of_pentacles->symbol:motivo_corona",
@@ -7771,6 +8041,25 @@
    "note": "La ciudad: Detrás, una ciudad con tejados y torres."
   },
   {
+   "id": "base:muestra:card:four_of_swords->symbol:motivo_vitral",
+   "type": "muestra",
+   "from": "card:four_of_swords",
+   "to": "symbol:motivo_vitral",
+   "directed": true,
+   "tradition": null,
+   "deck": null,
+   "evidence": [
+    {
+     "work": "work:laminas_rws",
+     "locator": "El vitral"
+    }
+   ],
+   "status": "revisada",
+   "origin": "fuente",
+   "version": 1,
+   "note": "El vitral: Un vitral con figuras, sobre la efigie."
+  },
+  {
    "id": "base:muestra:card:four_of_wands->symbol:motivo_edificios",
    "type": "muestra",
    "from": "card:four_of_wands",
@@ -7807,6 +8096,25 @@
    "origin": "fuente",
    "version": 1,
    "note": "La guirnalda: De las cuatro grandes varas plantadas en primer plano cuelga una gran guirnalda."
+  },
+  {
+   "id": "base:muestra:card:four_of_wands->symbol:motivo_puente",
+   "type": "muestra",
+   "from": "card:four_of_wands",
+   "to": "symbol:motivo_puente",
+   "directed": true,
+   "tradition": null,
+   "deck": null,
+   "evidence": [
+    {
+     "work": "work:waite",
+     "locator": "parte III"
+    }
+   ],
+   "status": "revisada",
+   "origin": "fuente",
+   "version": 1,
+   "note": "El puente: A su lado, un puente sobre un foso."
   },
   {
    "id": "base:muestra:card:judgement->symbol:motivo_angel",
@@ -7904,6 +8212,25 @@
    "note": "Las columnas: Está sentada entre columnas, como la Sacerdotisa; pero estas abren a un mundo y aquellas a otro."
   },
   {
+   "id": "base:muestra:card:justice->symbol:motivo_espada",
+   "type": "muestra",
+   "from": "card:justice",
+   "to": "symbol:motivo_espada",
+   "directed": true,
+   "tradition": null,
+   "deck": null,
+   "evidence": [
+    {
+     "work": "work:laminas_rws",
+     "locator": "La espada"
+    }
+   ],
+   "status": "revisada",
+   "origin": "fuente",
+   "version": 1,
+   "note": "La espada: Waite no detalla la espada aquí: dice que la carta sigue el simbolismo tradicional y remite a la primera parte."
+  },
+  {
    "id": "base:muestra:card:king_of_cups->symbol:motivo_agua",
    "type": "muestra",
    "from": "card:king_of_cups",
@@ -7940,6 +8267,44 @@
    "origin": "fuente",
    "version": 1,
    "note": "El barco: Del otro lado navega un barco."
+  },
+  {
+   "id": "base:muestra:card:king_of_cups->symbol:motivo_cetro",
+   "type": "muestra",
+   "from": "card:king_of_cups",
+   "to": "symbol:motivo_cetro",
+   "directed": true,
+   "tradition": null,
+   "deck": null,
+   "evidence": [
+    {
+     "work": "work:waite",
+     "locator": "parte III"
+    }
+   ],
+   "status": "revisada",
+   "origin": "fuente",
+   "version": 1,
+   "note": "El cetro corto: Un cetro corto en la mano izquierda."
+  },
+  {
+   "id": "base:muestra:card:king_of_cups->symbol:motivo_copa",
+   "type": "muestra",
+   "from": "card:king_of_cups",
+   "to": "symbol:motivo_copa",
+   "directed": true,
+   "tradition": null,
+   "deck": null,
+   "evidence": [
+    {
+     "work": "work:waite",
+     "locator": "parte III"
+    }
+   ],
+   "status": "revisada",
+   "origin": "fuente",
+   "version": 1,
+   "note": "La gran copa: Sostiene una gran copa en la mano derecha."
   },
   {
    "id": "base:muestra:card:king_of_cups->symbol:motivo_corona",
@@ -8018,6 +8383,25 @@
    "note": "Los pájaros: Dos pájaros vuelan a lo lejos."
   },
   {
+   "id": "base:muestra:card:king_of_swords->symbol:motivo_espada",
+   "type": "muestra",
+   "from": "card:king_of_swords",
+   "to": "symbol:motivo_espada",
+   "directed": true,
+   "tradition": null,
+   "deck": null,
+   "evidence": [
+    {
+     "work": "work:waite",
+     "locator": "parte III"
+    }
+   ],
+   "status": "revisada",
+   "origin": "fuente",
+   "version": 1,
+   "note": "La espada desnuda: Sostiene desenvainado el signo de su palo. Recuerda a la Justicia de los arcanos mayores."
+  },
+  {
    "id": "base:muestra:card:king_of_swords->symbol:motivo_nubes",
    "type": "muestra",
    "from": "card:king_of_swords",
@@ -8094,6 +8478,25 @@
    "note": "El caballo: Cabalga tranquilo."
   },
   {
+   "id": "base:muestra:card:knight_of_cups->symbol:motivo_copa",
+   "type": "muestra",
+   "from": "card:knight_of_cups",
+   "to": "symbol:motivo_copa",
+   "directed": true,
+   "tradition": null,
+   "deck": null,
+   "evidence": [
+    {
+     "work": "work:laminas_rws",
+     "locator": "La copa"
+    }
+   ],
+   "status": "revisada",
+   "origin": "fuente",
+   "version": 1,
+   "note": "La copa: Lleva la copa en alto, delante de sí."
+  },
+  {
    "id": "base:muestra:card:knight_of_pentacles->symbol:motivo_caballo",
    "type": "muestra",
    "from": "card:knight_of_pentacles",
@@ -8132,6 +8535,25 @@
    "note": "El caballo: Cabalga a toda carrera, como dispersando a sus enemigos."
   },
   {
+   "id": "base:muestra:card:knight_of_swords->symbol:motivo_espada",
+   "type": "muestra",
+   "from": "card:knight_of_swords",
+   "to": "symbol:motivo_espada",
+   "directed": true,
+   "tradition": null,
+   "deck": null,
+   "evidence": [
+    {
+     "work": "work:waite",
+     "locator": "parte III"
+    }
+   ],
+   "status": "revisada",
+   "origin": "fuente",
+   "version": 1,
+   "note": "La espada: Casi podría ser Galahad, cuya espada es rápida y certera porque tiene el corazón limpio."
+  },
+  {
    "id": "base:muestra:card:knight_of_wands->symbol:motivo_caballo",
    "type": "muestra",
    "from": "card:knight_of_wands",
@@ -8149,6 +8571,44 @@
    "origin": "fuente",
    "version": 1,
    "note": "El caballo: El movimiento del caballo es la clave del carácter de su jinete: sugiere el ánimo precipitado."
+  },
+  {
+   "id": "base:muestra:card:nine_of_cups->symbol:motivo_banco",
+   "type": "muestra",
+   "from": "card:nine_of_cups",
+   "to": "symbol:motivo_banco",
+   "directed": true,
+   "tradition": null,
+   "deck": null,
+   "evidence": [
+    {
+     "work": "work:laminas_rws",
+     "locator": "El banco"
+    }
+   ],
+   "status": "revisada",
+   "origin": "fuente",
+   "version": 1,
+   "note": "El banco: Está sentado en un banco de madera."
+  },
+  {
+   "id": "base:muestra:card:nine_of_cups->symbol:motivo_gorro",
+   "type": "muestra",
+   "from": "card:nine_of_cups",
+   "to": "symbol:motivo_gorro",
+   "directed": true,
+   "tradition": null,
+   "deck": null,
+   "evidence": [
+    {
+     "work": "work:laminas_rws",
+     "locator": "El gorro rojo"
+    }
+   ],
+   "status": "revisada",
+   "origin": "fuente",
+   "version": 1,
+   "note": "El gorro rojo: Lleva un gorro rojo."
   },
   {
    "id": "base:muestra:card:nine_of_pentacles->symbol:motivo_aves",
@@ -8208,6 +8668,25 @@
    "note": "Las colinas: Detrás de las varas asoman colinas verdes."
   },
   {
+   "id": "base:muestra:card:nine_of_wands->symbol:motivo_vara",
+   "type": "muestra",
+   "from": "card:nine_of_wands",
+   "to": "symbol:motivo_vara",
+   "directed": true,
+   "tradition": null,
+   "deck": null,
+   "evidence": [
+    {
+     "work": "work:waite",
+     "locator": "parte III"
+    }
+   ],
+   "status": "revisada",
+   "origin": "fuente",
+   "version": 1,
+   "note": "La vara en que se apoya: La figura se apoya en su vara."
+  },
+  {
    "id": "base:muestra:card:page_of_cups->symbol:motivo_agua",
    "type": "muestra",
    "from": "card:page_of_cups",
@@ -8227,6 +8706,44 @@
    "note": "El mar: Detrás, el mar con olas."
   },
   {
+   "id": "base:muestra:card:page_of_pentacles->symbol:motivo_arbol",
+   "type": "muestra",
+   "from": "card:page_of_pentacles",
+   "to": "symbol:motivo_arbol",
+   "directed": true,
+   "tradition": null,
+   "deck": null,
+   "evidence": [
+    {
+     "work": "work:laminas_rws",
+     "locator": "Los árboles"
+    }
+   ],
+   "status": "revisada",
+   "origin": "fuente",
+   "version": 1,
+   "note": "Los árboles: A su espalda, un grupo de árboles."
+  },
+  {
+   "id": "base:muestra:card:page_of_pentacles->symbol:motivo_gorro",
+   "type": "muestra",
+   "from": "card:page_of_pentacles",
+   "to": "symbol:motivo_gorro",
+   "directed": true,
+   "tradition": null,
+   "deck": null,
+   "evidence": [
+    {
+     "work": "work:laminas_rws",
+     "locator": "El gorro rojo"
+    }
+   ],
+   "status": "revisada",
+   "origin": "fuente",
+   "version": 1,
+   "note": "El gorro rojo: Lleva un gorro rojo con una tela que le cae por los hombros."
+  },
+  {
    "id": "base:muestra:card:page_of_pentacles->symbol:motivo_montanas",
    "type": "muestra",
    "from": "card:page_of_pentacles",
@@ -8244,6 +8761,25 @@
    "origin": "fuente",
    "version": 1,
    "note": "La montaña: Al fondo, una montaña."
+  },
+  {
+   "id": "base:muestra:card:page_of_swords->symbol:motivo_espada",
+   "type": "muestra",
+   "from": "card:page_of_swords",
+   "to": "symbol:motivo_espada",
+   "directed": true,
+   "tradition": null,
+   "deck": null,
+   "evidence": [
+    {
+     "work": "work:waite",
+     "locator": "parte III"
+    }
+   ],
+   "status": "revisada",
+   "origin": "fuente",
+   "version": 1,
+   "note": "La espada: Sostiene una espada en alto con las dos manos, mientras camina deprisa."
   },
   {
    "id": "base:muestra:card:page_of_swords->symbol:motivo_nubes",
@@ -8284,6 +8820,44 @@
    "note": "El agua: El signo de la copa remite al agua, que aparece en todas las figuras de este palo."
   },
   {
+   "id": "base:muestra:card:queen_of_cups->symbol:motivo_copa",
+   "type": "muestra",
+   "from": "card:queen_of_cups",
+   "to": "symbol:motivo_copa",
+   "directed": true,
+   "tradition": null,
+   "deck": null,
+   "evidence": [
+    {
+     "work": "work:waite",
+     "locator": "parte III"
+    }
+   ],
+   "status": "revisada",
+   "origin": "fuente",
+   "version": 1,
+   "note": "La copa: Mira dentro de una copa, como quien ve visiones en ella."
+  },
+  {
+   "id": "base:muestra:card:queen_of_cups->symbol:motivo_trono",
+   "type": "muestra",
+   "from": "card:queen_of_cups",
+   "to": "symbol:motivo_trono",
+   "directed": true,
+   "tradition": null,
+   "deck": null,
+   "evidence": [
+    {
+     "work": "work:laminas_rws",
+     "locator": "Los querubines del trono"
+    }
+   ],
+   "status": "revisada",
+   "origin": "fuente",
+   "version": 1,
+   "note": "Los querubines del trono: El trono está decorado con figuras de niños, como querubines."
+  },
+  {
    "id": "base:muestra:card:queen_of_pentacles->symbol:motivo_rosas",
    "type": "muestra",
    "from": "card:queen_of_pentacles",
@@ -8301,6 +8875,63 @@
    "origin": "fuente",
    "version": 1,
    "note": "Las rosas: Arriba, un arco de rosas enmarca la escena."
+  },
+  {
+   "id": "base:muestra:card:queen_of_swords->symbol:motivo_espada",
+   "type": "muestra",
+   "from": "card:queen_of_swords",
+   "to": "symbol:motivo_espada",
+   "directed": true,
+   "tradition": null,
+   "deck": null,
+   "evidence": [
+    {
+     "work": "work:waite",
+     "locator": "parte III"
+    }
+   ],
+   "status": "revisada",
+   "origin": "fuente",
+   "version": 1,
+   "note": "La espada: La mano derecha alza el arma en vertical. Pese a la espada, apenas es un símbolo de poder."
+  },
+  {
+   "id": "base:muestra:card:queen_of_swords->symbol:motivo_mano_alzada",
+   "type": "muestra",
+   "from": "card:queen_of_swords",
+   "to": "symbol:motivo_mano_alzada",
+   "directed": true,
+   "tradition": null,
+   "deck": null,
+   "evidence": [
+    {
+     "work": "work:waite",
+     "locator": "parte III"
+    }
+   ],
+   "status": "revisada",
+   "origin": "fuente",
+   "version": 1,
+   "note": "La mano alzada: La mano izquierda está extendida y el brazo en alto."
+  },
+  {
+   "id": "base:muestra:card:queen_of_swords->symbol:motivo_trono",
+   "type": "muestra",
+   "from": "card:queen_of_swords",
+   "to": "symbol:motivo_trono",
+   "directed": true,
+   "tradition": null,
+   "deck": null,
+   "evidence": [
+    {
+     "work": "work:waite",
+     "locator": "parte III"
+    }
+   ],
+   "status": "revisada",
+   "origin": "fuente",
+   "version": 1,
+   "note": "El brazo del trono: La empuñadura descansa en un brazo del trono."
   },
   {
    "id": "base:muestra:card:queen_of_wands->symbol:motivo_leon",
@@ -8379,6 +9010,25 @@
    "note": "La serpiente: Waite no nombra las imágenes una por una: son visiones del espíritu fantástico."
   },
   {
+   "id": "base:muestra:card:seven_of_wands->symbol:motivo_vara",
+   "type": "muestra",
+   "from": "card:seven_of_wands",
+   "to": "symbol:motivo_vara",
+   "directed": true,
+   "tradition": null,
+   "deck": null,
+   "evidence": [
+    {
+     "work": "work:waite",
+     "locator": "parte III"
+    }
+   ],
+   "status": "revisada",
+   "origin": "fuente",
+   "version": 1,
+   "note": "La vara que blande: Blande una vara."
+  },
+  {
    "id": "base:muestra:card:six_of_cups->symbol:motivo_nino",
    "type": "muestra",
    "from": "card:six_of_cups",
@@ -8415,6 +9065,25 @@
    "origin": "fuente",
    "version": 1,
    "note": "La balanza: Pesa el dinero en una balanza."
+  },
+  {
+   "id": "base:muestra:card:six_of_swords->symbol:motivo_barcos",
+   "type": "muestra",
+   "from": "card:six_of_swords",
+   "to": "symbol:motivo_barcos",
+   "directed": true,
+   "tradition": null,
+   "deck": null,
+   "evidence": [
+    {
+     "work": "work:waite",
+     "locator": "parte III"
+    }
+   ],
+   "status": "revisada",
+   "origin": "fuente",
+   "version": 1,
+   "note": "El barquero: Un barquero lleva pasajeros en su batea. La carga es ligera: el trabajo no supera sus fuerzas."
   },
   {
    "id": "base:muestra:card:six_of_wands->symbol:motivo_caballo",
@@ -8588,6 +9257,25 @@
    "note": "Los niños: Los dos niños que bailan no han visto el prodigio, pero son felices a su manera."
   },
   {
+   "id": "base:muestra:card:ten_of_pentacles->symbol:motivo_arco",
+   "type": "muestra",
+   "from": "card:ten_of_pentacles",
+   "to": "symbol:motivo_arco",
+   "directed": true,
+   "tradition": null,
+   "deck": null,
+   "evidence": [
+    {
+     "work": "work:waite",
+     "locator": "parte III"
+    }
+   ],
+   "status": "revisada",
+   "origin": "fuente",
+   "version": 1,
+   "note": "El arco: Un arco que da entrada a una casa y a un dominio."
+  },
+  {
    "id": "base:muestra:card:ten_of_pentacles->symbol:motivo_nino",
    "type": "muestra",
    "from": "card:ten_of_pentacles",
@@ -8645,6 +9333,25 @@
    "note": "El agua: Al fondo, un agua quieta."
   },
   {
+   "id": "base:muestra:card:ten_of_swords->symbol:motivo_manto",
+   "type": "muestra",
+   "from": "card:ten_of_swords",
+   "to": "symbol:motivo_manto",
+   "directed": true,
+   "tradition": null,
+   "deck": null,
+   "evidence": [
+    {
+     "work": "work:laminas_rws",
+     "locator": "El manto rojo"
+    }
+   ],
+   "status": "revisada",
+   "origin": "fuente",
+   "version": 1,
+   "note": "El manto rojo: Un manto rojo cubre en parte el cuerpo."
+  },
+  {
    "id": "base:muestra:card:ten_of_wands->symbol:motivo_brotes",
    "type": "muestra",
    "from": "card:ten_of_wands",
@@ -8683,6 +9390,25 @@
    "note": "La casa: Al fondo, entre árboles, una casa de tejado rojo, en la dirección en que camina."
   },
   {
+   "id": "base:muestra:card:the_chariot->symbol:motivo_esfinge",
+   "type": "muestra",
+   "from": "card:the_chariot",
+   "to": "symbol:motivo_esfinge",
+   "directed": true,
+   "tradition": null,
+   "deck": null,
+   "evidence": [
+    {
+     "work": "work:waite",
+     "locator": "parte II"
+    }
+   ],
+   "status": "revisada",
+   "origin": "fuente",
+   "version": 1,
+   "note": "La esfinge negra: Ha respondido a la esfinge; por eso, siguiendo a Lévi, dos esfinges tiran del carro."
+  },
+  {
    "id": "base:muestra:card:the_chariot->symbol:motivo_estrellas",
    "type": "muestra",
    "from": "card:the_chariot",
@@ -8700,6 +9426,44 @@
    "origin": "fuente",
    "version": 1,
    "note": "El dosel de estrellas: Sobre el auriga, un dosel azul sembrado de estrellas."
+  },
+  {
+   "id": "base:muestra:card:the_devil->symbol:motivo_mano_alzada",
+   "type": "muestra",
+   "from": "card:the_devil",
+   "to": "symbol:motivo_mano_alzada",
+   "directed": true,
+   "tradition": null,
+   "deck": null,
+   "evidence": [
+    {
+     "work": "work:waite",
+     "locator": "parte II"
+    }
+   ],
+   "status": "revisada",
+   "origin": "fuente",
+   "version": 1,
+   "note": "La mano alzada: La mano derecha alzada y extendida es lo contrario de la bendición del Hierofante."
+  },
+  {
+   "id": "base:muestra:card:the_emperor->symbol:motivo_cetro",
+   "type": "muestra",
+   "from": "card:the_emperor",
+   "to": "symbol:motivo_cetro",
+   "directed": true,
+   "tradition": null,
+   "deck": null,
+   "evidence": [
+    {
+     "work": "work:waite",
+     "locator": "parte II"
+    }
+   ],
+   "status": "revisada",
+   "origin": "fuente",
+   "version": 1,
+   "note": "El cetro en cruz: Su cetro tiene forma de cruz ansada."
   },
   {
    "id": "base:muestra:card:the_emperor->symbol:motivo_corona",
@@ -8757,6 +9521,25 @@
    "origin": "fuente",
    "version": 1,
    "note": "La cascada: Más allá del trigal cae una corriente de agua."
+  },
+  {
+   "id": "base:muestra:card:the_empress->symbol:motivo_cetro",
+   "type": "muestra",
+   "from": "card:the_empress",
+   "to": "symbol:motivo_cetro",
+   "directed": true,
+   "tradition": null,
+   "deck": null,
+   "evidence": [
+    {
+     "work": "work:waite",
+     "locator": "parte II"
+    }
+   ],
+   "status": "revisada",
+   "origin": "fuente",
+   "version": 1,
+   "note": "El cetro: El cetro que lleva está coronado por el globo de este mundo."
   },
   {
    "id": "base:muestra:card:the_empress->symbol:motivo_estrellas",
@@ -8873,6 +9656,25 @@
    "note": "La cumbre: Sostiene su faro en lo alto de una eminencia: es una carta de logro."
   },
   {
+   "id": "base:muestra:card:the_hierophant->symbol:motivo_cetro",
+   "type": "muestra",
+   "from": "card:the_hierophant",
+   "to": "symbol:motivo_cetro",
+   "directed": true,
+   "tradition": null,
+   "deck": null,
+   "evidence": [
+    {
+     "work": "work:waite",
+     "locator": "parte II"
+    }
+   ],
+   "status": "revisada",
+   "origin": "fuente",
+   "version": 1,
+   "note": "El cetro de triple cruz: En la mano izquierda sostiene un cetro que remata en la triple cruz."
+  },
+  {
    "id": "base:muestra:card:the_hierophant->symbol:motivo_columnas",
    "type": "muestra",
    "from": "card:the_hierophant",
@@ -8949,6 +9751,44 @@
    "note": "La luna a sus pies: Tiene a sus pies la media luna. Waite la llama reina de la luz prestada."
   },
   {
+   "id": "base:muestra:card:the_high_priestess->symbol:motivo_manto",
+   "type": "muestra",
+   "from": "card:the_high_priestess",
+   "to": "symbol:motivo_manto",
+   "directed": true,
+   "tradition": null,
+   "deck": null,
+   "evidence": [
+    {
+     "work": "work:waite",
+     "locator": "parte II"
+    }
+   ],
+   "status": "revisada",
+   "origin": "fuente",
+   "version": 1,
+   "note": "El manto: Las vestiduras son fluidas y vaporosas; el manto sugiere luz, un resplandor tornasolado."
+  },
+  {
+   "id": "base:muestra:card:the_lovers->symbol:motivo_arbol",
+   "type": "muestra",
+   "from": "card:the_lovers",
+   "to": "symbol:motivo_arbol",
+   "directed": true,
+   "tradition": null,
+   "deck": null,
+   "evidence": [
+    {
+     "work": "work:waite",
+     "locator": "parte II"
+    }
+   ],
+   "status": "revisada",
+   "origin": "fuente",
+   "version": 1,
+   "note": "El árbol de la vida: Detrás del hombre está el árbol de la vida, con doce frutos."
+  },
+  {
    "id": "base:muestra:card:the_lovers->symbol:motivo_serpiente",
    "type": "muestra",
    "from": "card:the_lovers",
@@ -8985,6 +9825,44 @@
    "origin": "fuente",
    "version": 1,
    "note": "El sol: El sol brilla en el cénit."
+  },
+  {
+   "id": "base:muestra:card:the_magician->symbol:motivo_copa",
+   "type": "muestra",
+   "from": "card:the_magician",
+   "to": "symbol:motivo_copa",
+   "directed": true,
+   "tradition": null,
+   "deck": null,
+   "evidence": [
+    {
+     "work": "work:waite",
+     "locator": "parte II"
+    }
+   ],
+   "status": "revisada",
+   "origin": "fuente",
+   "version": 1,
+   "note": "La copa: Sobre la mesa, los cuatro palos del tarot: los elementos de la vida natural. Yacen ante el adepto como fichas, y él los dispone a su voluntad."
+  },
+  {
+   "id": "base:muestra:card:the_magician->symbol:motivo_espada",
+   "type": "muestra",
+   "from": "card:the_magician",
+   "to": "symbol:motivo_espada",
+   "directed": true,
+   "tradition": null,
+   "deck": null,
+   "evidence": [
+    {
+     "work": "work:waite",
+     "locator": "parte II"
+    }
+   ],
+   "status": "revisada",
+   "origin": "fuente",
+   "version": 1,
+   "note": "La espada: Uno de los cuatro palos sobre la mesa: los elementos de la vida natural, que el adepto dispone a su voluntad."
   },
   {
    "id": "base:muestra:card:the_magician->symbol:motivo_lemniscata",
@@ -9063,6 +9941,25 @@
    "note": "La serpiente del cinto: Una serpiente que se muerde la cola. Suele ser la eternidad; aquí, sobre todo, la eternidad de lo alcanzado en el espíritu."
   },
   {
+   "id": "base:muestra:card:the_magician->symbol:motivo_vara",
+   "type": "muestra",
+   "from": "card:the_magician",
+   "to": "symbol:motivo_vara",
+   "directed": true,
+   "tradition": null,
+   "deck": null,
+   "evidence": [
+    {
+     "work": "work:waite",
+     "locator": "parte II"
+    }
+   ],
+   "status": "revisada",
+   "origin": "fuente",
+   "version": 1,
+   "note": "La vara en alto: La mano derecha alza una vara hacia el cielo. Con la otra forma un signo doble: la gracia y la luz bajan de lo alto a lo de abajo."
+  },
+  {
    "id": "base:muestra:card:the_moon->symbol:motivo_agua",
    "type": "muestra",
    "from": "card:the_moon",
@@ -9137,6 +10034,25 @@
    "origin": "fuente",
    "version": 1,
    "note": "El perro: El perro y el lobo son los miedos de la mente natural ante esa salida, cuando solo la guía una luz reflejada."
+  },
+  {
+   "id": "base:muestra:card:the_moon->symbol:motivo_rocio",
+   "type": "muestra",
+   "from": "card:the_moon",
+   "to": "symbol:motivo_rocio",
+   "directed": true,
+   "tradition": null,
+   "deck": null,
+   "evidence": [
+    {
+     "work": "work:waite",
+     "locator": "parte II"
+    }
+   ],
+   "status": "revisada",
+   "origin": "fuente",
+   "version": 1,
+   "note": "El rocío: Cae el rocío del pensamiento; el mensaje es: paz, calma."
   },
   {
    "id": "base:muestra:card:the_star->symbol:motivo_aves",
@@ -9367,6 +10283,44 @@
    "note": "El toro: Las cuatro figuras de las esquinas repiten las de la Rueda de la Fortuna; Waite no las comenta en esta carta."
   },
   {
+   "id": "base:muestra:card:three_of_pentacles->symbol:motivo_banco",
+   "type": "muestra",
+   "from": "card:three_of_pentacles",
+   "to": "symbol:motivo_banco",
+   "directed": true,
+   "tradition": null,
+   "deck": null,
+   "evidence": [
+    {
+     "work": "work:laminas_rws",
+     "locator": "El banco"
+    }
+   ],
+   "status": "revisada",
+   "origin": "fuente",
+   "version": 1,
+   "note": "El banco: El escultor trabaja subido a un banco."
+  },
+  {
+   "id": "base:muestra:card:three_of_pentacles->symbol:motivo_edificios",
+   "type": "muestra",
+   "from": "card:three_of_pentacles",
+   "to": "symbol:motivo_edificios",
+   "directed": true,
+   "tradition": null,
+   "deck": null,
+   "evidence": [
+    {
+     "work": "work:waite",
+     "locator": "parte III"
+    }
+   ],
+   "status": "revisada",
+   "origin": "fuente",
+   "version": 1,
+   "note": "El arco del monasterio: Trabaja en un monasterio."
+  },
+  {
    "id": "base:muestra:card:three_of_swords->symbol:motivo_nubes",
    "type": "muestra",
    "from": "card:three_of_swords",
@@ -9403,6 +10357,25 @@
    "origin": "fuente",
    "version": 1,
    "note": "Los barcos: Mira los barcos que pasan por el mar."
+  },
+  {
+   "id": "base:muestra:card:three_of_wands->symbol:motivo_vara",
+   "type": "muestra",
+   "from": "card:three_of_wands",
+   "to": "symbol:motivo_vara",
+   "directed": true,
+   "tradition": null,
+   "deck": null,
+   "evidence": [
+    {
+     "work": "work:waite",
+     "locator": "parte III"
+    }
+   ],
+   "status": "revisada",
+   "origin": "fuente",
+   "version": 1,
+   "note": "La vara en que se apoya: Se apoya levemente en una de las tres varas."
   },
   {
    "id": "base:muestra:card:two_of_cups->symbol:motivo_leon",
@@ -9481,6 +10454,25 @@
    "note": "La luna: Una luna creciente en el cielo."
   },
   {
+   "id": "base:muestra:card:two_of_swords->symbol:motivo_venda",
+   "type": "muestra",
+   "from": "card:two_of_swords",
+   "to": "symbol:motivo_venda",
+   "directed": true,
+   "tradition": null,
+   "deck": null,
+   "evidence": [
+    {
+     "work": "work:waite",
+     "locator": "parte III"
+    }
+   ],
+   "status": "revisada",
+   "origin": "fuente",
+   "version": 1,
+   "note": "Los ojos vendados: Una figura femenina con los ojos vendados."
+  },
+  {
    "id": "base:muestra:card:two_of_wands->symbol:motivo_globo",
    "type": "muestra",
    "from": "card:two_of_wands",
@@ -9555,6 +10547,25 @@
    "origin": "fuente",
    "version": 1,
    "note": "El águila: Los cuatro seres vivientes de Ezequiel: la intención divina, vista desde fuera."
+  },
+  {
+   "id": "base:muestra:card:wheel_of_fortune->symbol:motivo_esfinge",
+   "type": "muestra",
+   "from": "card:wheel_of_fortune",
+   "to": "symbol:motivo_esfinge",
+   "directed": true,
+   "tradition": null,
+   "deck": null,
+   "evidence": [
+    {
+     "work": "work:waite",
+     "locator": "parte II"
+    }
+   ],
+   "status": "revisada",
+   "origin": "fuente",
+   "version": 1,
+   "note": "La esfinge: La esfinge es el equilibrio dentro del movimiento."
   },
   {
    "id": "base:muestra:card:wheel_of_fortune->symbol:motivo_leon",

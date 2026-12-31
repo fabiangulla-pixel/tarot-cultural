@@ -13,7 +13,10 @@ import java.text.Normalizer
 object ArcanaNameNormalizer {
 
     /** Resultado con score para que el motor de reconocimiento derive confianza. */
-    data class Match(val cardId: String, val score: Float)
+    data class Match(val cardId: String, val score: Float) {
+        /** Solo se leyó un número romano: los nombres puntúan siempre por encima. */
+        val numeralOnly: Boolean get() = score <= NUMERAL_ONLY_SCORE
+    }
 
     private val aliasIndex: Map<String, String> = buildMap {
         for (card in TarotCatalog.cards) {

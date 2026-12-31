@@ -133,7 +133,6 @@ fun ScanScreen(
     // pantalla el estado Done anterior se veía antes del reinicio y la app
     // regresaba sola a los resultados.
     LaunchedEffect(Unit) {
-        if (!hasPermission) permissionLauncher.launch(Manifest.permission.CAMERA)
         viewModel.resetForNewScan()
         viewModel.warmUpVision()
         viewModel.recognition.collect { state ->
@@ -268,7 +267,7 @@ fun ScanScreen(
                 )
             } else if (hasPermission) {
                 Text(
-                    "Encuadra una carta dentro del marco",
+                    "Encuadra una carta o deja visibles los nombres de varias",
                     style = MaterialTheme.typography.bodyMedium,
                     color = Arcan.OnDark.copy(alpha = 0.85f),
                     modifier = Modifier.padding(bottom = 18.dp)
@@ -379,14 +378,14 @@ private fun PermissionRequest(modifier: Modifier, onRequest: () -> Unit) {
         Icon(Icons.Outlined.PhotoCamera, contentDescription = null, tint = Arcan.Ochre, modifier = Modifier.size(40.dp))
         Spacer(Modifier.height(16.dp))
         Text(
-            "Para reconocer una carta, ArcanApp necesita la cámara.",
+            "Elige una foto de la galería o activa la cámara.",
             style = MaterialTheme.typography.titleLarge,
             color = Arcan.OnDark,
             textAlign = TextAlign.Center
         )
         Spacer(Modifier.height(8.dp))
         Text(
-            "También puedes elegir una foto de la galería.",
+            "Para fotografiar varias cartas, procura que se lean los nombres.",
             style = MaterialTheme.typography.bodyMedium,
             color = Arcan.OnDarkMuted,
             textAlign = TextAlign.Center
@@ -400,7 +399,9 @@ private fun PermissionRequest(modifier: Modifier, onRequest: () -> Unit) {
 private fun loadBitmap(context: Context, uri: Uri): Bitmap? = try {
     if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.P) {
         val source = ImageDecoder.createSource(context.contentResolver, uri)
-        ImageDecoder.decodeBitmap(source) { decoder, _, _ ->
+        ImageDecoder.decodeBitmap(source) { decoder, info, _ ->
+            val longest = maxOf(info.size.width, info.size.height)
+            if (longest > 3072) decoder.setTargetSampleSize((longest + 3071) / 3072)
             // software: ML Kit necesita leer los píxeles del bitmap
             decoder.allocator = ImageDecoder.ALLOCATOR_SOFTWARE
         }

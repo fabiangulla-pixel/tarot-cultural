@@ -291,9 +291,10 @@ def esoterico_mayor(card_id: str) -> list[str]:
             f"sistema, que siguieron Papus y Oswald Wirth, {_minuscula(nombre)} lleva la letra "
             f"{LEVI[card_id]}."
         )
+    destinatario = "Al " + nombre[3:] if nombre.startswith("El ") else "A " + _minuscula(nombre)
     gd = (
         "La Golden Dawn (Londres, 1888) rehízo esa correspondencia empezando por el Loco. "
-        f"A {_minuscula(nombre)} le asignó la letra {letra_gd}, {atribucion} y "
+        f"{destinatario} le asignó la letra {letra_gd}, {atribucion} y "
         f"el sendero {sendero} del Árbol de la Vida, que une {s1} ({SEFIROT[s1]}) con "
         f"{s2} ({SEFIROT[s2]}). Waite conocía "
         "ese sistema, pero en 1910 escribió que no adoptaba las letras hebreas porque «casi todas "

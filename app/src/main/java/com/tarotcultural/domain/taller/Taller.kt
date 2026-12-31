@@ -35,15 +35,15 @@ data class Piece(
 /** De dónde vienen las piezas: un mazo o un libro, con su crédito. */
 data class PieceCollection(val id: String, val name: String, val source: String)
 
-data class PieceCatalog(val collections: List<PieceCollection>, val pieces: List<Piece>) {
-    private val byId = pieces.associateBy { it.id }
+data class PieceCatalog(val collections: List<PieceCollection>, val pieces: List<Piece>, val legacy: List<Piece> = emptyList()) {
+    private val byId = (pieces + legacy).associateBy { it.id }
     operator fun get(id: String): Piece? = byId[id]
 
     /** Las cartas guardadas con piezas de la primera versión del taller siguen abriendo. */
     fun current(design: CardDesign): CardDesign = design.copy(
-        pieces = design.pieces.mapNotNull { p ->
+        pieces = design.pieces.map { p ->
             val id = RENAMED[p.pieceId] ?: p.pieceId
-            if (id in byId) p.copy(pieceId = id) else null
+            if (id in byId) p.copy(pieceId = id) else p
         }
     )
 
@@ -92,7 +92,7 @@ data class CardDesign(
     val pieces: List<PlacedPiece> = emptyList(),
     val backdrop: Backdrop = Backdrop.PAPER
 ) {
-    val isBlank: Boolean get() = pieces.isEmpty() && title.isBlank() && number == null
+    val isBlank: Boolean get() = pieces.isEmpty() && title.isBlank() && number == null && backdrop == Backdrop.PAPER
 }
 
 /**

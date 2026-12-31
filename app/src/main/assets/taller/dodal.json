@@ -1,0 +1,67 @@
+{
+ "schemaVersion": 2,
+ "collections": [
+  {
+   "id": "dodal",
+   "name": "Jean Dodal",
+   "source": "Jean Dodal, Lyon, 1701-1715. Bibliothèque nationale de France. Dominio público, vía Wikimedia Commons."
+  }
+ ],
+ "pieces": [
+  {
+   "id": "paisaje_luna",
+   "name": "La laguna, las torres y los perros",
+   "kind": "paisaje",
+   "collection": "dodal",
+   "origin": "Tarot de Jean Dodal, Lyon, 1701-1715",
+   "card": "the_moon",
+   "nodes": [
+    "symbol:motivo_agua",
+    "symbol:motivo_perro",
+    "symbol:motivo_edificios"
+   ],
+   "scale": 1.0,
+   "width": 771,
+   "height": 923
+  },
+  {
+   "id": "cupido",
+   "name": "Cupido",
+   "kind": "cielo",
+   "collection": "dodal",
+   "origin": "Tarot de Jean Dodal, Lyon, 1701-1715",
+   "card": "the_lovers",
+   "nodes": [],
+   "scale": 1.1,
+   "width": 758,
+   "height": 631
+  },
+  {
+   "id": "loco",
+   "name": "El Loco",
+   "kind": "figura",
+   "collection": "dodal",
+   "origin": "Tarot de Jean Dodal, Lyon, 1701-1715",
+   "card": "the_fool",
+   "nodes": [],
+   "scale": 1.0,
+   "width": 751,
+   "height": 1386
+  },
+  {
+   "id": "torre",
+   "name": "La torre herida",
+   "kind": "figura",
+   "collection": "dodal",
+   "origin": "Tarot de Jean Dodal, Lyon, 1701-1715",
+   "card": "the_tower",
+   "nodes": [
+    "symbol:motivo_edificios",
+    "symbol:motivo_corona"
+   ],
+   "scale": 1.1,
+   "width": 769,
+   "height": 1284
+  }
+ ]
+}

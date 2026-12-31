@@ -1,5 +1,7 @@
 package com.tarotcultural.data.taller
 
+import java.nio.file.Files
+import java.nio.file.StandardCopyOption
 import android.content.Context
 import android.content.res.AssetManager
 import android.graphics.Bitmap
@@ -30,10 +32,18 @@ object PieceLoader {
     private const val SCHEMA_VERSION = 2
 
     fun load(context: Context): PieceCatalog = try {
-        build(context.assets.open("$DIR/piezas.json").bufferedReader().use { it.readText() }) { Log.w(TAG, it) }
+        val main = build(context.assets.open("$DIR/piezas.json").bufferedReader().use { it.readText() }) { Log.w(TAG, it) }
+        val legacy = context.assets.open("$DIR/dodal.json").bufferedReader().use { it.readText() }
+        withLegacy(main, legacy)
     } catch (e: IOException) {
         Log.w(TAG, "sin piezas", e)
         EMPTY
+    }
+
+    /** Los recortes de Dodal siguen disponibles para las cartas antiguas, fuera de la bandeja. */
+    fun withLegacy(main: PieceCatalog, text: String): PieceCatalog {
+        val old = build(text)
+        return main.copy(collections = main.collections + old.collections, legacy = old.pieces)
     }
 
     fun build(text: String, warn: (String) -> Unit = {}): PieceCatalog {
@@ -103,6 +113,7 @@ class PieceImages(private val assets: AssetManager) {
 /** Las cartas de la persona: un archivo por carta, solo en el teléfono. */
 class DesignStore(private val dir: File) {
 
+    @Synchronized
     fun all(): List<CardDesign> =
         dir.listFiles { f -> f.extension == "json" }.orEmpty()
             .sortedByDescending { it.name }
@@ -119,18 +130,21 @@ class DesignStore(private val dir: File) {
             }
 
     /** Escribe en un archivo aparte y lo renombra: un corte a la mitad no daña la carta guardada. */
+    @Synchronized
     fun save(design: CardDesign): Boolean = try {
         dir.mkdirs()
         val temp = File(dir, "${design.id}.tmp")
         temp.writeText(encode(design))
         val target = File(dir, "${design.id}.json")
-        temp.renameTo(target) || (target.delete() && temp.renameTo(target))
+        Files.move(temp.toPath(), target.toPath(), StandardCopyOption.ATOMIC_MOVE, StandardCopyOption.REPLACE_EXISTING)
+        true
     } catch (e: IOException) {
         Log.w(TAG, "no se pudo guardar", e)
         false
     }
 
-    fun delete(id: String) { File(dir, "$id.json").delete() }
+    @Synchronized
+    fun delete(id: String): Boolean = File(dir, "$id.json").delete()
 
     companion object {
         fun encode(d: CardDesign): String = json.encodeToString(

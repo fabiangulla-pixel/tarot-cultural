@@ -8,9 +8,8 @@ Salida, dentro de app/src/main/assets/iconografia/:
   Se generan antes de compilar el APK; sin ellas la app muestra solo el texto.
 
 Solo entran imágenes de dominio público o con licencia CC que permite
-redistribuir, con su crédito. El Rider-Waite depende de RWS_CON_IMAGEN: los
-dibujos de Pamela Colman Smith podrían seguir protegidos en Colombia hasta
-2032; sin imagen, la app muestra una lámina esquemática propia.
+redistribuir, con su crédito. La excepción es el Rider-Waite, que se usa con
+permiso (RWS_CON_IMAGEN); sin imagen, la app muestra una lámina esquemática propia.
 
 Uso:
     python linea_tiempo.py
@@ -36,11 +35,11 @@ ANCHO = 400
 ANCHO_LUPA = 900
 ORIGEN_LUPA = RAIZ / "TarotCards/tarot/rider-waite/full"
 
-# Beta privada (decisión del usuario, 27-dic-2026): se muestran las cartas
-# originales del Rider-Waite mientras un ilustrador hace las propias. Antes de
-# publicar en Google Play para todo el público: False y volver a construir el
-# índice (las láminas esquemáticas vuelven solas).
+# Las cartas originales del Rider-Waite se muestran con permiso, confirmado por el
+# titular del proyecto el 30-dic-2026, también en Google Play. Con False y el
+# índice reconstruido vuelven las láminas esquemáticas.
 RWS_CON_IMAGEN = True
+LICENCIA_RWS = "Con permiso"
 
 # Datos de cada mazo: los de la página de Commons de sus archivos (descripción,
 # fecha, autor, crédito). Lo que Commons no dice no se afirma.
@@ -182,14 +181,15 @@ MAZOS = {
         "taller": "Pamela Colman Smith, bajo la dirección de A. E. Waite",
         "coleccion": "William Rider & Son",
         "tradicion": "Tarot ocultista inglés",
-        "nota": "Dibujos de Pamela Colman Smith. Son de dominio público en Estados Unidos, "
-        "pero podrían seguir protegidos en Colombia hasta 2032.",
+        "nota": "Dibujos de Pamela Colman Smith, que se muestran con permiso.",
+        "licencia": LICENCIA_RWS,
         "sin_imagen": not RWS_CON_IMAGEN,
     },
 }
 if not RWS_CON_IMAGEN:
-    MAZOS["rider-waite"]["nota"] += (
-        " En su lugar va una lámina esquemática propia con los elementos de la escena."
+    MAZOS["rider-waite"]["nota"] = (
+        "Dibujos de Pamela Colman Smith. En su lugar va una lámina esquemática "
+        "propia con los elementos de la escena."
     )
 # Mazos de la base que no entran: generado con IA (no es patrimonio) o con
 # triunfos sin equivalencia.
@@ -260,7 +260,7 @@ def construir(con_imagenes=True):
             "deckId": x["mazo"],
             "image": imagen,
             "variant": x["variante"].removeprefix("Variante: ") or None,
-            "license": x["licencia"],
+            "license": meta.get("licencia", x["licencia"]),
             "sourceUrl": x["url_fuente"] or None,
         }
     cartas = {}
