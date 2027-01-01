@@ -33,6 +33,7 @@ import androidx.compose.runtime.Composable
 import androidx.compose.runtime.remember
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
+import androidx.compose.ui.geometry.Offset
 import androidx.compose.ui.platform.LocalDensity
 import androidx.compose.ui.draw.clip
 import androidx.compose.ui.semantics.Role
@@ -45,6 +46,7 @@ import com.tarotcultural.ui.iconography.CardImage
 import com.tarotcultural.ui.iconography.LocalIconography
 import com.tarotcultural.ui.theme.Arcan
 import com.tarotcultural.ui.theme.Eyebrow
+import com.tarotcultural.ui.tiradas.LocalTiradas
 import java.time.LocalDate
 
 /** Destinos de la portada. */
@@ -54,6 +56,7 @@ class HomeActions(
     val onCards: () -> Unit,
     val onDecks: () -> Unit,
     val onGraph: () -> Unit,
+    val onSpreads: () -> Unit,
     val onCabala: () -> Unit,
     val onEgypt: () -> Unit,
     val onJung: () -> Unit,
@@ -124,7 +127,12 @@ private fun Halls(actions: HomeActions, contentWidth: Dp) {
     )
     SuitHall(
         Hall.SWORDS,
-        listOf(HallTile("La red", "Cartas, símbolos y tradiciones, unidos por sus fuentes", actions.onGraph) { NetworkArt() }),
+        listOf(
+            HallTile("La red", "Símbolos que comparten las cartas", actions.onGraph) { NetworkArt() },
+            HallTile("Las tiradas", "Cómo se ordena un relato", actions.onSpreads) {
+                LocalTiradas.current?.spread("celta")?.let { s -> SpreadArt(s.positions.map { Offset(it.x, it.y) to it.crossing }) }
+            }
+        ),
         contentWidth
     )
     SuitHall(

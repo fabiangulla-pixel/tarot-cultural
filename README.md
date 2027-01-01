@@ -9,7 +9,7 @@ contexto social) en lugar de significados adivinatorios. Si se escanean **dos o
 más cartas** en una misma captura, genera además una **narración breve** que
 conecta sus historias y tensiones culturales.
 
-**Versión 0.14.0:** las **78 cartas** (22 mayores + 56 menores) con ficha
+**Versión 0.15.0:** las **78 cartas** (22 mayores + 56 menores) con ficha
 propia, identificadores canónicos agnósticos de mazo (`the_fool`,
 `queen_of_cups`, …) y lectura de rótulos en siete lenguas (español, inglés,
 francés, italiano, alemán, portugués y catalán, más las grafías antiguas de
@@ -20,6 +20,9 @@ está en español. APK instalable en
 
 Novedades desde la 0.1.0:
 
+- **Las tiradas** (0.15.0). Cuatro esquemas históricos explicados como formas de ordenar
+  un relato, sin azar ni interpretación. `assets/tiradas.json` se genera con
+  `corpus_pipeline/tiradas/construir.py`, que lleva el contenido y las fuentes.
 - **Portada por palos** (0.14.0). Cuatro salas con el material de cada palo. Las
   texturas de `assets/portada/` se generan con `C:\dev\arcanapp_corpus\portada_palos\tex.py`
   y se recortan a 1200 × 500.

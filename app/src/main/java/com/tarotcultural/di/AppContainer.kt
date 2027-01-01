@@ -23,6 +23,7 @@ import com.tarotcultural.data.jung.JungLoader
 import com.tarotcultural.data.literatura.LiteraturaLoader
 import com.tarotcultural.data.taller.DesignStore
 import com.tarotcultural.data.taller.PieceLoader
+import com.tarotcultural.data.tiradas.TiradasLoader
 
 /**
  * Inyección de dependencias manual (el proyecto es pequeño; Hilt sería
@@ -64,6 +65,9 @@ class AppContainer(context: Context) {
 
     /** Egipto y el mazo Thoth: el panteón, las cartas y los ensayos. */
     val egipto by lazy { EgiptoLoader.load(appContext) }
+
+    /** Las tiradas: cuatro esquemas históricos y cómo ordenan un relato. */
+    val tiradas by lazy { TiradasLoader.load(appContext) }
 
     /** «Crea tu propia carta»: piezas recortadas de grabados y las cartas guardadas. */
     val pieces by lazy { PieceLoader.load(appContext) }

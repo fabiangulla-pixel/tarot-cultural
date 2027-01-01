@@ -2,6 +2,14 @@
 
 Formato basado en [Keep a Changelog](https://keepachangelog.com/es-ES/1.1.0/).
 
+## [0.15.0] - 2026-12-31
+
+- Las tiradas, capítulo nuevo en la sala de Espadas: tres cartas, la cruz de cinco, la
+  de siete y la cruz celta. Cada lugar explica su papel según la fuente original y
+  lo ilustra con una historia conocida. No baraja, no saca cartas y no interpreta.
+- Cinco ensayos: el método de 1781, las tiradas largas, los escritores y cineastas que
+  usaron una tirada para contar, un ejercicio de clase y lo que no está probado.
+
 ## [0.14.0] - 2026-12-31
 
 - Portada por palos: las ocho entradas de igual peso se reparten en cuatro salas,

@@ -35,12 +35,14 @@ import androidx.compose.ui.Modifier
 import androidx.compose.ui.draw.clipToBounds
 import androidx.compose.ui.draw.rotate
 import androidx.compose.ui.geometry.Offset
+import androidx.compose.ui.geometry.Size
 import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.graphics.ColorFilter
 import androidx.compose.ui.graphics.PathEffect
 import androidx.compose.ui.graphics.asImageBitmap
 import androidx.compose.ui.graphics.drawscope.DrawScope
 import androidx.compose.ui.graphics.drawscope.Stroke
+import androidx.compose.ui.graphics.drawscope.rotate
 import androidx.compose.ui.layout.ContentScale
 import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.platform.LocalDensity
@@ -119,7 +121,7 @@ internal fun SuitHall(hall: Hall, tiles: List<HallTile>, contentWidth: Dp) {
 
 /** Banda de material con el emblema del palo y una cartela de papel, como el frente de un cajón. */
 @Composable
-private fun HallBanner(hall: Hall) {
+internal fun HallBanner(hall: Hall, title: String = hall.title) {
     Box(Modifier.fillMaxWidth().heightIn(min = 136.dp)) {
         Box(Modifier.matchParentSize().clipToBounds().background(hall.base)) {
             ArtImage("portada/${hall.texture}", Modifier.fillMaxSize(), ContentScale.Crop)
@@ -145,7 +147,7 @@ private fun HallBanner(hall: Hall) {
                 .semantics(mergeDescendants = true) { heading() }
         ) {
             Text(hall.suit, style = MaterialTheme.typography.labelMedium, color = Arcan.InkSoft)
-            Text(hall.title, style = MaterialTheme.typography.headlineMedium)
+            Text(title, style = MaterialTheme.typography.headlineMedium)
         }
     }
 }
@@ -247,6 +249,24 @@ internal fun BoxScope.NetworkArt() {
 private fun DrawScope.node(center: Offset, radius: Float, fill: Color, stroke: Float) {
     drawCircle(fill, radius, center)
     drawCircle(Arcan.Ink, radius, center, style = Stroke(stroke))
+}
+
+/** La cruz celta en pequeño: naipes vistos por el dorso. */
+@Composable
+internal fun BoxScope.SpreadArt(positions: List<Pair<Offset, Boolean>>) {
+    Canvas(Modifier.width(150.dp).height(140.dp)) {
+        val card = Size(19.dp.toPx(), 30.dp.toPx())
+        val inset = 2.8.dp.toPx()
+        positions.forEach { (at, crossing) ->
+            val center = Offset(at.x * size.width, at.y * size.height)
+            rotate(if (crossing) 90f else 0f, center) {
+                val corner = center - Offset(card.width / 2, card.height / 2)
+                drawRect(if (crossing) Arcan.Vermilion else Arcan.Blue, corner, card)
+                drawRect(Arcan.Ink, corner, card, style = Stroke(1.2.dp.toPx()))
+                drawRect(Arcan.Paper, corner + Offset(inset, inset), Size(card.width - 2 * inset, card.height - 2 * inset), style = Stroke(0.9.dp.toPx()))
+            }
+        }
+    }
 }
 
 private val SEFIRA_COLORS = listOf(

@@ -11,6 +11,7 @@ import androidx.compose.runtime.Composable
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.produceState
 import com.tarotcultural.domain.iconography.Iconography
+import com.tarotcultural.domain.tiradas.TiradasLayer
 import com.tarotcultural.ui.iconography.LocalIconography
 import com.tarotcultural.domain.cabala.CabalaLayer
 import com.tarotcultural.domain.egipto.EgiptoLayer
@@ -21,6 +22,8 @@ import com.tarotcultural.ui.egipto.LocalEgipto
 import com.tarotcultural.ui.jung.LocalJung
 import com.tarotcultural.ui.taller.TallerScreen
 import com.tarotcultural.ui.taller.TallerViewModel
+import com.tarotcultural.ui.tiradas.LocalTiradas
+import com.tarotcultural.ui.tiradas.TiradasScreen
 import com.tarotcultural.domain.jung.JungLayer
 import com.tarotcultural.domain.literatura.LiteraturaLayer
 import com.tarotcultural.ui.literatura.LocalLiteratura
@@ -63,6 +66,7 @@ object Routes {
     const val DECKS = "decks"
     const val DECK = "deck/{deckId}"
     const val JUNG = "jung"
+    const val SPREADS = "tiradas"
     const val CABALA = "cabala?node={node}"
     const val EGYPT = "egipto?dios={dios}"
     const val WORKSHOP = "taller"
@@ -134,7 +138,11 @@ fun TarotNavHost(container: AppContainer) {
         value = withContext(Dispatchers.Default) { container.egipto }
     }
 
-    CompositionLocalProvider(LocalCabala provides cabala, LocalEgipto provides egipto, LocalIconography provides iconography, LocalJung provides jung, LocalLiteratura provides literatura) {
+    val tiradas by produceState<TiradasLayer?>(null) {
+        value = withContext(Dispatchers.Default) { container.tiradas }
+    }
+
+    CompositionLocalProvider(LocalTiradas provides tiradas, LocalCabala provides cabala, LocalEgipto provides egipto, LocalIconography provides iconography, LocalJung provides jung, LocalLiteratura provides literatura) {
     NavHost(
         navController = navController,
         startDestination = Routes.HOME,
@@ -151,6 +159,7 @@ fun TarotNavHost(container: AppContainer) {
                     onCards = { navController.navigate(Routes.CARDS) },
                     onDecks = { navController.navigate(Routes.DECKS) },
                     onGraph = { navController.navigate(Routes.explore()) },
+                    onSpreads = { navController.navigate(Routes.SPREADS) },
                     onCabala = { navController.navigate(Routes.cabala()) },
                     onEgypt = { navController.navigate(Routes.egypt()) },
                     onJung = { navController.navigate(Routes.JUNG) },
@@ -199,6 +208,13 @@ fun TarotNavHost(container: AppContainer) {
             val deckId = entry.arguments?.getString("deckId") ?: return@composable
             DeckScreen(
                 deckId = deckId,
+                onOpenCard = { navController.navigate(Routes.cardDetail(it)) },
+                onBack = { navController.popBackStack() }
+            )
+        }
+        composable(Routes.SPREADS) {
+            TiradasScreen(
+                layer = tiradas,
                 onOpenCard = { navController.navigate(Routes.cardDetail(it)) },
                 onBack = { navController.popBackStack() }
             )
