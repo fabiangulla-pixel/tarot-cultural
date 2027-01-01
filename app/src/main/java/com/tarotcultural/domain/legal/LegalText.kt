@@ -1,9 +1,10 @@
 package com.tarotcultural.domain.legal
 
-/** Los dos documentos que acompañan a la app. Viajan en el APK: se leen sin conexión. */
+/** Los documentos que acompañan a la app. Viajan en el APK: se leen sin conexión. */
 enum class LegalDoc(val id: String, val asset: String, val label: String) {
     PRIVACY("privacidad", "legal/privacidad.md", "Política de privacidad"),
-    TERMS("condiciones", "legal/condiciones.md", "Condiciones del servicio");
+    TERMS("condiciones", "legal/condiciones.md", "Condiciones del servicio"),
+    CREDITS("creditos", "legal/creditos.md", "Créditos");
 
     companion object {
         fun byId(id: String?): LegalDoc? = entries.firstOrNull { it.id == id }

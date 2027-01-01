@@ -5,6 +5,7 @@ import androidx.compose.foundation.border
 import androidx.compose.foundation.clickable
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Box
+import androidx.compose.foundation.layout.BoxWithConstraints
 import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.ExperimentalLayoutApi
 import androidx.compose.foundation.layout.FlowRow
@@ -24,6 +25,7 @@ import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.foundation.verticalScroll
 import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.outlined.PhotoCamera
+import androidx.compose.material3.HorizontalDivider
 import androidx.compose.material3.Icon
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.Text
@@ -35,6 +37,7 @@ import androidx.compose.ui.platform.LocalDensity
 import androidx.compose.ui.draw.clip
 import androidx.compose.ui.semantics.Role
 import androidx.compose.ui.text.font.FontStyle
+import androidx.compose.ui.unit.Dp
 import androidx.compose.ui.unit.dp
 import com.tarotcultural.domain.legal.LegalDoc
 import com.tarotcultural.domain.model.TarotCatalog
@@ -42,7 +45,6 @@ import com.tarotcultural.ui.iconography.CardImage
 import com.tarotcultural.ui.iconography.LocalIconography
 import com.tarotcultural.ui.theme.Arcan
 import com.tarotcultural.ui.theme.Eyebrow
-import com.tarotcultural.ui.theme.Ornament
 import java.time.LocalDate
 
 /** Destinos de la portada. */
@@ -62,74 +64,90 @@ class HomeActions(
 
 /**
  * Portada de gabinete: la estampa del día (una carta histórica distinta cada
- * día), el escáner como acción principal y las entradas para explorar.
+ * día), el escáner como acción principal y cuatro salas, una por palo.
  */
 @Composable
 fun HomeScreen(actions: HomeActions) {
-    Column(
+    BoxWithConstraints(Modifier.fillMaxSize().background(Arcan.Paper).statusBarsPadding()) {
+        val contentWidth = maxWidth - 48.dp
         // Las barras del sistema van fuera del desplazamiento: si no, el texto pasa
         // por debajo de la hora y la batería.
-        Modifier.fillMaxSize().background(Arcan.Paper).statusBarsPadding()
-            .verticalScroll(rememberScrollState())
-            .navigationBarsPadding().padding(horizontal = 24.dp)
-    ) {
-        Spacer(Modifier.height(28.dp))
-        Text("ArcanApp", style = MaterialTheme.typography.displaySmall)
-        Eyebrow("Historia de las cartas")
-        Spacer(Modifier.height(24.dp))
-        DailyPrintCard(actions.onOpenCard)
-        Spacer(Modifier.height(20.dp))
-        ScanButton(actions.onScan)
-        Ornament()
-        val decks = LocalIconography.current?.decksByDate.orEmpty()
-        val span = if (decks.size >= 2) "${decks.size} mazos, de ${decks.first().date} a ${decks.last().date}" else "La misma carta a lo largo de los siglos"
-        Entry("I", "Las 78 cartas", "Mayores y menores, cada una con su estampa y su ficha", actions.onCards)
-        Entry("II", "Los mazos", span, actions.onDecks)
-        Entry("III", "La red", "Cartas, símbolos y tradiciones, unidos por sus fuentes", actions.onGraph)
-        Entry("IV", "La cábala y el tarot", "El Árbol de la Vida, las letras y cómo llegaron a las cartas", actions.onCabala)
-        Entry("V", "Egipto y el mazo Thoth", "Isis, Anubis y compañía: el mito egipcio y la baraja de Crowley y Harris", actions.onEgypt)
-        Entry("VI", "Jung y el tarot", "Arquetipos, el viaje del Loco y lo que discuten los historiadores", actions.onJung)
-        Entry("VII", "Notas de clase", "Importa transcripciones y consulta su estado", actions.onNotes)
-        Entry("VIII", "Crea tu propia carta", "Compón un arcano con más de cien recortes de grabados antiguos", actions.onWorkshop)
-        Spacer(Modifier.height(24.dp))
-        Text(
-            "ArcanApp no lee la suerte: cuenta la historia de las cartas.",
-            style = MaterialTheme.typography.bodyMedium.copy(fontStyle = FontStyle.Italic),
-            color = Arcan.InkMuted
-        )
-        Spacer(Modifier.height(16.dp))
-        // Atribuciones del reconocimiento por imagen: tres de los doce mazos del
-        // entrenamiento no son de dominio público (licencias en catalogo_base_v2.csv
-        // y commons/catalogo_commons.csv de C:\dev\arcanapp_vision).
-        Text(
-            "El reconocimiento por imagen funciona sin conexión, en el teléfono. Usa " +
-                "SigLIP 2 (Google, Apache 2.0) y ONNX Runtime (MIT), afinado con mazos de " +
-                "dominio público y con «CBD Tarot de Marseille» de Yoav Ben-Dov " +
-                "(cbdtarot.com, CC BY 3.0), fotografías del Tarot de Nicolas Conver (1760) " +
-                "de Tarot World Project (Wikimedia Commons, CC BY-SA 4.0) y «Soimoi Tarot» " +
-                "de Mike Koz (koz.tv, CC BY 4.0).",
-            style = MaterialTheme.typography.bodySmall,
-            color = Arcan.InkMuted
-        )
-        Spacer(Modifier.height(12.dp))
-        LegalLinks(actions.onLegal)
-        Spacer(Modifier.height(16.dp))
+        Column(Modifier.fillMaxSize().verticalScroll(rememberScrollState()).navigationBarsPadding()) {
+            Column(Modifier.padding(horizontal = 24.dp)) {
+                Spacer(Modifier.height(28.dp))
+                Text("ArcanApp", style = MaterialTheme.typography.displaySmall)
+                Eyebrow("Historia de las cartas")
+                Spacer(Modifier.height(24.dp))
+                DailyPrintCard(actions.onOpenCard)
+                Spacer(Modifier.height(20.dp))
+                ScanButton(actions.onScan)
+                // Aire para los emblemas, que sobresalen de la banda.
+                Spacer(Modifier.height(48.dp))
+            }
+            Halls(actions, contentWidth)
+            HorizontalDivider(color = Arcan.RuleStrong)
+            Column(Modifier.padding(horizontal = 24.dp)) {
+                Spacer(Modifier.height(20.dp))
+                Text(
+                    "ArcanApp no lee la suerte: cuenta la historia de las cartas.",
+                    style = MaterialTheme.typography.bodyMedium.copy(fontStyle = FontStyle.Italic),
+                    color = Arcan.InkSoft
+                )
+                Spacer(Modifier.height(8.dp))
+                FooterLinks(actions)
+                Spacer(Modifier.height(16.dp))
+            }
+        }
     }
 }
 
-/** Google Play pide que la política de privacidad también se pueda leer dentro de la app. */
+@Composable
+private fun Halls(actions: HomeActions, contentWidth: Dp) {
+    val decks = LocalIconography.current?.decksByDate.orEmpty()
+    val span = if (decks.size >= 2) "${decks.size} mazos, de ${decks.first().date} a ${decks.last().date}" else "La misma carta a lo largo de los siglos"
+    SuitHall(
+        Hall.COINS,
+        listOf(
+            HallTile("Las 78 cartas", "Mayores y menores, con su ficha", actions.onCards) { FanArt() },
+            HallTile("Los mazos", span, actions.onDecks) { DecksArt() }
+        ),
+        contentWidth
+    )
+    SuitHall(
+        Hall.CUPS,
+        listOf(
+            HallTile("Egipto", "y el mazo Thoth", actions.onEgypt) { PieceArt("isis_alada") },
+            HallTile("Cábala", "El Árbol de la Vida", actions.onCabala) { TreeArt() },
+            HallTile("Jung", "El viaje del Loco", actions.onJung) { PieceArt("loco") }
+        ),
+        contentWidth
+    )
+    SuitHall(
+        Hall.SWORDS,
+        listOf(HallTile("La red", "Cartas, símbolos y tradiciones, unidos por sus fuentes", actions.onGraph) { NetworkArt() }),
+        contentWidth
+    )
+    SuitHall(
+        Hall.WANDS,
+        listOf(HallTile("Crea tu propia carta", "Compón un arcano con más de cien recortes de grabados antiguos", actions.onWorkshop) { WorkshopArt() }),
+        contentWidth
+    )
+}
+
+/** Notas de clase y textos legales. Google Play pide que la política de privacidad se lea también aquí. */
 @OptIn(ExperimentalLayoutApi::class)
 @Composable
-private fun LegalLinks(onLegal: (LegalDoc) -> Unit) {
+private fun FooterLinks(actions: HomeActions) {
     FlowRow(horizontalArrangement = Arrangement.spacedBy(24.dp)) {
-        LegalDoc.entries.forEach { doc ->
-            Box(
-                Modifier.heightIn(min = 48.dp).clickable(role = Role.Button) { onLegal(doc) },
-                contentAlignment = Alignment.CenterStart
-            ) {
-                Text(doc.label, style = MaterialTheme.typography.labelLarge, color = Arcan.Vermilion)
-            }
-        }
+        FooterLink("Notas de clase", actions.onNotes)
+        LegalDoc.entries.forEach { doc -> FooterLink(doc.label) { actions.onLegal(doc) } }
+    }
+}
+
+@Composable
+private fun FooterLink(label: String, onClick: () -> Unit) {
+    Box(Modifier.heightIn(min = 48.dp).clickable(role = Role.Button, onClick = onClick), contentAlignment = Alignment.CenterStart) {
+        Text(label, style = MaterialTheme.typography.labelLarge, color = Arcan.Vermilion)
     }
 }
 
@@ -190,23 +208,6 @@ private fun ScanButton(onScan: () -> Unit) {
             Text("Escanear una carta", style = MaterialTheme.typography.labelLarge, color = Arcan.OnDark)
             Text("o elegir una foto de la galería", style = MaterialTheme.typography.bodySmall, color = Arcan.OnDarkMuted)
         }
-    }
-}
-
-@Composable
-private fun Entry(numeral: String, title: String, subtitle: String, onClick: () -> Unit) {
-    Row(
-        Modifier.fillMaxWidth().clickable(role = Role.Button, onClick = onClick).padding(vertical = 12.dp),
-        verticalAlignment = Alignment.Top
-    ) {
-        // La columna del número crece con la letra del sistema: «III» no debe tocar el título.
-        val numeralWidth = (36f * LocalDensity.current.fontScale.coerceIn(1f, 1.6f)).dp
-        Text(numeral, style = MaterialTheme.typography.labelMedium, color = Arcan.Vermilion, modifier = Modifier.width(numeralWidth).padding(top = 9.dp))
-        Column(Modifier.weight(1f)) {
-            Text(title, style = MaterialTheme.typography.headlineSmall)
-            Text(subtitle, style = MaterialTheme.typography.bodyMedium, color = Arcan.InkSoft)
-        }
-        Text("›", style = MaterialTheme.typography.headlineSmall, color = Arcan.Vermilion, modifier = Modifier.align(Alignment.CenterVertically).padding(start = 12.dp))
     }
 }
 

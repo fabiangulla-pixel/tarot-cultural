@@ -22,7 +22,8 @@ class LegalTextTest {
         for (doc in LegalDoc.entries) {
             val blocks = LegalText.parse(read(doc))
             assertTrue(doc.id, blocks.first() is LegalBlock.Title)
-            assertTrue(doc.id, blocks.count { it is LegalBlock.Heading } >= 10)
+            val minimum = if (doc == LegalDoc.CREDITS) 4 else 10
+            assertTrue(doc.id, blocks.count { it is LegalBlock.Heading } >= minimum)
             blocks.map(::plain).forEach { text ->
                 assertTrue(doc.id, text.isNotBlank())
                 listOf("**", "`", "](", "\n- ", "\n#", "|--").forEach { assertFalse("${doc.id}: $text", it in text) }

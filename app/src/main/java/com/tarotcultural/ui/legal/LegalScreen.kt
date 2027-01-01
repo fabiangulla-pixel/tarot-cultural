@@ -54,7 +54,7 @@ private fun readLegal(context: Context, doc: LegalDoc): List<LegalBlock> = try {
     emptyList()
 }
 
-/** Política de privacidad o condiciones del servicio, leídas de assets/legal. */
+/** Política de privacidad, condiciones del servicio o créditos, leídos de assets/legal. */
 @Composable
 fun LegalScreen(doc: LegalDoc, onBack: () -> Unit) {
     val context = LocalContext.current
@@ -72,7 +72,7 @@ fun LegalScreen(doc: LegalDoc, onBack: () -> Unit) {
         if (shown.isEmpty()) {
             item {
                 Text(
-                    "No se pudo abrir «${doc.label}». También está en la ficha de ArcanApp en Google Play.",
+                    "No se pudo abrir «${doc.label}».",
                     style = MaterialTheme.typography.bodyLarge, modifier = Modifier.padding(24.dp)
                 )
             }

@@ -2,6 +2,15 @@
 
 Formato basado en [Keep a Changelog](https://keepachangelog.com/es-ES/1.1.0/).
 
+## [0.14.0] - 2026-12-31
+
+- Portada por palos: las ocho entradas de igual peso se reparten en cuatro salas,
+  cada una con su material y su emblema. Oros, La colección; Copas, Las tradiciones;
+  Espadas, Leer las imágenes; Bastos, El taller. Con letra grande, los recuadros que
+  no caben en una fila pasan a lista.
+- Página de Créditos al pie, con las atribuciones que antes ocupaban la portada, el
+  origen de los emblemas y las licencias de las tipografías. Notas de clase pasa al pie.
+
 ## [0.13.0] - 2026-12-30
 
 - La red permite comparar dos cartas y consultar los pasos, las atribuciones
