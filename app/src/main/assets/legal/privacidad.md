@@ -1,6 +1,6 @@
 # Política de privacidad de ArcanApp
 
-**Última actualización:** 30 de diciembre de 2026
+**Última actualización:** 2 de enero de 2027
 
 **Responsable:** Fabian Andres Gullavan Vera, desarrollador de ArcanApp. Bogotá, Colombia.
 **Contacto:** fabian.gulla@gmail.com
@@ -50,7 +50,9 @@ Las fichas incluyen enlaces a museos, bibliotecas y otras fuentes. Al abrirlos, 
 
 ## Compras
 
-Esta versión de ArcanApp no tiene compras.
+Si la versión que usa ofrece compras, las procesa Google Play. ArcanApp no recibe ni guarda los datos de su tarjeta o medio de pago. La app consulta a Google Play si la compra existe y guarda esa respuesta en su teléfono, para abrir lo comprado sin internet.
+
+Como vendedor, el desarrollador puede ver en Google Play datos del pedido, como su número, la fecha, el país y el importe. Los usa para atender reembolsos y cumplir obligaciones contables. Google trata los datos del pago según su [política de privacidad](https://policies.google.com/privacy).
 
 ## Si nos escribe
 

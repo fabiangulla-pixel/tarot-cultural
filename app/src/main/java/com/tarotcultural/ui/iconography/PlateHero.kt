@@ -9,6 +9,7 @@ import androidx.compose.ui.platform.LocalDensity
 import androidx.compose.animation.core.animateDpAsState
 import androidx.compose.animation.core.tween
 import androidx.compose.foundation.background
+import androidx.compose.foundation.border
 import androidx.compose.foundation.clickable
 import androidx.compose.foundation.gestures.detectHorizontalDragGestures
 import androidx.compose.foundation.layout.Arrangement
@@ -45,6 +46,7 @@ import androidx.compose.ui.text.font.FontStyle
 import androidx.compose.ui.text.style.TextAlign
 import androidx.compose.ui.text.style.TextOverflow
 import androidx.compose.ui.unit.dp
+import com.tarotcultural.domain.store.TimelineSample
 import com.tarotcultural.ui.theme.Arcan
 import com.tarotcultural.ui.theme.rememberReducedMotion
 
@@ -62,7 +64,8 @@ fun PlateHero(
     onSelect: (Int) -> Unit,
     modifier: Modifier = Modifier,
     onOpenLens: (() -> Unit)? = null,
-    lensDeckName: String? = null
+    lensDeckName: String? = null,
+    isOpen: (Int) -> Boolean = { true }
 ) {
     if (items.isEmpty()) return
     val current = items[selected.coerceIn(items.indices)]
@@ -70,13 +73,14 @@ fun PlateHero(
 
     Column(modifier.fillMaxWidth(), horizontalAlignment = Alignment.CenterHorizontally) {
         Box(
-            Modifier.padding(top = 8.dp).pointerInput(items.size, selected) {
+            Modifier.padding(top = 8.dp).pointerInput(items.size, selected, isOpen) {
                 var arrastre = 0f
                 detectHorizontalDragGestures(
                     onDragStart = { arrastre = 0f },
                     onDragEnd = {
-                        if (arrastre < -60f && selected < items.lastIndex) onSelect(selected + 1)
-                        if (arrastre > 60f && selected > 0) onSelect(selected - 1)
+                        // Al deslizar se saltan las épocas cerradas: un gesto no debe abrir la tienda.
+                        val step = if (arrastre < -60f) 1 else if (arrastre > 60f) -1 else 0
+                        if (step != 0) TimelineSample.next(selected, step, items.size, isOpen)?.let(onSelect)
                     }
                 ) { _, delta -> arrastre += delta }
             }
@@ -134,7 +138,9 @@ fun CenturiesBand(
     selected: Int,
     onSelect: (Int) -> Unit,
     onOpenDetails: (TimelineItem) -> Unit,
-    modifier: Modifier = Modifier
+    modifier: Modifier = Modifier,
+    isOpen: (Int) -> Boolean = { true },
+    onUnlock: () -> Unit = {}
 ) {
     if (items.size < 2) return
     val current = items[selected.coerceIn(items.indices)]
@@ -177,21 +183,24 @@ fun CenturiesBand(
         ) {
             items.forEachIndexed { i, (deck, _) ->
                 val active = i == selected
+                val locked = !isOpen(i)
                 val dot by animateDpAsState(if (active) 18.dp else 11.dp, label = "punto")
                 Column(
                     (if (fits) Modifier.weight(1f) else Modifier.width(STOP_WIDTH)).selectable(
                         selected = active,
                         role = Role.Tab,
-                        onClick = { onSelect(i) }
+                        onClick = { if (locked) onUnlock() else onSelect(i) }
                     ).semantics {
                         contentDescription = "${deck.name}, ${deck.date}"
-                        stateDescription = if (active) "Seleccionado" else ""
+                        stateDescription = if (active) "Seleccionado" else if (locked) "En ArcanApp completa" else ""
                     },
                     horizontalAlignment = Alignment.CenterHorizontally
                 ) {
                     Box(Modifier.size(44.dp), contentAlignment = Alignment.Center) {
                         Box(
-                            Modifier.size(dot).background(if (active) Arcan.AlertOnDark else Arcan.Ochre, CircleShape)
+                            // Cerrada: el punto queda hueco, solo con el contorno.
+                            if (locked) Modifier.size(dot).background(Arcan.Darkroom, CircleShape).border(1.5.dp, Arcan.Ochre, CircleShape)
+                            else Modifier.size(dot).background(if (active) Arcan.AlertOnDark else Arcan.Ochre, CircleShape)
                         )
                     }
                     Text(
@@ -220,6 +229,14 @@ fun CenturiesBand(
             color = Arcan.Ochre,
             modifier = Modifier.padding(top = 6.dp).clickable { onOpenDetails(current) }.padding(vertical = 8.dp)
         )
+        if (items.indices.any { !isOpen(it) }) {
+            Text(
+                "Ver los ${items.size} mazos · ArcanApp completa ›",
+                style = MaterialTheme.typography.labelLarge,
+                color = Arcan.Ochre,
+                modifier = Modifier.clickable(role = Role.Button, onClick = onUnlock).heightIn(min = 48.dp).padding(vertical = 12.dp)
+            )
+        }
     }
 }
 

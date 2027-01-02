@@ -73,6 +73,9 @@ import com.tarotcultural.ui.graph.RelationsList
 import com.tarotcultural.ui.graph.Viewed
 import com.tarotcultural.domain.model.TarotCatalog
 import com.tarotcultural.ui.ReadingViewModel
+import com.tarotcultural.domain.store.PremiumFeature
+import com.tarotcultural.domain.store.TimelineSample
+import com.tarotcultural.ui.store.LocalStoreState
 import com.tarotcultural.ui.theme.Arcan
 import com.tarotcultural.ui.theme.ArcanMotion
 import com.tarotcultural.ui.theme.CardEmblem
@@ -100,7 +103,8 @@ fun CardDetailScreen(
     onExplore: (String) -> Unit = {},
     onOpenJung: () -> Unit = {},
     onOpenTree: (String) -> Unit = {},
-    onOpenGod: (String?) -> Unit = {}
+    onOpenGod: (String?) -> Unit = {},
+    onUnlock: (PremiumFeature) -> Unit = {}
 ) {
     LaunchedEffect(cardId) { viewModel.loadCardDetail(cardId) }
     var evidence by remember { mutableStateOf<Viewed?>(null) }
@@ -130,6 +134,12 @@ fun CardDetailScreen(
                 mutableIntStateOf(Iconography.preferredIndex(timeline).coerceAtLeast(0))
             }
 
+            val unlocked = LocalStoreState.current.unlocked
+            val isOpen: (Int) -> Boolean = remember(unlocked, timeline, cardId) {
+                val sample = TimelineSample.openStops(cardId, timeline.size, Iconography.preferredIndex(timeline));
+                { i -> unlocked || i in sample }
+            }
+
             // Cabecera: la carta real si hay imágenes; si no, el emblema.
             Column(
                 modifier = Modifier.fillMaxWidth().padding(top = 8.dp),
@@ -140,7 +150,8 @@ fun CardDetailScreen(
                         PlateHero(
                             cardId, knowledge.canonicalName, timeline, plate, onSelect = { plate = it },
                             onOpenLens = lensVersion?.let { { lensOpen = true } },
-                            lensDeckName = lensVersion?.first?.name
+                            lensDeckName = lensVersion?.first?.name,
+                            isOpen = isOpen
                         )
                     }
                 } else {
@@ -174,7 +185,8 @@ fun CardDetailScreen(
                 Spacer(Modifier.height(24.dp))
                 CenturiesBand(
                     timeline, plate, onSelect = { plate = it }, onOpenDetails = { version = it },
-                    modifier = Modifier.reveal(3, cardId)
+                    modifier = Modifier.reveal(3, cardId),
+                    isOpen = isOpen, onUnlock = { onUnlock(PremiumFeature.TIMELINE) }
                 )
                 Spacer(Modifier.height(24.dp))
             } else {
@@ -321,13 +333,14 @@ private fun GraphSection(
     onShowEvidence: (Viewed) -> Unit,
     onExplore: (String) -> Unit
 ) {
+    val unlocked = LocalStoreState.current.unlocked
     var expanded by rememberSaveable(nodeId) { mutableStateOf(false) }
     var filter by remember { mutableStateOf(GraphFilter.DEFAULT) }
     val arrow by animateFloatAsState(if (expanded) 180f else 0f, ArcanMotion.enter(360), label = "flecha")
     Column(modifier = Modifier.fillMaxWidth()) {
         Box(Modifier.fillMaxWidth().height(1.dp).background(Arcan.Rule))
         Row(
-            modifier = Modifier.fillMaxWidth().clickable { expanded = !expanded }.padding(vertical = 16.dp),
+            modifier = Modifier.fillMaxWidth().clickable { if (unlocked) expanded = !expanded else onExplore(nodeId) }.padding(vertical = 16.dp),
             verticalAlignment = Alignment.CenterVertically
         ) {
             Column(Modifier.weight(1f)) {
@@ -336,7 +349,8 @@ private fun GraphSection(
                 val unsourced = graph.degree(nodeId, GraphFilter.WITH_SEED) - documented
                 Text(
                     (if (documented == 1) "1 relación con fuente" else "$documented relaciones con fuente") +
-                        (if (unsourced > 0) " · $unsourced sin fuente" else ""),
+                        (if (unsourced > 0) " · $unsourced sin fuente" else "") +
+                        (if (unlocked) "" else " · en ArcanApp completa"),
                     style = MaterialTheme.typography.bodySmall,
                     color = Arcan.InkMuted
                 )
@@ -348,7 +362,7 @@ private fun GraphSection(
                 modifier = Modifier.rotate(arrow)
             )
         }
-        AnimatedVisibility(visible = expanded, enter = ArcanMotion.expand, exit = ArcanMotion.collapse) {
+        AnimatedVisibility(visible = expanded && unlocked, enter = ArcanMotion.expand, exit = ArcanMotion.collapse) {
             Column(modifier = Modifier.padding(bottom = 18.dp)) {
                 FilterBar(graph, filter) { filter = it }
                 Spacer(Modifier.height(8.dp))

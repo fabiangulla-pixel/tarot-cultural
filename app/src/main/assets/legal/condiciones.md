@@ -1,6 +1,6 @@
 # Condiciones del servicio de ArcanApp
 
-**Última actualización:** 30 de diciembre de 2026
+**Última actualización:** 2 de enero de 2027
 
 **Responsable:** Fabian Andres Gullavan Vera, desarrollador de ArcanApp. Bogotá, Colombia.
 **Contacto:** fabian.gulla@gmail.com
@@ -11,7 +11,7 @@ Estas condiciones se aplican a la aplicación ArcanApp para Android (`app.arcana
 
 - ArcanApp es una app de historia y cultura del tarot. No predice el futuro ni da consejos.
 - El reconocimiento de cartas es automático y puede equivocarse.
-- Esta versión es gratuita y no tiene compras.
+- Reconocer cartas y leer sus fichas es gratis. Si la app ofrece compras, son opcionales y de un solo pago.
 - Las cartas que usted compone en el taller son suyas.
 - Nada de lo que dice aquí reduce los derechos que la ley le da como consumidor.
 
@@ -64,7 +64,11 @@ La [política de privacidad](https://fabiangulla-pixel.github.io/arcanapp/privac
 
 ## Precio y compras
 
-Esta versión es gratuita y no ofrece compras. Si una versión futura las incluye, la app mostrará el precio y las condiciones antes de cobrar, y usted decidirá si compra. Actualizar estas condiciones no le generará ningún cobro.
+Reconocer cartas y leer sus fichas es gratis. Algunas versiones pueden ofrecer «ArcanApp completa», una compra opcional de un solo pago, sin suscripción. La app dice qué incluye y muestra el precio antes de cobrar, y usted decide si compra. Actualizar estas condiciones no le generará ningún cobro.
+
+Google Play procesa el pago. La compra queda asociada a su cuenta de Google y puede recuperarla en otro teléfono con esa misma cuenta. Un pago pendiente no abre las funciones hasta que Google lo confirme.
+
+Puede pedir un reembolso a Google Play según sus políticas, o escribirnos. Esto no limita los derechos de retracto, garantía o devolución que le dé la ley.
 
 ## Google Play y otros sitios
 

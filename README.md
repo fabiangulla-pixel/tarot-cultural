@@ -158,6 +158,9 @@ python scripts\instalar_modelo_vision.py   # copia y verifica la huella sha256
 Sin el modelo la app compila igual y solo lee el rótulo impreso. Los APK salen
 uno por arquitectura: `app-arm64-v8a-release.apk` es el de los teléfonos.
 
+**Compras.** Apagadas por defecto. Con `-Pventas=si` usan Google Play; con `-Pventas=prueba`,
+una tienda simulada (solo debug). Ver [`docs/COBROS.md`](docs/COBROS.md).
+
 Tests Kotlin: normalización de nombres y rótulos OCR, catálogo de 78
 cartas, segmentación de transcripciones, recuperación de fichas, temas comunes,
 narrativa (artículos y enumeración en español) y fallback de baja confianza.
