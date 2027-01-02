@@ -57,6 +57,9 @@ import com.tarotcultural.ui.home.HomeScreen
 import com.tarotcultural.ui.jung.JungScreen
 import com.tarotcultural.domain.legal.LegalDoc
 import com.tarotcultural.ui.legal.LegalScreen
+import com.tarotcultural.domain.store.PremiumFeature
+import com.tarotcultural.ui.store.LocalStoreState
+import com.tarotcultural.ui.store.StoreScreen
 import com.tarotcultural.ui.theme.ArcanMotion
 import com.tarotcultural.ui.theme.ArcanTheme
 
@@ -71,6 +74,7 @@ object Routes {
     const val EGYPT = "egipto?dios={dios}"
     const val WORKSHOP = "taller"
     const val LEGAL = "legal/{doc}"
+    const val STORE = "completa?por={por}"
     const val SCAN = "scan"
     const val RESULTS = "results"
     const val CARD_DETAIL = "card/{cardId}"
@@ -84,6 +88,7 @@ object Routes {
     fun egypt(god: String? = null) =
         if (god == null) "egipto" else "egipto?dios=${android.net.Uri.encode(god)}"
     fun deck(deckId: String) = "deck/$deckId"
+    fun store(wanted: PremiumFeature? = null) = if (wanted == null) "completa" else "completa?por=${wanted.name}"
     fun legal(doc: LegalDoc) = "legal/${doc.id}"
     fun explore(nodeId: String? = null) =
         if (nodeId == null) "explore" else "explore?node=${android.net.Uri.encode(nodeId)}"
@@ -108,6 +113,12 @@ class MainActivity : ComponentActivity() {
             }
         }
     }
+
+    /** Un pago puede confirmarse o devolverse con la app cerrada: se consulta al volver. */
+    override fun onResume() {
+        super.onResume()
+        (application as TarotApp).container.store.refresh()
+    }
 }
 
 @Composable
@@ -118,6 +129,7 @@ fun TarotNavHost(container: AppContainer) {
     val readingViewModel: ReadingViewModel = viewModel(
         factory = ReadingViewModel.factory(container)
     )
+    val store = container.store.state.collectAsStateWithLifecycle().value
     val graphViewModel: GraphViewModel = viewModel(factory = GraphViewModel.factory(container))
     val graph = graphViewModel.graph.collectAsStateWithLifecycle().value
     val iconography by produceState<Iconography?>(null) {
@@ -142,7 +154,7 @@ fun TarotNavHost(container: AppContainer) {
         value = withContext(Dispatchers.Default) { container.tiradas }
     }
 
-    CompositionLocalProvider(LocalTiradas provides tiradas, LocalCabala provides cabala, LocalEgipto provides egipto, LocalIconography provides iconography, LocalJung provides jung, LocalLiteratura provides literatura) {
+    CompositionLocalProvider(LocalStoreState provides store, LocalTiradas provides tiradas, LocalCabala provides cabala, LocalEgipto provides egipto, LocalIconography provides iconography, LocalJung provides jung, LocalLiteratura provides literatura) {
     NavHost(
         navController = navController,
         startDestination = Routes.HOME,
@@ -165,9 +177,17 @@ fun TarotNavHost(container: AppContainer) {
                     onJung = { navController.navigate(Routes.JUNG) },
                     onNotes = { navController.navigate(Routes.CORPUS) },
                     onWorkshop = { navController.navigate(Routes.WORKSHOP) },
-                    onLegal = { navController.navigate(Routes.legal(it)) }
+                    onLegal = { navController.navigate(Routes.legal(it)) },
+                    onStore = { navController.navigate(Routes.store()) }
                 )
             )
+        }
+        composable(
+            Routes.STORE,
+            arguments = listOf(navArgument("por") { type = NavType.StringType; nullable = true; defaultValue = null })
+        ) { entry ->
+            val wanted = PremiumFeature.entries.firstOrNull { it.name == entry.arguments?.getString("por") }
+            StoreScreen(container.store, store, onBack = { navController.popBackStack() }, wanted = wanted)
         }
         composable(Routes.LEGAL) { entry ->
             val doc = LegalDoc.byId(entry.arguments?.getString("doc")) ?: return@composable
@@ -268,6 +288,7 @@ fun TarotNavHost(container: AppContainer) {
                 graph = graph,
                 iconography = iconography,
                 onExplore = { nodeId -> navController.navigate(Routes.explore(nodeId)) },
+                onUnlock = { navController.navigate(Routes.store(it)) },
                 onOpenJung = { navController.navigate(Routes.JUNG) },
                 onOpenTree = { navController.navigate(Routes.cabala(it)) },
                 onOpenGod = { navController.navigate(Routes.egypt(it)) },
@@ -275,6 +296,13 @@ fun TarotNavHost(container: AppContainer) {
             )
         }
         composable(Routes.NARRATIVE) {
+            if (!store.unlocked) {
+                StoreScreen(container.store, store, onBack = { navController.popBackStack() }, wanted = PremiumFeature.READING,
+                    freeCards = (readingViewModel.recognition.collectAsStateWithLifecycle().value as? ReadingViewModel.RecognitionState.Done)
+                        ?.cards.orEmpty().map { it.cardId },
+                    onOpenCard = { navController.navigate(Routes.cardDetail(it)) })
+                return@composable
+            }
             NarrativeScreen(
                 viewModel = readingViewModel,
                 onOpenCard = { cardId -> navController.navigate(Routes.cardDetail(cardId)) },
@@ -287,6 +315,10 @@ fun TarotNavHost(container: AppContainer) {
             Routes.EXPLORE,
             arguments = listOf(navArgument("node") { type = NavType.StringType; nullable = true; defaultValue = null })
         ) { entry ->
+            if (!store.unlocked) {
+                StoreScreen(container.store, store, onBack = { navController.popBackStack() }, wanted = PremiumFeature.NETWORK)
+                return@composable
+            }
             ExplorerScreen(
                 graph = graph,
                 startNode = entry.arguments?.getString("node"),

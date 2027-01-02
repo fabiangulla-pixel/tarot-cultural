@@ -12,6 +12,10 @@ android {
     namespace = "com.tarotcultural"
     compileSdk = 36
 
+    // Compras: «no» (todo abierto), «si» (Google Play) o «prueba» (tienda simulada,
+    // solo en debug). Se enciende con -Pventas=si cuando el producto exista en la consola.
+    val ventas = (project.findProperty("ventas") as String?) ?: "no"
+    require(ventas in listOf("no", "si", "prueba")) { "ventas debe ser no, si o prueba; llegó «$ventas»" }
     defaultConfig {
         // Identificador permanente en Google Play (arcanapp.app al revés). El
         // namespace del código sigue siendo com.tarotcultural: no se ve fuera.
@@ -20,6 +24,7 @@ android {
         targetSdk = 36
         versionCode = 19
         versionName = "0.15.0"
+        buildConfigField("String", "VENTAS", "\"$ventas\"")
         testInstrumentationRunner = "androidx.test.runner.AndroidJUnitRunner"
     }
     // Sin comprimir: el modelo apenas gana con la compresión y así se lee
@@ -53,6 +58,10 @@ android {
     }
 
     buildTypes {
+        debug {
+            // La tienda simulada se instala junto a la app de verdad, sin pisarla.
+            if (ventas == "prueba") applicationIdSuffix = ".prueba"
+        }
         release {
             signingConfigs.findByName("subida")?.let { signingConfig = it }
             isMinifyEnabled = true
@@ -71,6 +80,7 @@ android {
     }
     buildFeatures {
         compose = true
+        buildConfig = true
     }
     packaging {
         resources.excludes += "/META-INF/{AL2.0,LGPL2.1}"
@@ -112,6 +122,9 @@ dependencies {
     implementation("com.google.mlkit:text-recognition:16.0.1")
     // Modelo de visión local (assets/vision, fuera del repositorio).
     implementation("com.microsoft.onnxruntime:onnxruntime-android:1.22.0")
+
+    // Compras dentro de la app (pago único). Ver docs/COBROS.md.
+    implementation("com.android.billingclient:billing:9.2.1")
 
     // Serialización (semilla de conocimiento y salida del pipeline de corpus)
     implementation("org.jetbrains.kotlinx:kotlinx-serialization-json:1.7.3")

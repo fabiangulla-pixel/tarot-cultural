@@ -2,6 +2,13 @@
 
 Formato basado en [Keep a Changelog](https://keepachangelog.com/es-ES/1.1.0/).
 
+## [Sin publicar]
+
+- «ArcanApp completa»: compra única con Google Play. Abre la línea de tiempo entera, la red
+  y la lectura de varias cartas. Viene apagada: se enciende al compilar con `-Pventas=si`
+  (ver `docs/COBROS.md`).
+- Las condiciones y la política de privacidad explican las compras.
+
 ## [0.15.0] - 2026-12-31
 
 - Las tiradas, capítulo nuevo en la sala de Espadas: tres cartas, la cruz de cinco, la

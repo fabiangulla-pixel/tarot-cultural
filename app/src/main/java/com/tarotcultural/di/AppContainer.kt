@@ -21,6 +21,7 @@ import com.tarotcultural.data.egipto.EgiptoLoader
 import com.tarotcultural.data.iconography.IconographyLoader
 import com.tarotcultural.data.jung.JungLoader
 import com.tarotcultural.data.literatura.LiteraturaLoader
+import com.tarotcultural.data.store.createStore
 import com.tarotcultural.data.taller.DesignStore
 import com.tarotcultural.data.taller.PieceLoader
 import com.tarotcultural.data.tiradas.TiradasLoader
@@ -72,6 +73,9 @@ class AppContainer(context: Context) {
     /** «Crea tu propia carta»: piezas recortadas de grabados y las cartas guardadas. */
     val pieces by lazy { PieceLoader.load(appContext) }
     val designs by lazy { DesignStore(java.io.File(appContext.filesDir, "taller")) }
+
+    /** Las compras. Apagadas salvo que se compile con -Pventas=si (ver docs/COBROS.md). */
+    val store = createStore(appContext)
 
     /** Las cartas en la literatura, la filosofía y la cultura popular: escena y papel. */
     val literatura by lazy { LiteraturaLoader.load(appContext) }

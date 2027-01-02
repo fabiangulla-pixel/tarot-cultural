@@ -44,6 +44,7 @@ import com.tarotcultural.domain.legal.LegalDoc
 import com.tarotcultural.domain.model.TarotCatalog
 import com.tarotcultural.ui.iconography.CardImage
 import com.tarotcultural.ui.iconography.LocalIconography
+import com.tarotcultural.ui.store.LocalStoreState
 import com.tarotcultural.ui.theme.Arcan
 import com.tarotcultural.ui.theme.Eyebrow
 import com.tarotcultural.ui.tiradas.LocalTiradas
@@ -62,7 +63,8 @@ class HomeActions(
     val onJung: () -> Unit,
     val onNotes: () -> Unit,
     val onWorkshop: () -> Unit,
-    val onLegal: (LegalDoc) -> Unit
+    val onLegal: (LegalDoc) -> Unit,
+    val onStore: () -> Unit
 )
 
 /**
@@ -147,6 +149,7 @@ private fun Halls(actions: HomeActions, contentWidth: Dp) {
 @Composable
 private fun FooterLinks(actions: HomeActions) {
     FlowRow(horizontalArrangement = Arrangement.spacedBy(24.dp)) {
+        if (LocalStoreState.current.selling) FooterLink("ArcanApp completa", actions.onStore)
         FooterLink("Notas de clase", actions.onNotes)
         LegalDoc.entries.forEach { doc -> FooterLink(doc.label) { actions.onLegal(doc) } }
     }
